@@ -1,14 +1,22 @@
 /* Home page only. Shares --accent / --font-display with the rest of the
    site (defined once in common.css). */
 
-.folio{max-width:800px;margin:0 auto;padding:48px 0 40px}
+.folio{max-width:800px;margin:0 auto;padding:8px 0 40px}
 
-.hero{margin-bottom:34px}
+.hero{position:relative;margin-bottom:34px;padding:40px 34px 34px;
+  border-top:2px solid var(--accent);
+  background-image:url("../img/hero-agram-light.jpg");
+  background-size:cover;background-position:center}
+:root[data-theme="dark"] .hero{background-image:url("../img/hero-agram-dark.jpg")}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .hero{
+    background-image:url("../img/hero-agram-dark.jpg")}
+}
 .eyebrow{margin:0 0 14px;font-size:11.5px;font-weight:600;letter-spacing:.09em;
   text-transform:uppercase;color:var(--accent)}
 .folio h1{margin:0 0 14px;font-family:var(--font-display);font-weight:600;
   font-size:clamp(2.1rem,4.4vw,3.1rem);line-height:1.12;letter-spacing:-.01em;
-  text-wrap:balance;color:var(--ink)}
+  text-wrap:balance;color:var(--ink2)}
 .dek{margin:0;max-width:46ch;font-size:16.5px;line-height:1.6;color:var(--ink2)}
 
 .intro{width:100%;margin-bottom:34px}
@@ -41,8 +49,7 @@
 .folio-entry .go .arrow{display:inline-block;transition:transform .12s}
 .folio-entry:hover .go .arrow{transform:translateX(3px)}
 
-.colophon{margin-top:40px;padding-top:16px;border-top:1px solid var(--border-line);
-  font-size:12.5px;line-height:1.6;color:var(--muted)}
+.colophon{margin-top:40px;font-size:12.5px;line-height:1.6;color:var(--muted)}
 .colophon a{color:var(--ink2)}
 .colophon .counties{margin:8px 0 0;font-size:11px;letter-spacing:.05em;
   text-transform:uppercase;color:var(--axis)}

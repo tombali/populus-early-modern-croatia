@@ -4,7 +4,7 @@
   const $=id=>document.getElementById(id);
   const tip=$("tip");
   // local-dev-only: per-county marker shapes (see SHAPE below) only draw
-  // when explicitly requested via ?debug — production always uses circles.
+  // when explicitly requested via ?debug; production always uses circles.
   const DEBUG=new URLSearchParams(location.search).has("debug");
   const TIER=[{k:"good",label:"Highly confident location"},
               {k:"warn",label:"Approximate (uncertain / fuzzy)"},
