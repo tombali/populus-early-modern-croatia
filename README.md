@@ -7,9 +7,13 @@ Structured, analysis-ready version of the tax censuses published in Ivan Kampuš
 This project turns the Excel transcription of the data from the Adamček and Kampuš book into a
 clean, analysis-ready dataset:
 
+- **Live web visualization** - browse the data at
+  **[tombali.github.io/populus-early-modern-croatia](https://tombali.github.io/populus-early-modern-croatia/)**, including
+  an interactive map of taxable *selišta* by place and year, and a sortable,
+  filterable, exportable browser over all 11,792 entries.
 - **Ready-to-use SQLite database** - the fully built,
-  queryable database is committed at **`db/tax_lists.sqlite`**. Open it and
-  start querying immediately - no build step required.
+  queryable database is committed at **[`db/tax_lists.sqlite`](db/tax_lists.sqlite)**.
+  Open it and start querying immediately - no build step required.
 - **Normalised star schema** - a `tax_entries` fact table plus dimension and
   lookup tables, with typed columns and stable identifiers.
 - **Two delivery formats** - UTF-8 CSVs as the source of truth, plus the built
@@ -43,6 +47,15 @@ The transcription was carried out within:
 
 The original Excel file is included in this repository at
 `excel/tax-lists-kampuš-adamček.xls`.
+
+The literature most useful for place-name and location identification
+included Georg Heller's three county gazetteers (*Comitatus Crisiensis*,
+*Zagrabiensis*, *Varasdiensis*), Ranko Pavleš's medieval topography of the
+Koprivnica–Križevci–Kalnik region (by far the largest single source of the
+identifications), and Tamás Pálosfalvi's *The Noble Elite in the County of
+Körös (Križevci) 1400–1526*. See [Literature used for place-name and
+location identification](#literature-used-for-place-name-and-location-identification)
+for the full list.
 
 ## Data processing
 
@@ -345,6 +358,128 @@ confidence groups are flagged `needs_review = 1` and are fully editable:
 An override both *merges* items the algorithm kept apart and *splits* items it
 wrongly joined, and it always wins. See `data/manual/README.md` for the format
 and worked examples, then re-run `python pipeline/run_all.py`.
+
+## Literature used for place-name and location identification
+
+**Primary:**
+- Georg Heller, *Comitatus Crisiensis* (Die historischen Ortsnamen von
+  Ungarn, Serie A, Band 10, München 1978)
+- Georg Heller, *Comitatus Zagrabiensis* A–L (Band 11/1, München 1980) and
+  M–Z (Band 11/2, München 1980) (Die historischen Ortsnamen von Ungarn)
+- Georg Heller, *Comitatus Varasdiensis* (Die historischen Ortsnamen von
+  Ungarn, Serie A, Band 8, München 1977)
+- Tamás Pálosfalvi, *The Noble Elite in the County of Körös (Križevci)
+  1400–1526* (Research Centre for the Humanities, Institute of History,
+  Budapest, 2014)
+- Éva B. Halász & Suzana Miljan (eds.), *Diplomatarium comitum terrestrium
+  Crisiensium (1274–1439)*, Subsidia ad historiam medii aevi Hungariae
+  inquirendam 6 (Budapest–Zagreb, 2014)
+- Dezső Csánki, *Magyarország történelmi földrajza a Hunyadiak korában*, II.
+  *Somogy vármegye* (Budapest, 1894)
+- Ferenc Ördög (ed.), *Helynévmutató Csánki Dezső történelmi földrajzához*
+  (Budapest, 2002)
+- Frigyes Pesty, *Az eltűnt régi vármegyék* I (Budapest, 1880)
+
+**Ranko Pavleš's books and articles:**
+- *Križevački, kalnički i vrbovečki kraj u srednjem vijeku* (Hrvatska
+  akademija znanosti i umjetnosti / Povijesno društvo Križevci, 2022)
+- *Podravina u srednjem vijeku. Povijesna topografija srednjovjekovne Gornje
+  Komarnice (ludbreška, koprivnička i đurđevečka Podravina)* (Meridijani,
+  Koprivnica, 2013)
+- "Osobine popisa župa u Podravini", *Podravina* 2/4 (2003), 75–99
+- "Topografija dvaju posjeda križničkih redova u dolini Glogovnice", *Cris*
+  VII/1 (2005)
+- "Četiri posjeda u srednjovjekovnom kalničkom kotaru uz potok Koprivnicu",
+  *Cris* VIII/1 (2006), 5–13
+- "Srednjovjekovna topografija Cirkvene, Žabna i njihove okolice", *Cris*
+  XI/1 (2009), 17–29
+- "Područje koprivničko-križevačke županije u odnosu na granice tijekom
+  srednjeg i ranog novog vijeka", *Podravina* VII/14 (2008), 5–14
+- "Srednjovjekovni Čvrstec i naselja u njegovoj okolini", *Cris* (2008/2009),
+  130–140
+- "Procjena centraliteta naselja Podravine u kasnom srednjem vijeku",
+  *Podravina* VIII/16 (2009), 29–40
+- "Pokušaji prikaza koprivničkih srednjovjekovnih i ranonovovjekovnih
+  utvrda", *Podravina* IX/17 (2010), 53–85
+- "Prirodni i društveni okoliš srednjovjekovnog kotara Komarnice iskazan
+  kroz toponime", *Podravina* 10/20 (2011), 8–23
+- "Područje današnje Općine Sveti Petar Orehovec u srednjem vijeku", *Cris*
+  XIII/1 (2011), 164–193
+- "Vlastelinstvo Bednja i posjed Kapela u srednjem vijeku", *Podravina*
+  11/21 (2012), 5–16
+- "Kaštel Guščerovec i međašenje između Vrbovca i Gradeca", *Cris* XVI/1–2
+  (2014), 38–42
+- "Srednjovjekovni posjedi uz gornje tokove Velike i Komarnice", *Podravina*
+  13/26 (2014), 136–148
+- "Vlastelinstvo Grabovnik (Gorbonok): prilog za poznavanje povijesti
+  Kloštra Podravskog", *Podravina* 40 (2014), 29–42
+- "Gordova i Kontovec – dva srednjovjekovna vlastelinstva na području
+  Grubišnog Polja", *Zbornik Janković* 3 (2018)
+- "750 godina Koprivnice – prvi spomen Koprivnice 1272. godine i što je
+  bilo prije i poslije njega", *Podravina* 21/42 (2022), 5–26
+- "Prekodravlje u srednjem vijeku", *Podravina* 22/43 (2023), 50–61
+- "Srednjovjekovno vlastelinstvo Rača i posjed Sasovec/Tomaševec izdvojen
+  iz njega", *Zbornik Janković* 10 (2025)
+
+**Other regional studies and gazetteers consulted:**
+- Josip Adamček, *Agrarni odnosi u Hrvatskoj od sredine XV do kraja XVII
+  stoljeća* (Zagreb, 1980)
+- Josip Bösendorfer, *Crtice iz slavonske povijesti* (Osijek, 1910)
+- Josip Buturac, "Popis župa zagrebačke biskupije 1334. i 1501. godine",
+  *Starine* (HAZU) 59 (1984), 43–108
+- Metod Hrg, "Ubikacija nekih župa zagrebačke biskupije iz XIV. stoljeća",
+  *Croatica Christiana Periodica* 1 (1977), 47–61
+- Géza Pálffy, "Izvanredan izvor o zemljopisnim znanjima ugarsko-hrvatske
+  političke elite 16. stoljeća", *Scrinia Slavonica* 14 (2014), 9–39
+- Ozren Blagec, "Baltazar Alapić – slavonski podban i gospodar Velikog
+  Kalnika", *Cris* XIX/1 (2017)
+- Vjekoslav Klaić, "Topografske sitnice", *Vjesnik Arheološkog muzeja u
+  Zagrebu* 9/1 (1907), 185–193
+- Stanko Andrić, "Podgorje Papuka i Krndije u srednjem vijeku: prilozi za
+  lokalnu povijest (prvi dio)", *Scrinia Slavonica* 8 (2008), 55–112
+- Stanko Andrić, "Slavonska srednjovjekovna parahidronimija", in *Oranica je
+  rodila mene: zbornik Stipe Damjanovića*, ed. Milica Lukić & Mateo Žagar
+  (Filozofski fakultet Osijek, 2019)
+- Ferdinand (Ferdo) Šišić, *Županija virovitička u prošlosti* (Osijek, 1896)
+- Branimir Brgles, "Kratki uvod u kasnosrednjovjekovnu zagrebačku
+  toponimiju", *Kaj* 51, 5–6 (2018), 45–58
+- Pavao Krmpotić, "Povijesna toponimija Turopolja", *Folia Onomastica
+  Croatica* 34 (2025), 59–82
+- Franjo Pajur, "Rakovec (Rokonuk) kao središnji posjed okolice", *Kaj*
+  XLIX, 3–4 (2016), 87–116
+- Milan Vrbanus, "Toponimija našičkog vlastelinstva prema izvorima iz prve
+  četvrtine 18. stoljeća", *Povijesni prilozi* 21 (2002), 99–120
+- Stjepan Sekereš, "Antroponimija i toponimija Vuke i okolnih sela",
+  *Hrvatski dijalektološki zbornik* 3 (1973), 319–331
+- Stjepan Sekereš, "Antroponimija i toponimija Virovitice i okolice",
+  *Hrvatski dijalektološki zbornik* 3 (1973), 333–368
+- Stjepan Sekereš, "Antroponimija i toponimija slavonske Podravine",
+  *Hrvatski dijalektološki zbornik* 3 (1973), 369–465
+- Ratko Ivanušec & Marija Mihaljević, "Lokaliteti križarskih utvrda Račeša,
+  Cage–Lješnica, Sv. Ivan Trnava (Gornji Bogićevci)", *Godišnjak zaštite
+  spomenika kulture Hrvatske* 39 (2016)
+- Maja Katušić (ed.), "Regesti isprava 16. stoljeća iz Arhiva Hrvatske
+  akademije znanosti i umjetnosti" (8-part series), *Zbornik Odsjeka za
+  povijesne znanosti Zavoda za povijesne i društvene znanosti HAZU* 25–32
+  (2007–2014)
+- Jakov Stipišić & Miljen Šamšalović, "Isprave u arhivu Jugoslavenske
+  akademije (nastavak do 1526. godine)", *Zbornik Odsjeka za povijesne
+  znanosti Zavoda za povijesne i društvene znanosti HAZU* 5 (1963), 533–578
+- Iva Salopek Bogavčić, *Na tragu imena – Putevima povijesnih toponima
+  Zapadne Posavine* (Izvor, Zagreb, 2nd ed., 2022)
+- Branko Begović (ed.), *Općina Veliki Grđevac: monografija* (Općina Veliki
+  Grđevac, 2019)
+- Ana Jaklinović, *Topografija Vrbovca i okolice do 1400. godine* (Master's
+  thesis, Filozofski fakultet u Zagrebu, 2018)
+- Kristina Rupert, *Topografija Požeške županije do 1526. godine*
+  (Diplomski rad, Filozofski fakultet u Zagrebu, 2013; mentor Neven Budak)
+- Hrvoje Petrić, *Selo Đelekovec: prilozi povijesti okoliša, društvene i
+  gospodarske povijesti* (Meridijani, 2008)
+- Kanonske vizitacije zagrebačke biskupije (unpublished parish visitation
+  protocols)
+
+**Modern coordinates:** OpenStreetMap / Nominatim (`pipeline/08_geocode.py`),
+cached in `data/manual/geocode_cache.csv`.
 
 ## Known limitations & next steps
 

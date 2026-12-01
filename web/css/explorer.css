@@ -18,6 +18,7 @@
 .stat{color:var(--ink2);font-size:13px;font-variant-numeric:tabular-nums}
 .pager{display:flex;gap:6px;align-items:center;font-size:13px}
 .pager button{padding:4px 10px}
+#export{border-color:var(--accent);color:var(--accent);font-weight:600}
 .table-wrap{overflow:auto;max-height:calc(100vh - 340px);border:1px solid var(--ring);
   border-radius:8px}
 table{border-collapse:collapse;width:100%;font-size:12.5px;
@@ -31,4 +32,11 @@ th:hover{color:var(--ink)}
 th.sorted{color:var(--ink)}
 th.sorted::after{content:" ▲";font-size:10px;color:var(--accent)}
 th.sorted.desc::after{content:" ▼"}
+tbody tr:nth-child(even) td{background:var(--plane)}
 tr:hover td{background:rgba(127,127,127,.06)}
+th:nth-child(6), td:nth-child(6),
+th:nth-child(9), td:nth-child(9),
+th:nth-child(11), td:nth-child(11),
+th:nth-child(14), td:nth-child(14){
+  border-left:1px solid var(--border-line);
+}

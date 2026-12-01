@@ -3,9 +3,12 @@
   if(typeof DATA==="undefined"||!DATA)return;
   const $=id=>document.getElementById(id);
   const tip=$("tip");
-  const TIER=[{k:"good",label:"Precise location"},
+  // local-dev-only: per-county marker shapes (see SHAPE below) only draw
+  // when explicitly requested via ?debug — production always uses circles.
+  const DEBUG=new URLSearchParams(location.search).has("debug");
+  const TIER=[{k:"good",label:"Highly confident location"},
               {k:"warn",label:"Approximate (uncertain / fuzzy)"},
-              {k:"crit",label:"No coordinates"}];
+              {k:"crit",label:"Not yet processed / unidentifiable"}];
   const cssv=n=>getComputedStyle(document.documentElement)
                   .getPropertyValue(n).trim();
   const isDark=()=>document.documentElement.getAttribute("data-theme")==="dark"
@@ -149,7 +152,7 @@
     // making markers vanish on the last zoom levels.
     const a={class:"marker",fill,"fill-opacity":op,stroke:cssv("--surface"),
              "stroke-width":.7,"vector-effect":"non-scaling-stroke"};
-    const s=SHAPE[cty];
+    const s=DEBUG?SHAPE[cty]:"circle";
     if(s==="square"){const h=r*.85;
       return el("rect",Object.assign({x:x-h,y:y-h,width:2*h,height:2*h,rx:1},a));}
     if(s==="diamond"){const h=r*.92;
@@ -307,8 +310,10 @@
     const shapes=[4,1,2,3].map(c=>
       `<span style="color:var(--ink2)">${SHAPEGLYPH[c]}</span>&nbsp;${DATA.counties[c].name}`)
       .join("&nbsp;&nbsp;");
+    // shape glyphs are only accurate when DEBUG draws per-county shapes;
+    // otherwise every marker is a circle, so the county key is dropped.
     $("map-legend").innerHTML=
-      `<span class="item"><span class="m">County:</span> ${shapes}</span>`
+      (DEBUG?`<span class="item"><span class="m">County:</span> ${shapes}</span>`:"")
       +TIER.map((t,i)=>
         `<span class="item"><span class="dot" style="background:var(--${t.k})"></span>`
         +`${t.label} <span class="m">(${tc[i]})</span></span>`).join("")

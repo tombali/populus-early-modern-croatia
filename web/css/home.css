@@ -11,7 +11,7 @@
   text-wrap:balance;color:var(--ink)}
 .dek{margin:0;max-width:46ch;font-size:16.5px;line-height:1.6;color:var(--ink2)}
 
-.intro{width:100%}
+.intro{width:100%;margin-bottom:34px}
 .intro p{margin:0 0 14px;font-size:15.5px;line-height:1.72}
 .intro p:last-child{margin-bottom:0}
 .intro a{color:var(--accent)}
@@ -29,14 +29,15 @@
 .folios{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
   gap:1px;background:var(--border-line);border:1px solid var(--border-line);
   border-radius:2px;overflow:hidden}
-.folio-entry{display:block;background:var(--surface);padding:26px 24px 24px;
-  text-decoration:none;color:inherit;border-top:2px solid var(--accent)}
+.folio-entry{display:flex;flex-direction:column;background:var(--surface);
+  padding:26px 24px 24px;text-decoration:none;color:inherit;
+  border-top:2px solid var(--accent);transition:background-color .15s}
 .folio-entry:hover{background:var(--plane)}
 .folio-entry h2{margin:0 0 8px;font-family:var(--font-display);font-weight:600;
   font-size:1.28rem;color:var(--ink)}
 .folio-entry p{margin:0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
-.folio-entry .go{display:block;margin-top:16px;font-size:12.5px;font-weight:600;
-  letter-spacing:.03em;color:var(--accent)}
+.folio-entry .go{display:block;margin-top:auto;padding-top:16px;font-size:12.5px;
+  font-weight:600;letter-spacing:.03em;color:var(--accent)}
 .folio-entry .go .arrow{display:inline-block;transition:transform .12s}
 .folio-entry:hover .go .arrow{transform:translateX(3px)}
 

@@ -70,8 +70,11 @@ Deploy the whole `web/` folder (`index.html`, `map.html`, `explorer.html`,
 ## Reading the map
 
 - **Marker area** ∝ taxable *selišta* that census year.
-- **Marker shape = historical county** — ● Zagreb · ■ Križevci · ▲ Varaždin ·
-  ◆ Virovitica.
+- **Marker shape is a local-dev debug aid**, off by default (every marker is
+  a circle). Append `?debug` to the URL to turn it on and get
+  shape-per-historical-county markers instead — ● Zagreb · ■ Križevci ·
+  ▲ Varaždin · ◆ Virovitica. County membership is always available via the
+  layer-panel checkboxes regardless of mode.
 - **Marker colour = how confident the location is** — 🟢 exact geocode ·
   🟡 geocoded but the modern identification is uncertain/fuzzy · 🔴 no
   coordinates, so the place is scattered around its **county town**.

@@ -37,7 +37,8 @@ body{margin:0;background:var(--plane);color:var(--ink);
 .head{display:flex;align-items:flex-start;justify-content:space-between;
   gap:16px;margin-bottom:18px}
 .head-titles{min-width:0}
-h1{font:600 22px/1.25 var(--font-display);margin:0 0 4px;letter-spacing:-.01em}
+h1{font:600 22px/1.25 var(--font-display);margin:0 0 10px;letter-spacing:-.01em;
+  width:fit-content;padding-bottom:8px;border-bottom:2px solid var(--accent)}
 .sub{color:var(--ink2);margin:0}
 .head-ctl{display:flex;gap:8px;flex-shrink:0;align-items:center;padding-top:2px}
 button,.btn{font:inherit;color:var(--ink);background:var(--surface);

@@ -59,13 +59,15 @@ svg{width:100%;height:auto;display:block;touch-action:none}
   box-shadow:0 0 0 1px var(--ring) inset}
 .tip{position:fixed;pointer-events:none;z-index:9;opacity:0;
   transition:opacity .08s;background:var(--surface);color:var(--ink);
-  border:1px solid var(--axis);border-radius:8px;padding:8px 10px;
+  border:1px solid var(--axis);border-top:2px solid var(--accent);
+  border-radius:8px;padding:8px 10px;
   font-size:12.5px;max-width:240px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
 .tip b{font-weight:600} .tip .m{color:var(--ink2)}
 .marker{cursor:pointer}
 #map.dragging .marker{cursor:grabbing}
 .popup{position:fixed;z-index:10;background:var(--surface);color:var(--ink);
-  border:1px solid var(--axis);border-radius:10px;padding:12px 14px;
+  border:1px solid var(--axis);border-top:2px solid var(--accent);
+  border-radius:10px;padding:12px 14px;
   font-size:13px;max-width:260px;box-shadow:0 6px 24px rgba(0,0,0,.22)}
 .popup[hidden]{display:none}
 .popup .pt{font-weight:600;font-size:14px;padding-right:18px}
