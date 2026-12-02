@@ -37,7 +37,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 36,"Athak, Themerye",Otok,1,1,1,singleton,0,45.7934210,16.5881516,0
 37,"Athak,Tamerye, Kamarchya","Otok, Demerje",1,2,2,modern,0,45.7934210,16.5881516,0
 38,Atthak Zenth Ilona apud Zamobor,Sveta Jelena Samoborska,4,3,3,manual,1,45.8020000,15.7110000,0
-39,Bapcha,Črnkovec,4,4,11,manual,1,45.7506386,16.1197623,0
+39,Bapcha,Črnkovec,4,4,11,manual,0,45.7506386,16.1197623,0
 40,Babyncz,Babinec,2,1,7,singleton,0,46.3718386,16.1094420,0
 41,Babynschyna,Babinac Ivanski,1,2,2,manual,0,45.7495926,16.8120677,0
 42,Babynschyna  Koren,Babinac Ivanski,1,2,2,manual,0,45.7495926,16.8120677,0
@@ -205,7 +205,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 204,Dymythrowcz,Gradec,2,4,7,manual,1,45.9229065,16.4895691,0
 205,"Bwkowcz, Zelyna","Bukovec, Zelina",4,1,1,singleton,0,45.7104144,15.8202926,0
 206,Bwkowschak,Bukovšćak,4,4,9,modern,0,45.9055538,15.8017033,0
-207,Bwsowcz,Virovitica,3,1,2,manual,1,45.8331404,17.3853376,0
+207,Bwsowcz,Virovitica,3,1,2,manual,0,45.8331404,17.3853376,0
 208,Bwssocz,Virovitica,3,1,4,manual,1,45.8331404,17.3853376,0
 209,Bwssowcz,Virovitica,3,1,3,manual,1,45.8331404,17.3853376,0
 210,Bwsthincz,Bušić,1,2,2,manual,0,45.8137034,16.0237909,0
@@ -254,7 +254,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 253,Chelowechky,,2,1,1,singleton,0,,,0
 254,Chelycze,Gornji Tkalec,1,3,3,manual,1,45.9705000,16.4497000,0
 255,Chemernicha,Čemernica Lonjska,1,3,6,manual,0,45.7658591,16.4168812,0
-256,Cherbyncz,Štefanec (okolica),2,2,14,manual,1,46.2561111,16.4361111,0
+256,Cherbyncz,Štefanec (okolica),2,2,14,manual,0,46.2561111,16.4361111,0
 257,"Cheperlyncz, Stefancz","Štefanec, Otok",2,2,3,modern,0,46.2561111,16.4361111,0
 258,Zenth Berthalam,Bartolovec,2,9,12,modern,0,46.2970896,16.4351454,0
 259,Cherbenye - Lwkawecz,Lukavec,1,1,1,manual,1,46.2429235,16.2152939,0
@@ -360,7 +360,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 359,Dedochay sub Pokwpye,Lijevi Degoj,4,1,2,manual,0,45.4759167,15.9621188,0
 360,Dercowcz,Dereza Čazmanska,1,1,1,manual,0,45.7564558,16.5998185,0
 361,Derkowcz,Dereza Čazmanska,1,1,2,manual,0,45.7564558,16.5998185,0
-362,Derze,Virovitica (imanje Derže),3,2,4,manual,1,45.8331404,17.3853376,0
+362,Derze,Virovitica (imanje Derže),3,2,4,manual,0,45.8331404,17.3853376,0
 363,Desnycze,Dišnik,1,1,9,manual,0,45.6076839,16.8758897,0
 364,Desowcz,,1,1,1,singleton,0,,,0
 365,Deykowcz-de Waska,Vaška,1,1,1,manual,1,45.8154349,17.6662543,0
@@ -370,7 +370,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 369,Districtus Capituli Zagrabiensis,Kaptol,4,2,2,modern,0,45.8146150,15.9784733,0
 370,Dobochecz,Tkalec,1,1,1,manual,1,45.9627293,16.4505806,0
 371,Dobowcz,Dubovec,1,2,10,orthographic-exact,0,46.0084447,16.2865673,0
-372,Dobownyk,Virovitica,3,1,7,manual,1,45.8331404,17.3853376,0
+372,Dobownyk,Virovitica,3,1,7,manual,0,45.8331404,17.3853376,0
 373,Dobowyna,,1,1,1,singleton,0,,,0
 374,Dobowyo in Berzewcze,Brezovica kod Virovitice,1,1,1,manual,1,45.8632231,17.5584815,0
 375,Dobra Kuchya,Dobra Kuća,1,2,3,manual,0,45.6103079,17.2943775,0
@@ -448,7 +448,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 447,Fabyanchewcz,Narta,1,1,3,manual,0,45.8333000,16.7885000,0
 448,Farcasovcz,Farkaševac,1,1,1,manual,1,45.8922728,16.6231894,0
 449,Farkadyn,Trema (okolica Čvrsteca),1,1,6,manual,1,45.9948837,16.6133459,0
-450,Farkasowcz,Petrovina,1,1,2,manual,1,45.5271000,17.1602000,0
+450,Farkasowcz,Petrovina,1,1,2,manual,0,45.5271000,17.1602000,0
 451,Farkassowcz,Petrovina,1,1,1,manual,1,45.5271000,17.1602000,0
 452,Farkazowcz,,1,1,1,singleton,0,,,0
 453,Felse Chezmyche,Botinac,1,2,8,manual,0,45.9996711,16.8612684,0
@@ -468,7 +468,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 467,"Felsew Zthwbycza, Bosyako","Gornja Stubica, Božjakovina",4,1,1,singleton,0,45.9749888,16.0175181,0
 468,Felso Czesmycze,Čazma,1,1,4,manual,1,45.7483719,16.6132008,0
 469,Ferkwlowcz,Frkuljevec Peršaveski,2,6,10,manual,0,46.1194399,16.0214049,0
-470,Feyerkew,Bijela Stijena,1,1,1,manual,1,45.3420000,17.1937000,0
+470,Feyerkew,Bijela Stijena,1,1,1,manual,0,45.3420000,17.1937000,0
 471,Feyrkew-waywodatus cum pertinentiis,Bijela Stijena,1,1,1,manual,1,45.3420000,17.1937000,0
 472,Filyphfalwa,Filipovec,1,3,3,manual,1,46.1450000,16.8650000,0
 473,Finthincz,Finčevec,1,3,4,manual,1,46.0983830,16.4273423,0
@@ -513,7 +513,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 512,"Golgoncza, Kalecz",Glogovnica,1,1,1,singleton,0,45.9671904,16.5272109,0
 513,Golyak- judicatus (Jazthrebarzka-castrum),Jastrebarsko,4,1,1,manual,1,45.6716565,15.6503928,0
 514,Gorazdyncz,Veliki Grđevac,1,1,2,manual,1,45.7515565,17.0497322,0
-515,Gorbonokfew,Podgrađe,1,5,6,manual,1,46.0410468,17.0678562,0
+515,Gorbonokfew,Podgrađe,1,5,6,manual,0,46.0410468,17.0678562,0
 516,Gorbonok Drawamelleke,Kloštar Podravski,1,4,7,manual,0,45.9736940,17.1663312,0
 517,Gorbonwk-oppidum cum pertinentiis,Kloštar Podravski,1,3,4,manual,0,45.9736940,17.1663312,0
 518,Gorbowa,Grbavac,1,1,2,manual,0,45.7113545,17.1014906,0
@@ -575,7 +575,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 574,Habyanowcz,Habjanovac,1,1,1,manual,0,45.8782200,16.5500428,0
 575,Hegen,Haganj,1,4,8,modern,0,45.9147515,16.5787186,0
 576,Halehosowcz,Pavlin Kloštar,1,1,1,manual,0,46.0073012,16.8288694,0
-577,Hathko,Hotko,1,2,3,manual,1,45.751556,17.049732,0
+577,Hathko,Hotko,1,2,3,manual,0,45.751556,17.049732,0
 578,Hothko Zenth Myhal,Hotko,1,2,2,manual,1,45.751556,17.049732,0
 579,Haznarcz,Sudovec,1,1,1,manual,0,46.1058330,16.3630500,0
 580,Haznarcz - Turkoucz,Sudovec,1,1,1,manual,0,46.1058330,16.3630500,0
@@ -586,7 +586,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 585,Herbolthya,Veliki Poganac,1,2,3,manual,0,46.1490499,16.6151853,0
 586,Herborthya,Veliki Poganac,1,2,4,manual,0,46.1490499,16.6151853,0
 587,Hercowcz,,1,1,1,singleton,0,,,0
-588,Herysynch,Herešin,1,3,3,manual,1,46.1769365,16.8665800,0
+588,Herysynch,Herešin,1,3,3,manual,0,46.1769365,16.8665800,0
 589,Herethyncz,Galovac,1,1,1,manual,0,45.8439994,16.8524578,0
 590,Hergowicza Pwzta Dwsa,Dužica,4,1,1,manual,0,45.5381486,16.2364540,0
 591,Herpenye,Mala/Velika Erpenja,2,2,2,manual,1,46.0950000,15.7850000,0
@@ -625,7 +625,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 624,Hwzarcz,Husarec,1,1,16,manual,0,45.969039,16.539956,0
 625,Hwzarcz Zenthywan,Sveti Ivan Žabno,1,1,1,manual,1,45.9464805,16.6055861,0
 626,Hyzdencz,Zdenci,1,1,5,manual,0,45.5877618,17.9514042,0
-627,Ilowa,Ilova kod Grubišnog Polja,3,1,9,manual,1,45.6900000,17.1500000,0
+627,Ilowa,Ilova kod Grubišnog Polja,3,1,9,manual,0,45.6900000,17.1500000,0
 628,Ilowa cum pertinentiis,Ilova kod Grubišnog Polja,3,1,1,manual,1,45.6900000,17.1500000,0
 629,Inferior Lwkawcz,Lukavec Turopoljski,4,1,1,manual,0,45.7011134,15.9936241,0
 630,"Lwkavacz, Kozthanyewcz","Lukavec, Kostanjevec",4,6,8,modern,0,45.7011134,15.9936241,0
@@ -639,7 +639,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 638,Isanowcz,Hižanovec,1,1,3,manual,0,46.1137533,16.4217897,0
 639,Ista parte Zawe (s ove strane Save),,4,1,1,singleton,0,,,0
 640,Iwancz,Ivanec,1,8,18,modern,0,46.0759345,16.5687713,0
-641,Iwanych,Ivanić-Grad,1,1,9,manual,1,45.7056756,16.3920092,0
+641,Iwanych,Ivanić-Grad,1,1,9,manual,0,45.7056756,16.3920092,0
 642,Iwanych-oppidum cum pertinentiis,Lupoglav,1,2,2,manual,1,45.7970952,16.3404828,0
 643,Iwelowcz,Veliki Grđevac,1,1,4,manual,1,45.7515565,17.0497322,0
 644,Iwilovcz,Ivelovec (kod Velikog Grđevca),1,1,1,manual,1,45.7515565,17.0497322,0
@@ -884,11 +884,11 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 883,Leschan,,1,1,2,singleton,0,,,0
 884,Lesnekheg,Lještani,1,1,2,manual,0,45.3540530,17.2043230,0
 885,Lestacowcz,Lestakovec (kod Gradeca-Bolča),1,1,1,manual,1,45.94,16.5,0
-886,Lestakowcz,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
+886,Lestakowcz,Šemovec,2,1,1,manual,0,46.3008848,16.4777174,0
 887,Lestakowcz - Zwhodoll,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
 888,Lestchancz - Palynowcz ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0
 889,Lesthak,Lestakovec kod Ludbrega,2,2,2,manual,1,46.2860000,16.4060000,0
-890,Lestakowcz,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
+890,Lestakowcz,Šemovec,2,1,1,manual,0,46.3008848,16.4777174,0
 891,Lesthakowcz - Zwhodol,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
 892,Lesthyan,,1,1,1,singleton,0,,,0
 893,Lethowanych,Letovanić,4,11,19,modern,0,45.5078202,16.1989220,0
@@ -1076,7 +1076,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1075,"Obres, Koztanyewcz","Obrež, Kostanjevec",4,2,2,orthographic-exact,1,45.7159096,15.9417396,0
 1076,"Obres, Lomnycza","Obrež, Lomnica",4,1,2,singleton,0,45.7159096,15.9417396,0
 1077,Obres - Welkowcz,Jalkovec,2,1,2,manual,1,46.2780556,16.3188889,0
-1078,Odra,Odra,4,6,9,manual,1,45.7297740,15.9925357,0
+1078,Odra,Odra,4,6,9,manual,0,45.7297740,15.9925357,0
 1079,"Odra, Bwzyn","Odra, Buzin",4,2,16,orthographic-exact,0,45.7297740,15.9925357,0
 1080,"Odra, Bwzyn, Syllyakowyna","Odra, Buzin, Šiljakovina",4,1,4,singleton,0,45.7297740,15.9925357,0
 1081,"Odra, Syllyakowyna","Odra, Šiljakovina",4,2,3,modern,0,45.7297740,15.9925357,0
@@ -1383,7 +1383,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1382,Sanctus Stephanus,,1,1,3,singleton,0,,,0
 1383,Saranowcz,,1,1,1,singleton,0,,,0
 1384,Sasyn,Žažina,4,11,30,modern,0,45.5136849,16.2501045,0
-1385,Satran,Bršljanica,1,1,1,manual,1,45.5827915,16.8519325,0
+1385,Satran,Bršljanica,1,1,1,manual,0,45.5827915,16.8519325,0
 1386,"Scherbyncz, Geremchar, Ratkowcz","Šćerbinec, Grančari, Ratkovec",2,2,2,orthographic-exact,0,46.1181671,16.0847006,0
 1387,Scherbyncz - Germchar,Ratkovec - Grančar,2,1,1,manual,1,46.1181671,16.0847006,0
 1388,Scherbyncz - Ghermchar,Ratkovec - Grančar,2,1,1,manual,1,46.1181671,16.0847006,0
@@ -1456,7 +1456,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1455,Thassolcz,Bedenica,4,1,1,manual,0,46.0326343,16.2432436,0
 1456,Thechenyk,Tučenik,1,1,1,singleton,0,45.9412351,16.5289692,0
 1457,Themennycze,Tomašica,1,1,1,manual,1,45.6432165,17.0173219,0
-1458,Themerye,Temerje,1,1,9,manual,1,46.0250000,16.5500000,0
+1458,Themerye,Temerje,1,1,9,manual,0,46.0250000,16.5500000,0
 1459,Themerye - Zdenchan,Temerje,1,1,1,manual,1,46.0250000,16.5500000,0
 1460,Themerye - Zenth Iwan,Temerje,1,1,1,manual,1,46.0250000,16.5500000,0
 1461,Themeryen,Herešin,1,1,2,manual,1,46.1769365,16.8665800,0
@@ -1626,7 +1626,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1625,Zanowcz,,3,2,2,orthographic-fuzzy,1,,,0
 1626,Zanyenowcz,,1,1,1,singleton,0,,,0
 1627,Zavamelleky,Szávamellék,1,3,3,manual,1,45.4500000,16.7000000,0
-1628,Zaversya,Završje,1,2,2,manual,1,46.2161000,16.2711000,0
+1628,Zaversya,Završje,1,2,2,manual,0,46.2161000,16.2711000,0
 1629,Zawamelleke ad Monozlo,Szávamellék,1,1,1,manual,1,45.4500000,16.7000000,0
 1630,Zawercza,,2,1,1,singleton,0,,,0
 1631,Zawersye,Završje,2,1,8,manual,1,46.2161000,16.2711000,0
@@ -1654,7 +1654,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1653,Zelyan  Pathak,Selanec,1,2,2,manual,0,46.0788490,16.4761055,0
 1654,Zelyancz,Kalnik,1,1,2,manual,1,46.13268,16.48665,0
 1655,Zelyancz  Sybrynowcz,Žibrinovec,1,1,1,manual,0,46.1016303,16.5230248,0
-1656,Zemche,Svetačje,1,1,3,manual,1,45.3355559,16.9511436,0
+1656,Zemche,Svetačje,1,1,3,manual,0,45.3355559,16.9511436,0
 1657,Zemche Zenth Myhal,Svetačje,1,1,1,manual,1,45.3355559,16.9511436,0
 1658,Zempche,Sinče,1,2,3,manual,1,45.3036000,17.1113000,0
 1659,Zethnychky Werh,Satnički vrh,4,8,18,manual,1,45.4852572,15.9919061,0
@@ -1673,13 +1673,13 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1672,Zenth Benedek,Babinac,1,3,4,manual,0,45.8191332,16.7493356,0
 1673,Zenth Berthalam cum pertinentiis,Špišić Bukovica,3,2,11,manual,1,45.8578490,17.3011788,0
 1674,Zenth Demetrius,Novska,1,1,4,manual,1,45.3355559,16.9511436,0
-1675,Zenthersebeth,Jugovac,1,2,20,manual,1,45.7531100,17.6065410,0
+1675,Zenthersebeth,Jugovac,1,2,20,manual,0,45.7531100,17.6065410,0
 1676,Zenthgerg,Sv. Đurđ,1,8,36,modern,0,46.2812323,16.6055042,0
 1677,Zenth Gerg ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0
 1678,Zenth Gerg ad Kapruncza,Koprivnica,1,1,2,manual,1,46.1672461,16.8102183,0
 1679,Zenthgyergh in Berzewcza,Brezovica Gradina,1,2,2,manual,1,45.8665030,17.5580680,0
-1680,Zenthgergwara,Đurđevac,1,1,1,manual,1,46.0410468,17.0678562,0
-1681,Zenth Iwan cum Krysnychya,Ivanec Križevački,1,4,44,manual,1,46.0759345,16.5687713,0
+1680,Zenthgergwara,Đurđevac,1,1,1,manual,0,46.0410468,17.0678562,0
+1681,Zenth Iwan cum Krysnychya,Ivanec Križevački,1,4,44,manual,0,46.0759345,16.5687713,0
 1682,Zenth Jacab,Sveti Jakob Trnovitica,1,3,9,manual,1,45.6989619,16.9132147,0
 1683,Zenth Kelemen,Kalnik,2,1,4,singleton,0,46.1648888,16.5306474,0
 1684,Zenth Kerest,Križ,1,3,18,manual,0,45.6632061,16.5204571,0
@@ -1706,7 +1706,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1705,Zenth Wyd-Chresnevo,Vidovec,2,1,1,manual,1,46.2833333,16.2333333,0
 1706,Zenth Wyd - Zayezda,Zajezda,2,1,1,manual,1,46.1556766,16.1900984,0
 1707,"Zenthbertalam, Otok","Bartolovec, Otok",2,2,2,orthographic-exact,0,46.2970896,16.4351454,0
-1708,Zenthendree,Bušetina (okolica Virovitice),3,3,11,manual,1,45.8920790,17.3478503,0
+1708,Zenthendree,Bušetina (okolica Virovitice),3,3,11,manual,0,45.8920790,17.3478503,0
 1709,"Zenthjacab,Obres","Jakopovec, Obrež",2,1,1,singleton,0,46.2456352,16.4116646,0
 1710,Zenthlaczlo Dyanfeldi,Dianfeld kod Kutine,1,1,1,manual,1,45.4830970,16.7755908,0
 1711,Zenthlazlo,Tomašica,1,1,3,manual,1,45.6432165,17.0173219,0
@@ -1791,9 +1791,9 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1790,Zwsycha,Sušica kod Svetog Ivana Žabna,1,1,2,manual,1,45.9350000,16.5900000,0
 1791,Zwsycza,Đurđevac,1,1,1,manual,1,46.0410468,17.0678562,0
 1792,Zwsycze,Đurđevac,1,1,1,manual,1,46.0410468,17.0678562,0
-1793,Zwybowcz,Zetkan,1,1,1,manual,1,45.8211642,16.5415532,0
+1793,Zwybowcz,Zetkan,1,1,1,manual,0,45.8211642,16.5415532,0
 1794,Zwzicha,Žunci,1,1,2,manual,0,45.9568877,16.4242631,0
-1795,Zygeth,Sziget,1,1,10,manual,1,45.6600000,17.7800000,0
+1795,Zygeth,Sziget,1,1,10,manual,0,45.6600000,17.7800000,0
 1796,Zylagh,,1,2,4,orthographic-exact,0,,,0
 1797,Zylagh Zenthgyergh,Szilágyszentgyörgy,1,2,3,manual,1,45.6591000,18.4179000,0
 1798,Zylag-wayvodatus,Valpovo,1,2,4,manual,1,45.6591,18.4179,0

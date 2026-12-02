@@ -219,8 +219,14 @@ def main():
         else:
             method = "orthographic-fuzzy"
         needs_review = 1 if (method == "orthographic-fuzzy" or conflict) else 0
-        if gmeta.get("needs_review") == "1":   # manual "mark as fuzzy" flag
+        # manual override wins either direction: "1" flags an otherwise-
+        # confident merge as still fuzzy; "0" confirms one even over a raw
+        # modern_place conflict (e.g. independently corroborated elsewhere).
+        nr_override = gmeta.get("needs_review")
+        if nr_override == "1":
             needs_review = 1
+        elif nr_override == "0":
+            needs_review = 0
 
         lat, lon = geocode.get((cid, geocode_key(modern)), ("", ""))
 

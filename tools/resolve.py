@@ -350,6 +350,98 @@ def cmd_reds(args):
     return 0
 
 
+# ---- confirm -----------------------------------------------------------
+# For an authority that's ALREADY correctly grouped/named but flagged
+# needs_review=1 (identity unconfirmed, not unmapped): independent outside
+# evidence (e.g. an archival charter tagging the same spelling to the same
+# county) can confirm it without changing its group/name at all. This just
+# appends a needs_review=0 row per member place_id, re-using the CURRENT
+# group_key/canonical_name/modern_place verbatim -- unlike `apply`, it never
+# introduces a new identification, so it skips the coordinate/modern_place
+# validation that doesn't apply here.
+
+def _overrides_pid_group():
+    """place_id -> group_key, replicating 06_place_authority.py's own
+    last-row-per-place_id-wins load of the overrides CSV."""
+    return {r["place_id"].strip(): r["group_key"].strip() for r in _read(OVERRIDES)}
+
+
+def cmd_confirm(args):
+    con = _db()
+    auth = {str(r["authority_id"]): r for r in con.execute(
+        "SELECT authority_id, canonical_name, modern_place, needs_review, "
+        "county_id FROM place_authority")}
+    pids_by_auth = {}
+    for a, p in con.execute("SELECT authority_id, place_id FROM place_crosswalk"):
+        pids_by_auth.setdefault(str(a), []).append(str(p))
+    con.close()
+    pid_group = _overrides_pid_group()
+
+    errs, plan = [], []
+    for aid in (str(a) for a in args.authority):
+        row = auth.get(aid)
+        if not row:
+            errs.append(f"authority {aid} not found")
+            continue
+        if str(row["needs_review"]) != "1":
+            errs.append(f"authority {aid} needs_review={row['needs_review']!r}, "
+                        f"not '1' -- nothing to confirm")
+            continue
+        pids = pids_by_auth.get(aid, [])
+        gks = {pid_group[p] for p in pids if p in pid_group}
+        if len(gks) != 1:
+            errs.append(f"authority {aid} place_ids map to group_keys {gks!r} "
+                        f"(want exactly 1) -- ambiguous, fix by hand")
+            continue
+        plan.append({"aid": aid, "pids": pids, "gk": next(iter(gks)),
+                     "canon": row["canonical_name"], "modern": row["modern_place"]})
+
+    if errs:
+        print("VALIDATION FAILED -- nothing written:")
+        for e in errs:
+            print("  " + e)
+        return 1
+
+    n_rows = sum(len(p["pids"]) for p in plan)
+    print(f"Confirming {len(plan)} authorities ({n_rows} place rows):")
+    for p in plan:
+        print(f"  {p['aid']:>6} [{p['gk']}] {p['canon']!r} -> {p['modern']!r}")
+
+    if args.dry_run:
+        print("\n--dry-run: no files written, no rebuild.")
+        return 0
+
+    rows = [{"place_id": pid, "group_key": p["gk"], "canonical_name": p["canon"],
+             "modern_place": p["modern"], "needs_review": "0"}
+            for p in plan for pid in p["pids"]]
+    _append_rows(OVERRIDES, OVERRIDE_COLS, rows)
+
+    if args.no_build:
+        print("\n--no-build: CSV written; rerun pipeline manually to apply.")
+        return 0
+
+    if not _rebuild():
+        print("\nREBUILD FAILED -- see output above. CSV was written; "
+              "fix and rerun the pipeline.")
+        return 2
+
+    con = _db()
+    problems = 0
+    for p in plan:
+        r = con.execute("SELECT needs_review FROM place_authority "
+                        "WHERE authority_id=?", (p["aid"],)).fetchone()
+        if not r or str(r["needs_review"]) != "0":
+            problems += 1
+            print(f"  ✗ authority {p['aid']} still needs_review="
+                  f"{r['needs_review'] if r else '??'}")
+    con.close()
+    if problems:
+        print(f"\n⚠ {problems} authorities did not flip -- investigate.")
+        return 3
+    print(f"\n✓ all {len(plan)} authorities confirmed (needs_review -> 0).")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -363,6 +455,13 @@ def main():
     r.add_argument("--county", type=int, help="filter to a county id (1-4)")
     r.add_argument("--holders", action="store_true", help="also show holder names")
     r.set_defaults(func=cmd_reds)
+    c = sub.add_parser("confirm", help="flip needs_review 1->0 for already-"
+                       "identified authorities (group/name unchanged)")
+    c.add_argument("--authority", type=int, nargs="+", required=True,
+                   help="authority_id(s) to confirm")
+    c.add_argument("--dry-run", action="store_true", help="validate + preview, no writes")
+    c.add_argument("--no-build", action="store_true", help="write CSV but skip rebuild")
+    c.set_defaults(func=cmd_confirm)
     args = ap.parse_args()
     sys.exit(args.func(args))
 
