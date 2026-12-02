@@ -326,7 +326,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 325,Bothezyncz,1,158,manual,0
 326,Bothincz,4,140,modern,0
 327,Bothkafeld,1,159,manual,0
-328,Bothowcz,3,160,manual,0
+328,Bothowcz,3,160,manual,1
 329,Bothyncz,1,161,manual,0
 330,Bothyncz,4,140,modern,0
 331,Bothyncz ad Medwe,4,140,modern,0
@@ -908,9 +908,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 907,Feyrkew-waywodatus cum pertinentiis,1,471,manual,1
 908,Filyphfalwa,1,472,manual,1
 909,Finthincz,1,473,manual,1
-910,Fodoroucz,3,474,orthographic-exact,0
+910,Fodoroucz,3,474,manual,1
 911,Fodorowcz,1,475,manual,0
-912,Fodorowcz,3,474,orthographic-exact,0
+912,Fodorowcz,3,474,manual,1
 913,Fodorowczy,2,476,manual,0
 914,Fodroucz,1,475,manual,0
 915,Fodrowcz,1,475,manual,0
@@ -2014,9 +2014,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2013,"Mellesowcz, Palychna",1,987,manual,0
 2014,Mellessowcz,1,988,manual,1
 2015,Melnesowcz,1,988,manual,1
-2016,Mendzent,3,989,manual,1
+2016,Mendzent,3,989,manual,0
 2017,Mendzenth,1,990,manual,0
-2018,Mendzenth,3,989,manual,1
+2018,Mendzenth,3,989,manual,0
 2019,Meryna,4,991,modern,0
 2020,Merynnya,4,991,modern,0
 2021,Mihalowcz,1,992,manual,0
@@ -2113,12 +2113,12 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2112,Mylethyncz,1,998,manual,0
 2113,"Mylethyncz, Camarcha",1,1037,manual,1
 2114,Myndchenth,1,1038,manual,1
-2115,Myndczenth,3,989,manual,1
-2116,Myndczenth cum pertinentiis,3,989,manual,1
-2117,Myndczenth-cum pertinentiis,3,989,manual,1
+2115,Myndczenth,3,989,manual,0
+2116,Myndczenth cum pertinentiis,3,989,manual,0
+2117,Myndczenth-cum pertinentiis,3,989,manual,0
 2118,Myndzeenth,1,990,manual,0
 2119,Myndzenth,1,990,manual,0
-2120,Myndzenth,3,989,manual,1
+2120,Myndzenth,3,989,manual,0
 2121,Myndzenth,4,1039,manual,1
 2122,Myndzenth-ad Racham,1,1040,manual,1
 2123,Mynthzenth,1,990,manual,0
@@ -2297,8 +2297,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2296,Orbowcz,2,1099,manual,1
 2297,Orehocz,3,1100,manual,0
 2298,Orehoucz,1,1101,modern,0
-2299,Orehoucz,3,1102,manual,0
-2300,Orehoucz cum pertinentiis,3,1102,manual,0
+2299,Orehoucz,3,1102,manual,1
+2300,Orehoucz cum pertinentiis,3,1102,manual,1
 2301,"Orehoucz, Klenoucz",1,1103,modern,0
 2302,"Orehoucz, Megye",1,1104,orthographic-exact,0
 2303,"Orehouicza, Graberye",2,1105,orthographic-exact,1
@@ -2307,8 +2307,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2306,Orehovcz,1,1101,modern,0
 2307,Orehowcz,1,1101,modern,0
 2308,Orehowcz,2,1108,singleton,0
-2309,Orehowcz,3,1102,manual,0
-2310,"Orehowcz Wlady, uterque Rawenyk",3,1102,manual,0
+2309,Orehowcz,3,1102,manual,1
+2310,"Orehowcz Wlady, uterque Rawenyk",3,1102,manual,1
 2311,Orehowcz Zent Peter,1,1109,singleton,0
 2312,"Orehowcz, Klemowcz",1,1103,modern,0
 2313,"Orehowcz, Klenawcz",1,1103,modern,0
@@ -2317,9 +2317,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2316,"Orehowcz, Megye",1,1104,orthographic-exact,0
 2317,"Orehowcz, Polyana",1,1110,singleton,0
 2318,"Orehowcz, Tharnowcz",1,1101,modern,0
-2319,"Orehowcz, Wlachyn, utraque Rawennyk",3,1102,manual,0
-2320,"Orehowcz,Rawennyk",3,1102,manual,0
-2321,"Orehowcz,Wlachyn, utraque Rawennyk",3,1102,manual,0
+2319,"Orehowcz, Wlachyn, utraque Rawennyk",3,1102,manual,1
+2320,"Orehowcz,Rawennyk",3,1102,manual,1
+2321,"Orehowcz,Wlachyn, utraque Rawennyk",3,1102,manual,1
 2322,Orehowycza,2,1106,modern,0
 2323,"Orehowycza, Borychewcz",2,1107,modern,0
 2324,"Orehowycza, Boychewcz",2,1107,modern,0
@@ -2433,8 +2433,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2432,Pesthyene,1,1160,manual,0
 2433,Peszerwara,4,1161,modern,0
 2434,Peszeryo,4,1161,modern,0
-2435,Peteryanch,3,1162,manual,0
-2436,Peteryancz,3,1162,manual,0
+2435,Peteryanch,3,1162,manual,1
+2436,Peteryancz,3,1162,manual,1
 2437,Pethrossowcz,2,1158,modern,0
 2438,Pethrouyna,4,1163,orthographic-exact,0
 2439,Pethrowyna,4,1163,orthographic-exact,0
@@ -2458,7 +2458,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2457,Petrwsowcz,2,1158,modern,0
 2458,Petrwsowcz,4,1164,modern,0
 2459,Petrwssowcz,4,1164,modern,0
-2460,Petryancz,3,1162,manual,0
+2460,Petryancz,3,1162,manual,1
 2461,Petthrowyna,1,1169,manual,1
 2462,Petthrowyna,4,1163,orthographic-exact,0
 2463,Pezedolcz ad Belam,1,1171,manual,1
@@ -2918,7 +2918,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2917,Seryawyncz,4,1400,modern,0
 2918,Sidina,1,1401,manual,1
 2919,Sidynna,1,1401,manual,1
-2920,Simonoucz,3,1402,manual,0
+2920,Simonoucz,3,1402,manual,1
 2921,Simonowcz,4,1403,manual,0
 2922,Simonwelge,3,1404,orthographic-exact,0
 2923,Simwnowcz,4,1403,manual,0
@@ -3291,7 +3291,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3290,Wokowyna-castellum cum pertinentiis,4,1529,manual,1
 3291,Wokowyna-cum pertinentiis,4,1529,manual,1
 3292,Wokowyna-pertinantinae casteli,4,1529,manual,1
-3293,Wolaulya,3,1582,manual,0
+3293,Wolaulya,3,1582,manual,1
 3294,Wolaulya,4,25,modern,0
 3295,Wolawla,4,25,modern,0
 3296,Wolawla Superior,4,25,modern,0
@@ -3302,8 +3302,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3301,Wolawlya- judicatus (Jazthrebarzka-castrum),4,25,modern,0
 3302,Wolawya,4,25,modern,0
 3303,Wolawyla,4,25,modern,0
-3304,Woloulya,3,1582,manual,0
-3305,Wolowlya,3,1582,manual,0
+3304,Woloulya,3,1582,manual,1
+3305,Wolowlya,3,1582,manual,1
 3306,Wolyawlya,4,25,modern,0
 3307,Wolyawlya Superior,4,25,modern,0
 3308,Wolyncz,2,1531,manual,1
@@ -3466,7 +3466,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3465,Zdenchec ad Kaproncza,1,1636,manual,1
 3466,Zdenchecz,1,1637,manual,0
 3467,Zdenchych ad Owar,1,1638,manual,1
-3468,Zdencz,1,1639,manual,0
+3468,Zdencz,1,1639,manual,1
 3469,Zebencz,1,1640,manual,1
 3470,Zebenyancz,1,1641,manual,1
 3471,Zebincz,1,1642,manual,1

@@ -158,7 +158,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 157,Bothcafeld,Mikleuška,1,1,2,manual,0,45.5527347,16.7279471,0
 158,Bothezyncz,Botinac,1,1,1,manual,0,45.9996711,16.8612684,0
 159,Bwthkafeld,Patkovac,1,5,24,manual,0,45.853900,16.929400,0
-160,Bothowcz,Botovo,3,1,4,manual,0,46.219678,16.919261,0
+160,Bothowcz,Grubišno Polje,3,1,4,manual,1,45.7021875,17.1722368,0
 161,Bothyncz,Botinac,1,1,4,manual,0,45.9996711,16.8612684,0
 162,Bothynowcz,Botinovec,1,3,5,manual,0,46.2063162,16.7707449,0
 163,Bozyas,Bezje,1,1,4,manual,1,46.0930000,16.9600000,0
@@ -472,7 +472,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 471,Feyrkew-waywodatus cum pertinentiis,Bijela Stijena,1,1,1,manual,1,45.3420000,17.1937000,0
 472,Filyphfalwa,Filipovec,1,3,3,manual,1,46.1450000,16.8650000,0
 473,Finthincz,Finčevec,1,3,4,manual,1,46.0983830,16.4273423,0
-474,Fodorowcz,Fodorovec,3,2,4,orthographic-exact,0,46.0406624,16.4103609,0
+474,Fodorowcz,Fodorowcz,3,2,4,manual,1,,,0
 475,Fodrowcz,Fodorovec,1,3,13,manual,0,46.0406624,16.4103609,0
 476,Fodorowczy,Fodorovec,2,1,1,manual,0,46.0406624,16.4103609,0
 477,Foryanowcz,Prašćevac,1,1,3,manual,1,45.9195895,16.6499108,0
@@ -987,7 +987,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 986,Mellesowcz,Palešnik,1,1,2,manual,1,45.6364872,16.9776100,0
 987,Mellesowcz  Palychna,Palešnik,1,1,1,manual,0,45.6364872,16.9776100,0
 988,Melnesowcz,Palešnik,1,2,2,manual,1,45.6364872,16.9776100,0
-989,Myndzenth,Velike Sesvete,3,6,8,manual,1,46.0524417,16.6726777,0
+989,Myndzenth,Petrovac,3,6,8,manual,0,45.8497688,17.3880479,0
 990,Myndzenth,Velike Sesvete,1,6,43,manual,0,46.0524417,16.6726777,0
 991,Myrynye,Merenje,4,8,18,modern,0,45.9547190,15.7855215,0
 992,Zenthmyhal,Tomašica,1,9,16,manual,0,45.6432165,17.0173219,0
@@ -1100,7 +1100,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1099,Orbowcz,Vrbovec,2,2,2,manual,1,45.8856479,16.4181159,0
 1100,Orehocz,Orehovec,3,1,1,manual,0,46.0721813,16.4613862,0
 1101,Orehowcz,Orehovec,1,5,34,modern,0,46.0721813,16.4613862,0
-1102,Orehowcz,Orehovec,3,7,11,manual,0,46.0721813,16.4613862,0
+1102,Orehowcz,Orehowcz,3,7,11,manual,1,,,0
 1103,"Orehowcz, Klenowcz","Orehovec, Klenovec",1,4,9,modern,0,46.0721813,16.4613862,0
 1104,"Orehowcz, Megye","Orehovec, Međa",1,2,8,orthographic-exact,0,46.0721813,16.4613862,0
 1105,"Orehowycza, Graberye","Orehovica , Grabe",2,2,5,orthographic-exact,1,46.1014693,15.9757103,0
@@ -1160,10 +1160,10 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1159,Peschenycza,Pešćenica,4,5,11,modern,0,45.8123638,16.0078639,0
 1160,Pesthenye,Pištana,1,4,45,manual,0,45.5333333,17.8833333,0
 1161,Pezeryo,Psarjevo,4,6,93,modern,0,45.9434583,16.2203369,0
-1162,Peteryancz,Peteranec,3,3,8,manual,0,46.1883011,16.8841455,0
+1162,Peteryancz,Rastovac,3,3,8,manual,1,45.6834247,17.2777986,0
 1163,Petrowyna,Petrovina,4,6,54,orthographic-exact,0,45.6928387,16.0312510,0
 1164,Petrwsowcz,Petruševec,4,4,5,modern,0,45.7717668,16.0592337,0
-1165,Petrosancz,Petruševec,3,1,1,manual,1,46.1213711,16.1387745,0
+1165,Petrosancz,Petrosancz,3,1,1,manual,1,,,0
 1166,Petrowcz,,3,2,8,orthographic-exact,0,,,0
 1167,Petrowcz,Dijakovac,1,1,2,manual,1,45.7006,17.3514,0
 1168,Petrowdolecz,,3,1,2,singleton,0,,,0
@@ -1400,7 +1400,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1399,Serdethyncz,,2,1,1,singleton,0,,,0
 1400,Seryawyncz,Žerjavinec,4,3,11,modern,0,45.8688625,16.1650186,0
 1401,Sidynna,Rovišće,1,3,4,manual,1,45.9461086,16.7317296,0
-1402,Simonoucz,Šimunovec,3,1,1,manual,0,45.8781000,16.0911000,0
+1402,Simonoucz,Simonoucz,3,1,1,manual,1,,,0
 1403,Simwnowcz,Šimunovec,4,8,57,manual,0,45.8781,16.0911,0
 1404,Simonwelge,,3,2,15,orthographic-exact,0,,,0
 1405,Sythomyer,Žitomir,4,6,24,modern,0,46.0171515,16.1966643,0
@@ -1580,7 +1580,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1579,Wogrynocz,Markovac,1,1,1,manual,1,45.9193334,16.8742369,0
 1580,Wogrynowcz - Markowcz,Markovac,1,1,1,manual,1,45.9193334,16.8742369,0
 1581,Wokomercz,Vukomerec,4,2,4,modern,0,45.8073746,16.0416862,0
-1582,Wolowlya,Volavje,3,3,10,manual,0,45.6550577,15.6058087,0
+1582,Wolowlya,Lozan,3,3,10,manual,1,45.8878542,17.2894938,0
 1583,"Wolyncz, Babyncz",Babinec,2,1,2,singleton,0,46.3718386,16.1094420,0
 1584,Wolywercz,Oliverec,1,2,2,manual,1,46.0820000,16.9820000,0
 1585,Wychkowcz,Vitkovec,1,3,6,manual,0,45.935122,16.658081,0
@@ -1637,7 +1637,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1636,Zdenchec ad Kaproncza,Zdenček,1,2,2,manual,1,46.1569602,16.8160001,0
 1637,Zdenchecz,Zdenčec,1,1,8,manual,0,45.8113685,16.6806382,0
 1638,Zdenchych ad Owar,Zdenčec kod Koprivnice,1,1,1,manual,1,46.1622000,16.8277000,0
-1639,Zdencz,Zdenci,1,1,2,manual,0,45.5877618,17.9514042,0
+1639,Zdencz,Veliki Zdenci,1,1,2,manual,1,45.6638862,17.0898434,0
 1640,Zebencz,Zebinec (kod Ivanske),1,1,1,manual,1,45.7822225,16.8061535,0
 1641,Zebenyancz,Ivanska,1,1,7,manual,1,45.7794464,16.8063455,0
 1642,Zebincz,Ivanska,1,2,7,manual,1,45.7794464,16.8063455,0
