@@ -496,7 +496,7 @@ county,query,lat,lon,display_name,source
 1,Gračenica,45.5149669,16.6540389,"Gračenica, Donja Gračenica, Grad Popovača, Sisačko-moslavačka županija, Hrvatska",nominatim
 1,Grđevac,45.7515565,17.0497322,"Veliki Grđevac, Općina Veliki Grđevac, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Gudovac,45.8811395,16.7846354,"Gudovac, Grad Bjelovar, Bjelovarsko-bilogorska županija, 43251, Hrvatska",nominatim
-1,Kontovac,45.7024515,17.1738629,"Kontovac (user-pinned)",manual
+1,Kontovac,45.7024515,17.1738629,Kontovac (user-pinned),manual
 1,Kreštelovac,45.5765405,17.0519967,"Kreštelovac, Općina Dežanovac, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Kutina,45.5186851,16.7911430,"Kutina, Grad Kutina, Sisačko-moslavačka županija, Hrvatska",nominatim
 1,Madžarevo,46.1695487,16.3060711,"Madžarevo, Grad Novi Marof, Varaždinska županija, Hrvatska",nominatim
@@ -504,7 +504,7 @@ county,query,lat,lon,display_name,source
 1,Martinpotok,45.6219444,17.6216667,"Martinpotok (depopulated; atar absorbed into Macute, user-approx)",manual
 1,Novigrad Podravski,46.0757469,16.9497812,"Općina Novigrad Podravski, Koprivničko-križevačka županija, 48325, Hrvatska",nominatim
 1,Obrovnica,45.8293983,16.8754274,"Obrovnica, Grad Bjelovar, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
-1,Orahovica,45.5333333,17.8833333,"Orahovica = Raholca (user-pinned)",nominatim
+1,Orahovica,45.5333333,17.8833333,Orahovica = Raholca (user-pinned),nominatim
 1,Paklenica,45.3271695,17.0187837,"Paklenica, Grad Novska, Sisačko-moslavačka županija, Hrvatska",nominatim
 1,Pistana,,,,nominatim
 1,Prašćevac,45.9195895,16.6499108,"Prašćevac, Općina Farkaševac, Zagrebačka županija, 10344, Hrvatska",nominatim
@@ -697,97 +697,96 @@ county,query,lat,lon,display_name,source
 3,Špišić Bukovica,45.8489000,17.4247000,Špišić Bukovica (user/book-pinned),manual
 3,Virovitica,45.8325000,17.3839000,Virovitica (user/book-pinned),manual
 4,Zagreb - Grič,45.8162301,15.9735992,"Zagreb - Grič (Gornji grad), relabel",manual
-1,LOVREČINA,45.9235500,16.4361770,"Lovrečina (user-pinned)",manual
-1,Gornje Predrijevo,45.7833333,17.4666667,"Gornje Predrijevo (user-pinned)",manual
-1,Pištana,45.5333333,17.8833333,"Pištana (user-pinned)",manual
+1,LOVREČINA,45.9235500,16.4361770,Lovrečina (user-pinned),manual
+1,Gornje Predrijevo,45.7833333,17.4666667,Gornje Predrijevo (user-pinned),manual
+1,Pištana,45.5333333,17.8833333,Pištana (user-pinned),manual
 1,Moslavina,45.6433859,16.6830138,"Moslavina (whole area, user-pinned)",manual
-1,Slatinski Drenovac,45.5552892,17.7065148,"Slatinski Drenovac (user-pinned)",manual
+1,Slatinski Drenovac,45.5552892,17.7065148,Slatinski Drenovac (user-pinned),manual
 1,Jugovac,45.7531100,17.6065410,"Jugovac (user-pinned, approximate)",manual
 1,Apatovac,46.1477000,16.5726000,"Apatovec, Grad Križevci (geocoded)",nominatim
-
-1,Gornji Sređani,45.5271000,17.1602000,"Gornji Sređani = Pekerszerdahely (Pálffy 1556)",nominatim
-1,Orahovica,45.5333333,17.8833333,"Orahovica = Raholca (user-pinned)",nominatim
-1,Kontovac,45.7024515,17.1738629,"Kontovac (user-pinned)",manual
+1,Gornji Sređani,45.5271000,17.1602000,Gornji Sređani = Pekerszerdahely (Pálffy 1556),nominatim
+1,Orahovica,45.5333333,17.8833333,Orahovica = Raholca (user-pinned),nominatim
+1,Kontovac,45.7024515,17.1738629,Kontovac (user-pinned),manual
 1,Pastyinc,45.8448000,17.1020000,"Pastyinc, okolica Bačkovice (approx)",manual
 1,Greda,45.1746000,17.8435000,"Greda = Gerenda, Gradina iznad Starog Slatinika (Pálffy 1556; approx)",manual
 1,Brezovica Gradina,45.8665030,17.5580680,"Brezovica (Općina Gradina) = Berzőce, Pálffy 1556; HTRS96 user-pin",manual
-1,Streza,46.0125000,16.8144000,"Streza = Pavlinski samostan Svih Svetih (medieval Pauline monastery)",nominatim
+1,Streza,46.0125000,16.8144000,Streza = Pavlinski samostan Svih Svetih (medieval Pauline monastery),nominatim
 1,Bijela Stijena,45.3420000,17.1937000,"Fejérkő castle = Bijela Stijena, Okučani (district anchor, approx)",manual
 1,Valpovo,45.6591000,18.4179000,"castrum Valpó = Valpovo (Szilágy district anchor, approx)",manual
 1,Szávamellék,45.4500000,16.7000000,"Szávamellék = land along the Sava near Moslavina (district anchor, approx)",manual
-1,Peteranec,46.1833333,16.8833333,"Peteranec = Szentpéter ad Kaproncza (user-pinned)",manual
-1,Brežanec,46.1502046,16.8380852,"Brežanec = Bersancz ad Kaproncza (user-pinned)",manual
+1,Peteranec,46.1833333,16.8833333,Peteranec = Szentpéter ad Kaproncza (user-pinned),manual
+1,Brežanec,46.1502046,16.8380852,Brežanec = Bersancz ad Kaproncza (user-pinned),manual
 1,Zdenček,46.1569602,16.8160001,"Zdenček = Zdenchec ad Kaproncza (user-pinned, approx)",manual
 1,Novska,45.3333333,16.9666667,"Novska (Zemče anchor, user-approx)",manual
-1,Sirač,45.5166667,17.2666667,"Sirač = Zyrch (user-pinned)",manual
-1,Lještani,45.3540530,17.2043230,"Lještani = Lesnekheg (user HTRS96)",manual
-1,Narta,45.8333000,16.7885000,"Narta = Narth (Bjelovar; Heller/Nominatim)",manual
+1,Sirač,45.5166667,17.2666667,Sirač = Zyrch (user-pinned),manual
+1,Lještani,45.3540530,17.2043230,Lještani = Lesnekheg (user HTRS96),manual
+1,Narta,45.8333000,16.7885000,Narta = Narth (Bjelovar; Heller/Nominatim),manual
 1,Sziget,45.6600000,17.7800000,"Sziget = Zygeth, nbr Bakolca/Darnóc per Pálosfalvi (approx)",manual
-1,Ladislav Sokolovački,46.0456000,16.7175000,"Ladislav Sokolovački = Szentlászló (Heller; Pálosfalvi conflict)",manual
-1,Prikraj Križevački,45.9991000,16.5339000,"Prikraj Križevački = Prykray (Heller p.90; nr Križevci)",nominatim
-1,Gornji Tkalec,45.9705000,16.4497000,"Gornji Tkalec = Chelysche/Chelycze (Heller p.17; nr Vrbovec/Križevci)",manual
+1,Ladislav Sokolovački,46.0456000,16.7175000,Ladislav Sokolovački = Szentlászló (Heller; Pálosfalvi conflict),manual
+1,Prikraj Križevački,45.9991000,16.5339000,Prikraj Križevački = Prykray (Heller p.90; nr Križevci),nominatim
+1,Gornji Tkalec,45.9705000,16.4497000,Gornji Tkalec = Chelysche/Chelycze (Heller p.17; nr Vrbovec/Križevci),manual
 1,Hlebine,46.1666667,16.9666667,"Hlebine = Ztruga/Ztrugha prope Capronczam (Heller p.96, Feletar; user-pin)",manual
 1,Szilágyszentgyörgy,45.6591000,18.4179000,"Szentgyörgy of the Szilágy district (ad castrum Valpó) — district anchor, approx",manual
-1,Račeša,45.3543445,17.2240133,"Račeša = Razossya (user-pinned)",manual
-1,Donja Bukovica,45.6600000,17.7669444,"Donja Bukovica = Bakolcza (user-pinned)",manual
-1,Tesnahege,45.3420000,17.1937000,"Tesnahege — fuzzy at Bijela Stijena (user)",manual
-1,Erwencze,45.3981409,17.1249961,"Erwencze — fuzzy (user coord)",manual
-3,Crnac,45.6927000,17.9383000,"Crnac = Chernecz (Salopek Bogavčić; suvremeni Crnac)",manual
-1,Kovačevac,45.2657000,17.3547000,"Kovačevac = Kowachowcz (nr Nova Gradiška)",manual
-1,Sloboština,45.2711000,17.2032000,"Sloboština = Zlobochyna/Zabadfalu (Okučani)",manual
-1,Trnava,45.2661000,17.2850000,"Trnava = Thernawa (user-pinned)",manual
-1,Vrhovci,45.2824000,17.3801000,"Vrhovci = Werhoucz — fuzzy at Cernik (user)",manual
-1,Privlaka,45.2824000,17.3801000,"Privlaka = Priulaka — fuzzy at Cernik (user)",manual
+1,Račeša,45.3543445,17.2240133,Račeša = Razossya (user-pinned),manual
+1,Donja Bukovica,45.6600000,17.7669444,Donja Bukovica = Bakolcza (user-pinned),manual
+1,Tesnahege,45.3420000,17.1937000,Tesnahege — fuzzy at Bijela Stijena (user),manual
+1,Erwencze,45.3981409,17.1249961,Erwencze — fuzzy (user coord),manual
+3,Crnac,45.6927000,17.9383000,Crnac = Chernecz (Salopek Bogavčić; suvremeni Crnac),manual
+1,Kovačevac,45.2657000,17.3547000,Kovačevac = Kowachowcz (nr Nova Gradiška),manual
+1,Sloboština,45.2711000,17.2032000,Sloboština = Zlobochyna/Zabadfalu (Okučani),manual
+1,Trnava,45.2661000,17.2850000,Trnava = Thernawa (user-pinned),manual
+1,Vrhovci,45.2824000,17.3801000,Vrhovci = Werhoucz — fuzzy at Cernik (user),manual
+1,Privlaka,45.2824000,17.3801000,Privlaka = Priulaka — fuzzy at Cernik (user),manual
 1,Sinče,45.3036000,17.1113000,"Sinče/Svetačje district (=Zempche), novljanski core nr Rajić (approx)",manual
 1,Trstenica,45.3200000,17.0320000,"Trstenica = Therzthenycze — Gradina kod Paklenice/Voćarice, Novska (tentative)",manual
 1,Grebeno,45.7250000,17.0850000,"Grebeno/Grebenska area, Općina Veliki Grđevac (approx)",manual
 1,Gatalovec,45.7120000,17.0560000,"Gatalovec = Gathalowcz, oko Velikog Grđevca (approx)",manual
-1,Pavlovac,45.7118000,17.0671000,"Pavlovac = Zenthpal/Radowan (monograph + Pálosfalvi)",manual
+1,Pavlovac,45.7118000,17.0671000,Pavlovac = Zenthpal/Radowan (monograph + Pálosfalvi),manual
 1,Sesvete,45.6960000,17.0300000,"Sesvete/Svi Sveti = Omnium sanctorum, oko Velikog Grđevca (approx, offset)",manual
-2,Završje,46.2161000,16.2711000,"Završje = Zawersye (user)",manual
-2,Karlovec,46.2889000,16.6281000,"Karlovec = Karpowcz (user)",manual
-1,Vaška,45.8000000,17.7333000,"Vaška = Waska Zygeth (user)",manual
-1,Sasovac,45.7629000,16.9291000,"Sasovac=Zazowcz (Heller)",manual
-1,Prugovac,45.9699075,17.1202283,"Prugovac=Progowcz",manual
-1,Gornje Sredice,46.0349000,16.8192000,"Gornje Sredice=Zredysche",manual
-1,Molve,46.1057000,17.0306000,"Molve=Molywa",manual
-1,Međurić,45.4569000,16.9381000,"Međurić=Wasmegywrechye",manual
-1,Međurača,45.7945000,16.8940000,"Međurača=Megereche",manual
-1,Baničevec,45.9209000,16.2929000,"Baničevec=Bancz",manual
-1,Strmec Ravenski,45.6700000,17.1000000,"Strmec Ravenski=Tremecz",manual
-1,Mokrice Miholečke,46.0522000,16.3825000,"Mokrice Miholečke=Mokrycza",manual
-1,Temerje,46.0250000,16.5500000,"Temerje=Themerye",manual
-1,Topolovac,45.4605556,16.4358333,"Topolovac",manual
-1,Gudovac,45.8811395,16.7846354,"Gudovac",manual
-1,Veliki Kalnik,46.1332000,16.4644000,"Veliki Kalnik",manual
-1,Brezovica Kalnička,46.1420000,16.4560000,"Brezovica Kalnička",manual
-1,Babinac Ivanski,45.7495926,16.8120677,"Babinac Ivanski (Heller sweep)",manual
-1,Gorica Miholečka,46.0540578,16.4253175,"Gorica Miholečka (Heller sweep)",manual
-1,Kapela Ravenska,46.0282876,16.4289645,"Kapela Ravenska (Heller sweep)",manual
-1,Prnjavor Lepavinski,46.1239088,16.6784270,"Prnjavor Lepavinski (Heller sweep)",manual
-1,Graberje Ivaničko,45.7101594,16.4712034,"Graberje Ivaničko (Heller sweep)",manual
-1,Begovača,45.6649511,16.8650982,"Begovača (Heller sweep)",manual
-1,Javorovac,46.0478578,16.8973574,"Javorovac (Heller sweep)",manual
-1,Palešnik,45.6364872,16.9776100,"Palešnik (Heller sweep)",manual
-1,Orovac,45.8837762,16.9769859,"Orovac (Heller sweep)",manual
-1,Brezovac,45.3849241,17.0651291,"Brezovac (Heller sweep)",manual
-1,Prkos Ivanićki,45.7125481,16.4311853,"Prkos Ivanićki (Heller sweep)",manual
-1,Prikraj Križevački,45.9991179,16.5339176,"Prikraj Križevački (Heller sweep)",manual
-1,Rovci,46.0250415,16.3492964,"Rovci (Heller sweep)",manual
-1,Rogoža,45.5487456,16.8619831,"Rogoža (Heller sweep)",manual
-1,Opčevac,45.7280399,16.5571761,"Opčevac (Heller sweep)",manual
-1,Žabno,45.9464805,16.6055861,"Žabno (Heller sweep)",manual
-1,Zvekovac,45.8194598,16.5009602,"Zvekovac (Heller sweep)",manual
-1,Selanec,46.0788490,16.4761055,"Selanec (Heller sweep)",manual
-1,Žibrinovec,46.1016303,16.5230248,"Žibrinovec (Heller sweep)",manual
-1,Zgališće,45.8327700,16.5474159,"Zgališće (Heller sweep)",manual
-1,Zetkan,45.8211642,16.5415532,"Zetkan (Heller sweep)",manual
-1,Žunci,45.9568877,16.4242631,"Žunci (Heller sweep)",manual
-1,Gornja Rijeka,46.1097000,16.3924000,"Gornja Rijeka = Reka/Kis Kemlek (Heller)",manual
+2,Završje,46.2161000,16.2711000,Završje = Zawersye (user),manual
+2,Karlovec,46.2889000,16.6281000,Karlovec = Karpowcz (user),manual
+1,Vaška,45.8000000,17.7333000,Vaška = Waska Zygeth (user),manual
+1,Sasovac,45.7629000,16.9291000,Sasovac=Zazowcz (Heller),manual
+1,Prugovac,45.9699075,17.1202283,Prugovac=Progowcz,manual
+1,Gornje Sredice,46.0349000,16.8192000,Gornje Sredice=Zredysche,manual
+1,Molve,46.1057000,17.0306000,Molve=Molywa,manual
+1,Međurić,45.4569000,16.9381000,Međurić=Wasmegywrechye,manual
+1,Međurača,45.7945000,16.8940000,Međurača=Megereche,manual
+1,Baničevec,45.9209000,16.2929000,Baničevec=Bancz,manual
+1,Strmec Ravenski,45.6700000,17.1000000,Strmec Ravenski=Tremecz,manual
+1,Mokrice Miholečke,46.0522000,16.3825000,Mokrice Miholečke=Mokrycza,manual
+1,Temerje,46.0250000,16.5500000,Temerje=Themerye,manual
+1,Topolovac,45.4605556,16.4358333,Topolovac,manual
+1,Gudovac,45.8811395,16.7846354,Gudovac,manual
+1,Veliki Kalnik,46.1332000,16.4644000,Veliki Kalnik,manual
+1,Brezovica Kalnička,46.1420000,16.4560000,Brezovica Kalnička,manual
+1,Babinac Ivanski,45.7495926,16.8120677,Babinac Ivanski (Heller sweep),manual
+1,Gorica Miholečka,46.0540578,16.4253175,Gorica Miholečka (Heller sweep),manual
+1,Kapela Ravenska,46.0282876,16.4289645,Kapela Ravenska (Heller sweep),manual
+1,Prnjavor Lepavinski,46.1239088,16.6784270,Prnjavor Lepavinski (Heller sweep),manual
+1,Graberje Ivaničko,45.7101594,16.4712034,Graberje Ivaničko (Heller sweep),manual
+1,Begovača,45.6649511,16.8650982,Begovača (Heller sweep),manual
+1,Javorovac,46.0478578,16.8973574,Javorovac (Heller sweep),manual
+1,Palešnik,45.6364872,16.9776100,Palešnik (Heller sweep),manual
+1,Orovac,45.8837762,16.9769859,Orovac (Heller sweep),manual
+1,Brezovac,45.3849241,17.0651291,Brezovac (Heller sweep),manual
+1,Prkos Ivanićki,45.7125481,16.4311853,Prkos Ivanićki (Heller sweep),manual
+1,Prikraj Križevački,45.9991179,16.5339176,Prikraj Križevački (Heller sweep),manual
+1,Rovci,46.0250415,16.3492964,Rovci (Heller sweep),manual
+1,Rogoža,45.5487456,16.8619831,Rogoža (Heller sweep),manual
+1,Opčevac,45.7280399,16.5571761,Opčevac (Heller sweep),manual
+1,Žabno,45.9464805,16.6055861,Žabno (Heller sweep),manual
+1,Zvekovac,45.8194598,16.5009602,Zvekovac (Heller sweep),manual
+1,Selanec,46.0788490,16.4761055,Selanec (Heller sweep),manual
+1,Žibrinovec,46.1016303,16.5230248,Žibrinovec (Heller sweep),manual
+1,Zgališće,45.8327700,16.5474159,Zgališće (Heller sweep),manual
+1,Zetkan,45.8211642,16.5415532,Zetkan (Heller sweep),manual
+1,Žunci,45.9568877,16.4242631,Žunci (Heller sweep),manual
+1,Gornja Rijeka,46.1097000,16.3924000,Gornja Rijeka = Reka/Kis Kemlek (Heller),manual
 4,Kravarsko,45.5864987,16.0471926,"Kravarsko, Općina Kravarsko, Zagrebačka županija, Hrvatska",manual
 4,Novigrad na Dobri,45.4719042,15.4437428,"Novigrad na Dobri, Općina Netretić, Karlovačka županija, Hrvatska",nominatim
 4,Šimunovec,,,,nominatim
-4,Šimunovec,45.8781,16.0911,"Šimunovec near Sesvete/Kašina (user coords)",manual
+4,Šimunovec,45.8781,16.0911,Šimunovec near Sesvete/Kašina (user coords),manual
 4,Gradec Pokupski,45.5479053,15.8695123,"Gradec Pokupski, Pisarovina, Zagrebačka (Gradacz+Jamnica)",manual
 4,Doljani Žumberački,45.7164511,15.2914265,"Doljani Žumberački, Ozalj, Karlovačka (Heller/user)",manual
 4,Brekunjevec,45.9180000,16.1650000,"Brekunjevec approx S of Moravče (Heller 1910, fuzzy)",manual
@@ -820,94 +819,94 @@ county,query,lat,lon,display_name,source
 1,Međurača,45.7945307,16.8940401,"Međurača (dj->đ fix, county-1)",manual
 1,Veliki Grđevac,45.7515565,17.0497322,"Veliki Grđevac (dj->đ fix, county-1)",manual
 1,Dijakovac,45.7006,17.3514,"Dijakovac, Grubišno Polje (user coords)",manual
-4,Dužica,45.5381486,16.2364540,"Dužica (county-4 sweep)",manual
-4,Pribić,45.6628615,15.5320867,"Pribić (county-4 sweep)",manual
-4,Brest Pokupski,45.4532035,16.2560801,"Brest Pokupski (county-4 sweep)",manual
-4,Šenkovec,45.8903120,15.6949610,"Šenkovec (county-4 sweep)",manual
-4,Jezero Posavsko,45.6346553,16.3117931,"Jezero Posavsko (county-4 sweep)",manual
-4,Opatovina,45.8158883,15.9773457,"Opatovina (county-4 sweep)",manual
-4,Stermec kod Pribića,45.6628615,15.5320867,"Stermec kod Pribića (county-4 sweep)",manual
-4,Jastrebarski Vrh,45.6700000,15.6500000,"Jastrebarski Vrh (county-4 sweep)",manual
-4,Omelja kod Marče,45.7200000,16.3500000,"Omelja kod Marče (county-4 sweep)",manual
-4,Lekanec kod Lukavca,45.6850000,16.0700000,"Lekanec kod Lukavca (county-4 sweep)",manual
+4,Dužica,45.5381486,16.2364540,Dužica (county-4 sweep),manual
+4,Pribić,45.6628615,15.5320867,Pribić (county-4 sweep),manual
+4,Brest Pokupski,45.4532035,16.2560801,Brest Pokupski (county-4 sweep),manual
+4,Šenkovec,45.8903120,15.6949610,Šenkovec (county-4 sweep),manual
+4,Jezero Posavsko,45.6346553,16.3117931,Jezero Posavsko (county-4 sweep),manual
+4,Opatovina,45.8158883,15.9773457,Opatovina (county-4 sweep),manual
+4,Stermec kod Pribića,45.6628615,15.5320867,Stermec kod Pribića (county-4 sweep),manual
+4,Jastrebarski Vrh,45.6700000,15.6500000,Jastrebarski Vrh (county-4 sweep),manual
+4,Omelja kod Marče,45.7200000,16.3500000,Omelja kod Marče (county-4 sweep),manual
+4,Lekanec kod Lukavca,45.6850000,16.0700000,Lekanec kod Lukavca (county-4 sweep),manual
 4,Ladomer kod Jastrebarskog,45.6700000,15.6500000,"Ladomer kod Jastrebarskog (district/institution, fuzzy)",manual
 4,Hruševac kod Topuskog,45.2930000,15.9700000,"Hruševac kod Topuskog (district/institution, fuzzy)",manual
 4,Zagreb (Kaptol),45.8140000,15.9790000,"Zagreb (Kaptol) (district/institution, fuzzy)",manual
-1,Finčevec,46.0983830,16.4273423,"Finčevec (miss-recovery sweep)",manual
-1,Grahovljani,45.4929786,17.2552754,"Grahovljani (miss-recovery sweep)",manual
-3,Budrovac,45.9846315,17.0567113,"Budrovac (miss-recovery sweep)",manual
-4,Lukavec Turopoljski,45.7011134,15.9936241,"Lukavec Turopoljski (miss-recovery sweep)",manual
-2,Varaždinske Toplice,46.2092637,16.4211576,"Varaždinske Toplice (miss-recovery sweep)",manual
-4,Suhodol Zelinski,45.9266474,16.2173760,"Suhodol Zelinski (miss-recovery sweep)",manual
-1,Karlovec Ludbreški,46.2876860,16.6287750,"Karlovec Ludbreški (miss-recovery sweep)",manual
-1,Kloštar Podravski,45.9736940,17.1663312,"Kloštar Podravski (county-1 Heller sweep)",manual
-1,Vaška,45.8154349,17.6662543,"Vaška (county-1 Heller sweep)",manual
-1,Rašenica,45.6895965,17.2179205,"Rašenica (c1 single-word sweep)",manual
-1,Fodorovec,46.0406624,16.4103609,"Fodorovec (c1 single-word sweep)",manual
-1,Rijeka Koprivnička,46.1479748,16.8496364,"Rijeka Koprivnička (c1 single-word sweep)",manual
-1,Križovljan,46.2644305,16.5559503,"Križovljan (c1 single-word sweep)",manual
-1,Vidovec,46.2863481,16.2504203,"Vidovec (c1 single-word sweep)",manual
-1,Visoko,46.0902780,16.3250000,"Visoko (c1 single-word sweep)",manual
-1,Gojanec,46.2859049,16.3029011,"Gojanec (c1 single-word sweep)",manual
+1,Finčevec,46.0983830,16.4273423,Finčevec (miss-recovery sweep),manual
+1,Grahovljani,45.4929786,17.2552754,Grahovljani (miss-recovery sweep),manual
+3,Budrovac,45.9846315,17.0567113,Budrovac (miss-recovery sweep),manual
+4,Lukavec Turopoljski,45.7011134,15.9936241,Lukavec Turopoljski (miss-recovery sweep),manual
+2,Varaždinske Toplice,46.2092637,16.4211576,Varaždinske Toplice (miss-recovery sweep),manual
+4,Suhodol Zelinski,45.9266474,16.2173760,Suhodol Zelinski (miss-recovery sweep),manual
+1,Karlovec Ludbreški,46.2876860,16.6287750,Karlovec Ludbreški (miss-recovery sweep),manual
+1,Kloštar Podravski,45.9736940,17.1663312,Kloštar Podravski (county-1 Heller sweep),manual
+1,Vaška,45.8154349,17.6662543,Vaška (county-1 Heller sweep),manual
+1,Rašenica,45.6895965,17.2179205,Rašenica (c1 single-word sweep),manual
+1,Fodorovec,46.0406624,16.4103609,Fodorovec (c1 single-word sweep),manual
+1,Rijeka Koprivnička,46.1479748,16.8496364,Rijeka Koprivnička (c1 single-word sweep),manual
+1,Križovljan,46.2644305,16.5559503,Križovljan (c1 single-word sweep),manual
+1,Vidovec,46.2863481,16.2504203,Vidovec (c1 single-word sweep),manual
+1,Visoko,46.0902780,16.3250000,Visoko (c1 single-word sweep),manual
+1,Gojanec,46.2859049,16.3029011,Gojanec (c1 single-word sweep),manual
 1,Jakopovac,46.0238540,16.7881984,"Jakopovac (Jakupovac Kapelski, user coords)",manual
-1,Mičetinec,46.0075,17.0183,"Mičetinec (user coords)",manual
-1,Apatovec,46.1477141,16.5726328,"Apatovec (c1 Pavleš/Heller sweep)",manual
-1,Mučna Reka,46.1230874,16.7604671,"Mučna Reka (c1 Pavleš/Heller sweep)",manual
-1,Rovišće,45.9461086,16.7317296,"Rovišće (c1 Pavleš/Heller sweep)",manual
-1,Radoišće,46.0094084,16.3279716,"Radoišće (c1 Pavleš/Heller sweep)",manual
-1,Oporovec,46.3319000,16.6750000,"Oporovec (c1 Pavleš/Heller sweep)",manual
-1,Peršinovci,46.0300000,16.4000000,"Peršinovci (c1 Pavleš/Heller sweep)",manual
-1,Regovec kod Obreške,45.7200000,16.4200000,"Regovec kod Obreške (c1 Pavleš/Heller sweep)",manual
+1,Mičetinec,46.0075,17.0183,Mičetinec (user coords),manual
+1,Apatovec,46.1477141,16.5726328,Apatovec (c1 Pavleš/Heller sweep),manual
+1,Mučna Reka,46.1230874,16.7604671,Mučna Reka (c1 Pavleš/Heller sweep),manual
+1,Rovišće,45.9461086,16.7317296,Rovišće (c1 Pavleš/Heller sweep),manual
+1,Radoišće,46.0094084,16.3279716,Radoišće (c1 Pavleš/Heller sweep),manual
+1,Oporovec,46.3319000,16.6750000,Oporovec (c1 Pavleš/Heller sweep),manual
+1,Peršinovci,46.0300000,16.4000000,Peršinovci (c1 Pavleš/Heller sweep),manual
+1,Regovec kod Obreške,45.7200000,16.4200000,Regovec kod Obreške (c1 Pavleš/Heller sweep),manual
 1,Turbina kod Slatine,45.7080000,17.6670000,"Slatina-Turbina archaeological site, NW of Slatina on Turbina creek (topo map)",manual
 1,Zdenčec kod Koprivnice,46.1622000,16.8277000,"Zdenčec kod Koprivnice (Heller Gegend, fuzzy)",manual
 1,Punekovec JZ Đurđevca,46.0200000,16.9800000,"Punekovec JZ Đurđevca (Heller Gegend, fuzzy)",manual
 1,Srednja Ves kod Ivanić-Grada,45.7500000,16.4400000,"Srednja Ves kod Ivanić-Grada (Heller Gegend, fuzzy)",manual
-1,Sveti Ivan Žabno,45.9464805,16.6055861,"Sveti Ivan Žabno (c1 phonetic-match verify)",manual
-1,Sušica kod Svetog Ivana Žabna,45.9350000,16.5900000,"Sušica kod Svetog Ivana Žabna (c1 phonetic-match verify)",manual
+1,Sveti Ivan Žabno,45.9464805,16.6055861,Sveti Ivan Žabno (c1 phonetic-match verify),manual
+1,Sušica kod Svetog Ivana Žabna,45.9350000,16.5900000,Sušica kod Svetog Ivana Žabna (c1 phonetic-match verify),manual
 1,Pavlovac,45.7117664,17.0670595,"Pavlovac, Veliki Grđevac (Pavleš)",manual
 1,Pakrac,45.4341899,17.1999511,"Pakrac (Pakrac/Rovišće district tiers, sourced)",manual
 1,Rovišće,45.9461086,16.7317296,"Rovišće (Pakrac/Rovišće district tiers, sourced)",manual
 1,Kreštelovac,45.5765405,17.0519967,"Kreštelovac (Pakrac/Rovišće district tiers, sourced)",manual
-1,Jakopovac,46.0238540,16.7881984,"Jakopovac (Engel map co-location)",manual
-1,Kloštar Podravski,45.9736940,17.1663312,"Kloštar Podravski (Engel map co-location)",manual
-1,Zdenčec kod Koprivnice,46.1622000,16.8277000,"Zdenčec kod Koprivnice (Engel map co-location)",manual
-1,Tiboninc kod Kloštra Podravskog,45.9800000,17.1500000,"Tiboninc kod Kloštra Podravskog (Engel map)",manual
-1,Adamovec,45.9044495,16.1633161,"Adamovec (leftover reds-with-modern batch)",manual
-1,Martinec Orehovički,46.0891232,15.9626404,"Martinec Orehovički (leftover reds-with-modern batch)",manual
-1,Osekovo,45.5206332,16.6149659,"Osekovo (leftover reds-with-modern batch)",manual
-1,Ivanska,45.7794464,16.8063455,"Ivanska (leftover reds-with-modern batch)",manual
-1,Sveta Klara,45.7606828,15.9608781,"Sveta Klara (leftover reds-with-modern batch)",manual
-1,Jalševec Svibovečki,46.2078577,16.4827167,"Jalševec Svibovečki (leftover reds-with-modern batch)",manual
-1,Hum,45.6666512,17.5305513,"Hum (leftover reds-with-modern batch)",manual
-1,Lipovljani,45.4028679,16.8825616,"Lipovljani (leftover reds-with-modern batch)",manual
-1,Gornja Stubica,45.9749888,16.0175181,"Gornja Stubica (leftover reds-with-modern batch)",manual
-1,Štefanec,46.3031360,16.4579003,"Štefanec (leftover reds-with-modern batch)",manual
-3,Bartolovec,46.2970896,16.4351454,"Bartolovec (c2/c3 reds-with-modern batch)",manual
-3,Volavje,45.6550577,15.6058087,"Volavje (c2/c3 reds-with-modern batch)",manual
-3,Šimunovec,45.8781000,16.0911000,"Šimunovec (c2/c3 reds-with-modern batch)",manual
-2,Vrbovec,45.8856479,16.4181159,"Vrbovec (c2/c3 reds-with-modern batch)",manual
-2,Mirkovec,46.0540852,15.9325918,"Mirkovec (c2/c3 reds-with-modern batch)",manual
-2,Imbriovec,46.2563933,16.8216410,"Imbriovec (c2/c3 reds-with-modern batch)",manual
-2,Fodorovec,46.0406624,16.4103609,"Fodorovec (c2/c3 reds-with-modern batch)",manual
-2,Druškovec,46.2567406,16.1494558,"Druškovec (c2/c3 reds-with-modern batch)",manual
-2,Sveti Martin,45.9982709,16.5197248,"Sveti Martin (c2/c3 reds-with-modern batch)",manual
-3,Gornja Stubica,45.9749888,16.0175181,"Gornja Stubica (c2/c3 reds-with-modern batch)",manual
-3,Petruševec,46.1213711,16.1387745,"Petruševec (c2/c3 reds-with-modern batch)",manual
-2,Vočin,45.6198011,17.5481532,"Vočin (c2/c3 reds-with-modern batch)",manual
-4,Bisag,46.0337432,16.2989057,"Bisag (c4 reds-with-modern batch)",manual
-4,Samoborski Otok,45.8372681,15.7319730,"Samoborski Otok (c4 reds-with-modern batch)",manual
-4,Topusko,45.2931510,15.9789277,"Topusko (c4 reds-with-modern batch)",manual
-4,Žumberak,45.7670537,15.4150520,"Žumberak (c4 reds-with-modern batch)",manual
-4,Kalinje,45.9814531,16.2380747,"Kalinje (c4 reds-with-modern batch)",manual
-4,Hrastje,45.9782359,16.2688640,"Hrastje (c4 reds-with-modern batch)",manual
-4,Križevci,46.0247000,16.5460000,"Križevci (c4 reds-with-modern batch)",manual
+1,Jakopovac,46.0238540,16.7881984,Jakopovac (Engel map co-location),manual
+1,Kloštar Podravski,45.9736940,17.1663312,Kloštar Podravski (Engel map co-location),manual
+1,Zdenčec kod Koprivnice,46.1622000,16.8277000,Zdenčec kod Koprivnice (Engel map co-location),manual
+1,Tiboninc kod Kloštra Podravskog,45.9800000,17.1500000,Tiboninc kod Kloštra Podravskog (Engel map),manual
+1,Adamovec,45.9044495,16.1633161,Adamovec (leftover reds-with-modern batch),manual
+1,Martinec Orehovički,46.0891232,15.9626404,Martinec Orehovički (leftover reds-with-modern batch),manual
+1,Osekovo,45.5206332,16.6149659,Osekovo (leftover reds-with-modern batch),manual
+1,Ivanska,45.7794464,16.8063455,Ivanska (leftover reds-with-modern batch),manual
+1,Sveta Klara,45.7606828,15.9608781,Sveta Klara (leftover reds-with-modern batch),manual
+1,Jalševec Svibovečki,46.2078577,16.4827167,Jalševec Svibovečki (leftover reds-with-modern batch),manual
+1,Hum,45.6666512,17.5305513,Hum (leftover reds-with-modern batch),manual
+1,Lipovljani,45.4028679,16.8825616,Lipovljani (leftover reds-with-modern batch),manual
+1,Gornja Stubica,45.9749888,16.0175181,Gornja Stubica (leftover reds-with-modern batch),manual
+1,Štefanec,46.3031360,16.4579003,Štefanec (leftover reds-with-modern batch),manual
+3,Bartolovec,46.2970896,16.4351454,Bartolovec (c2/c3 reds-with-modern batch),manual
+3,Volavje,45.6550577,15.6058087,Volavje (c2/c3 reds-with-modern batch),manual
+3,Šimunovec,45.8781000,16.0911000,Šimunovec (c2/c3 reds-with-modern batch),manual
+2,Vrbovec,45.8856479,16.4181159,Vrbovec (c2/c3 reds-with-modern batch),manual
+2,Mirkovec,46.0540852,15.9325918,Mirkovec (c2/c3 reds-with-modern batch),manual
+2,Imbriovec,46.2563933,16.8216410,Imbriovec (c2/c3 reds-with-modern batch),manual
+2,Fodorovec,46.0406624,16.4103609,Fodorovec (c2/c3 reds-with-modern batch),manual
+2,Druškovec,46.2567406,16.1494558,Druškovec (c2/c3 reds-with-modern batch),manual
+2,Sveti Martin,45.9982709,16.5197248,Sveti Martin (c2/c3 reds-with-modern batch),manual
+3,Gornja Stubica,45.9749888,16.0175181,Gornja Stubica (c2/c3 reds-with-modern batch),manual
+3,Petruševec,46.1213711,16.1387745,Petruševec (c2/c3 reds-with-modern batch),manual
+2,Vočin,45.6198011,17.5481532,Vočin (c2/c3 reds-with-modern batch),manual
+4,Bisag,46.0337432,16.2989057,Bisag (c4 reds-with-modern batch),manual
+4,Samoborski Otok,45.8372681,15.7319730,Samoborski Otok (c4 reds-with-modern batch),manual
+4,Topusko,45.2931510,15.9789277,Topusko (c4 reds-with-modern batch),manual
+4,Žumberak,45.7670537,15.4150520,Žumberak (c4 reds-with-modern batch),manual
+4,Kalinje,45.9814531,16.2380747,Kalinje (c4 reds-with-modern batch),manual
+4,Hrastje,45.9782359,16.2688640,Hrastje (c4 reds-with-modern batch),manual
+4,Križevci,46.0247000,16.5460000,Križevci (c4 reds-with-modern batch),manual
 2,Otok kod Vrbovca,45.8900000,16.4300000,"Otok kod Vrbovca, near Vrbovec (user hint)",manual
 2,Zrepišar kod Vrbovca,45.8950000,16.4400000,"Zrepišar kod Vrbovca, near Vrbovec (user hint)",manual
-3,Ilova kod Grubišnog Polja,45.6900000,17.1500000,"Ilova kod Grubišnog Polja (Pavleš Gordova/Kontovec monograph)",manual
-3,Kontovec kod Grubišnog Polja,45.6500000,17.2000000,"Kontovec kod Grubišnog Polja (Pavleš Gordova/Kontovec monograph)",manual
+3,Ilova kod Grubišnog Polja,45.6900000,17.1500000,Ilova kod Grubišnog Polja (Pavleš Gordova/Kontovec monograph),manual
+3,Kontovec kod Grubišnog Polja,45.6500000,17.2000000,Kontovec kod Grubišnog Polja (Pavleš Gordova/Kontovec monograph),manual
 3,Lipa kod Slatine,45.7016000,17.6874000,"Lipa kod Slatine (Buturac: south of Virovitica, neighboring Talovec/Sesvete)",manual
-3,Kraljevec kod Virovitice,45.6600000,17.2200000,"Kraljevec kod Virovitice (Heller/monograph region anchor)",manual
-2,Slatina kod Ivanić-Grada,45.7100000,16.4000000,"Slatina kod Ivanić-Grada (Heller/monograph region anchor)",manual
+3,Kraljevec kod Virovitice,45.6600000,17.2200000,Kraljevec kod Virovitice (Heller/monograph region anchor),manual
+2,Slatina kod Ivanić-Grada,45.7100000,16.4000000,Slatina kod Ivanić-Grada (Heller/monograph region anchor),manual
 3,Virovitica (imanje Derže),45.8331404,17.3853376,"Virovitica town center (Derze estate documented nearby, Pavleš + Pálosfalvi)",manual
 3,Špišić Bukovica,45.8578490,17.3011788,"Špišić Bukovica (Engel/Koppány, castellum Bakwa west of Virovitica)",manual
 1,Čazma (izgubljeno selo blizu Čazme),45.7483719,16.6132008,"Čazma town center (Zenth Jacab/Szentjakab, lost village near Čazma/Csezmice per Pálosfalvi)",manual
@@ -916,27 +915,27 @@ county,query,lat,lon,display_name,source
 1,Ivanić-Grad,45.7056756,16.3920092,"Ivanić-Grad (Kampuš/Adamček compiler modern_place=IVANIĆ for Iwanych, distinct from the IVANEC-guessed cluster)",manual
 1,Moravče,45.9330556,16.1669444,"Moravče (Dobronić: Marocha = old Moravče, plebanus ecclesiae Trinitatis in Marocha 1605, Comitatu Zagrabiensi)",manual
 1,Čađavica,45.7462539,17.8632019,"Čađavica (Palosfalvi/Csánki: Zagyolca in Körös county, late 15th c.)",manual
-1,Trema (okolica Čvrsteca),45.9948837,16.6133459,"Trema (Pavleš: nobles of Farkadin grouped with Čvrstec/Rašćani/Vrhovljan/Šumečec cluster near Trema)",manual
+1,Trema (okolica Čvrsteca),45.9948837,16.6133459,Trema (Pavleš: nobles of Farkadin grouped with Čvrstec/Rašćani/Vrhovljan/Šumečec cluster near Trema),manual
 1,Badljevina,45.5132189,17.1924562,"Badljevina (Buturac: sancte crucis de Bagen 1334, Jacobus sancte crucis in Bagenowoz 1501)",manual
-2,Šemovec,46.3008848,16.4777174,"Šemovec (diacritic-key fix; same village as SEMOVEC cache entry)",manual
+2,Šemovec,46.3008848,16.4777174,Šemovec (diacritic-key fix; same village as SEMOVEC cache entry),manual
 2,Boričevec,46.1985611,16.4113471,"Boričevec Toplički, Grad Varaždinske Toplice (direct Nominatim match)",manual
 1,Garešnica,45.5751322,16.9418013,"Garešnica (Pálffy 1556: Szenth Iwan/Berivojszentiván, Križevačka ž.)",manual
-2,Gojanec,46.288056,16.303056,"Gojanec (user-provided coordinate)",manual
-2,Gornji Kneginec,46.25,16.366667,"Gornji Kneginec (user-provided coordinate)",manual
-2,Poklečan,46.30803257423937,16.33944111248284,"Poklečan (user-provided coordinate)",manual
+2,Gojanec,46.288056,16.303056,Gojanec (user-provided coordinate),manual
+2,Gornji Kneginec,46.25,16.366667,Gornji Kneginec (user-provided coordinate),manual
+2,Poklečan,46.30803257423937,16.33944111248284,Poklečan (user-provided coordinate),manual
 1,Hlebine,46.1532306,16.9670121,"Hlebine (Buturac+Heller: church of Struga vanished near Svetinjski brijeg on the Drava, dedication passed to Hlebine)",manual
 1,Novoseljani,45.8964195,16.8740976,"Novoseljani (Buturac: Also/Felsew Chesmyche, adjacent to lower Chesmice pair, near Bjelovar)",manual
 1,Brezovica kod Virovitice,45.8632231,17.5584815,"Brezovica near Virovitica (Buturac: Ebres/Versynowcz belongs to the priest in Berzewcze/Brezovica, near Virovitica)",manual
-1,Molve,46.1057061,17.0305967,"Molve (Buturac: To su danas Molve)",manual
-1,Trnovitički Popovac,45.6459630,16.8698404,"Trnovitički Popovac (Heller: 1973 Trnovitički Popovac)",manual
-1,Jazavica,45.3189016,17.0584557,"Jazavica (Buturac: parish Dragalyna corresponds by location to Jazavica)",manual
+1,Molve,46.1057061,17.0305967,Molve (Buturac: To su danas Molve),manual
+1,Trnovitički Popovac,45.6459630,16.8698404,Trnovitički Popovac (Heller: 1973 Trnovitički Popovac),manual
+1,Jazavica,45.3189016,17.0584557,Jazavica (Buturac: parish Dragalyna corresponds by location to Jazavica),manual
 1,Gornja Garešnica,45.6549744,16.8130529,"Gornja Garešnica (Buturac: Garić district, danas Gornja Garešnica)",manual
-1,Čaglić,45.3866531,17.1570441,"Donji Čaglić (Buturac: Zent Gerg ad Belam corresponds to the parish church of St. George in Čaglić)",manual
-1,Bosiljevo Čazmansko,45.7413407,16.5758294,"Bosiljevo Čazmansko (Heller: mit Bosiljevo Čazmansko erwähnt)",manual
+1,Čaglić,45.3866531,17.1570441,Donji Čaglić (Buturac: Zent Gerg ad Belam corresponds to the parish church of St. George in Čaglić),manual
+1,Bosiljevo Čazmansko,45.7413407,16.5758294,Bosiljevo Čazmansko (Heller: mit Bosiljevo Čazmansko erwähnt),manual
 1,Zvekovac,45.8194598,16.5009602,"Zvekovac (Heller: Gegend Marinkovec/Zvekovac, Općina Dubrava, matches established Dombrensis/Dubrava district)",manual
 1,Voćarica,45.3200946,17.0400863,"Voćarica (Buturac: Trešćan i Majkovec, dva imena za jednu župu u kraju Novska-Voćarica)",manual
-1,Grginac,45.9146495,16.8985649,"Grginac (Heller: 1973 Grginac)",manual
-1,Štefanje,45.8055286,16.7172376,"Štefanje (Heller comitatus crisiensis directly brackets Stefanc between Staro Stefanje and Stefanje; corrects an earlier broken Štefanec override for this county-1 entry)",manual
+1,Grginac,45.9146495,16.8985649,Grginac (Heller: 1973 Grginac),manual
+1,Štefanje,45.8055286,16.7172376,Štefanje (Heller comitatus crisiensis directly brackets Stefanc between Staro Stefanje and Stefanje; corrects an earlier broken Štefanec override for this county-1 entry),manual
 1,Gornje Sredice,46.0349132,16.8191983,"Sredice Gornje, Općina Kapela, Bjelovarsko-bilogorska županija (Heller: 1973 Gornje Sredice; = MA AD Kamarcha)",manual
 1,Donji Vidovec,46.3307835,16.7817634,"Donji Vidovec, Općina Donji Vidovec, Međimurska županija (Buturac: crkva sv. Vida Zenthwyd 1478 = Donji Vidovec)",manual
 2,Sveti Ilija,46.2457297,16.3223540,"Sveti Ilija, Općina Sveti Ilija, Varaždinska županija (Buturac: parish of St. Elijah/Obrež, between Toplice and Maruševec citations = Varaždin county, distinct from Obrež Kalnički in c1)",manual
@@ -1012,29 +1011,29 @@ county,query,lat,lon,display_name,source
 4,Zelina,45.8590511,16.2382381,review-tool confirmed,manual
 4,Vukovina,45.6823954,16.1112977,review-tool confirmed,manual
 1,Valpovo,45.6591,18.4179,review-tool uncertain,manual
-1,Ljubešćica,46.16667,16.38333,"Ljubešćica (maintainer pin 46 10N 16 23E)",manual
-1,Kalnik,46.13268,16.48665,"Kalnik village (formerly Brezovica sub Kemlek; Cris+Hrg)",manual
+1,Ljubešćica,46.16667,16.38333,Ljubešćica (maintainer pin 46 10N 16 23E),manual
+1,Kalnik,46.13268,16.48665,Kalnik village (formerly Brezovica sub Kemlek; Cris+Hrg),manual
 4,Podgorje,45.9425,17.0996,"Podgorje na podnožju Bilogore; Grabovnik possession, area Sirova Katalena–Mala Črešnjevica (Pavleš PZ 2014)",manual
 3,Velike Sesvete,46.0524417,16.6726777,"Velike Sesvete (Mendzenth=Svi Sveti; Pavleš; cross-county, filed under Verőce)",manual
-1,Dimičkovina,45.6004089,17.1695172,"Srednjovjekovno selo Dimičkovina kod Gornjeg Daruvara (Adamček: Gymelchfeld); Greben lordship",manual
-1,Bujovac,45.5928272,17.2237617,"Bujovac (izgubljeno selo) kod Daruvara - Adamcek (Bwyowcz); priblizno",manual
-1,Marijanac,45.8154349,17.6662543,"Marijanac juzno od Vaske kod Mikleusa - Adamcek p.89 (Maryancz); priblizno",manual
-1,Nešetino,45.8632231,17.5584815,"Nešetino na vlastelinstvu Brezovica kod Vaske/Virovitice - Adamcek p.219 (Nesethyno); priblizno",manual
-2,Sabac,46.1640284,15.8700586,"Sabac - Kegleviceva kurija kod Krapine - Adamcek p.217 (Sabacz); priblizno",manual
-4,Satnički vrh,45.4852572,15.9919061,"Satnički vrh (predij) - podrucje Pokupskog - Adamcek p.130 (Zethnychky Werh); priblizno",manual
-1,Kupinec,45.7319444,15.7200000,"Kupinec kod Kerestinca - Adamcek p.127 (Kwpyncz); zaveden pod Krizevacku zupaniju",manual
-1,Sveti Jakob Trnovitica,45.6989619,16.9132147,"Sveti Jakob (Zenth Jacab) sjeverno od Garica kod Trnovitice/Garesnice - Adamcek p.87; priblizno",manual
-1,Donje Svetačje,45.3200000,16.9500000,"Donje Svetačje (oppidum Inferior Zemche) kod Novske - Adamcek p.87; priblizno",manual
-1,Gornje Svetačje,45.3500000,16.9500000,"Gornje Svetačje (oppidum Superior Zemche) kod Novske - Adamcek p.87; priblizno",manual
-1,Svetačje,45.3355559,16.9511436,"Svetačje (oppidum Zemche) kod Novske - Adamcek p.87; priblizno",manual
-1,Vamhida,45.6200000,17.1000000,"Vamhida (Wamhyda alio nomine Banhyda) - Grebensko/Batthyanyjevo vlastelinstvo u Bilogori uz Kristalovac Tomasicu i Dimickovinu (Adamcek; Palosfalvi p.863 DL 100935); 45 dimova 1517; tocna lokacija neutvrdena",manual
-1,Sredice,46.0850000,16.9700000,"Sredice/Sredisce (Zerdahel) - nestalo selo durdevackog vlastelinstva kod Novigrada Podravskog (Pavles 160-161)",manual
-1,Oliverec,46.0820000,16.9820000,"Oliverec (Olywercz/Walywercz) - nestalo selo durdevackog vlastelinstva kod Virja/Novigrada Podravskog (Pavles 156-157)",manual
-1,Bezje,46.0930000,16.9600000,"Bezje Veliko i Malo (Nogbozyo/Kysbozyo) - durdevacko vlastelinstvo kod Novigrada Podravskog (Pavles 161-162)",manual
-3,Orešje,46.1901671,16.7413231,"Oresje - nestalo selo sjeverozapadno od Koprivnice kod Subotice (Pavles 109)",manual
-1,Janovec,46.1830000,16.7480000,"Janovec/Janenovec - nestalo plemicko selo sjeverozapadno od Koprivnice (Pavles 109)",manual
-1,Čestilovec,46.1780000,16.7600000,"Cestilovec - nestalo selo sjeverozapadno od Koprivnice (Pavles 109)",manual
-1,Zuha Mlaka,46.2010000,16.7650000,"Zuha Mlaka - podrucje Globoki/Botinovec/Dolanec sjeverno od Koprivnice (Pavles 106)",manual
+1,Dimičkovina,45.6004089,17.1695172,Srednjovjekovno selo Dimičkovina kod Gornjeg Daruvara (Adamček: Gymelchfeld); Greben lordship,manual
+1,Bujovac,45.5928272,17.2237617,Bujovac (izgubljeno selo) kod Daruvara - Adamcek (Bwyowcz); priblizno,manual
+1,Marijanac,45.8154349,17.6662543,Marijanac juzno od Vaske kod Mikleusa - Adamcek p.89 (Maryancz); priblizno,manual
+1,Nešetino,45.8632231,17.5584815,Nešetino na vlastelinstvu Brezovica kod Vaske/Virovitice - Adamcek p.219 (Nesethyno); priblizno,manual
+2,Sabac,46.1640284,15.8700586,Sabac - Kegleviceva kurija kod Krapine - Adamcek p.217 (Sabacz); priblizno,manual
+4,Satnički vrh,45.4852572,15.9919061,Satnički vrh (predij) - podrucje Pokupskog - Adamcek p.130 (Zethnychky Werh); priblizno,manual
+1,Kupinec,45.7319444,15.7200000,Kupinec kod Kerestinca - Adamcek p.127 (Kwpyncz); zaveden pod Krizevacku zupaniju,manual
+1,Sveti Jakob Trnovitica,45.6989619,16.9132147,Sveti Jakob (Zenth Jacab) sjeverno od Garica kod Trnovitice/Garesnice - Adamcek p.87; priblizno,manual
+1,Donje Svetačje,45.3200000,16.9500000,Donje Svetačje (oppidum Inferior Zemche) kod Novske - Adamcek p.87; priblizno,manual
+1,Gornje Svetačje,45.3500000,16.9500000,Gornje Svetačje (oppidum Superior Zemche) kod Novske - Adamcek p.87; priblizno,manual
+1,Svetačje,45.3355559,16.9511436,Svetačje (oppidum Zemche) kod Novske - Adamcek p.87; priblizno,manual
+1,Vamhida,45.6200000,17.1000000,Vamhida (Wamhyda alio nomine Banhyda) - Grebensko/Batthyanyjevo vlastelinstvo u Bilogori uz Kristalovac Tomasicu i Dimickovinu (Adamcek; Palosfalvi p.863 DL 100935); 45 dimova 1517; tocna lokacija neutvrdena,manual
+1,Sredice,46.0850000,16.9700000,Sredice/Sredisce (Zerdahel) - nestalo selo durdevackog vlastelinstva kod Novigrada Podravskog (Pavles 160-161),manual
+1,Oliverec,46.0820000,16.9820000,Oliverec (Olywercz/Walywercz) - nestalo selo durdevackog vlastelinstva kod Virja/Novigrada Podravskog (Pavles 156-157),manual
+1,Bezje,46.0930000,16.9600000,Bezje Veliko i Malo (Nogbozyo/Kysbozyo) - durdevacko vlastelinstvo kod Novigrada Podravskog (Pavles 161-162),manual
+3,Orešje,46.1901671,16.7413231,Oresje - nestalo selo sjeverozapadno od Koprivnice kod Subotice (Pavles 109),manual
+1,Janovec,46.1830000,16.7480000,Janovec/Janenovec - nestalo plemicko selo sjeverozapadno od Koprivnice (Pavles 109),manual
+1,Čestilovec,46.1780000,16.7600000,Cestilovec - nestalo selo sjeverozapadno od Koprivnice (Pavles 109),manual
+1,Zuha Mlaka,46.2010000,16.7650000,Zuha Mlaka - podrucje Globoki/Botinovec/Dolanec sjeverno od Koprivnice (Pavles 106),manual
 1,Dobrouch,46.1350000,16.8700000,"Dobrouch (Pavles: nestalo selo izmedu Koprivnice i Koprivnickih Bregi, kraj Peturkove gorice)",manual
 1,Sveti Ladislav kod Borovljana,46.1110000,16.8920000,"Sveti Ladislav (Pavles: nestali biskupski posjed/crkva kod Borovljana, I od Koprivnice)",manual
 1,Topolovo,46.1150000,16.9750000,"Topolovo (Pavles: uz Sredice/Delovi, biskupski posjed kod Novigrada Podravskog)",manual
@@ -1046,56 +1045,56 @@ county,query,lat,lon,display_name,source
 1,Kozacsina,45.3500000,17.1900000,"Kozacsina (Palosfalvi: dio Szencse, plemici de Zenche/de Ervence; Buturac: Zencsefo kod Fejerko=Bijela Stijena, arhidak. Svetacje) - priblizno",manual
 1,Badljevina,45.5132189,17.1924562,"Badljevina (Palffy 1556 #119: Zent Kewroczth = Szentkereszt/Bagyanovc, Krizevacka z.; census Baganoz drzao Szapolyai + plebanus 1507)",manual
 1,Bijela kod Sirača,45.5627565,17.2903219,"Bijela kod Siraca - benediktinska opatija Bijela (Buturac); census Jelye drzala Abbatia bellensis 1517 (prije kralj) - priblizno, imanje opatije",manual
-1,Kerhevina kod Bijele Stijene,45.3600000,17.2200000,"Kerhevina (Palosfalvi: posjed obitelji Kerhen "in the region of Fejerko"=Bijela Stijena; census holders Kerhen); nestalo, priblizno",manual
-4,Velika Gorica,45.6986438,16.0696398,"Gorycza Maiori - Heller Zagrabiensis M-Z izravno: 1574 Gorycza Maiori...1806/08 Mala/Velika-Goricza...1973 Velika Gorica",manual
-1,Radešić,46.0970177,16.2925113,"Radessych - Pavles: vesnikat Veliki Kalnik (Persinovec-Djurinovec-Radesic) kraj rijeke Lonje; blizu vec geokodiranog Djurinovca i Rovaca",manual
-2,Lestakovec kod Ludbrega,46.2860000,16.4060000,"Lesthakowcz+Berethyncz+Tharnowcz - Adamcek: okolica Varazdina (Lestakovec); centroid uz vec razlucene Berethyncz/Tharnowcz/Zwhodol pinove",manual
+1,Kerhevina kod Bijele Stijene,45.3600000,17.2200000,"Kerhevina (Palosfalvi: posjed obitelji Kerhen in the region of Fejerko""=Bijela Stijena; census holders Kerhen); nestalo"," priblizno""",manual
+4,Velika Gorica,45.6986438,16.0696398,Gorycza Maiori - Heller Zagrabiensis M-Z izravno: 1574 Gorycza Maiori...1806/08 Mala/Velika-Goricza...1973 Velika Gorica,manual
+1,Radešić,46.0970177,16.2925113,Radessych - Pavles: vesnikat Veliki Kalnik (Persinovec-Djurinovec-Radesic) kraj rijeke Lonje; blizu vec geokodiranog Djurinovca i Rovaca,manual
+2,Lestakovec kod Ludbrega,46.2860000,16.4060000,Lesthakowcz+Berethyncz+Tharnowcz - Adamcek: okolica Varazdina (Lestakovec); centroid uz vec razlucene Berethyncz/Tharnowcz/Zwhodol pinove,manual
 1,Blagaj kod Svetog Petra Orehovca,46.1034469,16.5070258,"Blagay - Buturac zupa sv. Gjurgja 1334/1501; Palosfalvi Korosko vlastelinstvo; geokodiran Blagaj, Dedina, opcina Sv. Petar Orehovec (Kalnik klaster)",manual
-4,Mahovo,45.5648371,16.4082303,"Mahowcz - Heller Zagrabiensis M-Z izravno: 1221 Maho locus...1598 Mahowschycza...1673 Mahouo...1973 Mahovo",manual
+4,Mahovo,45.5648371,16.4082303,Mahowcz - Heller Zagrabiensis M-Z izravno: 1221 Maho locus...1598 Mahowschycza...1673 Mahouo...1973 Mahovo,manual
 1,Bukvik kod Velike Trnovitice,45.6868539,16.9580499,"Bakheg/Wakegh - Heller Crisiensis izravno citira nasu Popisi: 1507 Bakheg (Popisi 31); 1511 Wakegh (Popisi 100) = Bukvik FN, juzno od Velike Trnovitice; isti zapis u dvije godine popisa",manual
 1,Kloštar Podravski (okolica),45.9736940,17.1663312,"Jarno - Heller Crisiensis izravno citira nasu Popisi: 1495 Jarno/Jarna, 1503 Jarno, 1513/14 Jarna (Popisi) - Gegend Klostar Podravski; priblizno",manual
 4,Božjakovina (okolica),45.8172252,16.2956556,"Sancta Elena - Heller Zagrabiensis A-L izravno citira nasu Popisi: 1566 Zentilona (Popisi 190), 1588 Zenth Ilona (Popisi 342); tvrdjava na Lonji, prope Bosyako=Bozjakovina; priblizno",manual
 2,Jakopovac (Zrinski Topolovac),46.0238539861243,16.78819835186,"Jacupelcz (1507 Popisi 23; Heller Crisiensis: Jakupovac Kapelski) = danasnji Jakopovac, opcina Zrinski Topolovac, Bjelovarsko-bilogorska zupanija - koordinate dobivene od korisnika",manual
-1,Haganj kod Žabna,45.9147515,16.5787186,"Blasew Werh - Heller Crisiensis izravno citira Popisi: 1513 Blasovwez (Popisi 56); Gegend Haganj/Zabno; Haganj je ~5km od vec uspostavljenog Sv. Ivan Zabno pina",manual
-2,Sveta Nedelja,45.7833333,15.7833333,"Zenth Nedele - Heller Zagrabiensis M-Z citira Popisi 156/191/213/298; koordinate od korisnika (45 47N 15 47E)",manual
-4,Dobrova,45.8380556,16.5438889,"Dobrowa Czerzka - koordinate od korisnika (45 50 17N 16 32 38E)",manual
+1,Haganj kod Žabna,45.9147515,16.5787186,Blasew Werh - Heller Crisiensis izravno citira Popisi: 1513 Blasovwez (Popisi 56); Gegend Haganj/Zabno; Haganj je ~5km od vec uspostavljenog Sv. Ivan Zabno pina,manual
+2,Sveta Nedelja,45.7833333,15.7833333,Zenth Nedele - Heller Zagrabiensis M-Z citira Popisi 156/191/213/298; koordinate od korisnika (45 47N 15 47E),manual
+4,Dobrova,45.8380556,16.5438889,Dobrowa Czerzka - koordinate od korisnika (45 50 17N 16 32 38E),manual
 1,Turkovčina,46.0438889,16.2469444,"Thwrkowcz - Heller Zagrabiensis M-Z: 1567 Thwrkowschyna (Popisi 208), alias Zwhodol, 1973 Turkovcina; koordinate od korisnika (46 02 38N 16 14 49E)",manual
 1,Modrovec,45.9969444,16.0088889,"Modrowcz - Heller Zagrabiensis M-Z: 1598 Modrascz in Also Sthubycza (Popisi 375), 1973 Modrovec; koordinate od korisnika (45 59 49N 16 00 32E)",manual
 1,Hrastina,45.9061111,15.7361111,"Hrastina - Heller Zagrabiensis A-L: 1598 Hrazthye civium oppidi Zamobor (Popisi 407), 1973 Hrastina Samoborska; koordinate od korisnika (45 54 22N 15 44 10E)",manual
 3,Topolovac Vrbovečki,45.9000000,16.4000000,"Nagh Thopalocz - Heller Crisiensis: 1481 Thapalowcz p c-t Wereuche (=Virovitička), 1517 Thepolyanez (Popisi 99), 1973 Topolovac Vrbovecki; koordinate od korisnika (45 54N 16 24E)",manual
 2,Degidovec,45.86513915434154,16.05488488340873,"Egywdo Charkowcz - Heller Zagrabiensis A-L: 1439 Jegyudowcz, 1507 Jegwdowcz (Popisi 21), 1973 Degidovec; koordinate od korisnika",manual
-2,Gradec,45.9229065,16.4895691,"Bwdyzlawcz/Dymytrowcz klaster - deli pravopis s vec riješenim Korythno-Kebel-Dymytrowcz (c1) -> Gradec; prihvaceno kao isti klaster",manual
-2,Mirkovec,46.0319444,16.2869444,"Nassenyna/Naseuyna - Heller Comitatus Varasdiensis: mit Mirkovec erwahnt; koordinate od korisnika (46 01 55N 16 17 13E)",manual
-2,Zadravec,46.1088889,15.9688889,"Zadrowcz - Heller Comitatus Varasdiensis: Zadravec; koordinate od korisnika (46 06 32N 15 58 08E)",manual
-2,Bartolovec Žabnik,46.3038889,16.4438889,"Sabnyk Zenthberthalam - Heller Comitatus Varasdiensis: Bartolovec Zabnik; koordinate od korisnika (46 18 14N 16 26 38E)",manual
+2,Gradec,45.9229065,16.4895691,Bwdyzlawcz/Dymytrowcz klaster - deli pravopis s vec riješenim Korythno-Kebel-Dymytrowcz (c1) -> Gradec; prihvaceno kao isti klaster,manual
+2,Mirkovec,46.0319444,16.2869444,Nassenyna/Naseuyna - Heller Comitatus Varasdiensis: mit Mirkovec erwahnt; koordinate od korisnika (46 01 55N 16 17 13E),manual
+2,Zadravec,46.1088889,15.9688889,Zadrowcz - Heller Comitatus Varasdiensis: Zadravec; koordinate od korisnika (46 06 32N 15 58 08E),manual
+2,Bartolovec Žabnik,46.3038889,16.4438889,Sabnyk Zenthberthalam - Heller Comitatus Varasdiensis: Bartolovec Zabnik; koordinate od korisnika (46 18 14N 16 26 38E),manual
 2,Štefanec (okolica),46.2561111,16.4361111,"Cheperlyncz - Heller Comitatus Varasdiensis: mit Kelemen, Stefanec erwahnt; koordinate od korisnika (46 15 22N 16 26 10E)",manual
-2,Brlekovo,46.0769444,16.1419444,"Wolyncz/Volyncz - Heller Comitatus Varasdiensis: approx Brlekovo; koordinate od korisnika (46 04 37N 16 08 31E)",manual
-2,Mala/Velika Erpenja,46.0950000,15.7850000,"Erpenye - Heller Comitatus Varasdiensis: Mala/Velika Erpenja (ranije pogresno odbaceno kao Srijem homonim - ispravljeno prema Varasdiensis svesku); koordinate od korisnika (46 05 42N 15 47 06E)",manual
+2,Brlekovo,46.0769444,16.1419444,Wolyncz/Volyncz - Heller Comitatus Varasdiensis: approx Brlekovo; koordinate od korisnika (46 04 37N 16 08 31E),manual
+2,Mala/Velika Erpenja,46.0950000,15.7850000,Erpenye - Heller Comitatus Varasdiensis: Mala/Velika Erpenja (ranije pogresno odbaceno kao Srijem homonim - ispravljeno prema Varasdiensis svesku); koordinate od korisnika (46 05 42N 15 47 06E),manual
 2,Soteska (Radoboj),46.1666667,15.9166667,"Zotyzka - Heller Comitatus Varasdiensis: Soteska, Radoboj; koordinate od korisnika (46 10N 15 55E)",manual
 2,Cargovec (?),46.2850000,16.2680556,"Chorgowcz - Heller Comitatus Varasdiensis: Cargovec(?), identifikacija neizvjesna i u izvoru; koordinate od korisnika (46 17 06N 16 16 05E)",manual
-2,Sračinec,46.3333333,16.2833333,"Srachyncz - Heller Comitatus Varasdiensis: Sracinec; koordinate od korisnika (46 20N 16 17E)",manual
-2,Vrenkovec,46.0950000,15.9169444,"Wrathkowcz - Heller Comitatus Varasdiensis: Vrenkovec; koordinate od korisnika (46 05 42N 15 55 01E)",manual
-2,Jalkovec (?),46.2780556,16.3188889,"Belkolcz - Heller Comitatus Varasdiensis: Jalkovec(?); koordinate od korisnika (46 16 41N 16 19 08E)",manual
-2,Brezje Dravsko (?),46.3750000,16.0938889,"Poklechancz - Heller Comitatus Varasdiensis: Brezje Dravsko(?); koordinate od korisnika (46 22 30N 16 05 38E)",manual
-2,Ratkovec Zlatarski (?),46.1161111,16.0830556,"Rathkolcz - Heller Comitatus Varasdiensis: Ratkovec Zlatarski(?); koordinate od korisnika (46 06 58N 16 04 59E)",manual
-2,Budislavec,46.2800000,16.2350000,"Bwdyslwcz/Bwdislawcz - Heller Comitatus Varasdiensis: Budislavec; koordinate od korisnika (46 16 48N 16 14 06E)",manual
-2,Koškovec (?),46.2480556,16.1650000,"Koskolcz - Heller Comitatus Varasdiensis: Koskovec(?); koordinate od korisnika (46 14 53N 16 09 54E)",manual
-2,Vojnovec Loborski,46.1511111,16.0419444,"Woynche - Heller Comitatus Varasdiensis: Vojnovec Loborski; koordinate od korisnika (46 09 04N 16 02 31E)",manual
-2,Vidovec,46.2833333,16.2333333,"Zenth Wyd-Chresnevo - Heller Comitatus Varasdiensis: Vidovec; koordinate od korisnika (46 17N 16 14E)",manual
+2,Sračinec,46.3333333,16.2833333,Srachyncz - Heller Comitatus Varasdiensis: Sracinec; koordinate od korisnika (46 20N 16 17E),manual
+2,Vrenkovec,46.0950000,15.9169444,Wrathkowcz - Heller Comitatus Varasdiensis: Vrenkovec; koordinate od korisnika (46 05 42N 15 55 01E),manual
+2,Jalkovec (?),46.2780556,16.3188889,Belkolcz - Heller Comitatus Varasdiensis: Jalkovec(?); koordinate od korisnika (46 16 41N 16 19 08E),manual
+2,Brezje Dravsko (?),46.3750000,16.0938889,Poklechancz - Heller Comitatus Varasdiensis: Brezje Dravsko(?); koordinate od korisnika (46 22 30N 16 05 38E),manual
+2,Ratkovec Zlatarski (?),46.1161111,16.0830556,Rathkolcz - Heller Comitatus Varasdiensis: Ratkovec Zlatarski(?); koordinate od korisnika (46 06 58N 16 04 59E),manual
+2,Budislavec,46.2800000,16.2350000,Bwdyslwcz/Bwdislawcz - Heller Comitatus Varasdiensis: Budislavec; koordinate od korisnika (46 16 48N 16 14 06E),manual
+2,Koškovec (?),46.2480556,16.1650000,Koskolcz - Heller Comitatus Varasdiensis: Koskovec(?); koordinate od korisnika (46 14 53N 16 09 54E),manual
+2,Vojnovec Loborski,46.1511111,16.0419444,Woynche - Heller Comitatus Varasdiensis: Vojnovec Loborski; koordinate od korisnika (46 09 04N 16 02 31E),manual
+2,Vidovec,46.2833333,16.2333333,Zenth Wyd-Chresnevo - Heller Comitatus Varasdiensis: Vidovec; koordinate od korisnika (46 17N 16 14E),manual
 2,Kos (kod Lobora) (?),46.1383000,16.0825000,"Kos - korisnik: blizu Lobora, juzno-jugoistocno; procijenjena tocka ~2.5km JJI od Lobora (46.1591,16.0701), bez preciznih koordinata",manual
-2,Rovno,46.1630556,15.8461111,"Rowno - Heller Comitatus Varasdiensis: Rovno; koordinate od korisnika (46 09 47N 15 50 46E)",manual
-2,Druškovec (?),46.2561111,16.1480556,"Sebastyanowcz - Heller Comitatus Varasdiensis: Druskovec(?); koordinate od korisnika (46 15 22N 16 08 53E)",manual
-2,Tomaševec Biškupečki (?),46.2500000,16.3538889,"Thomasewcz - Heller Comitatus Varasdiensis: Tomasevec Biskupecki(?); koordinate od korisnika (46 15 00N 16 21 14E)",manual
-2,Krasovec (?),46.2230556,16.1200000,"Crassulcz - Heller Comitatus Varasdiensis: Krasovec(?); koordinate od korisnika (46 13 23N 16 07 12E)",manual
+2,Rovno,46.1630556,15.8461111,Rowno - Heller Comitatus Varasdiensis: Rovno; koordinate od korisnika (46 09 47N 15 50 46E),manual
+2,Druškovec (?),46.2561111,16.1480556,Sebastyanowcz - Heller Comitatus Varasdiensis: Druskovec(?); koordinate od korisnika (46 15 22N 16 08 53E),manual
+2,Tomaševec Biškupečki (?),46.2500000,16.3538889,Thomasewcz - Heller Comitatus Varasdiensis: Tomasevec Biskupecki(?); koordinate od korisnika (46 15 00N 16 21 14E),manual
+2,Krasovec (?),46.2230556,16.1200000,Crassulcz - Heller Comitatus Varasdiensis: Krasovec(?); koordinate od korisnika (46 13 23N 16 07 12E),manual
 2,Cebovac (Kos),46.1530556,16.0250000,"Czebowcz-Kos - Heller Comitatus Varasdiensis: Cebovac, Kos; koordinate od korisnika (46 09 11N 16 01 30E)",manual
 1,Kaznetina kod Mučne,46.1150000,16.7450000,"Kaznetina (Heller: Kaznethyn u pertinencijama Koprivnice, Gegend Mucna/Vlajislav; Podravina04: nekad dio koprivnickog vlastelinstva); priblizno kod Velike Mucne",manual
 1,Marocha kod Ivanske,45.7822225,16.8061535,"Marocha (Heller: 1507 Maroucha prov Chasmensis, Gegend Ivanska; razlicito od zagrebackog Moravca-homonim); priblizno kod Ivanske",manual
 1,Koruška,46.0197899,16.5309211,"Koruška kod Križevaca (Heller: Koruška = Koroska/Corusca, crkva sv. Helene/Zenth Ilona; uz danasnju Svetu Helenu)",manual
-1,Osekovo,45.5155556,16.6119444,"Osekovo (Heller: Ozwgyo/Ozudyo/Ozek; drzao Batthyany cup Zenthgeorgh; koord. korisnik)",manual
-1,Sosen kod Kutine,45.4830970,16.7755908,"Sosen (Palosfalvi p.44: posjed Rohfi obitelji "de Kutenya"=Kutina - Glogowy, Sosen, Dianfeld, Decse, Gyuganc, Kaptolovc, Blagay); priblizno",manual
-1,Blagaj-Glogovica kod Kutine,45.4830970,16.7755908,"Blagay+Glogowy (Palosfalvi p.44: ista Rohfi/Kutenya grupa posjeda); priblizno",manual
-1,Dianfeld kod Kutine,45.4830970,16.7755908,"Dianfeld/Dianfold (Palosfalvi p.44: ista Rohfi/Kutenya grupa posjeda); priblizno",manual
-1,Grbaševec,46.2123787,16.7453297,"Grbasevec kod Rasinje (Pavles/Podravina: obitelj Gerwas s imenom sela kao pridjevkom)",manual
+1,Osekovo,45.5155556,16.6119444,Osekovo (Heller: Ozwgyo/Ozudyo/Ozek; drzao Batthyany cup Zenthgeorgh; koord. korisnik),manual
+1,Sosen kod Kutine,45.4830970,16.7755908,"Sosen (Palosfalvi p.44: posjed Rohfi obitelji de Kutenya""=Kutina - Glogowy", Sosen, Dianfeld, Decse, Gyuganc, Kaptolovc," Blagay); priblizno""",manual
+1,Blagaj-Glogovica kod Kutine,45.4830970,16.7755908,Blagay+Glogowy (Palosfalvi p.44: ista Rohfi/Kutenya grupa posjeda); priblizno,manual
+1,Dianfeld kod Kutine,45.4830970,16.7755908,Dianfeld/Dianfold (Palosfalvi p.44: ista Rohfi/Kutenya grupa posjeda); priblizno,manual
+1,Grbaševec,46.2123787,16.7453297,Grbasevec kod Rasinje (Pavles/Podravina: obitelj Gerwas s imenom sela kao pridjevkom),manual
 1,Kapela Podravska,46.2778724,16.6929808,"Kapela kraj Drave zapadno od Ludbrega (Lausinger de Kapolna 1464-1516, drzali Kapelu i Kelyanowcz)",manual
 1,Cerovo brdo (Vojakovački Osijek),46.1270325,16.5386404,"Cerova/Cerovo brdo = isto sto i Osijek (Vojakovacki Osijek), drzao Banffy - Pavles/rankopavles",manual
 4,Lužan kod Odre,45.7297740,15.9925357,"Luzan (Heller: 1462 Lose p ultra fl Zaue, Gegend Lomnica/Odra; drzali Nobiles campi Zagrabiensis)",manual
@@ -1105,9 +1104,9 @@ county,query,lat,lon,display_name,source
 1,Ljubešćica,46.1567579,16.3977018,"Libewsthycza=Lwbewschycza, satelit Velikog Kalnika, drzao Egerwary ad Kemlek (Blagec 2017)",manual
 1,Mala Pisanica,45.7810416,17.0145268,"Omnii Sancti = Omnium sanctorum, kod Male Pisanice, durdevecko-racanski klaster (Veliki Grdevac monografija, cit. Palosfalvi/Buturac)",manual
 1,Jazavica kod Novske,45.3189016,17.0584557,"Dragalen=Dragalyna, Buturac: odgovara Jazavici (ne Dragalicima 18.st.), gospostija opatije Bijela kod Siraca",manual
-1,Okučani (juzno od Bijele Stijene),45.2602183,17.1997528,"Sancta Katharina - Buturac: zupa sv. Katarine juzno od Bijele Stijene prema Okucanima (Tiboldovina)",manual
-1,Novska,45.3355559,16.9511436,"Zenth Demetrius - Buturac: zupa Zenth Demether in Zemche odgovara danasnjoj zupi Novska",manual
-1,Sveti Ivan Žabno,45.9464805,16.6055861,"Hwzarcz (Husarec) - Pavles: negdje oko danasnjeg Zabna",manual
+1,Okučani (juzno od Bijele Stijene),45.2602183,17.1997528,Sancta Katharina - Buturac: zupa sv. Katarine juzno od Bijele Stijene prema Okucanima (Tiboldovina),manual
+1,Novska,45.3355559,16.9511436,Zenth Demetrius - Buturac: zupa Zenth Demether in Zemche odgovara danasnjoj zupi Novska,manual
+1,Sveti Ivan Žabno,45.9464805,16.6055861,Hwzarcz (Husarec) - Pavles: negdje oko danasnjeg Zabna,manual
 1,Žabnica,45.9329421,16.6220159,"Sabnycza-in Markowcz = Zabnica, zupa Sv. Ivan Zabno (Buturac + Diplomatarium Crisiense + Palosfalvi gazetteer)",manual
 3,Bušetina (okolica Virovitice),45.8920790,17.3478503,"Zenthendree=Szentendre=Sv. Andrija, jedno od ~9 sela uzeg srednjovj. kotara Virovitica (Sisic), uz Busetinu/Bazje/Budrovac",manual
 1,Garić-grad (Podgarić),45.6310066,16.7566817,"Korusta - drzao Nadbiskup ad Monozlo; Monozlo=Garic-grad kod Podgarica (Heller: 1381 Monozlow de Garig), JI od Krizevaca; priblizno",manual
@@ -1151,3 +1150,17 @@ county,query,lat,lon,display_name,source
 1,Bedenica,46.0326343,16.2432436,"Twtwsewyna inferior/superior = approximate, near Bedenica (Heller, Comitatus Zagrabiensis M-Z p.74, citing this exact census -- '1495 Twtwsewyna Inferior, Twtwsewyna Superior [Popisi 9]; 1507 Also/Felsew Totusewyna [ibid.29]; 1517 ibid.97' -- 'Gegend Bedenica... Grenzte an Topolovac' [in the Bedenica area, bordered Topolovac -- i.e. a DIFFERENT, nearby place, not Topolovac itself]. No precise modern name given; replaces the wrong Topolovac-in-Sisak pin, 63km further south.)",manual
 3,Orešje (Pitomača),45.9681814,17.1957442,"Oresya = Orešje/Lasci, north/NW of Pitomača centre (Begović Bego, Pitomača kroz prošlost 1, 2015, pp.87-88,196: medieval site 'Oressya (Orešje)' / 'Pythomeczy' 1535, ceramics+iron finds 14th-16th c., probable predecessor of today's Kladare. Census list-position corroborates: sits directly beside Virovitica/Dersze/Budrovac/Lozan in both the 1507 and 1517 campaigns -- not the Koprivnica-area 'Orešje' the old pin (citing Pavleš 109) used, which is a different, county-1-area homonym).",manual
 3,Turnasica,45.8873970,17.2192409,"Zenth Berthalam = Turnasica (Begovic Bego, Pitomaca kroz proslost 1, p.39-40: medieval parish of St. Bartholomew, 'naselje Sveti Bartol (Zentberte!), Gornja Bukovica ili Bakva, odnosno Bartolovec ili neobicnog imena Chapathaka (Capataka) - danas Turnasica' -- a direct medieval-to-modern chain naming our exact spelling. Replaces the 'Spisic Bukovica' guess, ~7km away -- a real but different village).",manual
+3,Simundol,45.8497688,17.3880479,"Simundol -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Lacina,45.8497688,17.3880479,"Lacina -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Ugrinovac-Lacina,45.8497688,17.3880479,"Ugrinovac-Lacina -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Ugrinovac,45.8497688,17.3880479,"Ugrinovac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Orehovac,45.8497688,17.3880479,"Orehovac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Fodorovac,45.8497688,17.3880479,"Fodorovac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Cisto Hrastje,45.8497688,17.3880479,"Cisto Hrastje -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Skakalo,45.8497688,17.3880479,"Skakalo -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Krtovec,45.8497688,17.3880479,"Krtovec -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Jugovac,45.8497688,17.3880479,"Jugovac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Kutetinac,45.8497688,17.3880479,"Kutetinac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Kraljevac,45.8497688,17.3880479,"Kraljevac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Stanovac,45.8497688,17.3880479,"Stanovac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
+3,Botovac,45.8497688,17.3880479,"Botovac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual

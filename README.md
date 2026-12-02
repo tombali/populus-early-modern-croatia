@@ -362,120 +362,128 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 ## Literature used for place-name and location identification
 
 **Primary:**
+- Dezső Csánki, *Magyarország történelmi földrajza a Hunyadiak korában*, II.
+  *Somogy vármegye* (Budapest, 1894)
+- Éva B. Halász & Suzana Miljan (eds.), *Diplomatarium comitum terrestrium
+  Crisiensium (1274–1439)*, Subsidia ad historiam medii aevi Hungariae
+  inquirendam 6 (Budapest–Zagreb, 2014)
 - Georg Heller, *Comitatus Crisiensis* (Die historischen Ortsnamen von
   Ungarn, Serie A, Band 10, München 1978)
 - Georg Heller, *Comitatus Zagrabiensis* A–L (Band 11/1, München 1980) and
   M–Z (Band 11/2, München 1980) (Die historischen Ortsnamen von Ungarn)
 - Georg Heller, *Comitatus Varasdiensis* (Die historischen Ortsnamen von
   Ungarn, Serie A, Band 8, München 1977)
+- Ferenc Ördög (ed.), *Helynévmutató Csánki Dezső történelmi földrajzához*
+  (Budapest, 2002)
 - Tamás Pálosfalvi, *The Noble Elite in the County of Körös (Križevci)
   1400–1526* (Research Centre for the Humanities, Institute of History,
   Budapest, 2014)
-- Éva B. Halász & Suzana Miljan (eds.), *Diplomatarium comitum terrestrium
-  Crisiensium (1274–1439)*, Subsidia ad historiam medii aevi Hungariae
-  inquirendam 6 (Budapest–Zagreb, 2014)
-- Dezső Csánki, *Magyarország történelmi földrajza a Hunyadiak korában*, II.
-  *Somogy vármegye* (Budapest, 1894)
-- Ferenc Ördög (ed.), *Helynévmutató Csánki Dezső történelmi földrajzához*
-  (Budapest, 2002)
+- Ranko Pavleš, *Križevački, kalnički i vrbovečki kraj u srednjem vijeku*
+  (Hrvatska akademija znanosti i umjetnosti / Povijesno društvo Križevci,
+  2022)
+- Ranko Pavleš, *Podravina u srednjem vijeku. Povijesna topografija
+  srednjovjekovne Gornje Komarnice (ludbreška, koprivnička i đurđevečka
+  Podravina)* (Meridijani, Koprivnica, 2013)
 - Frigyes Pesty, *Az eltűnt régi vármegyék* I (Budapest, 1880)
 
-**Ranko Pavleš's books and articles:**
-- *Križevački, kalnički i vrbovečki kraj u srednjem vijeku* (Hrvatska
-  akademija znanosti i umjetnosti / Povijesno društvo Križevci, 2022)
-- *Podravina u srednjem vijeku. Povijesna topografija srednjovjekovne Gornje
-  Komarnice (ludbreška, koprivnička i đurđevečka Podravina)* (Meridijani,
-  Koprivnica, 2013)
-- "Osobine popisa župa u Podravini", *Podravina* 2/4 (2003), 75–99
-- "Topografija dvaju posjeda križničkih redova u dolini Glogovnice", *Cris*
-  VII/1 (2005)
-- "Četiri posjeda u srednjovjekovnom kalničkom kotaru uz potok Koprivnicu",
-  *Cris* VIII/1 (2006), 5–13
-- "Srednjovjekovna topografija Cirkvene, Žabna i njihove okolice", *Cris*
-  XI/1 (2009), 17–29
-- "Područje koprivničko-križevačke županije u odnosu na granice tijekom
-  srednjeg i ranog novog vijeka", *Podravina* VII/14 (2008), 5–14
-- "Srednjovjekovni Čvrstec i naselja u njegovoj okolini", *Cris* (2008/2009),
-  130–140
-- "Procjena centraliteta naselja Podravine u kasnom srednjem vijeku",
-  *Podravina* VIII/16 (2009), 29–40
-- "Pokušaji prikaza koprivničkih srednjovjekovnih i ranonovovjekovnih
-  utvrda", *Podravina* IX/17 (2010), 53–85
-- "Prirodni i društveni okoliš srednjovjekovnog kotara Komarnice iskazan
-  kroz toponime", *Podravina* 10/20 (2011), 8–23
-- "Područje današnje Općine Sveti Petar Orehovec u srednjem vijeku", *Cris*
-  XIII/1 (2011), 164–193
-- "Vlastelinstvo Bednja i posjed Kapela u srednjem vijeku", *Podravina*
-  11/21 (2012), 5–16
-- "Kaštel Guščerovec i međašenje između Vrbovca i Gradeca", *Cris* XVI/1–2
-  (2014), 38–42
-- "Srednjovjekovni posjedi uz gornje tokove Velike i Komarnice", *Podravina*
-  13/26 (2014), 136–148
-- "Vlastelinstvo Grabovnik (Gorbonok): prilog za poznavanje povijesti
-  Kloštra Podravskog", *Podravina* 40 (2014), 29–42
-- "Gordova i Kontovec – dva srednjovjekovna vlastelinstva na području
-  Grubišnog Polja", *Zbornik Janković* 3 (2018)
-- "750 godina Koprivnice – prvi spomen Koprivnice 1272. godine i što je
-  bilo prije i poslije njega", *Podravina* 21/42 (2022), 5–26
-- "Prekodravlje u srednjem vijeku", *Podravina* 22/43 (2023), 50–61
-- "Srednjovjekovno vlastelinstvo Rača i posjed Sasovec/Tomaševec izdvojen
-  iz njega", *Zbornik Janković* 10 (2025)
-
-**Other regional studies and gazetteers consulted:**
+**Secondary:**
 - Josip Adamček, *Agrarni odnosi u Hrvatskoj od sredine XV do kraja XVII
   stoljeća* (Zagreb, 1980)
-- Josip Bösendorfer, *Crtice iz slavonske povijesti* (Osijek, 1910)
-- Josip Buturac, "Popis župa zagrebačke biskupije 1334. i 1501. godine",
-  *Starine* (HAZU) 59 (1984), 43–108
-- Metod Hrg, "Ubikacija nekih župa zagrebačke biskupije iz XIV. stoljeća",
-  *Croatica Christiana Periodica* 1 (1977), 47–61
-- Géza Pálffy, "Izvanredan izvor o zemljopisnim znanjima ugarsko-hrvatske
-  političke elite 16. stoljeća", *Scrinia Slavonica* 14 (2014), 9–39
-- Ozren Blagec, "Baltazar Alapić – slavonski podban i gospodar Velikog
-  Kalnika", *Cris* XIX/1 (2017)
-- Vjekoslav Klaić, "Topografske sitnice", *Vjesnik Arheološkog muzeja u
-  Zagrebu* 9/1 (1907), 185–193
 - Stanko Andrić, "Podgorje Papuka i Krndije u srednjem vijeku: prilozi za
   lokalnu povijest (prvi dio)", *Scrinia Slavonica* 8 (2008), 55–112
 - Stanko Andrić, "Slavonska srednjovjekovna parahidronimija", in *Oranica je
   rodila mene: zbornik Stipe Damjanovića*, ed. Milica Lukić & Mateo Žagar
   (Filozofski fakultet Osijek, 2019)
-- Ferdinand (Ferdo) Šišić, *Županija virovitička u prošlosti* (Osijek, 1896)
+- Branko Begović (ed.), *Općina Veliki Grđevac: monografija* (Općina Veliki
+  Grđevac, 2019)
+- Branko M. Begović Bego, *Pitomača kroz prošlost 1* (Pitomača, 2015)
+- Ozren Blagec, "Baltazar Alapić – slavonski podban i gospodar Velikog
+  Kalnika", *Cris* XIX/1 (2017)
+- Josip Bösendorfer, *Crtice iz slavonske povijesti* (Osijek, 1910)
 - Branimir Brgles, "Kratki uvod u kasnosrednjovjekovnu zagrebačku
   toponimiju", *Kaj* 51, 5–6 (2018), 45–58
+- Josip Buturac, "Popis župa zagrebačke biskupije 1334. i 1501. godine",
+  *Starine* (HAZU) 59 (1984), 43–108
+- Ivan Čimin, "Srednjovjekovno naselje Petrovac kod Virovitice", *Podravina:
+  časopis za multidisciplinarna istraživanja*
+- Vlatka Dugački & Krešimir Regan, "Rod Talovaca ili Talovačkih i njihova
+  ostavština u Bjelovarsko-bilogorskoj županiji", *Radovi Zavoda za
+  znanstvenoistraživački i umjetnički rad HAZU u Bjelovaru* 12 (2018), 139–157
+- Metod Hrg, "Ubikacija nekih župa zagrebačke biskupije iz XIV. stoljeća",
+  *Croatica Christiana Periodica* 1 (1977), 47–61
+- Ratko Ivanušec & Marija Mihaljević, "Lokaliteti križarskih utvrda Račeša,
+  Cage–Lješnica, Sv. Ivan Trnava (Gornji Bogićevci)", *Godišnjak zaštite
+  spomenika kulture Hrvatske* 39 (2016)
+- Ana Jaklinović, *Topografija Vrbovca i okolice do 1400. godine* (Master's
+  thesis, Filozofski fakultet u Zagrebu, 2018)
+- Maja Katušić (ed.), "Regesti isprava 16. stoljeća iz Arhiva Hrvatske
+  akademije znanosti i umjetnosti" (8-part series), *Zbornik Odsjeka za
+  povijesne znanosti Zavoda za povijesne i društvene znanosti HAZU* 25–32
+  (2007–2014)
+- Vjekoslav Klaić, "Topografske sitnice", *Vjesnik Arheološkog muzeja u
+  Zagrebu* 9/1 (1907), 185–193
 - Pavao Krmpotić, "Povijesna toponimija Turopolja", *Folia Onomastica
   Croatica* 34 (2025), 59–82
 - Franjo Pajur, "Rakovec (Rokonuk) kao središnji posjed okolice", *Kaj*
   XLIX, 3–4 (2016), 87–116
-- Milan Vrbanus, "Toponimija našičkog vlastelinstva prema izvorima iz prve
-  četvrtine 18. stoljeća", *Povijesni prilozi* 21 (2002), 99–120
+- Géza Pálffy, "Izvanredan izvor o zemljopisnim znanjima ugarsko-hrvatske
+  političke elite 16. stoljeća", *Scrinia Slavonica* 14 (2014), 9–39
+- Ranko Pavleš, "Osobine popisa župa u Podravini", *Podravina* 2/4 (2003),
+  75–99
+- Ranko Pavleš, "Topografija dvaju posjeda križničkih redova u dolini
+  Glogovnice", *Cris* VII/1 (2005)
+- Ranko Pavleš, "Četiri posjeda u srednjovjekovnom kalničkom kotaru uz
+  potok Koprivnicu", *Cris* VIII/1 (2006), 5–13
+- Ranko Pavleš, "Srednjovjekovna topografija Cirkvene, Žabna i njihove
+  okolice", *Cris* XI/1 (2009), 17–29
+- Ranko Pavleš, "Područje koprivničko-križevačke županije u odnosu na
+  granice tijekom srednjeg i ranog novog vijeka", *Podravina* VII/14 (2008),
+  5–14
+- Ranko Pavleš, "Srednjovjekovni Čvrstec i naselja u njegovoj okolini",
+  *Cris* (2008/2009), 130–140
+- Ranko Pavleš, "Procjena centraliteta naselja Podravine u kasnom
+  srednjem vijeku", *Podravina* VIII/16 (2009), 29–40
+- Ranko Pavleš, "Pokušaji prikaza koprivničkih srednjovjekovnih i
+  ranonovovjekovnih utvrda", *Podravina* IX/17 (2010), 53–85
+- Ranko Pavleš, "Prirodni i društveni okoliš srednjovjekovnog kotara
+  Komarnice iskazan kroz toponime", *Podravina* 10/20 (2011), 8–23
+- Ranko Pavleš, "Područje današnje Općine Sveti Petar Orehovec u srednjem
+  vijeku", *Cris* XIII/1 (2011), 164–193
+- Ranko Pavleš, "Vlastelinstvo Bednja i posjed Kapela u srednjem vijeku",
+  *Podravina* 11/21 (2012), 5–16
+- Ranko Pavleš, "Kaštel Guščerovec i međašenje između Vrbovca i Gradeca",
+  *Cris* XVI/1–2 (2014), 38–42
+- Ranko Pavleš, "Srednjovjekovni posjedi uz gornje tokove Velike i
+  Komarnice", *Podravina* 13/26 (2014), 136–148
+- Ranko Pavleš, "Vlastelinstvo Grabovnik (Gorbonok): prilog za poznavanje
+  povijesti Kloštra Podravskog", *Podravina* 40 (2014), 29–42
+- Ranko Pavleš, "Gordova i Kontovec – dva srednjovjekovna vlastelinstva na
+  području Grubišnog Polja", *Zbornik Janković* 3 (2018)
+- Ranko Pavleš, "750 godina Koprivnice – prvi spomen Koprivnice 1272.
+  godine i što je bilo prije i poslije njega", *Podravina* 21/42 (2022),
+  5–26
+- Ranko Pavleš, "Prekodravlje u srednjem vijeku", *Podravina* 22/43 (2023),
+  50–61
+- Ranko Pavleš, "Srednjovjekovno vlastelinstvo Rača i posjed
+  Sasovec/Tomaševec izdvojen iz njega", *Zbornik Janković* 10 (2025)
+- Hrvoje Petrić, *Selo Đelekovec: prilozi povijesti okoliša, društvene i
+  gospodarske povijesti* (Meridijani, 2008)
+- Kristina Rupert, *Topografija Požeške županije do 1526. godine*
+  (Diplomski rad, Filozofski fakultet u Zagrebu, 2013; mentor Neven Budak)
+- Iva Salopek Bogavčić, *Na tragu imena – Putevima povijesnih toponima
+  Zapadne Posavine* (Izvor, Zagreb, 2nd ed., 2022)
 - Stjepan Sekereš, "Antroponimija i toponimija Vuke i okolnih sela",
   *Hrvatski dijalektološki zbornik* 3 (1973), 319–331
 - Stjepan Sekereš, "Antroponimija i toponimija Virovitice i okolice",
   *Hrvatski dijalektološki zbornik* 3 (1973), 333–368
 - Stjepan Sekereš, "Antroponimija i toponimija slavonske Podravine",
   *Hrvatski dijalektološki zbornik* 3 (1973), 369–465
-- Ratko Ivanušec & Marija Mihaljević, "Lokaliteti križarskih utvrda Račeša,
-  Cage–Lješnica, Sv. Ivan Trnava (Gornji Bogićevci)", *Godišnjak zaštite
-  spomenika kulture Hrvatske* 39 (2016)
-- Maja Katušić (ed.), "Regesti isprava 16. stoljeća iz Arhiva Hrvatske
-  akademije znanosti i umjetnosti" (8-part series), *Zbornik Odsjeka za
-  povijesne znanosti Zavoda za povijesne i društvene znanosti HAZU* 25–32
-  (2007–2014)
 - Jakov Stipišić & Miljen Šamšalović, "Isprave u arhivu Jugoslavenske
   akademije (nastavak do 1526. godine)", *Zbornik Odsjeka za povijesne
   znanosti Zavoda za povijesne i društvene znanosti HAZU* 5 (1963), 533–578
-- Iva Salopek Bogavčić, *Na tragu imena – Putevima povijesnih toponima
-  Zapadne Posavine* (Izvor, Zagreb, 2nd ed., 2022)
-- Branko Begović (ed.), *Općina Veliki Grđevac: monografija* (Općina Veliki
-  Grđevac, 2019)
-- Branko M. Begović Bego, *Pitomača kroz prošlost 1* (Pitomača, 2015)
-- Ana Jaklinović, *Topografija Vrbovca i okolice do 1400. godine* (Master's
-  thesis, Filozofski fakultet u Zagrebu, 2018)
-- Kristina Rupert, *Topografija Požeške županije do 1526. godine*
-  (Diplomski rad, Filozofski fakultet u Zagrebu, 2013; mentor Neven Budak)
-- Hrvoje Petrić, *Selo Đelekovec: prilozi povijesti okoliša, društvene i
-  gospodarske povijesti* (Meridijani, 2008)
+- Ferdo Šišić, *Županija virovitička u prošlosti* (Osijek, 1896)
+- Milan Vrbanus, "Toponimija našičkog vlastelinstva prema izvorima iz prve
+  četvrtine 18. stoljeća", *Povijesni prilozi* 21 (2002), 99–120
 - Kanonske vizitacije zagrebačke biskupije (unpublished parish visitation
   protocols)
 
