@@ -3521,7 +3521,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3520,Zent Marthon,4,1665,modern,0
 3521,Zent Nedelye,4,1666,orthographic-fuzzy,1
 3522,Zentdienes,1,1661,orthographic-fuzzy,1
-3523,Zenth Adrian,1,1667,manual,1
+3523,Zenth Adrian,1,1667,manual,0
 3524,Zenth Andras,1,1668,manual,1
 3525,Zenth Anna,1,1669,manual,1
 3526,Zenth Barthalam-insula,2,258,modern,0
@@ -3529,8 +3529,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3528,Zenth Benedyk,1,1670,manual,0
 3529,"Zenth Bertalam, Othok",2,258,modern,0
 3530,Zenth Berthalam,2,258,modern,0
-3531,Zenth Berthalam,3,1671,manual,1
-3532,Zenth Berthalam cum pertinentiis,3,1671,manual,1
+3531,Zenth Berthalam,3,1671,manual,0
+3532,Zenth Berthalam cum pertinentiis,3,1671,manual,0
 3533,Zenth Berthalam-insula,2,258,modern,0
 3534,Zenth Berthalan,2,258,modern,0
 3535,Zenth Clara,1,1360,manual,1

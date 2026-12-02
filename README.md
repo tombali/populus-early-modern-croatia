@@ -469,6 +469,7 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   Zapadne Posavine* (Izvor, Zagreb, 2nd ed., 2022)
 - Branko Begović (ed.), *Općina Veliki Grđevac: monografija* (Općina Veliki
   Grđevac, 2019)
+- Branko M. Begović Bego, *Pitomača kroz prošlost 1* (Pitomača, 2015)
 - Ana Jaklinović, *Topografija Vrbovca i okolice do 1400. godine* (Master's
   thesis, Filozofski fakultet u Zagrebu, 2018)
 - Kristina Rupert, *Topografija Požeške županije do 1526. godine*
