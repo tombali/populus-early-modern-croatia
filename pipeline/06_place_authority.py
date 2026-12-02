@@ -245,9 +245,14 @@ def main():
         #                      whose tax went unpaid in this district), no locus;
         #   "Nobiles unius sessionis" -- the una-sessio petty nobility as a
         #                      fiscal class, not a place.
+        #   "...wayvodatus"/"...waywodatus" -- a Vlach voivodeship (a whole
+        #                      district under its own voivode), recorded with
+        #                      hundreds of selista per line -- not a village.
         name_l = canonical_name.lower()
         hide_from_map = 1 if (name_l.startswith("bona-")
-                              or name_l.startswith("nobiles ")) else 0
+                              or name_l.startswith("nobiles ")
+                              or "wayvodatus" in name_l
+                              or "waywodatus" in name_l) else 0
 
         auth_rows.append([aid, canonical_name, modern, cid, len(members),
                           sum(m["n_entries"] for m in members), method,

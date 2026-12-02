@@ -2245,3 +2245,52 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2550,audit_2550,Pomperowcz,Budinščina - Pomnerovac,0
 1933,marosolcz_krizovljan,Marosolcz - Krysolyan,Križovljan,1
 1950,marthynzky_martinic,Marthynzky,Martinic,1
+3018,tharnowcz_velikatrnava,Tharnowcz,Velika Trnava,1
+3138,vehovlan,Wehowlan,Vrhovac Sokolovacki,1
+3235,vehovlan,Wehowlan,Vrhovac Sokolovacki,1
+3236,vehovlan,Wehowlan,Vrhovac Sokolovacki,1
+597,klokochowcz_c1,Klokochowcz,UNKNOWN,1
+1462,klokochowcz_c1,Klokochowcz,UNKNOWN,1
+1463,klokochowcz_c1,Klokochowcz,UNKNOWN,1
+1464,klokowcz_c1,Klokowcz,UNKNOWN,1
+1650,kwpyncz_c1,Kwpyncz,UNKNOWN,1
+1651,kwpyncz_c1,Kwpyncz,UNKNOWN,1
+1670,kwpyncz_c1,Kwpyncz,UNKNOWN,1
+1672,kwpyncz_c1,Kwpyncz,UNKNOWN,1
+1439,kebel_c1,Kebel,UNKNOWN,1
+673,darnovc,Darnowcz,UNKNOWN,1
+675,darnovc,Darnowcz,UNKNOWN,1
+411,bvstinc,Bwsthincz,UNKNOWN,1
+412,bvstinc,Bwsthincz,UNKNOWN,1
+2837,sveta_klara,Zenth Clara,UNKNOWN,1
+3535,sveta_klara,Zenth Clara,UNKNOWN,1
+2025,martinec_or,Mikechincz,UNKNOWN,1
+3121,twtwsewynainf,Twtwsewyna inferior,UNKNOWN,1
+3122,twtwsewyna_topolovac,Twtwsewyna superior,UNKNOWN,1
+1176,hrastina_c1,Hrastina,UNKNOWN,1
+1033,grachina_ad_garig,Grachina ad Garig,UNKNOWN,1
+2047,modrovec_c1,Modrowcz,UNKNOWN,1
+3413,zagorya_c1,Zagorya,UNKNOWN,1
+3848,szilagy,Zylag-wayvodatus,UNKNOWN,1
+3851,szilagy,Zylag-wayvodatus,UNKNOWN,1
+3847,zylagzenthgyergh,Zylagh Zenthgyergh,UNKNOWN,1
+3850,zylagzenthgyergh,Zylagh Zenthgyergh,UNKNOWN,1
+3852,zylagh_waywodatus_inferi_r1829,Zylagh-waywodatus inferior ad castrum Valpo,UNKNOWN,1
+3853,zylagh_waywodatus_inferi_r1829,Zylagh-waywodatus inferior ad castrum Valpo,UNKNOWN,1
+1439,kebel_c1,Kebel,Kabel,0
+1176,hrastina_c1,Hrastina,Hrastina,1
+597,klokochowcz_c1,Klokochowcz,Klokocevac,1
+1462,klokochowcz_c1,Klokochowcz,Klokocevac,1
+1463,klokochowcz_c1,Klokochowcz,Klokocevac,1
+1464,klokowcz_c1,Klokowcz,Klokocevac,1
+2837,sveta_klara,Zenth Clara,Czazma,1
+3535,sveta_klara,Zenth Clara,Czazma,1
+673,darnovc,Darnowcz,Slatinski Drenovac,1
+675,darnovc,Darnowcz,Slatinski Drenovac,1
+1033,grachina_ad_garig,Grachina ad Garig,Gracina (Krizevci),1
+1650,kwpyncz_c1,Kwpyncz,Zabno (Sveti Ivan Zabno),1
+1651,kwpyncz_c1,Kwpyncz,Zabno (Sveti Ivan Zabno),1
+1670,kwpyncz_c1,Kwpyncz,Zabno (Sveti Ivan Zabno),1
+1672,kwpyncz_c1,Kwpyncz,Zabno (Sveti Ivan Zabno),1
+3121,twtwsewynainf,Twtwsewyna inferior,Bedenica,1
+3122,twtwsewyna_topolovac,Twtwsewyna superior,Bedenica,1

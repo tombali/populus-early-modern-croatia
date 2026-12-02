@@ -409,8 +409,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 408,Bwssocz,3,208,manual,1
 409,Bwssowcz,3,209,manual,1
 410,Bwssyn,2,78,orthographic-fuzzy,1
-411,Bwsthincz,1,210,manual,0
-412,Bwsthyncz,1,210,manual,0
+411,Bwsthincz,1,210,manual,1
+412,Bwsthyncz,1,210,manual,1
 413,Bwsyn,2,78,orthographic-fuzzy,1
 414,"Bwsyn, Odra",4,211,modern,0
 415,Bwszyn,2,78,orthographic-fuzzy,1
@@ -595,7 +595,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 594,Civitas Montis Grecensis Zagrabiensis,4,306,manual,0
 595,Civitas Montis Grecensis Zagrabiensis (taxa 500 fl),4,306,manual,0
 596,"Clobwk, Jalsewcz, Zenth Iwan",1,307,manual,1
-597,Clokochewcz,1,308,modern,0
+597,Clokochewcz,1,308,manual,1
 598,Clwch,1,309,manual,0
 599,Cnesancz,1,283,manual,0
 600,Conthowcz,1,310,manual,0
@@ -671,9 +671,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 670,Czyrquena,1,305,orthographic-exact,0
 671,Czywczerye,4,294,modern,0
 672,Damerye,4,351,modern,0
-673,Danowcz,1,352,manual,0
+673,Danowcz,1,352,manual,1
 674,Darnocz-cum pertinenciis,1,353,manual,0
-675,Darnowcz,1,352,manual,0
+675,Darnowcz,1,352,manual,1
 676,Darnowcz cum pertinentiis,1,353,manual,0
 677,Darnowcz- cum pertinentiis,1,353,manual,0
 678,Darnowcz-cum pertinenciis,1,353,manual,0
@@ -1031,7 +1031,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1030,Gracchyan,4,532,modern,0
 1031,Grachan,4,532,modern,0
 1032,Grachian,4,532,modern,0
-1033,Grachina ad Garig,1,533,singleton,0
+1033,Grachina ad Garig,1,533,manual,1
 1034,Grachyan,4,532,modern,0
 1035,Grachyna,1,534,singleton,0
 1036,Gradacz,1,535,manual,0
@@ -1437,7 +1437,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1436,Kassyna,4,714,orthographic-exact,0
 1437,Kasyna,4,714,orthographic-exact,0
 1438,Kazmethyna,1,715,manual,1
-1439,Kebel,1,716,singleton,0
+1439,Kebel,1,716,manual,0
 1440,Kelemynoch,1,717,manual,1
 1441,Kenchelowcz,1,718,manual,0
 1442,Kengelowcz,1,719,manual,0
@@ -1460,9 +1460,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1459,Klenocz,1,730,modern,0
 1460,Klenowcz,1,730,modern,0
 1461,"Klenowhch, Orehowcz",1,731,singleton,0
-1462,Klokochowcz,1,308,modern,0
-1463,"Klokochowcz, Milethyncz",1,308,modern,0
-1464,Klokowcz,1,732,singleton,0
+1462,Klokochowcz,1,308,manual,1
+1463,"Klokochowcz, Milethyncz",1,308,manual,1
+1464,Klokowcz,1,732,manual,1
 1465,Klwch,1,309,manual,0
 1466,Klwka,4,733,manual,0
 1467,Klyncha Szela,4,734,modern,0
@@ -2023,7 +2023,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2022,Miholya,4,991,manual,0
 2023,Miholya-prioratus Auranae,4,991,manual,0
 2024,Mikchewcz,4,992,modern,0
-2025,Mikechincz,1,993,manual,0
+2025,Mikechincz,1,993,manual,1
 2026,Miketincz,1,994,manual,0
 2027,Mikwlych,4,995,orthographic-fuzzy,1
 2028,Mikwlychy sub Medwe,4,995,orthographic-fuzzy,1
@@ -2835,7 +2835,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2834,Samssynowcz,4,1358,modern,0
 2835,Samsynowcz,4,1358,modern,0
 2836,Sancta Anna (Wragoucz),1,1359,manual,1
-2837,Sancta Clara,1,1360,manual,0
+2837,Sancta Clara,1,1360,manual,1
 2838,Sancta Clara-area prope Zawam,4,1361,singleton,0
 2839,Sancta Elena,4,1362,manual,1
 2840,Sancta Katharina,1,1363,manual,1
@@ -3016,7 +3016,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3015,Thaloucz,3,1450,manual,1
 3016,"Tharnocz, Berethyncz",2,1451,modern,0
 3017,"Tharnocz, Kochan",2,1444,modern,0
-3018,Tharnowcz,1,1452,singleton,0
+3018,Tharnowcz,1,1452,manual,1
 3019,Tharnowcz,2,1439,modern,0
 3020,"Tharnowcz, Berethyancz",2,1451,modern,0
 3021,"Tharnowcz, Berethyncz",2,1451,modern,0
@@ -3119,7 +3119,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3118,Tussocz,4,1499,modern,0
 3119,Twlowa,1,1494,manual,0
 3120,Twssocz,4,1499,modern,0
-3121,Twtwsewyna inferior,1,1509,manual,0
+3121,Twtwsewyna inferior,1,1509,manual,1
 3122,Twtwsewyna superior,1,1510,manual,1
 3123,Tzemerye (Themerye?),1,1511,manual,1
 3124,Ugra,4,1512,modern,0
@@ -3136,7 +3136,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3135,Velyka,1,1514,modern,0
 3136,Velykagora,4,1515,manual,0
 3137,Verbova,4,1516,modern,0
-3138,Verhowlan,1,1517,manual,0
+3138,Verhowlan,1,1517,manual,1
 3139,Versynowcz in Berzewcze,1,1518,manual,1
 3140,Vgra,4,1512,modern,0
 3141,Vicus Latinorum,4,1519,manual,0
@@ -3233,8 +3233,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3232,Werhowch,4,1560,manual,0
 3233,Werhowcz,1,1559,manual,1
 3234,Werhowcz,4,1560,manual,0
-3235,Werhowlan,1,1517,manual,0
-3236,Werhowlyan,1,1517,manual,0
+3235,Werhowlan,1,1517,manual,1
+3236,Werhowlyan,1,1517,manual,1
 3237,Werthlin,1,1561,manual,0
 3238,Werthlyn ad Monozlo,1,1562,manual,1
 3239,Wertlyn,1,1561,manual,0
@@ -3533,7 +3533,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3532,Zenth Berthalam cum pertinentiis,3,1671,manual,1
 3533,Zenth Berthalam-insula,2,258,modern,0
 3534,Zenth Berthalan,2,258,modern,0
-3535,Zenth Clara,1,1360,manual,0
+3535,Zenth Clara,1,1360,manual,1
 3536,Zenth Cosma,1,1310,modern,0
 3537,Zenth Cozma (Rasinja),1,1310,modern,0
 3538,Zenth Demetrius,1,1672,manual,1
