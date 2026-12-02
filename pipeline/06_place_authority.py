@@ -203,8 +203,15 @@ def main():
                                                m["historical_name"]))[0]
         gmeta = group_meta.get(group[3:], {}) if is_manual else {}
         canonical_name = gmeta.get("canonical_name") or canon["historical_name"]
-        modern = gmeta.get("modern_place") or (
-            moderns.most_common(1)[0][0] if moderns else "")
+        override_modern = gmeta.get("modern_place")
+        if override_modern == "UNKNOWN":
+            # explicit "we looked, we don't know" -- unlike an absent
+            # override, this must NOT fall back to the raw source's own
+            # modern_place guess (members may still carry one individually).
+            modern = ""
+        else:
+            modern = override_modern or (
+                moderns.most_common(1)[0][0] if moderns else "")
         modern = title_place(modern)   # ALL-CAPS source names -> Croatian case
 
         conflict = len(moderns) > 1

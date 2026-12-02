@@ -15,10 +15,18 @@ Overrides the automatic place-name authority grouping
 | `group_key` | yes | free label; all rows sharing a `group_key` are forced into the **same** authority |
 | `canonical_name` | no | force the canonical name for that group |
 | `modern_place` | no | force the modern identification for that group |
+| `needs_review` | no | `1` forces yellow (fuzzy) even over a confident merge; `0` forces green (confirmed) even over a raw modern_place conflict |
 
 **A place listed here is removed from whatever the algorithm decided** and
 placed in the group you name — so this both *merges* places the algorithm kept
 apart and *splits* places it wrongly merged.
+
+**`modern_place = UNKNOWN`** is a reserved sentinel meaning "researched and
+genuinely unidentified" — it blanks the modern name and forces the place red
+(no coordinate), and unlike simply leaving `modern_place` empty, it also
+overrides any guess the raw source itself carried in `places.csv` for that
+spelling. Use this to retract a previous identification you've since
+disproved, rather than leaving a guessed coordinate in place.
 
 ### How to find what needs fixing
 
