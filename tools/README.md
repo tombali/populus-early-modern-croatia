@@ -55,3 +55,48 @@ python tools/corpus_index.py sweep --county 1 --holders         # + holder-surna
 
 `--mode word` (default) is highest precision; `prefix` / `contains` widen it.
 Rebuild the index whenever a corpus file is added or re-OCR'd.
+
+## reocr_heller.py — local re-OCR of a scanned Heller gazetteer PDF
+
+Not stdlib-only (needs PyMuPDF `fitz` + a local Tesseract 5 install with
+hrv+deu traineddata) — this is a one-off digitization tool, not part of the
+red-hunting loop above. Renders each PDF page to a PNG, OCRs it with
+Tesseract, and splits the resulting word boxes into the gazetteer's
+head/body columns by detecting whitespace gaps in the page rather than
+hardcoded pixel thresholds, so it should generalize to the other Heller
+volumes (`heller_zagrabiensis_a_l.txt` / `_m_z.txt`) if they ever need
+re-OCRing too.
+
+```bash
+# One-time setup: copy hrv/deu/eng/osd .traineddata AND the tesseract
+# configs/ dir (needed for `tsv` output) into tools/tessdata/ (git-ignored).
+
+python tools/reocr_heller.py all --pdf "PATH\Heller-Comitatus-Crisiensis.pdf" \
+    --out sources/corpus/heller_comitatus_crisiensis_v2.txt
+python tools/reocr_heller.py verify --old sources/corpus/heller_comitatus_crisiensis.txt \
+    --new sources/corpus/heller_comitatus_crisiensis_v2.txt
+```
+
+Also used to OCR the actual Adamček & Kampuš *Popisi i obračuni poreza* edition
+(`sources/corpus/popisi_adamcek_kampus.txt`) that Heller's own `(Popisi N)`
+citations point at. That PDF scans two printed pages per leaf, so `assemble`
+takes `--two-up` (split each leaf at its column gutter into two pages) and
+`--page-offset` (printed_left_page = offset + 2*(leaf_index-1), 1-based
+leaf_index) so markers line up with the book's own page numbers instead of
+PDF leaf index -- calibrate the offset against a few known printed page
+numbers before running the full book:
+
+```bash
+python tools/reocr_heller.py all --pdf "PATH\popisi-i-obracuni...pdf" \
+    --out sources/corpus/popisi_adamcek_kampus.txt --two-up --page-offset -38
+```
+
+`all` is `extract-images` + `ocr` + `assemble`; each stage can also be run
+standalone (and accepts `--pages 1,3,70-75` for a fast sample) since the
+column-detection logic is the part most likely to need iterating on without
+re-rendering/re-OCRing all 140 pages. `verify` compares marker/line counts
+and a search term's hit count (default `Popisi`, plus a known decoy to
+check is gone) between an old and new corpus text file. Rename the output
+into place over the original and rerun `corpus_index.py build` once
+satisfied; results are noisy scan-of-a-photocopy OCR either way, don't
+expect a dramatic accuracy jump from a redo.

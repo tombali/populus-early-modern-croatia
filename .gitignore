@@ -9,3 +9,5 @@ pdf/
 CLAUDE.md
 sources/
 estates-map/
+tools/tessdata/
+tools/_reocr_work/

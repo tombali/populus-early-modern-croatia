@@ -1279,7 +1279,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1278,"Jakowlya, Alsobysztra",4,653,modern,0
 1279,"Jakowlya, Alsobyztra",4,653,modern,0
 1280,Jakwpelcz,1,654,manual,0
-1281,Jakwpowcz,1,655,singleton,0
+1281,Jakwpowcz,1,655,manual,1
 1282,Jakwpowcz ad Belam,1,656,manual,1
 1283,Jakwssewcz,4,657,modern,0
 1284,Jakwssowcz,4,657,modern,0
@@ -1766,7 +1766,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1765,Lepsincz,1,880,manual,0
 1766,Lepsyncz,1,880,manual,0
 1767,Leschakowcz,1,874,manual,0
-1768,Leschan,1,881,singleton,0
+1768,Leschan,1,881,manual,1
 1769,Leskowcz,1,874,manual,0
 1770,Lesnekheg,1,882,manual,0
 1771,Lestacowcz,1,883,manual,1
@@ -2525,9 +2525,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2524,Poklechancz,2,1198,manual,1
 2525,Pokopye,4,1199,modern,0
 2526,Pokopzky Verh,4,1200,manual,1
-2527,Pokorenowcz,1,1201,orthographic-fuzzy,1
-2528,Pokorenowecz,1,1201,orthographic-fuzzy,1
-2529,Pokoronowcz,1,1201,orthographic-fuzzy,1
+2527,Pokorenowcz,1,1201,manual,1
+2528,Pokorenowecz,1,1201,manual,1
+2529,Pokoronowcz,1,1201,manual,1
 2530,Pokwpia,4,1199,modern,0
 2531,Pokwpia cum pertinentiis,4,1199,modern,0
 2532,Pokwpsky Werh,4,1200,manual,1
@@ -3384,7 +3384,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3383,Wyszoka,1,1534,manual,1
 3384,Wythkowcz,1,1581,manual,0
 3385,Wyudwar,1,1599,manual,0
-3386,Wywaras,1,1600,singleton,0
+3386,Wywaras,1,1600,manual,1
 3387,Wywdwar,1,1599,manual,0
 3388,"Wywodina-districtus cum pertinentiis, Craysthychy",4,1601,manual,0
 3389,"Wywodyna cum pertinentiis castri Ozel, Kraschyschy",4,1601,manual,0
