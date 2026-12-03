@@ -719,7 +719,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 718,Dobrowych,1,382,manual,1
 719,Dobrowyncz,1,382,manual,1
 720,Dobryncz,1,382,manual,1
-721,Dol,4,383,orthographic-exact,0
+721,Dol,4,383,manual,0
 722,Dolane,4,384,manual,0
 723,Dolanie,4,384,manual,0
 724,Dollyany,4,384,manual,0
@@ -741,7 +741,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 740,"Dombro-provincia, ad Sanctum Michaelem",1,391,manual,1
 741,Donadoucz,1,392,manual,1
 742,Donadowcz,1,392,manual,1
-743,Dool,4,383,orthographic-exact,0
+743,Dool,4,383,manual,0
 744,Dorozlo Bakwa,1,353,manual,0
 745,Dragalen,1,393,manual,1
 746,Dragalyn ad Belam,1,394,manual,1
@@ -993,7 +993,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 992,Gorbowa,1,516,manual,0
 993,Gordova,1,488,manual,0
 994,Gordowa,1,488,manual,0
-995,Goricza in episcopatu Zagrabiensi,4,517,singleton,0
+995,Goricza in episcopatu Zagrabiensi,4,517,manual,1
 996,Gorycha,1,518,modern,0
 997,"Gorychan, Zbelye",2,519,manual,0
 998,Gorycza,1,518,modern,0
@@ -2813,7 +2813,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2812,Rwdynwelge,2,1343,singleton,0
 2813,Ryeka,1,1344,manual,0
 2814,Ryeka,4,1320,manual,0
-2815,Rypach,4,1345,singleton,0
+2815,Rypach,4,1345,manual,1
 2816,Sabacz,2,1346,manual,1
 2817,Sabnicha,1,1347,modern,0
 2818,Sabnicza,1,1347,modern,0

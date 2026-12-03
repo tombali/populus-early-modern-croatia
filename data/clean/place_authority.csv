@@ -381,7 +381,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 380,Dobrokychya,Dobra Kuća,1,1,3,manual,0,45.6103079,17.2943775,0
 381,Dobrowa Czerzka,Dobrova,4,1,1,manual,1,45.8380556,16.5438889,0
 382,Dobrowych,Dobrouch,1,4,15,manual,1,46.1350000,16.8700000,0
-383,Dol,,4,2,5,orthographic-exact,0,,,0
+383,Dol,Dol,4,2,5,manual,0,45.6900662,15.5201771,0
 384,Dolyane,Doljani Žumberački,4,7,16,manual,0,45.7164511,15.2914265,0
 385,Dolyan ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0
 386,Dolyancz,Doljanec,1,1,6,manual,0,45.9908688,16.4493156,0
@@ -515,7 +515,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 514,Gorbonok Drawamelleke,Kloštar Podravski,1,4,7,manual,0,45.9736940,17.1663312,0
 515,Gorbonwk-oppidum cum pertinentiis,Kloštar Podravski,1,3,4,manual,0,45.9736940,17.1663312,0
 516,Gorbowa,Grbavac,1,1,2,manual,0,45.7113545,17.1014906,0
-517,Goricza in episcopatu Zagrabiensi,,4,1,1,singleton,0,,,0
+517,Goricza in episcopatu Zagrabiensi,Velika Gorica,4,1,1,manual,1,45.6986438,16.0696398,0
 518,Gorycza,Gorica,1,5,26,modern,0,46.2254584,16.7320479,0
 519,Gorychan - Zbelye,Goričan,2,1,4,manual,0,46.3846044,16.6768382,0
 520,Gorycza,Gorica,3,1,1,singleton,0,46.2254584,16.7320479,0
@@ -1343,7 +1343,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1342,Rwchlewcz,,1,1,2,singleton,0,,,0
 1343,Rwdynwelge,,2,1,1,singleton,0,,,0
 1344,Ryeka,Rijeka Koprivnička,1,1,1,manual,0,46.1479748,16.8496364,0
-1345,Rypach,,4,1,1,singleton,0,,,0
+1345,Rypach,Ripač,4,1,1,manual,1,44.765354,15.9541097,0
 1346,Sabacz,Sabac,2,1,6,manual,1,46.1640284,15.8700586,0
 1347,Sabnycza,Sveti Ivan Žabno,1,6,40,modern,0,45.9464805,16.6055861,0
 1348,Sabnycza - Mindchenth,Sveti Ivan Žabno,1,1,1,manual,1,45.9464805,16.6055861,0
