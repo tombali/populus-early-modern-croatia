@@ -208,7 +208,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 207,Bwsowcz,Virovitica,3,1,2,manual,0,45.8331404,17.3853376,0
 208,Bwssocz,Virovitica,3,1,4,manual,1,45.8331404,17.3853376,0
 209,Bwssowcz,Virovitica,3,1,3,manual,1,45.8331404,17.3853376,0
-210,Bwsthincz,,1,2,2,manual,1,,,0
+210,Bwsthincz,Ruševac,1,2,2,manual,1,46.0316718,16.6786684,0
 211,"Bwzyn, Odra","Buzin, Odra",4,2,4,modern,0,45.7498707,15.9953199,0
 212,Bwyancz,Paruževac,1,1,4,manual,1,45.8350330,16.4979893,0
 213,Bwyowcz,Bujovac,1,1,5,manual,1,45.5928272,17.2237617,0
@@ -336,7 +336,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 335,Crisowlyan,Križovljan,1,4,9,manual,1,46.2644305,16.5559503,0
 336,Crysancz,Križanec,2,1,3,manual,1,46.2451850,16.3427013,0
 337,Crysthesawcz-ad Galgowcz,,1,1,1,singleton,0,,,0
-338,Cryznychycha-ad Zenthywan dicata,,1,1,1,singleton,0,,,0
+338,Cryznychycha-ad Zenthywan dicata,Dišnik,1,1,1,manual,1,45.6076839,16.8758897,0
 339,Cwlpowcz,,1,1,1,singleton,0,,,0
 340,Czargowcz,Poljana,2,1,2,manual,1,46.2700000,16.3180556,0
 341,Czargowcz,Poljana,2,1,7,manual,1,46.2700000,16.3180556,0
@@ -1417,7 +1417,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1416,Supa,,1,1,1,singleton,0,,,0
 1417,Supancz,Molve,1,2,2,manual,1,46.1057061,17.0305967,0
 1418,Superior Opathyncz,Opatinec,1,1,1,singleton,0,45.7172645,16.3718025,0
-1419,Swkowcz,,1,1,1,singleton,0,,,0
+1419,Swkowcz,Paruževac,1,1,1,manual,1,45.8350330,16.4979893,0
 1420,Swmechecz,Osekovo,1,1,3,manual,1,45.5155556,16.6119444,0
 1421,Swssomberk,Žumberak,4,1,1,manual,0,45.7670537,15.4150520,0
 1422,Swystowcz,Klokočevac,1,1,1,manual,0,45.9178685,16.7839294,0
@@ -1516,7 +1516,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1515,Wehowlan,Vrhovac Sokolovacki,1,3,4,manual,1,46.1496409,16.6868923,0
 1516,Versynowcz in Berzewcze,Brezovica kod Virovitice,1,1,1,manual,1,45.8632231,17.5584815,0
 1517,Vicus Latinorum,Laška ulica (Zagreb),4,1,4,manual,0,45.8364382,16.0426652,0
-1518,Wydyncz,,1,2,3,orthographic-exact,0,,,0
+1518,Vidincz,Čemernica Lonjska,1,2,3,manual,0,45.7658591,16.4168812,0
 1519,Vydoucz,Vidovec,2,4,18,modern,0,46.2833333,16.2333333,0
 1520,Wynarcz,Vinarec,1,3,7,orthographic-exact,0,46.1005165,16.4466304,0
 1521,Wynnychno,Vinično,1,8,21,orthographic-fuzzy,1,46.0780080,16.3007264,0

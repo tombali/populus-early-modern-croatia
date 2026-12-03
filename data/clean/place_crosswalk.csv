@@ -641,7 +641,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 640,Crysancz,2,336,manual,1
 641,Crysthalowcz,1,292,manual,0
 642,Crysthesawcz-ad Galgowcz,1,337,singleton,0
-643,Cryznychycha-ad Zenthywan dicata,1,338,singleton,0
+643,Cryznychycha-ad Zenthywan dicata,1,338,manual,1
 644,Csalyncz,2,244,modern,0
 645,Cwlpowcz,1,339,singleton,0
 646,Cyglena,1,300,manual,0
@@ -2952,7 +2952,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2951,Superior Opathyncz,1,1418,singleton,0
 2952,Superior Wolawlya,4,25,modern,0
 2953,Superiori Dworysche,4,427,modern,0
-2954,Swkowcz,1,1419,singleton,0
+2954,Swkowcz,1,1419,manual,1
 2955,Swmechecz,1,1420,manual,1
 2956,Swpancz ad Zenth Gergwara,1,1417,manual,1
 2957,Swssomberk,4,1421,manual,0
@@ -3140,7 +3140,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3139,Versynowcz in Berzewcze,1,1516,manual,1
 3140,Vgra,4,1510,modern,0
 3141,Vicus Latinorum,4,1517,manual,0
-3142,Vidincz,1,1518,orthographic-exact,0
+3142,Vidincz,1,1518,manual,0
 3143,Vidoucz,2,1519,modern,0
 3144,Vinarch,1,1520,orthographic-exact,0
 3145,Vinichno,1,1521,orthographic-fuzzy,1
@@ -3357,7 +3357,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3356,Wydowcz,1,1593,manual,1
 3357,Wydowcz,1,1593,manual,1
 3358,"Wydowcz, Zent Illia",2,1519,modern,0
-3359,Wydyncz,1,1518,orthographic-exact,0
+3359,Wydyncz,1,1518,manual,0
 3360,Wyeghaz,1,1594,singleton,0
 3361,Wyel,1,1534,modern,0
 3362,Wyfalu ad Gemnecz,1,1595,manual,1
