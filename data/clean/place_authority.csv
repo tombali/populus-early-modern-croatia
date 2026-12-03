@@ -203,7 +203,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 202,Bwdyndol - Hansewcz - Pomperowcz,Budinščina - Pomnerovac,2,1,1,manual,1,46.1269062,16.2037628,0
 203,Bwdyndoll,Budinščina - Pomnerovac,2,1,4,manual,1,46.1269062,16.2037628,0
 204,Dymythrowcz,Domitrovec,2,4,7,manual,0,46.2821150,16.2451399,0
-205,"Bwkowcz, Zelyna","Bukovec, Zelina",4,1,1,singleton,0,45.7104144,15.8202926,0
+205,"Bwkowcz, Zelyna",Bukovec Zelinski,4,1,1,manual,0,45.9129457,16.2093692,0
 206,Bwkowschak,Bukovšćak,4,4,9,modern,0,45.9055538,15.8017033,0
 207,Bwsowcz,Virovitica,3,1,2,manual,0,45.8331404,17.3853376,0
 208,Bwssocz,Virovitica,3,1,4,manual,1,45.8331404,17.3853376,0
@@ -1318,7 +1318,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1317,"Rechycza, Lwka","Rečica, Luka",4,1,1,singleton,0,45.5082501,15.6617627,0
 1318,Regaryowecz,Ivanić-Grad,1,1,1,manual,1,45.7056756,16.3920092,0
 1319,Regowcz,Regovec kod Obreške,1,2,4,manual,1,45.7200000,16.4200000,0
-1320,Ryeka,Reka,4,2,15,manual,0,46.1315112,16.7711853,0
+1320,Ryeka,Reka,4,2,15,manual,0,45.6818207,15.6504013,0
 1321,Reka cum pertinetiis Kys Kemlek,Gornja Rijeka,1,2,2,manual,0,46.1097000,16.3924000,0
 1322,Remethe,Podgarić,1,1,3,manual,1,45.6441545,16.7727002,0
 1323,Remethyncz,Remetinec,1,6,22,modern,0,45.9270441,16.5534121,0
@@ -1661,7 +1661,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1660,Zent Ilona,Sveta Helena,4,5,9,orthographic-fuzzy,1,45.8112168,15.7096321,0
 1661,Zenth Jacab,Jakopovec,2,2,11,orthographic-exact,0,46.2486028,16.4084078,0
 1662,Zenth Leryncz,Lovrečina,1,11,21,modern,0,45.9235500,16.4361770,0
-1663,Zenthmarton,Sv. Martin,4,8,24,modern,0,45.9977247,16.5185702,0
+1663,Zent Marthon,Prozorje,4,8,24,manual,0,45.8314314,16.2338917,0
 1664,Zenth Nedelye,Sv. Nedjelja,4,4,5,orthographic-fuzzy,1,45.7968126,15.7769140,0
 1665,Zenth Adrian,Oderjan,1,1,1,manual,0,45.9702317,17.1652684,0
 1666,Zenth Andras,Grabovnica,1,2,2,manual,1,45.7471599,16.6470799,0
