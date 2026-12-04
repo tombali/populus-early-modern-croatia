@@ -82,7 +82,7 @@ county,query,lat,lon,display_name,source
 1,OBEDIŠĆE,45.7548925,16.3090960,"Obedišće Ježevsko, Općina Rugvica, Zagrebačka županija, Hrvatska",nominatim
 1,OBREŠKA,45.7852319,16.4522465,"Donja Obreška, Općina Kloštar Ivanić, Zagrebačka županija, Hrvatska",nominatim
 1,OBREŽ,46.1182956,16.4352972,"Obrež Kalnički, Općina Kalnik, Koprivničko-križevačka županija, 48269, Hrvatska",nominatim
-1,OPATINEC,45.7172645,16.3718025,"Opatinec, Grad Ivanić-Grad, Zagrebačka županija, Hrvatska",nominatim
+1,OPATINEC,45.7172645,16.3718025,"Opatinec - Heller Zagr. Opatinec: 1507 Opathychyncz inferior/superior (Popisi 23), 1512 Inferior Opathnycz, Superior Opathyncz (ibid. 49), 1910/1973 Opatinec; Engel (Engel2021) 7KÖ43 Opatinc (Alsó-/Felsőopatinc) = Opatinec, Zagreb bishop 1507-1520; our 1520 Inferior/Superior Opathyncz with Lwpoglawa, Iwancz, Sancte Crucis (Križ)",manual
 1,OPATOVEC,,,,nominatim
 1,OPOROVEC,45.8523340,16.0622955,"Mjesni odbor Oporovec, Gradska četvrt Gornja Dubrava, Zagreb, Grad Zagreb, 20040, Hrvatska",nominatim
 1,OREHOVEC,46.0721813,16.4613862,"Orehovec, Općina Sveti Petar Orehovec, Koprivničko-križevačka županija, Hrvatska",nominatim
@@ -127,7 +127,7 @@ county,query,lat,lon,display_name,source
 1,VIDOVEC,46.2863481,16.2504203,"Općina Vidovec, Varaždinska županija, 42205, Hrvatska",nominatim
 1,VINAREC,46.1005165,16.4466304,"Vinarec, Općina Sveti Petar Orehovec, Koprivničko-križevačka županija, Hrvatska",nominatim
 1,VINARI,45.7483221,16.4167433,"Vinari, Kloštar Ivanić, Općina Kloštar Ivanić, Zagrebačka županija, 10312, Hrvatska",nominatim
-1,VINIČNO,46.0780080,16.3007264,"Vinično, Općina Visoko, Varaždinska županija, Hrvatska",nominatim
+1,VINIČNO,46.0780080,16.3007264,"Vinično - Engel (Engel2021) 5KÖ130 Vinicsno = Vinično, Heller Var. 175, nob. 1495-1517, Nagykemlék/Visoko group KÖ130; always listed with Vyzoka (Visoko), Wyhel, Bykzad, Chano, Zudowcz",manual
 1,VISOKA,,,,nominatim
 1,VOJNOVEC,46.1205647,16.4244075,"Vojnovec Kalnički, Općina Kalnik, Koprivničko-križevačka županija, Hrvatska",nominatim
 1,VRBOVEC,45.8856479,16.4181159,"Grad Vrbovec, Zagrebačka županija, Hrvatska",nominatim
@@ -456,7 +456,7 @@ county,query,lat,lon,display_name,source
 1,Progovec,,,(unresolved; identification only),pavles
 1,Račica,46.104251,16.863839,"[approx: Sv. Stjepan, J strana Bilogore] Glogovac, Općina Koprivnički Bregi, Koprivničko-križevačka županija, 48324, Hrvatska",pavles-approx
 1,Raščani,46.0207373,16.6494324,"Rašćani, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, 48264, Hrvatska",nominatim
-1,Slanje,46.232576,16.547263,"Slanje, Općina Martijanec, Varaždinska županija, Hrvatska",pavles
+1,Slanje,46.232576,16.547263,"Zlayno - Engel (Engel2021) 2KÖ5 Szlavina = Slanje, Heller Var. 153, same estate group as 1KÖ5 Križovljan (our neighbour Crisowlan); Szentgróti/Tornai owners; listed with Herbortya, Crisowlan, Zenthgergh, Lwdbregh",manual
 1,Sveti Petar,46.1380368,16.6640447,"Sveti Petar, Općina Sokolovac, Koprivničko-križevačka županija, 48306, Hrvatska",nominatim
 1,Velike Sesvete,46.055600,16.671700,Velike Sesvete (user-provided),manual
 1,Vitkovec,45.935122,16.658081,"[approx: čvrstečko-cirkvenski kraj] Cirkvena, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, 48213, Hrvatska",pavles-approx
@@ -501,7 +501,7 @@ county,query,lat,lon,display_name,source
 1,Kutina,45.5186851,16.7911430,"Kutina, Grad Kutina, Sisačko-moslavačka županija, Hrvatska",nominatim
 1,Madžarevo,46.1695487,16.3060711,"Madžarevo, Grad Novi Marof, Varaždinska županija, Hrvatska",nominatim
 1,Martinac Trojstveni,45.9491719,16.9156958,"Martinac, Općina Veliko Trojstvo, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
-1,Martinpotok,45.6219444,17.6216667,"Martinpotok (depopulated; atar absorbed into Macute, user-approx)",manual
+1,Martinpotok,45.6219444,17.6216667,"Martinpotok (depopulated; atar absorbed into Macute, user-approx). Marthonpathaka - Engel (Engel2021) 2KÖ127 Mártonpataka = Martinpotok, Heller Ver. 116, Pok nb. Meggyesi (Móroc) 1379-1493; always listed with Achyna (Voćin), Hom, Dragowyna, Blasewerh",manual
 1,Novigrad Podravski,46.0757469,16.9497812,"Općina Novigrad Podravski, Koprivničko-križevačka županija, 48325, Hrvatska",nominatim
 1,Obrovnica,45.8293983,16.8754274,"Obrovnica, Grad Bjelovar, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Orahovica,45.5333333,17.8833333,Orahovica = Raholca (user-pinned),nominatim
@@ -515,7 +515,7 @@ county,query,lat,lon,display_name,source
 1,Turbina,,,,nominatim
 1,Vaška,45.8154349,17.6662543,"Vaška, Općina Sopje, Virovitičko-podravska županija, 33525, Hrvatska",nominatim
 1,Veliki Poganac,46.1490499,16.6151853,"Veliki Poganac, Općina Rasinja, Koprivničko-križevačka županija, Hrvatska",nominatim
-1,Virje,46.0671920,16.9886896,"Općina Virje, Koprivničko-križevačka županija, 48326, Hrvatska",nominatim
+1,Virje,46.0671920,16.9886896,"Virje (Prodaviz) - Engel (Engel2021) 10KÖ12 Prodaviz = Virje, Heller Cris. 247; 'Sanctus Johannes in Prodawiz' (1520) is one of the Prodaviz parish/estate entries listed with Omnii Sancti, Corpus Christi and Sancta Clara in Prodauiz",manual
 1,Vrtlinska,45.6866082,16.6162455,"Vrtlinska, Grad Čazma, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Šandrovac,45.9101143,17.0209868,"Šandrovac, Općina Šandrovac, Bjelovarsko-bilogorska županija, 43227, Hrvatska",nominatim
 2,Martijanec,46.2667778,16.5423856,"Martijanec, Općina Martijanec, Varaždinska županija, 42232, Hrvatska",nominatim
@@ -558,7 +558,7 @@ county,query,lat,lon,display_name,source
 1,Djurdjić,,,,nominatim
 1,Draganec,45.7806315,16.6253194,"Donji Draganec, Grad Čazma, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Finčevac,,,,nominatim
-1,Fištinec,,,,nominatim
+1,Fištinec,45.9530532,16.5048430,"Fištinec = today's Festinec (Općina Gradec). Heller Cris. p.33 (65) Fištinec: 1507 Fynthych (Popisi 25), 1512 Finthincz prov Dombrensis, 1513 Fynthyncz (ibid. 56), 1517 (ibid. 91) = our entries; Engel (Engel2021) 39KÖ166 Fintinc = Fištinec, nob. 1517; neighbours Gradecz (Gradec), Repyncz (Repinec), Zaberdye (Zabrđe). Was pinned at Finčevec (name confusion)",manual
 1,Gornja Kovačica,45.7710030,17.1093385,"Gornja Kovačica, Općina Veliki Grđevac, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Gradec,45.9229065,16.4895691,"Gradec, Općina Gradec, Zagrebačka županija, 10345, Hrvatska",nominatim
 1,Grbavac,45.7113545,17.1014906,"Grbavac, Grad Grubišno Polje, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
@@ -576,7 +576,7 @@ county,query,lat,lon,display_name,source
 1,Kraljevac Križevački,45.9734351,16.7402461,"Kraljevac, Općina Rovišće, Bjelovarsko-bilogorska županija, 43212, Hrvatska",nominatim
 1,Kusanovec,45.8194032,16.3491667,"Kusanovec, Općina Brckovljani, Zagrebačka županija, Hrvatska",nominatim
 1,Loky,,,,nominatim
-1,Lubena,45.9213391,16.5160711,"Lubena, Općina Gradec, Zagrebačka županija, Hrvatska",nominatim
+1,Lubena,45.9213391,16.5160711,"Lubena - Heller Cris. Lubena: 1507 Lubena, plebani Sancti Nicolai (Popisi 25), 1512 Lubena villicatus prov Dombrensis (ibid. 50), 1520 Lwbena (ibid. 126); Engel (Engel2021) 86KÖ166 Lubena, Zagreb bishop 1517; neighbours Gradecz, Grabrych, Zwynarcz. The Lwben/Lwbenowcz/Lwbynowcz entries near Rovišće are split off",manual
 1,Maglenca,45.9211719,16.9320077,"Maglenča, Ledince, Maglenča, Općina Veliko Trojstvo, Bjelovarsko-bilogorska županija, 43226, Hrvatska",nominatim
 1,Mala Ciglena,45.8934246,16.9412226,"Mala Ciglena, Grad Bjelovar, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Martinec,46.0891232,15.9626404,"Martinec Orehovički, Općina Bedekovčina, Krapinsko-zagorska županija, Hrvatska",nominatim
@@ -661,9 +661,9 @@ county,query,lat,lon,display_name,source
 4,Suhodol Zeli,,,,nominatim
 4,Sušobreg,46.0386289,16.1659329,"Sušobreg, Općina Konjščina, Krapinsko-zagorska županija, 49282, Hrvatska",nominatim
 4,Topusko,45.2943011,15.9707037,"Općina Topusko, Sisačko-moslavačka županija, 44415, Hrvatska",nominatim
-4,Turanj,45.4612412,15.5695859,"Turanj, Karlovac, Grad Karlovac, Karlovačka županija, 47106, Hrvatska",nominatim
+4,Turanj,45.4612412,15.5695859,"Thwran-castrum (1573) - Heller Zagr. Turanj: Thoron castr 1481/1504, 1562 Thwran castr, 1574 Turan, 1973 Turanj (Karlovac); Heller's Volavlje entry has '1598 eccl beate Annae in Felseo Wolawlya ... sub Turen' - our 1573 entry is listed with Wolawlya, Also Wolawlya and Ozal-castrum; Engel (Engel2021) 7ZB97 Turanj",manual
 4,Turopolje,45.6491798,16.1402032,"Turopolje, Grad Velika Gorica, Zagrebačka županija, Hrvatska",nominatim
-4,Veleševec,45.6531899,16.2623047,"Veleševec, Općina Orle, Zagrebačka županija, Hrvatska",nominatim
+4,Veleševec,45.6531899,16.2623047,"Veleševec - Engel (Engel2021) 15ZB83 Velesevc = Veleševec (Orle), Heller Zagr. II 160, zselini (Želin) urad. 1500-1520; our entries are 'Welesewch ad Selin', always with Selin cum pertinentiis, Lazyna, Peschenycza, Chychye",manual
 4,Velika Gora,45.9591124,16.1943780,"Velika Gora, Grad Sveti Ivan Zelina, Zagrebačka županija, Hrvatska",nominatim
 4,Vrhovac,45.6353927,15.4863056,"Vrhovac, Tkalci, Vrhovac, Grad Ozalj, Karlovačka županija, Hrvatska",nominatim
 4,Šimunčevec Šimunovec,,,,nominatim
@@ -837,14 +837,14 @@ county,query,lat,lon,display_name,source
 3,Budrovac,45.9846315,17.0567113,Budrovac (miss-recovery sweep),manual
 4,Lukavec Turopoljski,45.7011134,15.9936241,Lukavec Turopoljski (miss-recovery sweep),manual
 2,Varaždinske Toplice,46.2092637,16.4211576,Varaždinske Toplice (miss-recovery sweep),manual
-4,Suhodol Zelinski,45.9266474,16.2173760,Suhodol Zelinski (miss-recovery sweep),manual
+4,Suhodol Zelinski,45.9266474,16.2173760,"Suhodol Zelinski - Engel (Engel2021) 10ZB37 Suhodol = Suhodol Zelinski, Heller Zagr. II 136, nob. 1566 - bukovci urad. 1598; our 1553-1567 entries always with Zelyna, Pezeryo, Byskwpcz (Biškupec Zelinski)",manual
 1,Karlovec Ludbreški,46.2876860,16.6287750,"Karlovec Ludbreški - Engel (Engel2021) 1KÖ2 Karlovc = Karlovec Ludbreški, Heller Var. 75, Hásságyi 1495-1517; listed with Lwdbreg, Zenth Gerg ad Lwdbreg, Bednya, Kothnyak",manual
 1,Kloštar Podravski,45.9736940,17.1663312,Kloštar Podravski (county-1 Heller sweep),manual
 1,Vaška,45.8154349,17.6662543,Vaška (county-1 Heller sweep),manual
 1,Rašenica,45.6895965,17.2179205,Rašenica (c1 single-word sweep),manual
 1,Fodorovec,46.0406624,16.4103609,Fodorovec (c1 single-word sweep),manual
 1,Rijeka Koprivnička,46.1479748,16.8496364,Rijeka Koprivnička (c1 single-word sweep),manual
-1,Križovljan,46.2644305,16.5559503,Križovljan (c1 single-word sweep),manual
+1,Križovljan,46.2644305,16.5559503,"Crisowlyan - Engel (Engel2021) 1KÖ5 Krizsovlyan = Križovljan, Heller Var. 90, same estate group as 2KÖ5 Szlavina = Slanje (our neighbour Zlayno); always listed with Zlayna, Herbortya, Lwdbreg",manual
 1,Vidovec,46.2863481,16.2504203,Vidovec (c1 single-word sweep),manual
 1,Visoko,46.0902780,16.3250000,Visoko (c1 single-word sweep),manual
 1,Gojanec,46.2859049,16.3029011,Gojanec (c1 single-word sweep),manual
@@ -1014,7 +1014,7 @@ county,query,lat,lon,display_name,source
 1,Ljubešćica,46.16667,16.38333,Ljubešćica (maintainer pin 46 10N 16 23E),manual
 1,Kalnik,46.13268,16.48665,"Kalnik village (formerly Brezovica sub Kemlek; Cris+Hrg). Brezoycha ad Nagh Kemlek: Heller Cris. p.12-13 Brezovica (1495 Brezoycza opp, 1512 Prezovicha opp sub Nagkemlek, 1517 Brezoycza opp) 'aufgegangen in der späteren Ortschaft Kalnik'; Engel 2KÖ30 Brezovica = Kalnik (nagykemléki urad.); 1513 neighbours are the other Nagh Kemlek villages",manual
 3,Velike Sesvete,46.0524417,16.6726777,"Velike Sesvete (Mendzenth=Svi Sveti; Pavleš; cross-county, filed under Verőce)",manual
-1,Dimičkovina,45.6004089,17.1695172,Srednjovjekovno selo Dimičkovina kod Gornjeg Daruvara (Adamček: Gymelchfeld); Greben lordship,manual
+1,Dimičkovina,45.6004089,17.1695172,"Dimičkovina - Engel (Engel2021) 1KÖ73 Dimicskfölde (Gyümölcsfölde, Gemelgfelde) = 'Ljudevit Selo SW: Mickevina šuma', Pekri - Kasztellánfi; our Gymelchfeld/Gemelgfelde/Dymychffeld with Mekchenycze, Belyowcz, Christhalowcz; pin SW of Ljudevit Selo (Adamček: near Gornji Daruvar)",manual
 1,Bujovac,45.5928272,17.2237617,Bujovac (izgubljeno selo) kod Daruvara - Adamcek (Bwyowcz); priblizno,manual
 1,Marijanac,45.8154349,17.6662543,Marijanac juzno od Vaske kod Mikleusa - Adamcek p.89 (Maryancz); priblizno,manual
 1,Nešetino,45.8632231,17.5584815,Nešetino na vlastelinstvu Brezovica kod Vaske/Virovitice - Adamcek p.219 (Nesethyno); priblizno,manual
@@ -1068,7 +1068,7 @@ county,query,lat,lon,display_name,source
 2,Bartolovec Žabnik,46.3038889,16.4438889,Sabnyk Zenthberthalam - Heller Comitatus Varasdiensis: Bartolovec Zabnik; koordinate od korisnika (46 18 14N 16 26 38E),manual
 2,Štefanec (okolica),46.2561111,16.4361111,"Cheperlyncz - Heller Comitatus Varasdiensis: mit Kelemen, Stefanec erwahnt; koordinate od korisnika (46 15 22N 16 26 10E)",manual
 2,Brlekovo,46.0769444,16.1419444,Wolyncz/Volyncz - Heller Comitatus Varasdiensis: approx Brlekovo; koordinate od korisnika (46 04 37N 16 08 31E),manual
-2,Mala/Velika Erpenja,46.0950000,15.7850000,Erpenye - Heller Comitatus Varasdiensis: Mala/Velika Erpenja (ranije pogresno odbaceno kao Srijem homonim - ispravljeno prema Varasdiensis svesku); koordinate od korisnika (46 05 42N 15 47 06E),manual
+2,Mala/Velika Erpenja,46.0950000,15.7850000,"Erpenye - Engel (Engel2021) 32VD3 Erpenye (Herpenye) = Erpenja (Velika), Heller Var. 43, császárvári (Cesargrad) urad.; our 1543 entry is listed with Krapyna-castrum, Radoboye, Popowcz. Coordinates from user (46 05 42N 15 47 06E)",manual
 2,Soteska (Radoboj),46.1666667,15.9166667,"Zotyzka - Heller Comitatus Varasdiensis: Soteska, Radoboj; koordinate od korisnika (46 10N 15 55E)",manual
 2,Cargovec (?),46.2850000,16.2680556,"Chorgowcz - Heller Comitatus Varasdiensis: Cargovec(?), identifikacija neizvjesna i u izvoru; koordinate od korisnika (46 17 06N 16 16 05E)",manual
 2,Sračinec,46.3333333,16.2833333,Srachyncz - Heller Comitatus Varasdiensis: Sracinec; koordinate od korisnika (46 20N 16 17E),manual
@@ -1268,3 +1268,18 @@ county,query,lat,lon,display_name,source
 4,Ladomer (kod Laktca),45.8584390,16.2302130,"Ladomercz - Engel (Engel2021) 1ZB31 Ladomerc = Laktec É: Ladomer (1910 map), Heller Zagr. I. 189, owners Ladomerci 1416 - Bradács (ladomerci) 1507-1520: our holder is Bradach in 1507, 1509 and Emericus Bradach 1520; Heller Laktec: '1598 Laktecz ad Ladomercz (Popisi 397)'. Always listed with Adamowcz, Omylya (Omilje), Bosyako (Božjakovina), Jazenowcz. Pinned at Laktec (Ladomer lay just north). Was at Jastrebarsko because the 1574 'Ladanye judicatus' of Jastrebarsko castle had been merged in; that entry is split off",manual
 4,Otok (Zaprudski),45.7620837,15.9776079,"Athak - Heller Zagr. Otok Zaprudski (the Zagreb chapter's island between Sava and Savica): '1507 Vterque Athak Abbatis Zagrabiensis (Popisi 18) ... 1566 Atthak (Popisi 190); 1576 uterque Otthok superior et inferior' = our Athak-vterque / Atthak entries, always listed with Pobresye (Podbrežje) and other chapter villages; 1973 Otok Zaprudski = Otok quarter, Novi Zagreb. Was pinned at Samoborski Otok",manual
 4,Othok (kod Kluke),45.6070000,15.9810000,"FUZZY - 1574 Othok listed with Klywka (Kluka, FN E Pokupsko), Kowachewcz, Wynnagora, Zmolyak, Rosenycza (Roženica): a village in the Pokupsko / Vukomeričke gorice area, not Samoborski Otok; not identified in Engel or Heller. Pinned at Kluka",manual
+1,Križancija (kod Petra Ludbreškog),46.2480556,16.6900000,"Crisnychya / Krysnychycza ad Galgoncza - Engel (Engel2021) 13KÖ125 Krizsancsija = 'Petar Ludbreški K: Križancija šuma (1910 map)', owned by the provost of Golgonca (Glogovnica) 1507-1517 - hence 'ad Galgoncza'; always listed with Lwdbreg, Crisowlyan (Križovljan), Zlayna (Slanje); in the Bednja estate group KÖ125. Pinned approx at Petar Ludbreški (the forest is just east). Was split between Rasinja, Glogovnica and Ludbreg",manual
+1,Križ Gornji,46.0432560,16.7684804,"Crisnychya (1500) - Heller Cris. p.39 Gornji Križ: '1500 Crisnycha (Popisi 17); 1515 plebani Sancte Crucis (Popisi 59)', Kerezthur, AD Kamarcha, market right; 1973 Gornji Križ = Križ Gornji (Zrinski Topolovac). Different from the Ludbreg Krysnychycza ad Galgoncza; was pinned at Rasinja",manual
+2,Leštakovec,46.2545678,16.4467694,"Lesthak - Engel (Engel2021) 7VD25 Lestakovec = Leštakovec (Jalžabet), Heller Var. 96, Lesták 1507-1517; group VD25 holds Poljana, Martijanec, Šemovec - our 1513 neighbour Polyana. Was a centroid 'kod Ludbrega'",manual
+1,Maglenča,45.9165841,16.9337181,"Meglich - Engel (Engel2021) 4KÖ18 Meglec (Miglec) = Maglenča, musinai urad. 1495-1517 (Musina = Šandrovac); our 1507 neighbours Cnesancz (Knežanci), Heresyncz, Orbona, Gordowa. Was at Pupelica",manual
+4,Biškupec Zelinski,45.9615472,16.2325242,"Byskwpcz - Heller Zagr. Biškupec Zelinski: 1507 Byskwpch episcopi Zagrabiensis (Popisi 18), 1509, 1517 (80), 1546 (147), 1553 (154), 1566 (188), 1573 (251), 1596 (365), 1600 = our entries, always with Zelyna and Pezeryo",manual
+1,Farcasovcz (kod Sređana),45.5271000,17.1602000,"FUZZY - not Farkaševac (Vrbovec): Heller's Farkaševac cites only 1512/1513 prov Dombrensis; this 1507 Farcasovcz (holder Michael Garazda) is listed between Zerdahel (Sređani) and Petrowyna, after Megwrechye (Međurić) and Zenth Lewlek (Duhovi) - the Pakrac/Sirač area. Not identified; pinned with Zerdahel/Petrowyna",manual
+2,Cargovec,46.2857773,16.2680798,"Czargowcz - Engel (Engel2021) 12VD18 Csargovec = Cargovec, Heller Var. 24, Madarász 1507-1598; group VD18 holds Maruševec, Jurketinec, Korenjak = our 1543/1554 neighbours Maryassowcz, Jwrkethyncz, Korennyak; 1567-1596 always with Wynnycza, Babyncz, Wolyncz. Was at Poljana (user pin 46°16′12″N 16°19′05″E); moved to Cargovec with the user's approval",manual
+1,Zbjegovača,45.4677620,16.8862648,"Lathcowyna - Engel (Engel2021) 2KÖ116 Latkovina = Zbjegovača (Kutina), Heller Cris. 136, Berstyanóci - Latkfi (szobocsinai) 1399-1468; group partner 1KÖ116 Koncovo = Ilova; our 1507 neighbours Chwthenya (Kutina), Felsew/Also Totusewyna (Topolovac). Was at Garešnica",manual
+2,Puhakovec (kod Začretja),46.0760000,15.9070994,"Pwhakowcz - Engel (Engel2021) 4VD7 Puhakovec = 'Zaćretje D: Puhakovec (1910 map)', i.e. just south of Sveti Križ Začretje, Puhakóci 1543; our 1570 neighbours Myrkowcz (Mirkovec), Czyglenycza, Zabok. Pin approx south of Začretje. Was at Ciglenica",manual
+4,Prikraj,45.8259835,16.3149121,"Prikray - Heller Zagr. II p.76 Prikraj: '1543 Prikray (Popisi 140); 1573 Prykraye (Popisi 256); 1910 Prikraj (Mi. 5656)' = our 1543 entry; Engel (Engel2021) 4ZB32 Prikraj = Prikraj (Brckovljani), Božjakovina estate group. Our 1543 neighbours Pokwpye, Jamnicza are holdings of the same lord, not geography. Was at Prijeka (Glina)",manual
+1,Kuzminec,46.2369918,16.7567560,"Sancti Cosme (1543) - Engel (Engel2021) 4KÖ7 Szentkozmadamján = Kuzminec, Heller Var. 93, raszinyai urad. 1462-1502; listed with Razynya (Rasinja), Lwdbreg, Galgoncza. Was at Kreštelovac (name-match)",manual
+1,Lwbenowcz (kod Rovišća),45.9461086,16.7317296,"FUZZY - split from Lubena (Gradec): 1495 Lwbynowcz, 1507 Lwbenowcz and 1520 Lwben are listed with Sydyna, Besenowcz, Konzka, Hedrihowcz, Orehowcz - the Rovišće area, not Lubena; not identified; pinned at Rovišće",manual
+4,Dubrava (kod Letovanića),45.5078202,16.1989220,"Dobrawa villa ad Lythwanych - Engel (Engel2021) 2ZB158 Dubrava (Dobrava) = Dubrava Farkašička, Heller Zagr. I 97 ('1910 Dubrava, N Letovanić'), toplicai apát (belonging to Letovanić) 1520-74; our 1517 entry is listed with Lythwanychy (Letovanić), Myhola, Berkwssewyna (Topusko abbey). Pin approx at Letovanić. Was at Dubrava Samoborska",manual
+1,Stefanc (kod Ludbrega),46.2495239,16.6000000,"Stephancz (1495) - Engel (Engel2021) 15KÖ4 Stefanc = 'Ludbreg W: Štefanski potok (1910 map)', ludbregi pléb. 1495; our 1495 entry is listed with Herbortya, Zlayno (Slanje), Crisowlan (Križovljan). Pin approx just west of Ludbreg. Was at Štefanje (Bjelovar)",manual
+1,Greda Molvanska,46.1057061,17.0305967,"Greda - Heller Cris. Greda Molvanska: '1520 Greda (Popisi 129); 1634 Greda p prope Capronczam; ?= 1910 Grede FN (N Delovi); 1973 Greda Molvanska' = our 1520 entry (listed with Camarcha, Themerye, Bekethyncz); pin approx at Molve. Was at Gerenda above Stari Slatinik (Pálffy 1556 name-match)",manual
