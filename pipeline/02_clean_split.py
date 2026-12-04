@@ -8,6 +8,7 @@ data/interim/parse_issues.csv (nothing is silently dropped).
 """
 import csv
 import re
+import sys
 
 from common import (CLEAN_ROWS_CSV, PARSE_ISSUES_CSV, RAW_CSV, ensure_dirs,
                     load_place_splits, norm_ws)
@@ -172,6 +173,7 @@ def main():
     with open(RAW_CSV, encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
     splits = load_place_splits()
+    kept, moved_from = set(), {}  # place keys (as 03 numbers them)
 
     with open(CLEAN_ROWS_CSV, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=CLEAN_HEADERS)
@@ -183,7 +185,10 @@ def main():
             cname, clatin, prov = parse_county(row["county_raw"], sr)
             place, stype = parse_place(row["place_raw"], sr)
             if sr in splits:  # manual split of a mixed spelling
+                moved_from.setdefault((place, cname, clatin), []).append(sr)
                 place = splits[sr]
+            else:
+                kept.add((place, cname, clatin))
             modern, muncert = parse_modern(row["modern_place_raw"], sr)
             taxable, tuncert = parse_taxable(row["taxable_raw"], sr)
             aband, astatus = parse_abandoned(row["abandoned_raw"], sr)
@@ -211,6 +216,18 @@ def main():
                 "abandoned_selista": aband, "abandoned_status": astatus,
                 "inferred": inferred,
             })
+
+    # A split must leave at least one row on the original spelling: if it
+    # empties a place, 03 numbers every later place_id one lower, and the
+    # pid-keyed rows of place_overrides.csv silently land on wrong places.
+    emptied = {k: v for k, v in moved_from.items() if k not in kept}
+    if emptied:
+        for (place, cname, _), srs in sorted(emptied.items()):
+            print(f"ERROR: place_splits.csv moves every row of '{place}' "
+                  f"({cname}): source_row {', '.join(srs)}. Leave one row "
+                  f"on it, or set that place with place_overrides.csv.",
+                  file=sys.stderr)
+        raise SystemExit(1)
 
     with open(PARSE_ISSUES_CSV, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["source_row", "field",
