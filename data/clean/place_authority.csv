@@ -1107,7 +1107,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1106,Orehowcz Zent Peter,Orehovec Sveti Petar,1,1,1,singleton,0,46.0721813,16.4613862,0
 1107,"Orehowcz, Polyana","Orehovec, Poljana",1,1,1,singleton,0,46.0721813,16.4613862,0
 1108,Oresya,Orešje (Pitomača),3,1,4,manual,1,45.9681814,17.1957442,0
-1109,Orosowcz,,1,3,4,orthographic-exact,0,,,0
+1109,Orosowcz,Orlovac,1,3,4,manual,0,45.750204,16.949867,0
 1110,"Orossowcz, Chakawcz",,1,1,1,singleton,0,,,0
 1111,Orozowcz,,1,1,1,singleton,0,,,0
 1112,Ortunoucz,,1,2,4,orthographic-fuzzy,1,,,0

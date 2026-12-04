@@ -2326,11 +2326,11 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2325,"Orehowycza, Graberye",2,1102,orthographic-exact,1
 2326,Orehowycza-portio,2,1103,modern,0
 2327,Oresya,3,1108,manual,1
-2328,Orosowcz,1,1109,orthographic-exact,0
-2329,Orossowcz,1,1109,orthographic-exact,0
+2328,Orosowcz,1,1109,manual,0
+2329,Orossowcz,1,1109,manual,0
 2330,"Orossowcz, Chakawcz",1,1110,singleton,0
 2331,Orozowcz,1,1111,singleton,0
-2332,Orrosowcz,1,1109,orthographic-exact,0
+2332,Orrosowcz,1,1109,manual,0
 2333,Orthonowcz,1,1112,orthographic-fuzzy,1
 2334,Ortunoucz,1,1112,orthographic-fuzzy,1
 2335,Oskoucz,2,796,modern,0
