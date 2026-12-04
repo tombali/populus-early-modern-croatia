@@ -56,7 +56,7 @@ county,query,lat,lon,display_name,source
 1,KOPRIVNICA,46.1672461,16.8102183,"Koprivnica, Grad Koprivnica, Koprivničko-križevačka županija, 48000, Hrvatska",nominatim
 1,KOSTANJEVAC,46.0049015,16.9391526,"Kostanjevac, Hampovica, Općina Virje, Koprivničko-križevačka županija, 43203, Hrvatska",nominatim
 1,KOSTANJEVEC,46.1613615,16.2794839,"Kostanjevec, Madžarevo, Grad Novi Marof, Varaždinska županija, 42220, Hrvatska",nominatim
-1,KRIŽ,45.6632061,16.5204571,"Općina Križ, Zagrebačka županija, Hrvatska",nominatim
+1,KRIŽ,45.6632061,16.5204571,"Križ (Ivanić) - Heller Cris. p.64-65 Križ: 1512 Obed Sancte Crucis, Zenth Kerest (Popisi 49, 50); 1513 Sancte Crucis opp (ibid. 55) - our 1512/1513 Sanctus Crux / Zenth Kerest entries",manual
 1,KRIŽEVCI,46.0247391,16.5457794,"Grad Križevci, Koprivničko-križevačka županija, Hrvatska",nominatim
 1,KRIŽOVLJAN,46.2633287,16.5545664,"Križovljan, Općina Martijanec, Varaždinska županija, 42232, Hrvatska",nominatim
 1,KUPINOVEC,,,,nominatim
@@ -720,7 +720,7 @@ county,query,lat,lon,display_name,source
 1,Novska,45.3333333,16.9666667,"Novska (Zemče anchor, user-approx)",manual
 1,Sirač,45.5166667,17.2666667,Sirač = Zyrch (user-pinned),manual
 1,Lještani,45.3540530,17.2043230,Lještani = Lesnekheg (user HTRS96),manual
-1,Narta,45.8333000,16.7885000,Narta = Narth (Bjelovar; Heller/Nominatim),manual
+1,Narta,45.8333000,16.7885000,"Narta = Narth (Heller Cris. 162; Engel (Engel2021) 13KÖ165 Nart = Narta, zágrábi püspök 1507-1517)",manual
 1,Sziget,45.6600000,17.7800000,"Sziget = Zygeth, nbr Bakolca/Darnóc per Pálosfalvi (approx)",manual
 1,Ladislav Sokolovački,46.0456000,16.7175000,Ladislav Sokolovački = Szentlászló (Heller; Pálosfalvi conflict),manual
 1,Prikraj Križevački,45.9991000,16.5339000,Prikraj Križevački = Prykray (Heller p.90; nr Križevci),nominatim
@@ -838,7 +838,7 @@ county,query,lat,lon,display_name,source
 4,Lukavec Turopoljski,45.7011134,15.9936241,Lukavec Turopoljski (miss-recovery sweep),manual
 2,Varaždinske Toplice,46.2092637,16.4211576,Varaždinske Toplice (miss-recovery sweep),manual
 4,Suhodol Zelinski,45.9266474,16.2173760,Suhodol Zelinski (miss-recovery sweep),manual
-1,Karlovec Ludbreški,46.2876860,16.6287750,Karlovec Ludbreški (miss-recovery sweep),manual
+1,Karlovec Ludbreški,46.2876860,16.6287750,"Karlovec Ludbreški - Engel (Engel2021) 1KÖ2 Karlovc = Karlovec Ludbreški, Heller Var. 75, Hásságyi 1495-1517; listed with Lwdbreg, Zenth Gerg ad Lwdbreg, Bednya, Kothnyak",manual
 1,Kloštar Podravski,45.9736940,17.1663312,Kloštar Podravski (county-1 Heller sweep),manual
 1,Vaška,45.8154349,17.6662543,Vaška (county-1 Heller sweep),manual
 1,Rašenica,45.6895965,17.2179205,Rašenica (c1 single-word sweep),manual
@@ -866,7 +866,7 @@ county,query,lat,lon,display_name,source
 1,Pavlovac,45.7117664,17.0670595,"Pavlovac, Veliki Grđevac (Pavleš)",manual
 1,Pakrac,45.4341899,17.1999511,"Pakrac (Pakrac/Rovišće district tiers, sourced)",manual
 1,Rovišće,45.9461086,16.7317296,"Rovišće (Pakrac/Rovišće district tiers, sourced)",manual
-1,Kreštelovac,45.5765405,17.0519967,"Kreštelovac (Pakrac/Rovišće district tiers, sourced)",manual
+1,Kreštelovac,45.5765405,17.0519967,"Kreštelovac - Engel (Engel2021) 1KÖ59 Kristallóc = Kreštelovac, mezőváros, Battyáni 1517; group KÖ59 places Vojkovc/Újegyház 'between Szentlélek and Kristallóc' - our 1533 neighbour is Zenthlelek, with Desnycze and Garygnycza",manual
 1,Jakopovac,46.0238540,16.7881984,Jakopovac (Engel map co-location),manual
 1,Kloštar Podravski,45.9736940,17.1663312,Kloštar Podravski (Engel map co-location),manual
 1,Zdenčec kod Koprivnice,46.1622000,16.8277000,Zdenčec kod Koprivnice (Engel map co-location),manual
@@ -908,7 +908,7 @@ county,query,lat,lon,display_name,source
 3,Kraljevec kod Virovitice,45.6600000,17.2200000,Kraljevec kod Virovitice (Heller/monograph region anchor),manual
 2,Slatina kod Ivanić-Grada,45.7100000,16.4000000,Slatina kod Ivanić-Grada (Heller/monograph region anchor),manual
 3,Virovitica (imanje Derže),45.8331404,17.3853376,"Virovitica town center (Derze estate documented nearby, Pavleš + Pálosfalvi)",manual
-3,Špišić Bukovica,45.8578490,17.3011788,"Špišić Bukovica (Engel/Koppány, castellum Bakwa west of Virovitica)",manual
+3,Špišić Bukovica,45.8578490,17.3011788,"Špišić Bukovica - Engel (Engel2021) 1VC5 Felsőbakva = Špišić Bukovica, mezőváros in Virovitica county, Heller Ver. 174, Újlaki 1347-1524; our c3 entries sit with Also Bakwa, Zenth Berthalam, Zkakala, Kyralowcz (Virovitica estate)",manual
 1,Čazma (izgubljeno selo blizu Čazme),45.7483719,16.6132008,"Čazma town center (Zenth Jacab/Szentjakab, lost village near Čazma/Csezmice per Pálosfalvi)",manual
 1,Ivanec Križevački,46.0759345,16.5687713,"Ivanec Križevački (Pavleš: Templar/Hospitaller estate of Sveti Ivan, village named for the church)",manual
 1,IVANEC,46.0759345,16.5687713,"Ivanec Križevački (correction: compiler-guessed 'IVANEC' for county-1 entries almost certainly means the local Ivanec, not the Varaždin-county town; overrides the earlier bare Nominatim match)",manual
@@ -923,7 +923,7 @@ county,query,lat,lon,display_name,source
 2,Gojanec,46.288056,16.303056,Gojanec (user-provided coordinate),manual
 2,Gornji Kneginec,46.25,16.366667,Gornji Kneginec (user-provided coordinate),manual
 2,Poklečan,46.30803257423937,16.33944111248284,Poklečan (user-provided coordinate),manual
-1,Hlebine,46.1532306,16.9670121,"Hlebine (Buturac+Heller: church of Struga vanished near Svetinjski brijeg on the Drava, dedication passed to Hlebine)",manual
+1,Hlebine,46.1532306,16.9670121,"Hlebine (Buturac+Heller: church of Struga vanished near Svetinjski brijeg on the Drava, dedication passed to Hlebine). Heller Crisiensis Hlebine entry cites our 1507 Zthrunga (Popisi 28), 1513 (60), 1517 (95), 1520 Ztruga (128)",manual
 1,Novoseljani,45.8964195,16.8740976,"Novoseljani (Buturac: Also/Felsew Chesmyche, adjacent to lower Chesmice pair, near Bjelovar)",manual
 1,Brezovica kod Virovitice,45.8632231,17.5584815,"Brezovica near Virovitica (Buturac: Ebres/Versynowcz belongs to the priest in Berzewcze/Brezovica, near Virovitica)",manual
 1,Molve,46.1057061,17.0305967,Molve (Buturac: To su danas Molve),manual
@@ -947,7 +947,7 @@ county,query,lat,lon,display_name,source
 1,Jakuševec,45.7577522,16.0192623,"Jakuševec, Mjesni odbor Jakuševec, Gradska četvrt Novi Zagreb - istok, Zagreb, Grad Zagreb, Hrvatska",nominatim
 1,Kontovec kod Grubišnog Polja,,,,nominatim
 1,Špišić Bukovica,45.8476964,17.2782401,"Špišić Bukovica, Općina Špišić Bukovica, Virovitičko-podravska županija, Hrvatska",nominatim
-2,Budinščina - Pomnerovac,46.1269062,16.2037628,"[via 'Budinščina'] Općina Budinšćina, Krapinsko-zagorska županija, 49284, Hrvatska",nominatim
+2,Budinščina - Pomnerovac,46.1269062,16.2037628,"Budinščina - Engel (Engel2021) 3VD11 Budinvölgye (Budindol) = Budinščina, Heller Var. 21, nob. 1517-1598; 1543 neighbours Pomperowcz, Gotthalowcz (Gotalovec), Zayezda (Zajezda)",manual
 2,Ratkovec - Grančar,46.1181671,16.0847006,"[via 'Ratkovec'] Ratkovec, Grad Zlatar, Krapinsko-zagorska županija, Hrvatska",nominatim
 3,Topolovica,45.7965062,17.2262162,"Topolovica, Općina Veliki Grđevac, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 3,Talovac,,,,nominatim
@@ -1012,7 +1012,7 @@ county,query,lat,lon,display_name,source
 4,Vukovina,45.6823954,16.1112977,review-tool confirmed,manual
 1,Valpovo,45.6591,18.4179,review-tool uncertain,manual
 1,Ljubešćica,46.16667,16.38333,Ljubešćica (maintainer pin 46 10N 16 23E),manual
-1,Kalnik,46.13268,16.48665,Kalnik village (formerly Brezovica sub Kemlek; Cris+Hrg),manual
+1,Kalnik,46.13268,16.48665,"Kalnik village (formerly Brezovica sub Kemlek; Cris+Hrg). Brezoycha ad Nagh Kemlek: Heller Cris. p.12-13 Brezovica (1495 Brezoycza opp, 1512 Prezovicha opp sub Nagkemlek, 1517 Brezoycza opp) 'aufgegangen in der späteren Ortschaft Kalnik'; Engel 2KÖ30 Brezovica = Kalnik (nagykemléki urad.); 1513 neighbours are the other Nagh Kemlek villages",manual
 3,Velike Sesvete,46.0524417,16.6726777,"Velike Sesvete (Mendzenth=Svi Sveti; Pavleš; cross-county, filed under Verőce)",manual
 1,Dimičkovina,45.6004089,17.1695172,Srednjovjekovno selo Dimičkovina kod Gornjeg Daruvara (Adamček: Gymelchfeld); Greben lordship,manual
 1,Bujovac,45.5928272,17.2237617,Bujovac (izgubljeno selo) kod Daruvara - Adamcek (Bwyowcz); priblizno,manual
@@ -1046,7 +1046,7 @@ county,query,lat,lon,display_name,source
 1,Bijela kod Sirača,45.5627565,17.2903219,"Bijela kod Siraca - benediktinska opatija Bijela (Buturac); census Jelye drzala Abbatia bellensis 1517 (prije kralj) - priblizno, imanje opatije",manual
 1,Kerhevina kod Bijele Stijene,45.3600000,17.2200000,"Kerhevina (Palosfalvi: posjed obitelji Kerhen in the region of Fejerko""=Bijela Stijena; census holders Kerhen); nestalo"," priblizno""",manual
 4,Velika Gorica,45.6986438,16.0696398,Gorycza Maiori - Heller Zagrabiensis M-Z izravno: 1574 Gorycza Maiori...1806/08 Mala/Velika-Goricza...1973 Velika Gorica,manual
-1,Radešić,46.0970177,16.2925113,Radessych - Pavles: vesnikat Veliki Kalnik (Persinovec-Djurinovec-Radesic) kraj rijeke Lonje; blizu vec geokodiranog Djurinovca i Rovaca,manual
+1,Radešić,46.0970177,16.2925113,"Radešić - Engel (Engel2021) 7KÖ130 Radesics = Radešić, Heller Var. 135, nagykemléki urad. 1517-1520; our 1533 neighbours Gywrynowcz (Đurinovec, 13KÖ130), Persynoucz, Lwbewschycza (Ljubešćica). Pavles: vesnikat Veliki Kalnik (Persinovec-Djurinovec-Radesic)",manual
 2,Lestakovec kod Ludbrega,46.2860000,16.4060000,Lesthakowcz+Berethyncz+Tharnowcz - Adamcek: okolica Varazdina (Lestakovec); centroid uz vec razlucene Berethyncz/Tharnowcz/Zwhodol pinove,manual
 1,Blagaj kod Svetog Petra Orehovca,46.1034469,16.5070258,"Blagay - Buturac zupa sv. Gjurgja 1334/1501; Palosfalvi Korosko vlastelinstvo; geokodiran Blagaj, Dedina, opcina Sv. Petar Orehovec (Kalnik klaster)",manual
 4,Mahovo,45.5648371,16.4082303,Mahowcz - Heller Zagrabiensis M-Z izravno: 1221 Maho locus...1598 Mahowschycza...1673 Mahouo...1973 Mahovo,manual
@@ -1064,7 +1064,7 @@ county,query,lat,lon,display_name,source
 2,Degidovec,45.86513915434154,16.05488488340873,"Egywdo Charkowcz - Heller Zagrabiensis A-L: 1439 Jegyudowcz, 1507 Jegwdowcz (Popisi 21), 1973 Degidovec; koordinate od korisnika",manual
 2,Gradec,45.9229065,16.4895691,Bwdyzlawcz/Dymytrowcz klaster - deli pravopis s vec riješenim Korythno-Kebel-Dymytrowcz (c1) -> Gradec; prihvaceno kao isti klaster,manual
 2,Mirkovec,46.0319444,16.2869444,Nassenyna/Naseuyna - Heller Comitatus Varasdiensis: mit Mirkovec erwahnt; koordinate od korisnika (46 01 55N 16 17 13E),manual
-2,Zadravec,46.1088889,15.9688889,Zadrowcz - Heller Comitatus Varasdiensis: Zadravec; koordinate od korisnika (46 06 32N 15 58 08E),manual
+2,Zadravec,46.1088889,15.9688889,"Zadravec - Engel (Engel2021) 1VD29 Zadravec (Zadrovc), Heller Var. 187, Verics (zadrovci) 1507-43; neighbours Orehowycza, Krysancz, Martyndol, Zabok; coordinates from user (46 06 32N 15 58 08E)",manual
 2,Bartolovec Žabnik,46.3038889,16.4438889,Sabnyk Zenthberthalam - Heller Comitatus Varasdiensis: Bartolovec Zabnik; koordinate od korisnika (46 18 14N 16 26 38E),manual
 2,Štefanec (okolica),46.2561111,16.4361111,"Cheperlyncz - Heller Comitatus Varasdiensis: mit Kelemen, Stefanec erwahnt; koordinate od korisnika (46 15 22N 16 26 10E)",manual
 2,Brlekovo,46.0769444,16.1419444,Wolyncz/Volyncz - Heller Comitatus Varasdiensis: approx Brlekovo; koordinate od korisnika (46 04 37N 16 08 31E),manual
@@ -1100,11 +1100,11 @@ county,query,lat,lon,display_name,source
 3,Virovitica,45.8331404,17.3853376,"Oppidum/Wreucze = Virovitica sama (Wereucze/Werewcze medieval spelling, Dominikanci i Franjevci)",manual
 1,Garešnica (okr. Gerzence),45.6361735,16.8617380,"Ramagawelge/Ramocsavolgye, posjed Raveni obitelji u kotaru Gerzence=Garesnica (Palosfalvi p.150-152)",manual
 1,Babinac kod Velike Pisanice,45.8266084,17.0527554,"Sanctus Benedictus = Szentbenedek = Babinac/Bedenik (Palosfalvi gazetteer + Veliki Grdevac monografija, Gordova/Raca klaster)",manual
-1,Ljubešćica,46.1567579,16.3977018,"Libewsthycza=Lwbewschycza, satelit Velikog Kalnika, drzao Egerwary ad Kemlek (Blagec 2017)",manual
+1,Ljubešćica,46.1567579,16.3977018,"Libewsthycza=Lwbewschycza, satelit Velikog Kalnika, drzao Egerwary ad Kemlek (Blagec 2017); Engel (Engel2021) 10KÖ30 Lyubescsica = Ljubešćica, Heller Var. 97, nagykemléki uradalom 1495-1520",manual
 1,Mala Pisanica,45.7810416,17.0145268,"Omnii Sancti = Omnium sanctorum, kod Male Pisanice, durdevecko-racanski klaster (Veliki Grdevac monografija, cit. Palosfalvi/Buturac)",manual
 1,Jazavica kod Novske,45.3189016,17.0584557,"Dragalen=Dragalyna, Buturac: odgovara Jazavici (ne Dragalicima 18.st.), gospostija opatije Bijela kod Siraca",manual
 1,Okučani (juzno od Bijele Stijene),45.2602183,17.1997528,Sancta Katharina - Buturac: zupa sv. Katarine juzno od Bijele Stijene prema Okucanima (Tiboldovina),manual
-1,Novska,45.3355559,16.9511436,Zenth Demetrius - Buturac: zupa Zenth Demether in Zemche odgovara danasnjoj zupi Novska,manual
+1,Novska,45.3355559,16.9511436,Zenth Demetrius - Buturac: zupa Zenth Demether in Zemche odgovara danasnjoj zupi Novska. NB Engel (Engel2021) 1KÖ67 has Szencseszentdemeter mezőváros = Jasenovac (and 3KÖ67 Szencse = Novska) - conflicting identification, left at Novska",manual
 1,Sveti Ivan Žabno,45.9464805,16.6055861,Hwzarcz (Husarec) - Pavles: negdje oko danasnjeg Zabna,manual
 1,Žabnica,45.9329421,16.6220159,"Sabnycza-in Markowcz = Zabnica, zupa Sv. Ivan Zabno (Buturac + Diplomatarium Crisiense + Palosfalvi gazetteer)",manual
 3,Bušetina (okolica Virovitice),45.8920790,17.3478503,"Zenthendree=Szentendre=Sv. Andrija, jedno od ~9 sela uzeg srednjovj. kotara Virovitica (Sisic), uz Busetinu/Bazje/Budrovac",manual
@@ -1247,3 +1247,10 @@ county,query,lat,lon,display_name,source
 2,Bušin,46.1450363,15.7771749,"Engel (Engel2021) 16VD4 Felsőbusin (var. Bosin) = Bušin (Pregrada), Heller Var. 22, nob. 1517-1598, in the Kostel estate group with Gorica (Pregrada); our 1543/1553/1554 entries are listed right after Kozthel-castrum and Gorycza sive Pregrada. Previously merged with Bela/Ivanec by spelling similarity",manual
 2,Martyndol (kod Orehovice kod Bedekovčine),46.1014693,15.9757103,"FUZZY - not in Engel; 1543-1596 always listed with Orehowycza (Orehovica), Zadrowcz (Zadravec), Marthyncz (Martinci = Martinec Orehovečki), Komor, Graberye, Borychewcz - Engel group VD29 (Bedekovčina). Previously pinned at Boričevec Toplički (Varaždinske Toplice), a name match on 'Borychewcz, Marthyndoll' (1596). Pinned at Orehovica",manual
 2,Graberje (Mihovljan),46.1368752,15.9905086,"Engel (Engel2021) 8VD6 Graberje, Heller Var. 52, krapinai uradalom 1506-1514 - Suselics 1543; in every list 1543-1568 our entry is next to Ferkwlowcz (Engel 12VD7 Ferkuljevec = Frkuljevec Mihovljanski, ~1.5 km away), Komor and Orehowycza. Pinned at the Graberje toponym (stream) at Mihovljan. Previously auto-matched to Grabe (Bedekovčina)",manual
+1,Brezovac Subocki (Zombathel),45.3849241,17.0651291,"Engel (Engel2021) 6KÖ67 Szombathely mezőváros = Brezovac Subocki (castle 7KÖ67 'Subocki grad'), Szencsei 1441-1517, in the Szencse (Novska) estate group with Kozacsina, Mindszent (Voćarica N), Peklence (Paklenica); our 1495/1507/1517 neighbours Zemche, Kozachyna, Myndzenth, Peklenycze match. Previously pinned at Subotica Podravska (Koprivnica)",manual
+1,Dragatyn (kod Novske),45.3355559,16.9511436,"FUZZY - not in Engel or Heller; our 1507 entry is listed with Zenth Demetrius, Myndzenth, Rosenyk, Therzthenycze (Trstenica) and Zombathel, i.e. the Szencse (Novska) estate (Engel group KÖ67). Previously pinned at Draganec near Čazma. Pinned at Novska",manual
+1,Roždanik (Rosenyk),45.3112182,17.0804914,"Engel (Engel2021) 1KÖ152 Rosecsnik (var. Rosenik) = Roždanik (Novska), Kasztellánfi 1419-1517; same Engel group as Komarin ('Roždanik D: Kamare'), our 1495 neighbour Komaryn; also listed with Peklencze, Therzthenycze (Trstenica), Maykowcz. Previously pinned at Rašenica (Grubišno Polje) by name only",manual
+1,Kozarice (Kozachyna),45.3877900,16.9655508,"Engel (Engel2021) 5KÖ67 Kozacsina = Kozarice (Novska), Szencsei 1492-1517, Szencse estate group with Szombathely (Brezovac Subocki), Peklence (Paklenica); our neighbours Zemche, Zombathel, Peklenycze",manual
+1,Kozachyna-waywodatus (kod Kozarica),45.3877900,16.9655508,"FUZZY - a district (waywodatus superior/inferior) of Kozachyna = Kozarice (Engel 5KÖ67); pinned at Kozarice",manual
+1,Campus (Čazma),45.7483719,16.6132008,"FUZZY - not in Engel/Heller; 1513 'Campus' and 1520 'Campus-Sancta Maria Virginis in Campo' are listed inside the run of Casma/Chasma rows (r2786-2800, r5009-5025), so a part or church estate of Čazma, not Jakuševec (Zagreb) as pinned before; pinned at Čazma town",manual
+1,Bednye (kod Velikog Bukovca),46.2965260,16.7216348,"FUZZY - was pinned at Kapela near Bjelovar, wrong: always listed with Kothnyak (Kutnjak), Othok, Jemryhowcz, Kapolna/Dubowycza (Kapela Podravska, Dubovica), Karlowcz; 1582/1596 'Bednye seu Bwkowcz/Bukoucz'. Engel group KÖ125 (Bednya estate) holds Bednyaszentpéter = Petar Ludbreški (our Bedna), Kapela Podravska, Dubovica and Bukovec Veliki/Mali; pinned at Veliki Bukovec",manual

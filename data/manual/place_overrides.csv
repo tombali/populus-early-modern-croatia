@@ -124,7 +124,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3637,pavles_1697,Zenthmyklos,Donji Miklouš
 3715,pavles_1740,Zobothycza,Subotica Podravska
 3719,pavles_1740,Zobothycza,Subotica Podravska
-3722,pavles_1745,Zombathel,Subotica Podravska
+3722,pavles_1745,Zombathel,Brezovac Subocki (Zombathel),0
 383,pavles_188,Bwdrowcz,Gudovec
 389,pavles_188,Bwdrowcz,Gudovec
 390,pavles_188,Bwdrowcz,Gudovec
@@ -873,7 +873,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3854,zyrch,Zyrch,Sirač
 1770,lesnekheg,Lesnekheg,Lještani
 2004,megwrechyeopp,Megwrechye-oppidum,Međurić
-2163,narth,Narth,Narta,1
+2163,narth,Narth,Narta,0
 3845,zygeth,Zygeth,Sziget,1
 3568,zenthlaczlo,Zenth Laczlo,Ladislav Sokolovački,1
 2611,prykray,Prykray ad Zenth Gergwara,Prikraj Križevački
@@ -881,10 +881,10 @@ place_id,group_key,canonical_name,modern_place,needs_review
 504,chelycze,Chelycze,Chelycze (kod Orahovice),1
 505,chelycze,Chelycze,Chelycze (kod Orahovice),1
 653,chelycze,Chelycze,Chelycze (kod Orahovice),1
-3801,ztruga,Ztruga,Hlebine,1
-3802,ztruga,Ztruga,Hlebine,1
-3814,ztruga,Ztruga,Hlebine,1
-3816,ztruga,Ztruga,Hlebine,1
+3801,ztruga,Ztruga,Hlebine,0
+3802,ztruga,Ztruga,Hlebine,0
+3814,ztruga,Ztruga,Hlebine,0
+3816,ztruga,Ztruga,Hlebine,0
 3847,zylagzenthgyergh,Zylagh Zenthgyergh,Szilágyszentgyörgy,1
 3850,zylagzenthgyergh,Zylagh Zenthgyergh,Szilágyszentgyörgy,1
 2725,razossya,Razossya,Račeša
@@ -934,7 +934,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1407,kamechecz,Kamechecz ad Nagh Kemlek,Veliki Kalnik,1
 1410,kamechecz,Kamechecz ad Nagh Kemlek,Veliki Kalnik,1
 1411,kamechecz,Kamechecz ad Nagh Kemlek,Veliki Kalnik,1
-358,brezoychakemlek,Brezoycha ad Nagh Kemlek,Brezovica Kalnička,1
+358,brezoychakemlek,Brezoycha ad Nagh Kemlek,Kalnik,0
 89,babynschynakoren_h,Babynschyna  Koren,Babinac Ivanski
 90,babynschynakoren_h,Babynschyna  Koren,Babinac Ivanski
 106,banowczgorycza_h,Banowcz  Gorycza,Gorica Miholečka
@@ -1136,13 +1136,13 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1431,karlovec_lud,Karlowcz,Karlovec Ludbreški,1
 1432,karlovec_lud,Karlowcz,Karlovec Ludbreški,1
 1433,karlovec_lud,Karlowcz,Karlovec Ludbreški,1
-1434,karlovec_lud,Karlowcz,Karlovec Ludbreški,1
+1434,karlovec_lud,Karlowcz,Karlovec Ludbreški,0
 982,gorbonok,Gorbonok Drawamelleke,Kloštar Podravski,
 983,gorbonok,Gorbonok Drawamelleke,Kloštar Podravski,
 3187,waska_inf,Waska Inferior,Vaška,
 3190,waska_zagy,Waska ad Zagyowcz,Vaška,1
-2799,rosenyk,Rosenyk,Rašenica,
-2801,rosenyk,Rosenyk,Rašenica,
+2799,rosenyk,Rosenyk,Roždanik (Rosenyk),0
+2801,rosenyk,Rosenyk,Roždanik (Rosenyk),0
 2804,rosenyk,Rosenyk,Rašenica,
 911,fodrovec_c1,Fodrowcz,Fodorovec,
 914,fodrovec_c1,Fodrowcz,Fodorovec,
@@ -1192,7 +1192,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2409,pakrac_sup,Pekercz-waywodatus superior,Pakrac,
 2413,pakrac_sup,Pekercz-waywodatus superior,Pakrac,
 2740,reche_a,Reche,Rovišće,
-573,krestelovac,Chrysthalowcz-cum provincia et pertinentiis,Kreštelovac,1
+573,krestelovac,Chrysthalowcz-cum provincia et pertinentiis,Kreštelovac,0
 2741,reche_supp,Reche-Suppanatus,Rovišće,1
 2809,reche_supp,Reche-Suppanatus,Rovišće,1
 2742,reche_vay,Reche-Vayuodatus,Rovišće,1
@@ -1292,7 +1292,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 691,derze_c3,Derze,Virovitica (imanje Derže),1
 690,derze_c3,Derze,Virovitica (imanje Derže),1
 868,felsew_bakwa,Felsew Bakwa,Špišić Bukovica,1
-895,felsew_bakwa,Felsew Bakwa,Špišić Bukovica,1
+895,felsew_bakwa,Felsew Bakwa,Špišić Bukovica,0
 3557,zenth_jacab,Zenth Jacab,Čazma (izgubljeno selo blizu Čazme),1
 3556,zenth_iwan,Zenth Iwan cum Krysnychya,Ivanec Križevački,1
 3554,zenth_iwan,Zenth Iwan cum Krysnychya,Ivanec Križevački,1
@@ -1316,7 +1316,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3571,zenthlelek_duhovi,Zenth Lewlek,Duhovi,1
 3122,twtwsewyna_topolovac,Twtwsewyna superior,Topolovac,1
 3619,zenthlazlo_tomasica,Zenthlazlo,Vlaislav (Zenthlazlo),0
-128,sib128,Bednye,Kapela,1
+128,sib128,Bednye,Bednye (kod Velikog Bukovca),1
 891,sib891,Felso Czesmycze,Čazma,1
 3621,sib3621,Zenthlelek cum pertinentiis,Duhovi,1
 514,sib514,Cherbenye - Lwkawecz,Lukavec,1
@@ -1357,19 +1357,19 @@ place_id,group_key,canonical_name,modern_place,needs_review
 660,sib2_660,Czerowycza ad Zenth Gerghwara,Đurđevac,1
 856,sib2_856,Farkasowcz,Petrovina,1
 658,sib2_658,Czerowycza Zenth Iwan ad Zenth Gergerwara,Đurđevac,1
-129,sib2_129,Bednye cum pertinentiis,Kapela,1
+129,sib2_129,Bednye cum pertinentiis,Bednye (kod Velikog Bukovca),1
 2615,sib2_2615,Procurancia domini episcopi,Stara Kapela,1
 2397,sib2_2397,Paulosancz - Bresowcz,Breza,1
 364,sib2_364,Brezthowcz - Dechyna,Brezovec,1
 3001,sib2_3001,Temerye - Czezarowcz,Miletinec,1
-131,sib2_131,Bednye seu Bwkowcz,Kapela,1
+131,sib2_131,Bednye seu Bwkowcz,Bednye (kod Velikog Bukovca),1
 976,sib2_976,Glokosowcz - Mylethynch,Miletinec,1
 2823,sib2_2823,Sabnycza - Mindchenth,Sveti Ivan Žabno,1
 3102,sib2_3102,Trachyncz ad Achyna,Voćin,1
 1406,sib2_1406,Kamarya - Melesocz,Čaire,1
 370,sib2_370,Brezyna,Čaklovac,1
 242,sib2_242,Blasewerh ad Achyna,Voćin,1
-3563,sib2_3563,Zenth Kerest - Sanctus Crux,Križ,1
+3563,sib2_3563,Zenth Kerest - Sanctus Crux,Križ,0
 3258,sib2_3258,Wgrynowcz - Markowcz,Markovac,1
 516,sib3_516,Cherchan ad Gemlech,Graberje Ivaničko,1
 2619,sib3_2619,Provinica domini episcopi,Stara Kapela,1
@@ -1377,7 +1377,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3101,sib3_3101,Trachyncz,Voćin,1
 2188,sib3_2188,Nova Villa sub Gemlech,Graberje Ivaničko,1
 3036,sib3_3036,Thermchan ad Gemlech,Graberje Ivaničko,1
-130,sib3_130,Bednye seu Bukoucz,Kapela,1
+130,sib3_130,Bednye seu Bukoucz,Bednye (kod Velikog Bukovca),1
 1490,sib3_1490,Kochan,Kučan,1
 835,sib3_835,Egwdowcz - Chargowcz - Polyana,Poljana,1
 1542,sib3_1542,Kordwssowcz - Pethrossowcz,Petruševec,1
@@ -1394,7 +1394,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2384,sib3_2384,Panynch - Chernech - Antholowcz - Thremech,Crnac,1
 68,sib3_68,Antholocz - Ramyncz - Chernecz - Thremecz,Crnac,1
 1955,sib3_1955,Martinowcz,Lipa kod Slatine,1
-869,sib3_869,Felsew Bakwa cum pertinentiis,Špišić Bukovica,1
+869,sib3_869,Felsew Bakwa cum pertinentiis,Špišić Bukovica,0
 3055,sib3_3055,Thersych-oppidum ad Okych,Tržić (Thersych),0
 1977,sib3_1977,Maryncz,Jakuševec,1
 3090,sib3_3090,Thwran-castrum cum pertinentiis,Turanj,1
@@ -1459,7 +1459,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 395,audit_395,Bwdyndol - Hansewcz,Budinščina - Pomnerovac,1
 518,audit_518,Cheresnye,Vidovec,1
 519,audit_519,Cheresnye,Vidovec,0
-394,audit_394,Bwdyndoll,Budinščina - Pomnerovac,1
+394,audit_394,Bwdyndoll,Budinščina - Pomnerovac,0
 397,audit_397,Bwdyndoll,Budinščina - Pomnerovac,1
 2550,audit_2550,Pomperowcz,Budinščina - Pomnerovac,1
 2551,audit_2551,Pomperowcz,Budinščina - Pomnerovac,1
@@ -1486,7 +1486,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 712,audit_712,Dobrawa ad Lythwuanych,Dubrava Samoborska Zagrebačka Dubrava,1
 713,audit_713,Dobrawa villa ad Lythwanych,Dubrava Samoborska Zagrebačka Dubrava,1
 1724,ladislawcz_fix,Ladislawcz,Ladislavec,1
-2853,sanctus_crux_kriz,Sanctus Crux,Križ,1
+2853,sanctus_crux_kriz,Sanctus Crux,Križ,0
 1812,loky_luka,Loky,Luka,1
 3815,ztrwga_hlebine,Ztrwga,Hlebine,1
 867,felsewbakwa_spisic_c1,Felsew Bakwa,Špišić Bukovica,1
@@ -1581,7 +1581,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 6,adamowcz_haganj,Adamoucz,Haganj,1
 8,adamowcz_haganj,Adamowcz,Haganj,1
 916,foryanowcz_prascevac,Foryanowcz,Prašćevac,1
-472,campus_jakusevec,Campus,Jakuševec,1
+472,campus_jakusevec,Campus,Campus (Čazma),1
 1775,lestchancz_caglic,Lestchancz - Palynowcz ad Belam,Čaglić,1
 2773,rogaryewcz_babinac,Rogaryewcz,Babinac,1
 2774,rogaryewcz_babinac,Rogaryowcz,Babinac,1
@@ -1791,7 +1791,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2753,remethe_podgaric,Remethe,Remethe (kod Orahovice),1
 421,bwyancz_paruzevac,Bwyancz,Paruževac,1
 224,bezchyanowcz_sesvete,Bezchyanowcz,"Velike Sesvete",1
-750,dragatyn_draganec,Dragatyn,Draganec,1
+750,dragatyn_draganec,Dragatyn,Dragatyn (kod Novske),1
 1050,grayan_cvrstec,Grayan,Grana (Grayan),0
 3242,wethech_ferdinandovac,Wethech,Ferdinandovac,1
 529,chernesoucz_crncevec,Chernesoucz,Črnčevec,1
@@ -1980,8 +1980,8 @@ place_id,group_key,canonical_name,modern_place,needs_review
 950,gedrovec_c1,Gedrocz,Gedrovec,1
 1902,lisicinci_c1,Lyzychyncz,Lisičinci,1
 684,deca_c3,Decze,Deča,1
-1576,kozacsina_c1,Kozachyna,Kozacsina,1
-1695,kozacsina_c1,Kozachyna,Kozacsina,1
+1576,kozacsina_c1,Kozachyna,Kozarice (Kozachyna),0
+1695,kozacsina_c1,Kozachyna,Kozarice (Kozachyna),0
 92,bagyanovc_c1,Baganoz,Badljevina,1
 1374,jelye_c1,Jelye,Bijela kod Sirača,1
 1376,jelye_c1,Jelye,Bijela kod Sirača,1
@@ -2009,7 +2009,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2698,garesnica_c1,Ramagawelge,Garešnica (okr. Gerzence),1
 621,crethyn_c1,Crethyn in Dobrachwcha,Crethyn (zapadno od Daruvara),1
 2851,babinac_c1,Sanctus Benedictus,Stare Plavnice (Sanctus Benedictus),0
-1793,ljubescica_c1,Libewsthycza,Ljubešćica,1
+1793,ljubescica_c1,Libewsthycza,Ljubešćica,0
 2265,mala_pisanica_c1,Omnii Sancti,Mala Pisanica,1
 745,jazavica_c1,Dragalen,Jazavica kod Novske,1
 2840,okucani_c1,Sancta Katharina,Okučani (juzno od Bijele Stijene),1
@@ -2023,9 +2023,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2296,vrbovec_c2,Orbowcz,Vrbovec,1
 431,bisag_c4,Bygzad-citra Lonyam,Bisag,1
 1001,velikagorica_c4,Gorycza Maiori,Velika Gorica,1
-2657,radesic_c1,Radessych,Radešić,1
-1577,kozacsina_c1,Kozachyna-waywodatus inferior,Kozacsina,1
-1578,kozacsina_c1,Kozachyna-waywodatus superior,Kozacsina,1
+2657,radesic_c1,Radessych,Radešić,0
+1577,kozacsina_waywodatus_c1,Kozachyna-waywodatus,Kozachyna-waywodatus (kod Kozarica),1
+1578,kozacsina_waywodatus_c1,Kozachyna-waywodatus,Kozachyna-waywodatus (kod Kozarica),1
 1779,lestakovec_klaster_c2,Lesthakowcz-Berethyncz-Tharnowcz,Lestakovec kod Ludbrega,1
 232,blagaj_svpetrorehovec_c1,Blagay,Blagaj kod Svetog Petra Orehovca,1
 1910,mahovo_c4,Mahowcz,Mahovo,1
@@ -2055,7 +2055,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2166,mirkovec_c2,Nassenya,Mirkovec,1
 3409,zadravec_c2,Zadrok,Zadravec,1
 3410,zadravec_c2,Zadroucz,Zadravec,1
-3411,zadravec_c2,Zadrowcz,Zadravec,1
+3411,zadravec_c2,Zadrowcz,Zadravec,0
 2826,bartolovecabnik_c2,Sabnyk Zenthberthalam,Bartolovec Žabnik,0
 509,cheperlyncz_stefanec2_c2,Cheperlyncz,Štefanec (okolica),1
 515,cheperlyncz_stefanec2_c2,Cherbyncz,Štefanec (okolica),1
@@ -2107,7 +2107,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3840,pavles_1755,Zotezka,Sutinske Toplice,0
 3413,zagorya_c1,Zagorya,Belec,1
 554,chezmycza_zenthiwan_c1,Chezmycza Zenth Iwan,Čazma,1
-124,sib124,Bedenye,Kapela,1
+124,sib124,Bedenye,Bednye (kod Velikog Bukovca),1
 3583,zenthmyhal_c2b,Zenth Myhal,Mihovljan,1
 3836,zopia,Zopya,Sopje,0
 522,chernecz3,Chernecz,Crnac,0
@@ -2281,9 +2281,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1439,kebel_c1,Kebel,Kabel,0
 1176,hrastina_c1,Hrastina,Rastovac (Hrastina),1
 1184,hrastina_c1,Hrastina,Rastovac (Hrastina),1
-597,klokochowcz_c1,Klokochowcz,Klokocevac,1
-1462,klokochowcz_c1,Klokochowcz,Klokocevac,1
-1463,klokochowcz_c1,Klokochowcz,Klokocevac,1
+597,klokochowcz_c1,Klokochowcz,Klokocevac,0
+1462,klokochowcz_c1,Klokochowcz,Klokocevac,0
+1463,klokochowcz_c1,Klokochowcz,Klokocevac,0
 1464,klokowcz_c1,Klokowcz,Klokocevac,1
 2837,sveta_klara,Zenth Clara,Czazma,1
 3535,sveta_klara,Zenth Clara,Czazma,1
@@ -2457,7 +2457,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 17,alberthowyna_c1,Alberthowyna,Subocka (Alberthowyna),1
 1620,krakowcz_c1,Krakowcz,Kračevec,1
 2850,sanctus_martinus_okich_c4,Sancti Martinus,Sveti Martin pod Okićem,1
-2471,pinchowcz_c1,Pinchowcz,Pinchowcz (Finčevec),1
+2471,pinchowcz_c1,Pinchowcz,Pinchowcz (Finčevec),0
 2659,racica_sv_stjepan,Rachycza Zenth Istwan,Račica sv. Stjepan (kod Bačkovice),1
 561,chowkowyna_c1,Chowkowyna,Chowkowyna (kod Kajgane),1
 562,chowkowyna_c1,Chowkowyna,Chowkowyna (kod Kajgane),1
@@ -2468,3 +2468,5 @@ place_id,group_key,canonical_name,modern_place,needs_review
 413,bwssyn_busin,Bwssyn,Bušin,0
 415,bwssyn_busin,Bwssyn,Bušin,0
 1025,graberye_mihovljan,Graberye,Graberje (Mihovljan),0
+2804,rosenyk,Rosenyk,Roždanik (Rosenyk),0
+471,campus_jakusevec,Campus,Campus (Čazma),1
