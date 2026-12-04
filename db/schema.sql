@@ -108,8 +108,11 @@ CREATE TABLE place_authority (
     needs_review   INTEGER,            -- 1 = fuzzy/conflicting, confirm by hand
     lat            REAL,               -- geocoded from modern_place (OSM/Nominatim)
     lon            REAL,
-    hide_from_map  INTEGER DEFAULT 0   -- 1 = not a settlement (fiscal estate-lump
+    hide_from_map  INTEGER DEFAULT 0,  -- 1 = not a settlement (fiscal estate-lump
                                        -- heading, e.g. "Bona-*"); excluded from map
+    confirmed      INTEGER DEFAULT 0   -- 1 = set green by a curator override
+                                       -- (needs_review 0 in place_overrides.csv);
+                                       -- the map then ignores modern_uncertain
 );
 
 CREATE TABLE place_crosswalk (

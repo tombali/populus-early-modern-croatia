@@ -2724,7 +2724,7 @@ entry_id,source_row,campaign_id,county_id,district_id,place_id,person_id,settlem
 2723,2724,9,1,109,3768,703,,,,60,,,,,,2,,,,
 2724,2725,9,1,109,1766,3822,,,,60,,,,,,6,,,,
 2725,2726,9,1,109,3363,,,,,60,,,,,,8,,,,
-2726,2727,9,1,109,3367,,,,,60,,,Dominus,Biskup zagrebački (Episcopus Zagrabiensis),,26,,,,
+2726,2727,9,1,109,3870,,,,,60,,,Dominus,Biskup zagrebački (Episcopus Zagrabiensis),,26,,,,
 2727,2728,9,1,109,1242,,,,,60,,,,Nobiles unius sessionis,,72,,,,
 2728,2729,9,1,109,2062,,,,,60,,,,,,258,,,,
 2729,2730,9,1,109,3448,,,,,60,,,,,,156,,,,
@@ -4944,7 +4944,7 @@ entry_id,source_row,campaign_id,county_id,district_id,place_id,person_id,settlem
 4943,4947,12,1,111,1887,3822,,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,,,,15,,,,
 4944,4948,12,1,111,3364,,,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,,,,2,,,,
 4945,4949,12,1,111,3113,264,,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,,,,2,,,,
-4946,4950,12,1,111,3367,,,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,Dominus,Biskup zagrebački (Episcopus Zagrabiensis)*,,33,,,,1
+4946,4950,12,1,111,3870,,,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,Dominus,Biskup zagrebački (Episcopus Zagrabiensis)*,,33,,,,1
 4947,4951,12,1,111,1253,,provincia,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,nobiles unius sessionis,,,165,,,,
 4948,4952,12,1,111,2063,3569,,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,Dominus,,,252,,,,
 4949,4953,12,1,111,3447,3569,,Episcopatus Zagrabiensis / Provincia Iwanych,,50,,,Dominus,,,161,,,,

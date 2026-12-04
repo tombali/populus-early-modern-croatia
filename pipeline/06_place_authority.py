@@ -256,6 +256,9 @@ def main():
             needs_review = 1
         elif nr_override == "0":
             needs_review = 0
+        # confirmed = a curator checked this place against the sources and set
+        # it green; the map then ignores the compilers' "?" on its spellings.
+        confirmed = 1 if nr_override == "0" else 0
 
         lat, lon = geocode.get(("exact", cid, exact_geocode_key(modern)),
                                geocode.get((cid, geocode_key(modern)), ("", "")))
@@ -279,7 +282,7 @@ def main():
 
         auth_rows.append([aid, canonical_name, modern, cid, len(members),
                           sum(m["n_entries"] for m in members), method,
-                          needs_review, lat, lon, hide_from_map])
+                          needs_review, lat, lon, hide_from_map, confirmed])
         for m in members:
             cross_rows.append([m["place_id"], m["historical_name"], cid, aid,
                                method, needs_review])
@@ -312,7 +315,8 @@ def main():
         w = csv.writer(fh)
         w.writerow(["authority_id", "canonical_name", "modern_place",
                     "county_id", "n_variants", "n_entries", "method",
-                    "needs_review", "lat", "lon", "hide_from_map"])
+                    "needs_review", "lat", "lon", "hide_from_map",
+                    "confirmed"])
         w.writerows(auth_rows)
     with open(CROSSWALK_CSV, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)

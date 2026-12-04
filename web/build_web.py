@@ -45,6 +45,7 @@ def build():
         SELECT pa.authority_id AS id, pa.canonical_name AS name,
                COALESCE(pa.modern_place, '') AS modern, pa.county_id AS county,
                pa.lat AS lat, pa.lon AS lon, pa.needs_review AS review,
+               COALESCE(pa.confirmed, 0) AS confirmed,
                MAX(COALESCE(pl.modern_uncertain, 0)) AS uncertain
         FROM place_authority pa
         LEFT JOIN place_crosswalk x ON x.authority_id = pa.authority_id
@@ -63,7 +64,10 @@ def build():
         cty = r["county"]
         if r["lat"] is not None:
             lat, lon = r["lat"], r["lon"]
-            tier = 1 if (r["review"] or r["uncertain"]) else 0   # yellow / green
+            # yellow if flagged, or if the compilers put a "?" on a spelling
+            # and no curator has since confirmed the place against the sources
+            uncertain = r["uncertain"] and not r["confirmed"]
+            tier = 1 if (r["review"] or uncertain) else 0        # yellow / green
         else:
             i = seen.get(cty, 0)
             seen[cty] = i + 1
