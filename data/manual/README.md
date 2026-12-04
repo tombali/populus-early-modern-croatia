@@ -62,6 +62,25 @@ place_id,group_key,canonical_name,modern_place
 1234,not-sisak-something-else,Something Else,
 ```
 
+## `place_splits.csv`
+
+Splits a raw place spelling that mixes two different places, by moving single
+source rows onto a new historical name before the dimensions are built
+(`pipeline/02_clean_split.py`). Use it when `place_overrides.csv` cannot help
+because the wrong entries share one `place_id`. Columns:
+
+| column | required | meaning |
+|---|---|---|
+| `source_row` | yes | the entry's `source_row` (1-based Excel data row) |
+| `historical_name` | yes | new spelling for that row; pick a name no raw spelling uses, e.g. `Thoplycza (Skarica)` |
+| `note` | no | why the row was moved |
+
+Each new name becomes a new place in `places.csv`. `pipeline/03_build_dimensions.py`
+numbers these places **after** all ordinary places, in the order of first
+appearance in this file, so a split never renumbers an existing `place_id`.
+Only append rows here; then give the new `place_id` a row in
+`place_overrides.csv`. Re-run from step 02 (`python pipeline/run_all.py`).
+
 ## `code_overrides.csv`
 
 Overrides the automatic canonical grouping of the controlled vocabularies

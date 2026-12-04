@@ -10,7 +10,7 @@ import csv
 import re
 
 from common import (CLEAN_ROWS_CSV, PARSE_ISSUES_CSV, RAW_CSV, ensure_dirs,
-                    norm_ws)
+                    load_place_splits, norm_ws)
 
 # --- county aliases: repair malformed source values (name -> name, latin) ---
 # The source has one row reading only "Zagrebčka" (truncated, no Latin gloss),
@@ -171,6 +171,7 @@ def main():
     ensure_dirs()
     with open(RAW_CSV, encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
+    splits = load_place_splits()
 
     with open(CLEAN_ROWS_CSV, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=CLEAN_HEADERS)
@@ -181,6 +182,8 @@ def main():
             ttype, forint, denar, rnote = parse_tax(row["tax_raw"], sr)
             cname, clatin, prov = parse_county(row["county_raw"], sr)
             place, stype = parse_place(row["place_raw"], sr)
+            if sr in splits:  # manual split of a mixed spelling
+                place = splits[sr]
             modern, muncert = parse_modern(row["modern_place_raw"], sr)
             taxable, tuncert = parse_taxable(row["taxable_raw"], sr)
             aband, astatus = parse_abandoned(row["abandoned_raw"], sr)

@@ -22,6 +22,7 @@ DB_DIR = os.path.join(ROOT, "db")
 RAW_CSV = os.path.join(RAW_DIR, "tax_lists_raw.csv")
 CLEAN_ROWS_CSV = os.path.join(INTERIM_DIR, "clean_rows.csv")
 PARSE_ISSUES_CSV = os.path.join(INTERIM_DIR, "parse_issues.csv")
+PLACE_SPLITS_CSV = os.path.join(ROOT, "data", "manual", "place_splits.csv")
 
 # Column order of the raw dump (source col 14 is empty and dropped).
 RAW_HEADERS = [
@@ -41,6 +42,22 @@ RAW_HEADERS = [
     "abandoned_raw",       # col 12
     "title_raw",           # col 13
 ]
+
+
+def load_place_splits():
+    """-> {source_row: new historical_name} from data/manual/place_splits.csv.
+
+    Moves single source rows off a raw place spelling that mixes two different
+    places. Order of first appearance is kept (03 numbers split places in it).
+    """
+    import csv
+    out = {}
+    if os.path.exists(PLACE_SPLITS_CSV):
+        with open(PLACE_SPLITS_CSV, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r["source_row"].strip() and r["historical_name"].strip():
+                    out[r["source_row"].strip()] = r["historical_name"].strip()
+    return out
 
 
 def ensure_dirs():

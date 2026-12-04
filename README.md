@@ -264,7 +264,7 @@ pipeline/       the ETL steps (stdlib-only; xlrd for the one read step)
 data/raw/       verbatim CSV dump of the .xls (+ source_row)
 data/interim/   cleaned rows, parse_issues.csv, code_merge_suggestions.csv
 data/clean/     one CSV per schema table (the CSV source of truth)
-data/manual/    curation inputs: place/code/person_overrides, geocode_cache
+data/manual/    curation inputs: place/code/person_overrides, place_splits, geocode_cache
 db/schema.sql   star-schema DDL, indexes, analysis views
 db/tax_lists.sqlite   built database (rebuildable any time)
 docs/           data dictionary + methodology/codebook
@@ -354,7 +354,7 @@ Rebuild the database-driven pages with `python web/build_web.py` and
 Automatic variant merging is high-precision but not infallible, so low-
 confidence groups are flagged `needs_review = 1` and are fully editable:
 
-- **Places** → `data/manual/place_overrides.csv`
+- **Places** → `data/manual/place_overrides.csv` (and `place_splits.csv` to move single entries off a mixed spelling)
 - **Code lists** → `data/manual/code_overrides.csv`
 
 An override both *merges* items the algorithm kept apart and *splits* items it

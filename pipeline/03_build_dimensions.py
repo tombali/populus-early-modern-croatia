@@ -8,7 +8,7 @@ import csv
 import os
 from collections import Counter, defaultdict
 
-from common import CLEAN_DIR, CLEAN_ROWS_CSV, ensure_dirs
+from common import CLEAN_DIR, CLEAN_ROWS_CSV, ensure_dirs, load_place_splits
 from glosses import (INSTITUTION_GLOSS, SETTLEMENT_TYPE_GLOSS, STATUS_GLOSS,
                      TITLE_GLOSS)
 
@@ -65,7 +65,14 @@ def main():
         if r["modern_uncertain"] == "1" or (r["modern_place"] == "" and
                                             r["modern_uncertain"] == "1"):
             uncertain_by_place[k] = True
-    place_keys = sorted(place_keys)
+    # Places created by data/manual/place_splits.csv are numbered after all
+    # others, in file order, so a split never shifts an existing place_id
+    # (place_overrides.csv is keyed on place_id).
+    split_order = list(dict.fromkeys(load_place_splits().values()))
+    rank = {n: i for i, n in enumerate(split_order)}
+    place_keys = (sorted(k for k in place_keys if k[0] not in rank) +
+                  sorted((k for k in place_keys if k[0] in rank),
+                         key=lambda k: (rank[k[0]], k)))
     place_id = {k: i + 1 for i, k in enumerate(place_keys)}
     place_rows = []
     for k in place_keys:
