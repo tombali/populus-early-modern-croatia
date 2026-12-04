@@ -368,6 +368,10 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   237 ff. (via Hungaricana library)
 - Dezső Csánki, *Magyarország történelmi földrajza a Hunyadiak korában*, II.
   *Somogy vármegye* (Budapest, 1894)
+- Pál Engel, *Magyarország a középkor végén. Digitális térkép és adatbázis
+  a középkori Magyar Királyság településeiről* (CD-ROM, Budapest, 2001;
+  renewed edition "Engel2021", ELTE BTK / HUN-REN BTK TTI) — settlement
+  database (KOD, modern name, Heller references) used for identifications
 - Éva B. Halász & Suzana Miljan (eds.), *Diplomatarium comitum terrestrium
   Crisiensium (1274–1439)*, Subsidia ad historiam medii aevi Hungariae
   inquirendam 6 (Budapest–Zagreb, 2014)
