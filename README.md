@@ -364,12 +364,6 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 ## Literature used for place-name and location identification
 
 **Primary:**
-- Ivan Bojničić, "Kraljevske darovnice, odnoseće se na Hrvatsku. Iz
-  kraljevskih registraturnih knjiga 'Libri Regii'", *Vjesnik Kr.
-  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 7 (1905), 178 ff.,
-  237 ff. (via Hungaricana library)
-- Dezső Csánki, *Magyarország történelmi földrajza a Hunyadiak korában*, II.
-  *Somogy vármegye* (Budapest, 1894)
 - Pál Engel, *Magyarország a középkor végén. Digitális térkép és adatbázis
   a középkori Magyar Királyság településeiről* (CD-ROM, Budapest, 2001;
   renewed edition "Engel2021", ELTE BTK / HUN-REN BTK TTI) — settlement
@@ -383,9 +377,6 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   M–Z (Band 11/2, München 1980) (Die historischen Ortsnamen von Ungarn)
 - Georg Heller, *Comitatus Varasdiensis* (Die historischen Ortsnamen von
   Ungarn, Serie A, Band 8, München 1977)
-- Vjekoslav Klaić, "Popis ratne daće u Slavoniji godine 1543", *Vjesnik Kr.
-  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 9 (1907), 74–94 (via
-  Hungaricana library)
 - Magyar Nemzeti Levéltár Országos Levéltára, Diplomatikai Levéltár
   (DL) charter regests, searchable via Hungaricana
   (archives.hungaricana.hu, *Oklevelek*)
@@ -400,9 +391,6 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 - Ranko Pavleš, *Podravina u srednjem vijeku. Povijesna topografija
   srednjovjekovne Gornje Komarnice (ludbreška, koprivnička i đurđevečka
   Podravina)* (Meridijani, Koprivnica, 2013)
-- Frigyes Pesty, *Az eltűnt régi vármegyék* I (Budapest, 1880)
-- György Timár (ed.), *Királyi Sziget. Szigetvár várgazdaságának iratai
-  1546–1565* (Baranya török kori forrásai 1, Pécs, 1996)
 
 **Secondary:**
 - Josip Adamček, *Agrarni odnosi u Hrvatskoj od sredine XV do kraja XVII
@@ -420,6 +408,10 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 - Branko M. Begović Bego, *Pitomača kroz prošlost 1* (Pitomača, 2015)
 - Ozren Blagec, "Baltazar Alapić – slavonski podban i gospodar Velikog
   Kalnika", *Cris* XIX/1 (2017)
+- Ivan Bojničić, "Kraljevske darovnice, odnoseće se na Hrvatsku. Iz
+  kraljevskih registraturnih knjiga 'Libri Regii'", *Vjesnik Kr.
+  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 7 (1905), 178 ff.,
+  237 ff. (via Hungaricana library)
 - Josip Bösendorfer, *Crtice iz slavonske povijesti* (Osijek, 1910)
 - Branimir Brgles, "Kratki uvod u kasnosrednjovjekovnu zagrebačku
   toponimiju", *Kaj* 51, 5–6 (2018), 45–58
@@ -427,6 +419,8 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   *Starine* (HAZU) 59 (1984), 43–108
 - Robert Čimin, "Srednjovjekovno naselje Petrovac kod Virovitice", *Podravina*
   20/39 (2021), 203–216
+- Dezső Csánki, *Magyarország történelmi földrajza a Hunyadiak korában*, II.
+  *Somogy vármegye* (Budapest, 1894)
 - Vlatka Dugački & Krešimir Regan, "Rod Talovaca ili Talovačkih i njihova
   ostavština u Bjelovarsko-bilogorskoj županiji", *Radovi Zavoda za
   znanstvenoistraživački i umjetnički rad HAZU u Bjelovaru* 12 (2018), 139–157
@@ -443,6 +437,9 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   (2007–2014)
 - Vjekoslav Klaić, "Topografske sitnice", *Vjesnik Arheološkog muzeja u
   Zagrebu* 9/1 (1907), 185–193
+- Vjekoslav Klaić, "Popis ratne daće u Slavoniji godine 1543", *Vjesnik Kr.
+  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 9 (1907), 74–94 (via
+  Hungaricana library)
 - Pavao Krmpotić, "Povijesna toponimija Turopolja", *Folia Onomastica
   Croatica* 34 (2025), 59–82
 - Franjo Pajur, "Rakovec (Rokonuk) kao središnji posjed okolice", *Kaj*
@@ -489,8 +486,11 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   Bešenov sv. Benedikt, Račica i Gotalovec", *Zbornik Janković* 8–9 (2024)
 - Ranko Pavleš, "Srednjovjekovno vlastelinstvo Rača i posjed
   Sasovec/Tomaševec izdvojen iz njega", *Zbornik Janković* 10 (2025)
+- Frigyes Pesty, *Az eltűnt régi vármegyék* I (Budapest, 1880)
 - Hrvoje Petrić, *Selo Đelekovec: prilozi povijesti okoliša, društvene i
   gospodarske povijesti* (Meridijani, 2008)
+- Hrvoje Petrić, "O posjedima obitelji Brodarić (s posebnim osvrtom na
+  stariju povijest Jerešina/Herešina)", *Podravina* 9/18 (2010), 5–16
 - Kristina Rupert, *Topografija Požeške županije do 1526. godine*
   (Diplomski rad, Filozofski fakultet u Zagrebu, 2013; mentor Neven Budak)
 - Iva Salopek Bogavčić, *Na tragu imena – Putevima povijesnih toponima
@@ -505,6 +505,8 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   akademije (nastavak do 1526. godine)", *Zbornik Odsjeka za povijesne
   znanosti Zavoda za povijesne i društvene znanosti HAZU* 5 (1963), 533–578
 - Ferdo Šišić, *Županija virovitička u prošlosti* (Osijek, 1896)
+- György Timár (ed.), *Királyi Sziget. Szigetvár várgazdaságának iratai
+  1546–1565* (Baranya török kori forrásai 1, Pécs, 1996)
 - Milan Vrbanus, "Toponimija našičkog vlastelinstva prema izvorima iz prve
   četvrtine 18. stoljeća", *Povijesni prilozi* 21 (2002), 99–120
 - Kanonske vizitacije zagrebačke biskupije (unpublished parish visitation

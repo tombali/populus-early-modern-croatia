@@ -350,7 +350,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 349,Bresowycza,4,174,modern,0
 350,Brestowcz,1,173,manual,0
 351,Brestoycha,1,175,manual,0
-352,Brezewcze cum pertinentiis,1,176,manual,1
+352,Brezewcze cum pertinentiis,1,176,manual,0
 353,Brezoucz,1,177,modern,0
 354,Brezowcz,1,177,modern,0
 355,Brezowicza,4,174,modern,0
@@ -744,7 +744,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 743,Dool,4,380,manual,0
 744,Dorozlo Bakwa,1,350,manual,0
 745,Dragalen,1,390,manual,1
-746,Dragalyn ad Belam,1,391,manual,1
+746,Dragalyn ad Belam,1,391,manual,0
 747,Dragalyna,1,392,manual,1
 748,Draganychy,4,393,modern,0
 749,Draganychy ad Okych,4,393,modern,0
@@ -940,9 +940,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 939,Gardowa,1,486,manual,0
 940,Garyghnycze,1,487,manual,0
 941,Garygnycza,1,487,manual,0
-942,Gathalocz,1,488,manual,1
-943,Gathalovcz,1,488,manual,1
-944,Gathalowcz,1,488,manual,1
+942,Gathalocz,1,488,manual,0
+943,Gathalovcz,1,488,manual,0
+944,Gathalowcz,1,488,manual,0
 945,Gathalowcz,2,489,modern,0
 946,Gayancz,2,490,manual,1
 947,"Gayancz, Nedelyancz",2,491,singleton,0
@@ -1012,7 +1012,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1011,Gotaleryancz,1,522,singleton,0
 1012,"Gotalowcz, Zawersye",2,523,orthographic-exact,0
 1013,Gothalowch,2,489,modern,0
-1014,Gothalowcz,1,488,manual,1
+1014,Gothalowcz,1,488,manual,0
 1015,Gothalowcz,2,489,modern,0
 1016,"Gothalowcz, Zawersye",2,523,orthographic-exact,0
 1017,Gottaloucz,2,489,modern,0
@@ -1197,15 +1197,15 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1196,Hrusocz,1,610,manual,0
 1197,Hrusowcz,1,610,manual,0
 1198,Hrustopecowyna,1,611,manual,1
-1199,Hrwsewcz,4,612,manual,1
+1199,Hrwsewcz,4,612,manual,0
 1200,Hrwskopekowyna,1,613,manual,1
 1201,Hrwsowcz,1,610,manual,0
 1202,Hrwsowcz*,1,610,manual,0
-1203,Hrwssewcz,4,612,manual,1
+1203,Hrwssewcz,4,612,manual,0
 1204,Hrwssowcz,1,610,manual,0
-1205,Hrwssowcz,4,612,manual,1
-1206,Hrwssowcz ad Thopozka,4,612,manual,1
-1207,Hrwssowcz ad Topozka (predium),4,612,manual,1
+1205,Hrwssowcz,4,612,manual,0
+1206,Hrwssowcz ad Thopozka,4,612,manual,0
+1207,Hrwssowcz ad Topozka (predium),4,612,manual,0
 1208,"Hrwssowcz, Bwsthyncz",1,610,manual,0
 1209,Hrwzowcz-ad Gorbonok,1,610,manual,0
 1210,Hvm,1,588,manual,0
@@ -2369,8 +2369,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2368,Oztherwna,4,1116,modern,0
 2369,Ozwgo,1,1117,manual,0
 2370,Ozwgyo,1,1117,manual,0
-2371,"Ozwgyo, Zenthgergh",1,1118,manual,1
-2372,Ozwgyo-cum Zenthgeorgh,1,1119,manual,1
+2371,"Ozwgyo, Zenthgergh",1,1118,manual,0
+2372,Ozwgyo-cum Zenthgeorgh,1,1119,manual,0
 2373,Palata,1,1120,manual,1
 2374,Palatha,1,1120,manual,1
 2375,Palichna Zenthpeter,1,1121,manual,0
@@ -2740,7 +2740,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2739,Recchycza,4,1311,modern,0
 2740,Reche,1,1312,manual,0
 2741,Reche-Suppanatus,1,1313,manual,1
-2742,Reche-Vayuodatus,1,1314,manual,1
+2742,Reche-Vayuodatus,1,1314,manual,0
 2743,Rechycha,4,1311,modern,0
 2744,Rechycza,4,1311,modern,0
 2745,"Rechycza, Lwka",4,1315,singleton,0
@@ -2808,7 +2808,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2807,Roycha,1,1338,manual,0
 2808,Royche,1,1339,manual,0
 2809,Royche-supanatus,1,1313,manual,1
-2810,Royche-waywodatus,1,1314,manual,1
+2810,Royche-waywodatus,1,1314,manual,0
 2811,Rwchlewcz,1,1340,singleton,0
 2812,Rwdynwelge,2,1341,singleton,0
 2813,Ryeka,1,1342,manual,0
@@ -2839,7 +2839,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2838,Sancta Clara-area prope Zawam,4,1357,singleton,0
 2839,Sancta Elena,4,1358,manual,1
 2840,Sancta Katharina,1,1359,manual,1
-2841,Sancta Maria sub Okych,4,1360,manual,1
+2841,Sancta Maria sub Okych,4,1360,manual,0
 2842,Sancta Maria-plebanatus,4,1361,singleton,0
 2843,Sancte Anna,1,1362,manual,0
 2844,Sancte Crucis,1,1363,singleton,0
@@ -3025,7 +3025,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3024,Thassolcz,4,1448,manual,0
 3025,Thechenyk,1,1449,singleton,0
 3026,Themennycze,1,1450,manual,1
-3027,Themerye,1,1451,manual,0
+3027,Themerye,1,1451,manual,1
 3028,"Themerye, Zdenchan",1,1452,manual,1
 3029,"Themerye, Zenth Iwan",1,1453,manual,1
 3030,Themeryen,1,1454,manual,1
@@ -3148,7 +3148,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3147,Vinnichno,1,1516,manual,0
 3148,Vinno,2,1518,orthographic-exact,0
 3149,Vokachincz,1,1519,manual,1
-3150,Vokowyna cum pertinentiis,4,1520,manual,1
+3150,Vokowyna cum pertinentiis,4,1520,manual,0
 3151,Vokssyncz,4,1521,manual,1
 3152,Volaullya Superior,4,25,modern,0
 3153,Volawlya Superior,4,25,modern,0
@@ -3176,11 +3176,11 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3175,Vyzoka,1,1530,manual,1
 3176,Wahtaryowcz ad Belam,1,1531,manual,1
 3177,Wakegh,1,47,manual,1
-3178,Wakowyna-casttelum / Demerye,4,1520,manual,1
-3179,Wakowyna-casttelum / Kopchyna,4,1520,manual,1
-3180,Wakowyna-casttelum / Myxocz,4,1520,manual,1
-3181,Wakowyna-casttelum / Obres,4,1520,manual,1
-3182,Wakowyna-casttelum / Wokowyna,4,1520,manual,1
+3178,Wakowyna-casttelum / Demerye,4,1520,manual,0
+3179,Wakowyna-casttelum / Kopchyna,4,1520,manual,0
+3180,Wakowyna-casttelum / Myxocz,4,1520,manual,0
+3181,Wakowyna-casttelum / Obres,4,1520,manual,0
+3182,Wakowyna-casttelum / Wokowyna,4,1520,manual,0
 3183,Wamhyda,1,1532,manual,1
 3184,Warallia,1,1533,manual,0
 3185,Warallya,1,1533,manual,0
@@ -3261,9 +3261,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3260,Willyo,1,1529,modern,0
 3261,Winarcz,1,1515,orthographic-exact,0
 3262,Winichno,1,1516,manual,0
-3263,Winnagora,4,1520,manual,1
-3264,Wkowyna,4,1520,manual,1
-3265,Wkowyna cum pertinentiis,4,1520,manual,1
+3263,Winnagora,4,1520,manual,0
+3264,Wkowyna,4,1520,manual,0
+3265,Wkowyna cum pertinentiis,4,1520,manual,0
 3266,"Wkowyna cum pertinetiis, Kopchyna, Wraccza",4,1560,singleton,0
 3267,Wlachin,3,1561,manual,1
 3268,"Wlachin, Rawenik",3,1561,manual,1
@@ -3282,15 +3282,15 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3281,"Wogrynyncz, Wlachyn",3,1562,manual,1
 3282,Wokomercz,4,1568,modern,0
 3283,Wokomerych,4,1568,modern,0
-3284,Wokowyna,4,1520,manual,1
-3285,Wokowyna cum pertinentiis,4,1520,manual,1
-3286,Wokowyna-castellum / Demerye,4,1520,manual,1
-3287,Wokowyna-castellum / Mykchewcz,4,1520,manual,1
-3288,Wokowyna-castellum / Obres,4,1520,manual,1
-3289,Wokowyna-castellum / Wokowyna,4,1520,manual,1
-3290,Wokowyna-castellum cum pertinentiis,4,1520,manual,1
-3291,Wokowyna-cum pertinentiis,4,1520,manual,1
-3292,Wokowyna-pertinantinae casteli,4,1520,manual,1
+3284,Wokowyna,4,1520,manual,0
+3285,Wokowyna cum pertinentiis,4,1520,manual,0
+3286,Wokowyna-castellum / Demerye,4,1520,manual,0
+3287,Wokowyna-castellum / Mykchewcz,4,1520,manual,0
+3288,Wokowyna-castellum / Obres,4,1520,manual,0
+3289,Wokowyna-castellum / Wokowyna,4,1520,manual,0
+3290,Wokowyna-castellum cum pertinentiis,4,1520,manual,0
+3291,Wokowyna-cum pertinentiis,4,1520,manual,0
+3292,Wokowyna-pertinantinae casteli,4,1520,manual,0
 3293,Wolaulya,3,1569,manual,1
 3294,Wolaulya,4,25,modern,0
 3295,Wolawla,4,25,modern,0
@@ -3364,10 +3364,10 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3363,Wyfalw ad Gemlecz,1,1586,manual,1
 3364,Wyfalw- ad Gemlecz,1,1587,manual,1
 3365,Wyhel,1,1529,modern,0
-3366,Wynagora,4,1520,manual,1
+3366,Wynagora,4,1520,manual,0
 3367,Wynarcz,1,1515,orthographic-exact,0
 3368,Wynarcz-monialium,1,1588,singleton,0
-3369,Wynnagora,4,1520,manual,1
+3369,Wynnagora,4,1520,manual,0
 3370,Wynno,2,1518,orthographic-exact,0
 3371,Wynnychno,1,1516,manual,0
 3372,"Wynnychno, Graberyancz",1,1589,modern,0
@@ -3844,11 +3844,11 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3843,Zwynaricz,1,1775,modern,0
 3844,Zwzicha,1,1780,manual,0
 3845,Zygeth,1,1781,manual,0
-3846,Zylag,1,1782,manual,1
-3847,Zylag Zenth Gergh,1,1782,manual,1
+3846,Zylag,1,1782,manual,0
+3847,Zylag Zenth Gergh,1,1782,manual,0
 3848,Zylag-wayvodatus,1,1783,manual,1
-3849,Zylagh,1,1782,manual,1
-3850,Zylagh Zenthgyergh,1,1782,manual,1
+3849,Zylagh,1,1782,manual,0
+3850,Zylagh Zenthgyergh,1,1782,manual,0
 3851,Zylagh-waywodatus,1,1783,manual,1
 3852,Zylagh-waywodatus inferior ad castrum Valpo,1,1783,manual,1
 3853,Zylagh-waywodatus superior ad castrum Walpho,1,1783,manual,1
