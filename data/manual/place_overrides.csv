@@ -1499,7 +1499,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1734,lathcowyna_garesnica,Lathcowyna,Garešnica,1
 870,felsochesmice_novoseljani,Felsew Chesmyche,Novoseljani,1
 896,felsochesmice_novoseljani,Felwsew Krayachowcz,Novoseljani,1
-3139,versynowcz_brezovica,Versynowcz in Berzewcze,Brezovica kod Virovitice,1
+3139,werzynowcz_berzewcze_c1,Werzynowcz,Werzynowcz (provincia Berzewcze),1
 1079,gregurovec,Gregwrowcz ad Nagh Kemlek,Gregurovec,1
 2963,sydyna_rovisce,Sydyna,Rovišće,1
 737,dombrensi_dubrava,Dombrensi,Dubrava,1
@@ -1654,7 +1654,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 18,alexandrocz_repinec,Alexandrocz,Repinec,1
 67,andraswelgh_disnik,Andraswelgh,Dišnik,1
 110,bara_caglic,Bara ad Belam,Čaglić,1
-706,dobowyo_brezovica,Dobowyo in Berzewcze,Brezovica kod Virovitice,1
+706,dobowino_berzewcze_c1,Dobowyna,Dobowino (provincia Berzewcze),1
 935,galowchecz_galovac,Galowchecz,Galovac,1
 1126,hathkozenthmihal_hotko,Hathkozenth Mihal,Hotko,1
 1159,hathkozenthmihal_hotko,Hothko Zenth Myhal,Hotko,1
@@ -2408,3 +2408,18 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1982,maykowcz_majkovec_c1,Maykowcz,Majkovec (kod Voćarice),1
 1983,maykowcz_majkovec_c1,Maykowcz,Majkovec (kod Voćarice),1
 361,brezt_brezje_dravsko_c2,Brezt,Brezje Dravsko,1
+1329,jartholowcz_toplica_c1,Jartholowcz,Jartholowcz (na Toplici kod Kreštelovca),1
+115,barswelge_gotalovec_c1,Barswelge,Barswelge (kod Gotalovca),1
+1330,jartholowcz_toplica_c1,Jartholowcz,Jartholowcz (na Toplici kod Kreštelovca),1
+1198,hrustopecowyna_krestelovac_c1,Hrustopecowyna,Hrustopecowyna (kod Kreštelovca),1
+2590,prennar_lipovec_c2,Prennar,Prennar (kod Lipovca),1
+3785,zthara_stara_sela_c1,Zthara,Stara Sela (kod Donjeg Miholjca),1
+1619,krayachowcz_visoko_c1,Krayachowcz,Krayachowcz (kod Visokog),1
+1633,krayachowcz_visoko_c1,Krayachowcz,Krayachowcz (kod Visokog),1
+2588,pregory_prigorje_c2,Pregory,Prigorje (Pregory),1
+3241,werzynowcz_berzewcze_c1,Werzynowcz,Werzynowcz (provincia Berzewcze),1
+705,dobowino_berzewcze_c1,Dobowyna,Dobowino (provincia Berzewcze),1
+790,dobowino_berzewcze_c1,Dobowyna,Dobowino (provincia Berzewcze),1
+1243,iwacz_berzewcze_c1,Iwancz in Berzewcze,Iwacz (provincia Berzewcze),1
+1244,iwacz_berzewcze_c1,Iwancz in Berzewcze,Iwacz (provincia Berzewcze),1
+830,ebres_berzewcze_c1,Ebres in Berzewcze,Ebres (provincia Berzewcze),1

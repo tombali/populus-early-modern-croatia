@@ -362,6 +362,10 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 ## Literature used for place-name and location identification
 
 **Primary:**
+- Ivan Bojničić, "Kraljevske darovnice, odnoseće se na Hrvatsku. Iz
+  kraljevskih registraturnih knjiga 'Libri Regii'", *Vjesnik Kr.
+  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 7 (1905), 178 ff.,
+  237 ff. (via Hungaricana library)
 - Dezső Csánki, *Magyarország történelmi földrajza a Hunyadiak korában*, II.
   *Somogy vármegye* (Budapest, 1894)
 - Éva B. Halász & Suzana Miljan (eds.), *Diplomatarium comitum terrestrium
@@ -373,6 +377,12 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   M–Z (Band 11/2, München 1980) (Die historischen Ortsnamen von Ungarn)
 - Georg Heller, *Comitatus Varasdiensis* (Die historischen Ortsnamen von
   Ungarn, Serie A, Band 8, München 1977)
+- Vjekoslav Klaić, "Popis ratne daće u Slavoniji godine 1543", *Vjesnik Kr.
+  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 9 (1907), 74–94 (via
+  Hungaricana library)
+- Magyar Nemzeti Levéltár Országos Levéltára, Diplomatikai Levéltár
+  (DL) charter regests, searchable via Hungaricana
+  (archives.hungaricana.hu, *Oklevelek*)
 - Ferenc Ördög (ed.), *Helynévmutató Csánki Dezső történelmi földrajzához*
   (Budapest, 2002)
 - Tamás Pálosfalvi, *The Noble Elite in the County of Körös (Križevci)
@@ -385,10 +395,15 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   srednjovjekovne Gornje Komarnice (ludbreška, koprivnička i đurđevečka
   Podravina)* (Meridijani, Koprivnica, 2013)
 - Frigyes Pesty, *Az eltűnt régi vármegyék* I (Budapest, 1880)
+- György Timár (ed.), *Királyi Sziget. Szigetvár várgazdaságának iratai
+  1546–1565* (Baranya török kori forrásai 1, Pécs, 1996)
 
 **Secondary:**
 - Josip Adamček, *Agrarni odnosi u Hrvatskoj od sredine XV do kraja XVII
   stoljeća* (Zagreb, 1980)
+- Stanko Andrić, "Srednjovjekovna crkva sv. Mihaela u Donjem Miholjcu", in
+  *Donji Miholjac od XI. do XX. stoljeća*, ed. Stanko Andrić (Slavonski Brod,
+  2010)
 - Stanko Andrić, "Podgorje Papuka i Krndije u srednjem vijeku: prilozi za
   lokalnu povijest (prvi dio)", *Scrinia Slavonica* 8 (2008), 55–112
 - Stanko Andrić, "Slavonska srednjovjekovna parahidronimija", in *Oranica je
@@ -404,8 +419,8 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   toponimiju", *Kaj* 51, 5–6 (2018), 45–58
 - Josip Buturac, "Popis župa zagrebačke biskupije 1334. i 1501. godine",
   *Starine* (HAZU) 59 (1984), 43–108
-- Ivan Čimin, "Srednjovjekovno naselje Petrovac kod Virovitice", *Podravina:
-  časopis za multidisciplinarna istraživanja*
+- Robert Čimin, "Srednjovjekovno naselje Petrovac kod Virovitice", *Podravina*
+  20/39 (2021), 203–216
 - Vlatka Dugački & Krešimir Regan, "Rod Talovaca ili Talovačkih i njihova
   ostavština u Bjelovarsko-bilogorskoj županiji", *Radovi Zavoda za
   znanstvenoistraživački i umjetnički rad HAZU u Bjelovaru* 12 (2018), 139–157
@@ -464,6 +479,8 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   5–26
 - Ranko Pavleš, "Prekodravlje u srednjem vijeku", *Podravina* 22/43 (2023),
   50–61
+- Ranko Pavleš, "Tri srednjovjekovna posjeda s južne strane Bilogore:
+  Bešenov sv. Benedikt, Račica i Gotalovec", *Zbornik Janković* 8–9 (2024)
 - Ranko Pavleš, "Srednjovjekovno vlastelinstvo Rača i posjed
   Sasovec/Tomaševec izdvojen iz njega", *Zbornik Janković* 10 (2025)
 - Hrvoje Petrić, *Selo Đelekovec: prilozi povijesti okoliša, društvene i
