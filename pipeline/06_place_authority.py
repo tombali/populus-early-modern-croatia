@@ -72,18 +72,40 @@ def load_overrides():
     return pid_group, group_meta
 
 
+def exact_geocode_key(modern):
+    """Like geocode_key, but keeps a parenthesised qualifier, so that
+    "Sveta Helena (Zelina)" and "Sveta Helena (Samobor)" stay distinct."""
+    m = " ".join((modern or "").split())
+    m = m.split(",")[0].strip().rstrip("?").strip()
+    return m.casefold()
+
+
 def load_geocode_cache():
-    """(county, query) -> (lat, lon) from the county-aware geocode cache."""
+    """(county, query) -> (lat, lon) from the county-aware geocode cache.
+
+    Two kinds of key share the dict: ("exact", county, name-with-qualifier)
+    and (county, geocode_key(name)), the bare name without its qualifier.
+    A bare key prefers rows that have no qualifier, so a pin such as
+    "Čazma (izgubljeno selo blizu Čazme)" never overwrites plain "Čazma".
+    """
     if not os.path.exists(GEOCODE_CACHE):
         return {}
-    out = {}
+    out, bare_from_plain = {}, set()
     with open(GEOCODE_CACHE, encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             if r.get("lat") and r.get("lon"):
                 # case-insensitive key: ALL-CAPS source names and proper-cased
                 # manual pins must resolve to the same coordinate.
-                out[(r.get("county", ""), geocode_key(r["query"]))] = (
-                    r["lat"], r["lon"])
+                county, q = r.get("county", ""), r["query"]
+                ll = (r["lat"], r["lon"])
+                out[("exact", county, exact_geocode_key(q))] = ll
+                bare = (county, geocode_key(q))
+                qualified = exact_geocode_key(q) != geocode_key(q)
+                if not qualified:
+                    out[bare] = ll
+                    bare_from_plain.add(bare)
+                elif bare not in bare_from_plain:
+                    out[bare] = ll
     return out
 
 
@@ -235,7 +257,8 @@ def main():
         elif nr_override == "0":
             needs_review = 0
 
-        lat, lon = geocode.get((cid, geocode_key(modern)), ("", ""))
+        lat, lon = geocode.get(("exact", cid, exact_geocode_key(modern)),
+                               geocode.get((cid, geocode_key(modern)), ("", "")))
 
         # Some register lines are not settlements but fiscal/social categories,
         # and can never be pinned to a point -- flag them out of the map (kept in
