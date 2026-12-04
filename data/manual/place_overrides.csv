@@ -436,8 +436,8 @@ place_id,group_key,canonical_name,modern_place,needs_review
 609,coznetino,Coznethyno,Mučna
 657,cerovicazentivan,Czerowycza Zentiwan,Djurdjevac
 659,cerovicazentivan,Czerowycza Zentiwan,Djurdjevac
-680,dorozlobakva,Dorozlo Bakwa,Klokočevac
-744,dorozlobakva,Dorozlo Bakwa,Klokočevac
+680,dorozlobakva,Dorozlo Bakwa,Turnašica,0
+744,dorozlobakva,Dorozlo Bakwa,Turnašica,0
 682,dece,Deche,Dišnik
 696,dimikovc,Dimikowcz,Gradec
 697,dimitrovc,Dimitrowcz,Gradec
@@ -1489,7 +1489,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2853,sanctus_crux_kriz,Sanctus Crux,Križ,0
 1812,loky_luka,Loky,Luka,1
 3815,ztrwga_hlebine,Ztrwga,Hlebine,1
-867,felsewbakwa_spisic_c1,Felsew Bakwa,Špišić Bukovica,1
+867,felsewbakwa_spisic_c1,Felsew Bakwa,Vukosavljevica,0
 3474,zedinyncz_garesnica,Zedinyncz,Garešnica,1
 1143,heresyncz_heresin,Heressyncz,Herešin,1
 1144,heresyncz_heresin,Heresyncz,Herešin,1

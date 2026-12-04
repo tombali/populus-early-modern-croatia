@@ -865,7 +865,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 864,Felse Zthwbycza,4,453,modern,0
 865,Felseu Ztobycza,4,453,modern,0
 866,"Felseu Ztobycza, Lepa Vez",4,454,singleton,0
-867,Felsew Bakwa,1,455,manual,1
+867,Felsew Bakwa,1,455,manual,0
 868,Felsew Bakwa,3,456,manual,0
 869,Felsew Bakwa cum pertinentiis,3,457,manual,0
 870,Felsew Chesmyche,1,458,manual,1

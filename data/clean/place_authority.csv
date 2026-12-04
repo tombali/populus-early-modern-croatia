@@ -350,7 +350,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 349,Demerye,Demerje,4,3,13,modern,0,45.7318815,15.8828849,0
 350,Darnowcz,Slatinski Drenovac,1,2,4,manual,1,45.5510828,17.7091125,0
 351,Darnocz cum pertinenciis,Slatinski Drenovac,1,5,5,manual,0,45.5510828,17.7091125,0
-352,Dorozlo Bakwa,Klokočevac,1,2,3,manual,0,45.9178685,16.7839294,0
+352,Dorozlo Bakwa,Turnašica,1,2,3,manual,0,45.8873970,17.2192409,0
 353,Dawch,,1,1,1,singleton,0,,,0
 354,Deche,Dišnik,1,1,5,manual,0,45.6076839,16.8758897,0
 355,Declyna,Diklenica,1,1,1,manual,0,45.9679929,16.8608972,0
@@ -453,7 +453,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 452,Felsew Zemche,Gornje Svetačje,1,3,5,manual,1,45.3500000,16.9500000,0
 453,Felsew Ztobycza,Gornja Stubica,4,14,306,modern,0,45.9749888,16.0175181,0
 454,"Felseu Ztobycza, Lepa Vez","Gornja Stubica, Lepa Ves",4,1,1,singleton,0,45.9749888,16.0175181,0
-455,Felsew Bakwa,Špišić Bukovica,1,1,3,manual,1,45.8476964,17.2782401,0
+455,Felsew Bakwa,Vukosavljevica,1,1,3,manual,0,45.8638377,17.2328476,0
 456,Felsew Bakwa,Špišić Bukovica,3,2,3,manual,0,45.8578490,17.3011788,0
 457,Felsew Bakwa cum pertinentiis,Špišić Bukovica,3,1,1,manual,0,45.8578490,17.3011788,0
 458,Felwsew Krayachowcz,Novoseljani,1,2,4,manual,1,45.8964195,16.8740976,0
