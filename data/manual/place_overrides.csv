@@ -1315,7 +1315,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3641,zenthpal_pavlovac,Zenthpal-provincia superior et inferior,Pavlovac,1
 3571,zenthlelek_duhovi,Zenth Lewlek,Duhovi,1
 3122,twtwsewyna_topolovac,Twtwsewyna superior,Topolovac,1
-3619,zenthlazlo_tomasica,Zenthlazlo,Tomašica,1
+3619,zenthlazlo_tomasica,Zenthlazlo,Vlaislav (Zenthlazlo),0
 128,sib128,Bednye,Kapela,1
 891,sib891,Felso Czesmycze,Čazma,1
 3621,sib3621,Zenthlelek cum pertinentiis,Duhovi,1
@@ -1395,7 +1395,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 68,sib3_68,Antholocz - Ramyncz - Chernecz - Thremecz,Crnac,1
 1955,sib3_1955,Martinowcz,Lipa kod Slatine,1
 869,sib3_869,Felsew Bakwa cum pertinentiis,Špišić Bukovica,1
-3055,sib3_3055,Thersych-oppidum ad Okych,Tržić,1
+3055,sib3_3055,Thersych-oppidum ad Okych,Tržić (Thersych),0
 1977,sib3_1977,Maryncz,Jakuševec,1
 3090,sib3_3090,Thwran-castrum cum pertinentiis,Turanj,1
 2940,sib3_2940,Stenyowcz,Susedgrad,1
@@ -1458,7 +1458,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1963,audit_1963,Martyndol,Boričevec,1
 395,audit_395,Bwdyndol - Hansewcz,Budinščina - Pomnerovac,1
 518,audit_518,Cheresnye,Vidovec,1
-519,audit_519,Cheresnye,Vidovec,1
+519,audit_519,Cheresnye,Vidovec,0
 394,audit_394,Bwdyndoll,Budinščina - Pomnerovac,1
 397,audit_397,Bwdyndoll,Budinščina - Pomnerovac,1
 2550,audit_2550,Pomperowcz,Budinščina - Pomnerovac,1
@@ -1525,7 +1525,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1333,jaworowcz_djurdjevac,Jaworowcz,Đurđevac,1
 1642,krysnychicha_glogovnica,Krysnychicha ad Galgwncza,Glogovnica,1
 1643,krysnychicha_glogovnica,Krysnychycza ad Galgoncza,Glogovnica,1
-1152,heviz_cetvrtkovac,Hewiz,Četvrtkovac,1
+1152,heviz_cetvrtkovac,Hewiz,Daruvar (Hewiz),0
 1380,jenderkowcz_ggaresnica,Jenderkowcz ad Garigh,Gornja Garešnica,1
 1382,jenderkowcz_ggaresnica,Jenderkowcz ad Garych,Gornja Garešnica,1
 2111,miletinec_kamarca,Mylethynch - Kamarcha,Miletinec,1
@@ -1596,7 +1596,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2658,radessych_kalnik,Radessych - Dywrynowcz ad Kemlek,Kalnik,1
 2724,raznethyne_mucna,Raznethyne,Mučna,1
 3123,tzemerye_temerje3,Tzemerye,Temerje,1
-3512,zenclara_novigrad,Zenclara,Novigrad Podravski,1
+3512,zenclara_novigrad,Zenclara,Novigrad Podravski (Zenclara),0
 3655,zerchewcz_opcevac,Zerchewcz,Općevac,1
 3656,zerchewcz_opcevac,Zerchewecz,Općevac,1
 470,camarcha_novigrad2,Camarcha - Thwlowa,Novigrad Podravski,1
@@ -1787,7 +1787,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2878,schwkancz_bijelastijena,Schwkancz,"Bijela Stijena",1
 3419,zakowcza_zvekovac,Zakowcza,Zvekovac
 2827,salethyncz_gudovac,Salethyncz,Salethyncz (kod Orahovice),1
-3470,zebenyancz_ivanska,Zebenyancz,Ivanska,1
+3470,zebenyancz_ivanska,Zebenyancz,Zebenyancz (Čađavac?),1
 2753,remethe_podgaric,Remethe,Remethe (kod Orahovice),1
 421,bwyancz_paruzevac,Bwyancz,Paruževac,1
 224,bezchyanowcz_sesvete,Bezchyanowcz,"Velike Sesvete",1
@@ -2008,7 +2008,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3347,virovitica_town_c3,Wreucze,Virovitica,1
 2698,garesnica_c1,Ramagawelge,Garešnica (okr. Gerzence),1
 621,dobrakuca_c1,Crethyn in Dobrachwcha,Dobra Kuća,1
-2851,babinac_c1,Sanctus Benedictus,Babinac kod Velike Pisanice,1
+2851,babinac_c1,Sanctus Benedictus,Stare Plavnice (Sanctus Benedictus),0
 1793,ljubescica_c1,Libewsthycza,Ljubešćica,1
 2265,mala_pisanica_c1,Omnii Sancti,Mala Pisanica,1
 745,jazavica_c1,Dragalen,Jazavica kod Novske,1
@@ -2039,7 +2039,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3586,svetanedelja_c2,Zenth Nedele,Sveta Nedelja,1
 3587,svetanedelja_c2,Zenth Nedelew,Sveta Nedelja,1
 716,dobrova_c4,Dobrowa Czerzka,Dobrova,1
-3092,turkovcina_c1,Thwrkowcz,Turkovčina,1
+3092,turkovcina_c1,Thwrkowcz,Thwrkowcz (kod Čazme),1
 2047,modrovec_c1,Modrowcz,Modrovec,1
 1176,hrastina_c1,Hrastina,Hrastina,1
 2139,topolovacvrbovecki_c3,Nag Tapalowcz,Topolovac Vrbovečki,1
@@ -2056,7 +2056,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3409,zadravec_c2,Zadrok,Zadravec,1
 3410,zadravec_c2,Zadroucz,Zadravec,1
 3411,zadravec_c2,Zadrowcz,Zadravec,1
-2826,bartolovecabnik_c2,Sabnyk Zenthberthalam,Bartolovec Žabnik,1
+2826,bartolovecabnik_c2,Sabnyk Zenthberthalam,Bartolovec Žabnik,0
 509,cheperlyncz_stefanec2_c2,Cheperlyncz,Štefanec (okolica),1
 515,cheperlyncz_stefanec2_c2,Cherbyncz,Štefanec (okolica),1
 3315,vojnovecloborski_c2,Woynche,Vojnovec Loborski,1

@@ -517,7 +517,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 516,Cherchan ad Gemlech,1,260,manual,1
 517,Chereborda,1,239,manual,1
 518,Cheresnye,2,261,manual,1
-519,Cheresnyo,2,262,manual,1
+519,Cheresnyo,2,262,manual,0
 520,"Cheresnyo, Wydowcz",2,263,manual,1
 521,Cherkowczy,4,264,modern,0
 522,Chernacz,3,265,manual,0
@@ -1150,7 +1150,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1149,Heryowcz,1,587,singleton,0
 1150,Herysynch,1,584,manual,1
 1151,Herzowa,1,588,manual,0
-1152,Hewiz-oppidum ad Dobrachwcha,1,589,manual,1
+1152,Hewiz-oppidum ad Dobrachwcha,1,589,manual,0
 1153,Hom,1,590,manual,0
 1154,Hom,4,591,modern,0
 1155,Hom Zenth Marthon,1,590,manual,0
@@ -2824,7 +2824,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2823,"Sabnycza, Mindchenth",1,1345,manual,1
 2824,"Sabnycza,Bablyak, Czyrquena",1,1346,manual,1
 2825,Sabnycza-in Markowcz,1,1347,manual,1
-2826,Sabnyk Zenthberthalam,2,1348,manual,1
+2826,Sabnyk Zenthberthalam,2,1348,manual,0
 2827,Salethyncz,1,1349,manual,1
 2828,Salgo,1,1350,singleton,0
 2829,Salmocz,2,1351,manual,1
@@ -2849,7 +2849,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2848,Sancti Georgius-in Hemowcz,1,1366,manual,1
 2849,Sancti Martini-ad Zalathnok,1,1367,manual,0
 2850,Sancti Martinus,4,1368,manual,1
-2851,Sanctus Benedictus,1,1369,manual,1
+2851,Sanctus Benedictus,1,1369,manual,0
 2852,Sanctus Cosma,1,1370,manual,1
 2853,Sanctus Crux,1,1371,manual,1
 2854,Sanctus Dominicus,1,1372,manual,1
@@ -3053,7 +3053,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3052,Thersthyan,1,1457,manual,1
 3053,Thersych,4,1466,manual,0
 3054,Thersych ad Okych,4,1467,manual,0
-3055,Thersych-oppidum ad Okych,4,1468,manual,1
+3055,Thersych-oppidum ad Okych,4,1468,manual,0
 3056,Therzthenycze,1,1469,manual,1
 3057,Thezthenycze,1,1469,manual,1
 3058,Thomasdowcz,1,1470,manual,0
@@ -3510,7 +3510,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3509,Zemzky Werh,4,1646,manual,1
 3510,Zemzkywerh,4,1646,manual,1
 3511,Zenaharazthya,1,1647,manual,0
-3512,Zenclara,1,1648,manual,1
+3512,Zenclara,1,1648,manual,0
 3513,Zendywan,1,1649,manual,1
 3514,Zenkovcz,4,1391,manual,0
 3515,Zenkowcz,4,1391,manual,0
@@ -3617,7 +3617,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3616,Zenthkerezth,1,1671,manual,0
 3617,Zenthkyral,1,1675,manual,0
 3618,Zenthlaczlo Dyanfeldi,1,1697,manual,1
-3619,Zenthlazlo,1,1698,manual,1
+3619,Zenthlazlo,1,1698,manual,0
 3620,Zenthlelek,1,1699,manual,0
 3621,Zenthlelek-cum pertinentiis,1,1700,manual,1
 3622,Zenthlerincz,1,1653,modern,0

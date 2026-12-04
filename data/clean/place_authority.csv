@@ -260,7 +260,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 259,Cherbenye - Lwkawecz,Lukavec,1,1,1,manual,1,46.2429235,16.2152939,0
 260,Cherchan ad Gemlech,Graberje Ivaničko,1,1,1,manual,1,45.7101594,16.4712034,0
 261,Cheresnye,Vidovec,2,1,2,manual,1,46.2833333,16.2333333,0
-262,Cheresnye,Vidovec,2,1,1,manual,1,46.2833333,16.2333333,0
+262,Cheresnye,Vidovec,2,1,1,manual,0,46.2833333,16.2333333,0
 263,Cheresnyo - Wydowcz,Vidovec,2,1,1,manual,1,46.2833333,16.2333333,0
 264,Chernkowcz,Črnkovec,4,4,48,modern,0,45.7506386,16.1197623,0
 265,Chernecz,Crnac,3,3,6,manual,0,45.6927000,17.9383000,0
@@ -587,7 +587,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 586,Herpenye,Mala/Velika Erpenja,2,2,2,manual,1,46.0950000,15.7850000,0
 587,Heryowcz,,1,1,1,singleton,0,,,0
 588,Herzowa,Hrsovo,1,1,1,manual,0,45.9383045,16.6850385,0
-589,Hewiz,Četvrtkovac,1,1,1,manual,1,45.5833333,17.2333333,0
+589,Hewiz,Daruvar (Hewiz),1,1,1,manual,0,45.5928272,17.2237617,0
 590,Hom,Hum,1,6,8,manual,0,45.6666512,17.5305513,0
 591,Hom,Hum,4,2,38,modern,0,45.8115399,15.5974865,0
 592,Horeowcz,Gračenica,1,1,7,manual,0,45.5149669,16.6540389,0
@@ -1346,7 +1346,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1345,Sabnycza - Mindchenth,Sveti Ivan Žabno,1,1,1,manual,1,45.9464805,16.6055861,0
 1346,Sabnycza - Bablyak - Czyrquena,Cirkvena,1,1,1,manual,1,45.9351219,16.6580807,0
 1347,Sabnycza-in Markowcz,Žabnica,1,1,2,manual,1,45.9329421,16.6220159,0
-1348,Sabnyk Zenthberthalam,Bartolovec Žabnik,2,1,1,manual,1,46.3038889,16.4438889,0
+1348,Sabnyk Zenthberthalam,Bartolovec Žabnik,2,1,1,manual,0,46.3038889,16.4438889,0
 1349,Salethyncz,Salethyncz (kod Orahovice),1,1,3,manual,1,45.5333333,17.8833333,0
 1350,Salgo,,1,1,1,singleton,0,,,0
 1351,Salmocz,Salmocz (Šemovec),2,1,1,manual,1,46.3008848,16.4777174,0
@@ -1367,7 +1367,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1366,Sancti Georgius in Hemowcz,Đurđic,1,1,1,manual,1,45.7908804,16.8466694,0
 1367,Sancti Martini-ad Zalathnok,Žabno,1,1,1,manual,0,45.9464805,16.6055861,0
 1368,Sancti Martinus,Sveti Martin pod Okićem,4,1,1,manual,1,45.7483702,15.741691,0
-1369,Sanctus Benedictus,Babinac kod Velike Pisanice,1,1,1,manual,1,45.8266084,17.0527554,0
+1369,Sanctus Benedictus,Stare Plavnice (Sanctus Benedictus),1,1,1,manual,0,45.8940344,16.8083834,0
 1370,Sanctus Cosma,Rasinja,1,1,1,manual,1,46.1879999,16.7085329,0
 1371,Sanctus Crux,Križ,1,1,4,manual,1,45.6632061,16.5204571,0
 1372,Sanctus Dominicus,Domankuš,1,1,1,manual,1,45.9927623,16.7716574,0
@@ -1466,7 +1466,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1465,Therschan,Voćarica,1,1,1,manual,1,45.3200946,17.0400863,0
 1466,Thersych,Tržić,4,2,4,manual,0,45.7143241,15.7296259,0
 1467,Thersych ad Okych,Tržić,4,1,1,manual,0,45.7143241,15.7296259,0
-1468,Thersych-oppidum ad Okych,Tržić,4,1,1,manual,1,45.7143241,15.7296259,0
+1468,Thersych-oppidum ad Okych,Tržić (Thersych),4,1,1,manual,0,45.7143241,15.7296259,0
 1469,Therzthenycze,Trstenica,1,2,3,manual,1,45.3200000,17.0320000,0
 1470,Thomasdowcz,Tomašica,1,2,4,manual,0,45.6432165,17.0173219,0
 1471,Thomasewcz,Tomaševec Biškupečki (?),2,1,1,manual,1,46.2500000,16.3538889,0
@@ -1489,7 +1489,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1488,Thwran,Turanj,4,2,12,manual,0,45.4612412,15.5695859,0
 1489,Thwran-castrum cum pertinentiis,Turanj,4,1,1,manual,1,45.4612412,15.5695859,0
 1490,Thwrcoucz,Turkoucz (kod Kostanja),1,1,1,manual,1,45.8282841,16.5845082,0
-1491,Thwrkowcz,Turkovčina,1,1,1,manual,1,46.0438889,16.2469444,0
+1491,Thwrkowcz,Thwrkowcz (kod Čazme),1,1,1,manual,1,45.7483719,16.6132008,0
 1492,Thwrkowschyna,Turkovčina,4,4,24,modern,0,46.0440084,16.2455029,0
 1493,Thwropolia,Turopolje,4,1,1,manual,0,45.6491798,16.1402032,0
 1494,Thybonyncz,Tiboninc kod Kloštra Podravskog,1,1,3,manual,1,45.9800000,17.1500000,0
@@ -1626,7 +1626,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1625,Zdenchych ad Owar,Zdenčec kod Koprivnice,1,1,1,manual,1,46.1622000,16.8277000,0
 1626,Zdencz,Veliki Zdenci,1,1,2,manual,1,45.6638862,17.0898434,0
 1627,Zebencz,Zebinec (kod Ivanske),1,1,1,manual,1,45.7822225,16.8061535,0
-1628,Zebenyancz,Ivanska,1,1,7,manual,1,45.7794464,16.8063455,0
+1628,Zebenyancz,Zebenyancz (Čađavac?),1,1,7,manual,1,45.8237896,17.1127758,0
 1629,Zebincz,Ivanska,1,2,7,manual,1,45.7794464,16.8063455,0
 1630,Zedinyncz,Garešnica,1,1,2,manual,1,45.6361735,16.8617380,0
 1631,Zehanowcz,,3,1,3,singleton,0,,,0
@@ -1646,7 +1646,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1645,Zempche,Sinče,1,2,3,manual,1,45.3036000,17.1113000,0
 1646,Zethnychky Werh,Satnički vrh,4,8,18,manual,1,45.4852572,15.9919061,0
 1647,Zeyanahrazthya,Zgališće,1,3,4,manual,0,45.8327700,16.5474159,0
-1648,Zenclara,Novigrad Podravski,1,1,1,manual,1,46.0757469,16.9497812,0
+1648,Zenclara,Novigrad Podravski (Zenclara),1,1,1,manual,0,46.0757469,16.9497812,0
 1649,Zendywan,Štefanje,1,1,1,manual,1,45.8055286,16.7172376,0
 1650,Zenthdyenes,Dijaneš,1,11,62,orthographic-fuzzy,1,45.9028524,16.3558440,0
 1651,Zent Ilona,Sveta Helena,4,5,9,orthographic-fuzzy,1,45.8112168,15.7096321,0
@@ -1696,7 +1696,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1695,Zenthendree,Bušetina (okolica Virovitice),3,3,11,manual,0,45.8920790,17.3478503,0
 1696,"Zenthjacab,Obres","Jakopovec, Obrež",2,1,1,singleton,0,46.2486028,16.4084078,0
 1697,Zenthlaczlo Dyanfeldi,Dianfeld kod Kutine,1,1,1,manual,1,45.4830970,16.7755908,0
-1698,Zenthlazlo,Tomašica,1,1,3,manual,1,45.6432165,17.0173219,0
+1698,Zenthlazlo,Vlaislav (Zenthlazlo),1,1,3,manual,0,46.1066977,16.9045164,0
 1699,Zenthlelek,Duhovi,1,1,6,manual,0,45.5172405,17.0080166,0
 1700,Zenthlelek cum pertinentiis,Duhovi,1,1,1,manual,1,45.5172405,17.0080166,0
 1701,Zenthpal-provincia superior et inferior,Pavlovac,1,1,1,manual,1,45.7117664,17.0670595,0
