@@ -372,7 +372,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 371,Dobrachwcha,Veliki Bastaji,1,1,1,manual,1,45.6454548,17.3261030,0
 372,Dobrachwcha cum pertinentiis,Dobra Kuća,1,1,1,manual,0,45.6103079,17.2943775,0
 373,Dobrawa,Dubrava Samoborska Zagrebačka Dubrava,4,1,12,manual,0,45.8063140,15.6699200,0
-374,Dobrawa ad Lythwuanych,Dubrava Samoborska Zagrebačka Dubrava,4,1,1,manual,1,45.8063140,15.6699200,0
+374,Dobrawa ad Lythwuanych,Dubrava (kod Letovanića),4,1,1,manual,0,45.5078202,16.1989220,0
 375,Dobrawa villa ad Lythwanych,Dubrava (kod Letovanića),4,1,1,manual,0,45.5078202,16.1989220,0
 376,Dobrawycza,Dubravica (Dobrawycza),2,1,1,manual,1,45.9525392,15.7290992,0
 377,Dobrokychya,Dobra Kuća,1,1,3,manual,0,45.6103079,17.2943775,0
@@ -501,7 +501,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 500,Gorycza,Gorica,4,4,15,modern,0,45.4339204,15.4856451,0
 501,Glagowo,Galgovo,4,1,2,manual,0,45.7436947,15.7490376,0
 502,Glaunycza Sanctae Trinitatis,Glavnica,4,1,3,manual,1,45.9315133,16.1417444,0
-503,Glawnycza,Glavnica,4,7,70,orthographic-fuzzy,1,45.9315133,16.1417444,0
+503,Glawnycza,Glavnica,4,7,70,manual,0,45.9315133,16.1417444,0
 504,Globochecz,Globočec,4,3,32,modern,0,46.0154688,16.1581992,0
 505,Globochecz,Lipovčani,1,3,10,manual,0,45.9855979,16.7882556,0
 506,Globochecz - Polyana,Lipovčani,1,1,1,manual,1,45.9855979,16.7882556,0
@@ -698,8 +698,8 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 697,Kamarcza,Novigrad Podravski,1,2,5,manual,0,46.0757469,16.9497812,0
 698,Kamarya,Čaire,1,1,3,manual,0,45.5557797,16.7990067,0
 699,Kamarya - Melesocz,Čaire,1,1,1,manual,1,45.5557797,16.7990067,0
-700,Kamechecz ad Nagh Kemlek,Veliki Kalnik,1,3,3,manual,1,46.1332000,16.4644000,0
-701,Kamenycza,Kamešnica,1,3,3,modern,0,46.0164481,16.4654737,0
+700,Kamechnycza ad Nagh Kemlek,Kamešnica,1,3,3,manual,0,46.1259242,16.5030959,0
+701,Kamenycza,Kamešnica,1,3,3,modern,0,46.1259242,16.5030959,0
 702,Kamenie,Kamanje,4,1,1,manual,0,45.6470034,15.4186638,0
 703,Kapella,Kapela,1,2,2,modern,0,45.9897100,16.8443705,0
 704,"Kapolna, Bednye",Kapela,1,1,1,singleton,0,45.9897100,16.8443705,0
@@ -726,7 +726,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 725,Kladye,Kladje,4,2,8,modern,0,45.7783575,15.7327973,0
 726,Klenocz,Klenovec,1,2,2,modern,0,46.0840030,16.4467590,0
 727,"Klenowhch, Orehowcz","Klenovec, Orehovec",1,1,1,singleton,0,46.0840030,16.4467590,0
-728,Klokowcz,Klokocevac,1,1,1,manual,1,45.9183700,16.7866656,0
+728,Klokowcz,Klokocevac,1,1,1,manual,0,45.9183700,16.7866656,0
 729,Klwka,Kluka,4,1,1,manual,0,45.6070000,15.9810000,0
 730,Klynchazela,Klinča Sela,4,5,19,modern,0,45.6922436,15.7435946,0
 731,Klywka Kowachewcz,Kluka,4,2,6,manual,1,45.6070000,15.9810000,0
@@ -853,330 +853,330 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 852,"Kysmlaka, Lochylnycza, Chehi, Nowaky, Syslawychy, Jegywdowcz","Mala Mlaka, Lučelnica, Čehi, Novaki, Šišljavić, Ježdovec",4,1,1,singleton,0,45.7289925,15.9772101,0
 853,"Kysmlaka, Lochylnycza, Chehy, Nowaki","Mala Mlaka, Lučelnica, Čehi, Novaki",4,1,1,singleton,0,45.7289925,15.9772101,0
 854,"Kysmlaka, Lochylnyza, Chehy, Nowaky","Mala Mlaka, Lučilnica, Čehi, Novaki",4,1,1,singleton,0,45.7289925,15.9772101,0
-855,Labasowcz,Đurđic,1,2,2,manual,0,46.0027595,16.5846866,0
-856,Labazowcz,Đurđic,1,1,2,manual,1,46.0027595,16.5846866,0
-857,Lachalowcz,Jakopovac,1,1,1,manual,0,46.0238540,16.7881984,0
-858,Ladomercz,Ladomer (kod Laktca),4,5,44,manual,0,45.8584390,16.2302130,0
-859,Ladanye-judicatus,Jastrebarsko,4,1,1,manual,1,45.6716565,15.6503928,0
-860,Ladislawcz,Ladislavec,2,1,1,manual,1,46.1086074,16.0627954,0
-861,Ladyzlawcz,Ladislavec,2,1,2,singleton,0,46.1086074,16.0627954,0
-862,"Ladyzlawcz, Zlatyna",Ladislavec,2,1,2,singleton,0,46.1086074,16.0627954,0
-863,Laskaeghaz,Sveti Ladislav kod Borovljana,1,1,1,manual,1,46.1110000,16.8920000,0
-864,Lazthesyn,Severin,1,4,16,manual,0,45.833300,16.966700,0
-865,Lathcowyna,Zbjegovača,1,1,2,manual,0,45.4677620,16.8862648,0
-866,Lathkowyna,Bršljanica,1,1,1,manual,0,45.5827915,16.8519325,0
-867,Lazachoucz,Ludbreg,1,4,5,manual,1,46.2495239,16.6180913,0
-868,Lazecz,Čemernica Lonjska,1,1,4,manual,0,45.7658591,16.4168812,0
-869,Lazen,Stare Plavnice,1,1,7,manual,0,45.8940344,16.8083834,0
-870,Lazyna,Lazina,4,2,10,modern,0,45.8787204,16.0745122,0
-871,"Lekenyk, Thernowcz",Lekenik,4,3,9,modern,0,45.5842704,16.2106191,0
-872,Leskowcz,Bolč,1,7,11,manual,0,45.8908489,16.6763101,0
-873,Lekanucz ad Lwkawcz,Lekanec kod Lukavca,4,1,17,manual,1,45.6850000,16.0700000,0
-874,Lekenyk,Lekenik,4,5,13,modern,0,45.5842704,16.2106191,0
-875,"Lekenyk, Lwkawecz",Lekenik. Lukavec,4,1,2,singleton,0,45.5842704,16.2106191,0
-876,Lepawez,Lepa Ves,4,7,14,modern,0,46.0101068,15.9920646,0
-877,Lepenyak,,2,1,1,singleton,0,,,0
-878,Lepsincz,Bosiljevo Čazmansko,1,2,2,manual,0,45.7413407,16.5758294,0
-879,Leschan,Bijela,1,1,2,manual,1,45.5627565,17.2903219,0
-880,Lesnekheg,Lještani,1,1,2,manual,0,45.3540530,17.2043230,0
-881,Lestacowcz,Lestakovec (kod Gradeca-Bolča),1,1,1,manual,1,45.94,16.5,0
-882,Lestakowcz,Šemovec,2,1,1,manual,0,46.3008848,16.4777174,0
-883,Lestakowcz - Zwhodoll,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
-884,Lestchancz - Palynowcz ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0
-885,Lesthak,Leštakovec,2,2,2,manual,0,46.2545678,16.4467694,0
-886,Lestakowcz,Šemovec,2,1,1,manual,0,46.3008848,16.4777174,0
-887,Lesthakowcz - Zwhodol,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
-888,Lesthyan,,1,1,1,singleton,0,,,0
-889,Lethowanych,Letovanić,4,11,19,modern,0,45.5078202,16.1989220,0
-890,Lezkov,,3,1,1,singleton,0,,,0
-891,Libewsthycza,Ljubešćica,1,1,1,manual,0,46.1567579,16.3977018,0
-892,Lypowcz,Lipovec,2,4,14,orthographic-exact,0,46.0529847,16.1323970,0
-893,Lyppa,Lyppa (jugozapadno od Virovitice),3,2,12,manual,1,45.8050000,17.3450000,0
-894,Lywdbreg,Ludbreg,1,13,28,modern,0,46.2495239,16.6180913,0
-895,Lobor,Lobor,2,2,23,modern,0,46.1591018,16.0701328,0
-896,Lochan,Komuševac,1,1,2,manual,0,45.7908706,16.6240677,0
-897,Lochylnycza,Lučelnica,4,1,8,singleton,0,45.5936967,15.9245536,0
-898,"Lochylnycza, Chehy, Jegywdowcz, Mlaka, Nowaky, Bwzyn","Lučelnica, Čehi, Ježdovec, Mlaka, Novaki, Buzin",4,2,4,modern,0,45.5936967,15.9245536,0
-899,"Lochylnycza, Odra","Lučelnica, Odra",4,1,1,singleton,0,45.5936967,15.9245536,0
-900,"Lochylnycza, Podothochye, Odra, Bwzyn","Lučelnica, Podotočje, Odra, Buzin",4,1,1,singleton,0,45.5936967,15.9245536,0
-901,Loka,Luka,1,3,5,modern,0,45.8765214,16.3806102,0
-902,Lwka,Luka,4,7,25,modern,0,45.8301125,16.1086081,0
-903,Lwkawecz,Lukavec,1,2,3,modern,0,46.2429235,16.2152939,0
-904,Loky,Luka,1,1,1,manual,1,45.8765214,16.3806102,0
-905,Lombardya,Lombardya (kod Rogože),1,1,1,manual,1,45.5487456,16.8619831,0
-906,Lompnycza,Lomnica,4,2,5,modern,0,45.7149347,15.9999240,0
-907,"Lomnycza, Koche","Lomnica, Kuče",4,2,8,modern,0,45.7149347,15.9999240,0
-908,Lose,Lužan kod Odre,4,1,2,manual,1,45.7297740,15.9925357,0
-909,Lowchowcz,Lowkowcz (kod Narte),1,3,7,manual,1,45.8332696,16.7884696,0
-910,Lownicza,Lomnica,4,1,1,manual,0,45.7149347,15.9999240,0
-911,Lubena,Lubena,1,2,4,manual,0,45.9213391,16.5160711,0
-912,Lywbeschycha ad Nagh Kemlek,Ljubešćica,1,2,2,manual,0,46.1567579,16.3977018,0
-913,Luchychowcz,,1,1,1,singleton,0,,,0
-914,Lupoglaw,Lupoglav,1,4,4,modern,0,45.7970952,16.3404828,0
-915,Lwbenowcz,Lwbenowcz (kod Rovišća),1,3,4,manual,1,45.9461086,16.7317296,0
-916,Lwbewschycza,Ljubešćica,1,2,3,manual,0,46.1567579,16.3977018,0
-917,Lwchan,Komuševac,1,1,3,manual,0,45.7908706,16.6240677,0
-918,"Lwka, Rechycza","Luka, Rečica",4,3,7,modern,0,45.8301125,16.1086081,0
-919,"Lwkavacz, Obres",Lukavec. Obrež,4,1,1,singleton,0,45.7011134,15.9936241,0
-920,Lowkowcz,Lukovec,1,1,2,manual,0,46.1904178,16.6815076,0
-921,Lwsye,Lomnica,4,1,1,manual,1,45.7149347,15.9999240,0
-922,Lyplan,Bolč,1,2,3,manual,0,45.8908489,16.6763101,0
-923,Lypowecz,Lipovec,1,4,5,modern,0,46.1346564,16.8673583,0
-924,Lypyncz,Lipovo Brdo,1,4,7,manual,0,46.0031214,16.8738864,0
-925,Lyppowcz,Lipovec,4,2,2,modern,0,45.9593136,16.1552144,0
-926,Lyppycha,Čazma,1,2,2,manual,0,45.8383124,16.7079896,0
-927,Lypsycza,Čazma,1,1,1,manual,0,45.8383124,16.7079896,0
-928,Lywbesthycza ad Kemlek,Kalnik,1,1,1,manual,1,46.13268,16.48665,0
-929,Lywblyana,Ljubljanica,4,1,5,singleton,0,45.7969739,15.9351671,0
-930,Lywpkowcz - Zerdahel,Korenovo,1,1,1,manual,1,45.8585850,16.8114639,0
-931,Lyzychyncz,Lisičinci,1,1,1,manual,1,46.1150000,17.0000000,0
-932,Markowcz,Markovac,1,8,28,modern,0,45.9193334,16.8742369,0
-933,Magalowcz,Maglenca,1,2,5,manual,0,45.9211719,16.9320077,0
-934,Magyerlak,Remetinec,1,1,1,manual,1,45.9270441,16.5534121,0
-935,Megwrechye,Međurić,1,8,29,manual,0,45.4569000,16.9381000,0
-936,Magyerlak,Remetinec,1,1,2,manual,1,45.9270441,16.5534121,0
-937,Mahowcz,Mahovo,4,1,4,manual,1,45.5648371,16.4082303,0
-938,Malchewcz,,1,1,1,singleton,0,,,0
-939,Malchewczy,Remete,4,2,5,manual,1,45.8427380,15.9956597,0
-940,Malchewcz-de Reka,Gornja Reka (Mali Kalnik),1,2,2,manual,1,46.2,16.4,0
-941,Malkowch,,4,1,1,singleton,0,,,0
-942,Manchewcz,Mučna,1,1,2,manual,0,46.0689337,16.7375944,0
-943,Marchan,Marčan,2,2,11,modern,0,46.3313541,16.1505918,0
-944,"Marcowcz, Chemerowcz",Markovac,1,1,1,singleton,0,45.9193334,16.8742369,0
-945,Marygolthowcz,Marigutić,2,3,9,modern,0,46.1061764,16.1700226,0
-946,Marthonpathaka,Martinpotok,1,5,19,manual,0,45.6219444,17.6216667,0
-947,Markwssewcz,Markuševec,4,1,1,singleton,0,45.8758347,16.0148138,0
-948,Maroucha,Marocha kod Ivanske,1,2,4,manual,1,45.7822225,16.8061535,0
-949,Zenth Iwan,Sv. Ivan,4,5,7,modern,0,45.9028307,16.2628026,0
-950,Marosolcz - Krysolyan,Križovljan,2,2,2,manual,1,46.2644305,16.5559503,0
-951,Martynyancz,Martijanec,2,5,16,manual,0,46.2667778,16.5423856,0
-952,Marthyncz,Martinec (orehovički),2,4,15,modern,0,46.0891232,15.9626404,0
-953,"Marthynczy, Gwbassewo","Martinec, Gubaševo",2,3,8,modern,0,46.0891232,15.9626404,0
-954,Martyndol,Martyndol (kod Orehovice kod Bedekovčine),2,5,21,manual,1,46.1014693,15.9757103,0
-955,Marthynowcz,Martinac Trojstveni,1,1,2,manual,0,45.9491719,16.9156958,0
-956,Martinzkawez,Martinska Ves,4,9,14,modern,0,45.8805927,16.3975499,0
-957,Marthynzky,Martyndol (kod Orehovice kod Bedekovčine),2,1,1,manual,1,46.1014693,15.9757103,0
-958,Martynoucz,Martynoucz (između Virovitice i Bušetine),3,2,3,manual,1,45.8650000,17.3700000,0
-959,Maryancz,Marijanci,1,1,2,manual,0,45.6566957,18.2853195,0
-960,Maryassowcz,Maruševec,2,3,23,orthographic-exact,0,46.2807993,16.1839860,0
-961,"Maryassowcz, Krysowlyan","Maruševec, Križovljan",2,1,9,singleton,0,46.2807993,16.1839860,0
-962,Maryncz,Jakuševec,4,1,2,manual,1,45.7605543,16.0162815,0
-963,Mathewsowcz,Bjelovar,1,2,2,manual,1,45.9064548,16.8261187,0
-964,Mathwch,Bjelovar,1,1,3,manual,1,45.9064548,16.8261187,0
-965,Mathwsowcz - Marthynowcz,Martinac Trojstveni,1,1,2,manual,1,45.9491719,16.9156958,0
-966,Maykowcz,Kričke,1,2,4,manual,0,45.3641061,17.1114270,0
-967,Mechenycze,Rača,1,1,2,manual,1,45.7988038,16.9521934,0
-968,Medwe,Medvedgrad,4,12,24,modern,0,45.8695479,15.9408864,0
-969,Megereche cum provincia,Međurača,1,1,1,manual,0,45.7945307,16.8940401,0
-970,Magyerlak,Remetinec,1,1,1,manual,1,45.9270441,16.5534121,0
-971,Meglech,Pupelica,1,1,4,manual,0,45.8798969,17.0362289,0
-972,Meglich,Maglenča,1,1,2,manual,0,45.9165841,16.9337181,0
-973,Megwrechye-oppidum,Međurić,1,1,1,manual,0,45.4569000,16.9381000,0
-974,Megye,Međa,1,1,5,singleton,0,46.0505204,16.4656877,0
-975,Megyerlok,,1,1,1,singleton,0,,,0
-976,Mekchenycze,,1,1,1,singleton,0,,,0
-977,Mellesowcz,Palešnik,1,1,2,manual,1,45.6364872,16.9776100,0
-978,Mellesowcz  Palychna,Palešnik,1,1,1,manual,0,45.6364872,16.9776100,0
-979,Melnesowcz,Palešnik,1,2,2,manual,1,45.6364872,16.9776100,0
-980,Myndzenth,Petrovac,3,6,8,manual,0,45.8497688,17.3880479,0
-981,Myndzenth,Velike Sesvete,1,6,43,manual,0,46.0524417,16.6726777,0
-982,Myrynye,Merenje,4,8,18,modern,0,45.9547190,15.7855215,0
-983,Zenthmyhal,Tomašica,1,9,16,manual,0,45.6432165,17.0173219,0
-984,Myholya,Letovanić,4,4,29,manual,0,45.5078202,16.1989220,0
-985,Mikchewcz,Mičevec,4,3,3,modern,0,45.7529444,16.0531946,0
-986,Mikechincz,Sveti Martin (Križevci),1,1,1,manual,0,45.9977247,16.5185702,0
-987,Mykethyncz,Mičetinec,1,4,11,manual,0,46.0075,17.0183,0
-988,Mykwlych,Mikulići,4,9,18,manual,0,45.8472620,15.9288418,0
-989,Mylethyncz,Miletinec,1,4,58,manual,0,45.933300,16.733300,0
-990,Mirina,"Mirkovec, Brezova",4,3,3,orthographic-exact,0,46.0540852,15.9325918,0
-991,Mislenincz,Remetinec Križevački,1,2,3,manual,0,45.9239375,16.5385563,0
-992,Mlaka,Mlaka,1,1,1,singleton,0,45.904094,16.293197,0
-993,Mlaka,Mlaka,4,1,12,singleton,0,45.9040939,16.2931969,0
-994,"Mlaka, Lochylnycza","Mlaka, Lučelnica",4,2,5,modern,0,45.9040939,16.2931969,0
-995,"Mlaka, Nowaky, Zenth Gergh","Mlaka, Novaki, Šišljavić",4,1,1,singleton,0,45.9040939,16.2931969,0
-996,"Mlaka, Syslyanoychi","Mlaka, Šišljavić",4,2,2,modern,0,45.9040939,16.2931969,0
-997,Monchowcz,Galovac,1,2,5,manual,1,45.8439994,16.8524578,0
-998,Mochyla,Močila,1,2,10,manual,0,46.052442,16.672678,0
-999,Mochrycha,Svinjarec,1,1,1,manual,0,45.8022580,16.5670104,0
-1000,Mochw,Mučna Reka,1,1,1,manual,0,46.1230874,16.7604671,0
-1001,Mochylo,Sesvete,1,1,4,manual,0,45.6960000,17.0300000,0
-1002,Modrowcz,,1,1,1,manual,1,,,0
-1003,Moghoyna-de Kaproncza,Mogovina,1,2,4,manual,0,46.212333,16.770791,0
-1004,Mogoyna,Koprivnica,1,1,1,manual,0,46.1672461,16.8102183,0
-1005,Mokrycza,Mokrice Miholečke,1,1,3,manual,0,46.0522000,16.3825000,0
-1006,Molwe,Molve,1,1,1,manual,0,46.1057061,17.0305967,0
-1007,Molwycza,Molvice,4,5,10,modern,0,45.7688258,15.7544397,0
-1008,Molywa,Molve,1,1,2,manual,0,46.1057061,17.0305967,0
-1009,Monchewcz,Galovac,1,1,1,manual,0,45.8439994,16.8524578,0
-1010,Monozlo,Moslavina,1,5,27,manual,0,45.6433859,16.6830138,0
-1011,Morawcz,Martinac Trojstveni,1,2,6,manual,0,45.9491719,16.9156958,0
-1012,Mosyna,Pupelica,1,2,5,manual,0,45.8798969,17.0362289,0
-1013,Mosynya  Meglecz,Orovac,1,1,1,manual,0,45.8837762,16.9769859,0
-1014,Moykowcz,Majkovec,4,1,8,singleton,0,45.8787779,16.2805576,0
-1015,"Mraczlin, Korylowcz","Mraclin, Kurilovec",4,2,6,orthographic-exact,0,45.6667778,16.0967312,0
-1016,Mraczlyn,Mraclin,4,1,21,singleton,0,45.6667778,16.0967312,0
-1017,Mwsyna,Šandrovac,1,1,1,manual,0,45.9101143,17.0209868,0
-1018,Myhalaowcz - Lypowcz,Lipovec,1,1,1,manual,1,46.1346564,16.8673583,0
-1019,Myhalencz,Lipovljani,1,1,1,manual,0,45.4028679,16.8825616,0
-1020,Myhalyownicza - Lypowcz,Lipovec,1,1,1,manual,1,46.1346564,16.8673583,0
-1021,Myholcz,Miholec,1,6,9,modern,0,46.0545405,16.4462061,0
-1022,"Myholcz, Fodrowcz","Miholec, Fodorovec",1,2,5,modern,0,46.0545405,16.4462061,0
-1023,Myholnya,Letovanić,4,1,1,manual,0,45.5078202,16.1989220,0
-1024,Mykowcz,Mikovec,1,2,10,orthographic-exact,0,46.0879775,16.4765791,0
-1025,Mykowcz,Mikovec,4,1,1,singleton,0,46.0897231,16.4731708,0
-1026,Mykusewcz,Miklouš,1,1,1,manual,0,45.7266777,16.7043771,0
-1027,Mylethyncz - Camarcha,Miletinec,1,2,2,manual,1,45.933300,16.733300,0
-1028,Myndchenth,Sveti Ivan Žabno,1,1,1,manual,1,45.9464805,16.6055861,0
-1029,Myndzenth,Omnium Sanctorum kod Popovca,4,1,1,manual,1,45.8470000,16.1700000,0
-1030,Myndzenth ad Racham,Velika Pisanica (Mindszent),1,1,1,manual,0,45.7926369,17.0565541,0
-1031,Myrkowcz Brezowa,Mirkovec,2,1,9,manual,0,46.0319444,16.2869444,0
-1032,Nagh Gara,Velika Gora,4,2,4,manual,0,45.9591124,16.1943780,0
-1033,Nagh Thopalocz,Topolovac Vrbovečki,3,2,4,manual,1,45.9000000,16.4000000,0
-1034,Nagh Mlaka,Velika Mlaka,4,5,13,modern,0,45.7359614,16.0300097,0
-1035,Nagh Thabor,Veliki Tabor,2,4,10,modern,0,46.1546586,15.6513664,0
-1036,Naghthapaloch,Topolovica,3,2,4,manual,0,45.7965062,17.2262162,0
-1037,Naghfalw,,1,1,1,singleton,0,,,0
-1038,"Naghy Kemlek, Brezowycza, Gregwrowcz","Kalnik, , Gregurovec",1,1,1,singleton,0,46.13268,16.48665,0
-1039,Narth,Narta,1,1,8,manual,0,45.8333000,16.7885000,0
-1040,Nassenya,Mirkovec,2,4,18,manual,1,46.0319444,16.2869444,0
-1041,"Nedelyancz, Gayancz","Nedeljanec, Gojanec",2,2,6,modern,0,46.2890570,16.2912974,0
-1042,Nezpesa,Nespeš,4,5,27,modern,0,45.9445742,16.2007596,0
-1043,Nesethyno,Nešetino,1,2,4,manual,1,45.8632231,17.5584815,0
-1044,Nethech,Ferdinandovac,1,2,2,manual,0,46.0608291,17.1928025,0
-1045,Neznan,Maglenca,1,1,1,manual,1,45.9211719,16.9320077,0
-1046,Neznanheg,Čepelovac,1,3,4,manual,0,45.9949728,17.0425162,0
-1047,Nobiles unius sessionis,,4,1,41,singleton,0,,,1
-1048,Nofkowcz,Novaki,1,1,1,manual,0,45.8469164,16.5578347,0
-1049,Nouigrad Zdenchecz,Zdenci Brdovečki,4,3,3,manual,0,45.8628953,15.7540367,0
-1050,Nouigrad Zdenchecz Jezero Martinzkawez,Zdenci Brdovečki,4,1,1,manual,0,45.8628953,15.7540367,0
-1051,Nowygrad,Novigrad na Dobri,4,6,7,manual,0,45.4719042,15.4437428,0
-1052,Nova Villa sub Gemlech,Graberje Ivaničko,1,1,1,manual,1,45.7101594,16.4712034,0
-1053,Nowa Zenth Marton,Martinac Trojstveni,1,3,6,manual,0,45.9491719,16.9156958,0
-1054,Nowe Chyche,Nove Čiče,4,6,10,manual,0,45.7033996,16.1271734,0
-1055,Nowak,Novaki,1,2,8,modern,0,45.8469164,16.5578347,0
-1056,Zomzedwara-castrum Nowak,Novaki Bistranski,4,4,9,manual,0,45.8855037,15.8617381,0
-1057,Nowak-ad Achynam,Novaki,1,1,1,manual,1,45.8469164,16.5578347,0
-1058,Nowakowcz,Cerje,4,2,4,manual,0,45.8296604,16.1914690,0
-1059,Obchewcz,Općevac,1,2,3,manual,0,45.7280399,16.5571761,0
-1060,Obed,Obedišće,1,2,7,modern,0,45.7548925,16.3090960,0
-1061,Obranowcz Zenthmichael,Grubišno Polje,1,1,3,manual,1,45.7021875,17.1722368,0
-1062,Obres,Obrež,4,3,8,modern,0,45.7159096,15.9417396,0
-1063,Obres - Chresnew,Sveti Ilija,2,3,8,manual,0,46.2457297,16.3223540,0
-1064,Obres,Obreška,1,2,7,modern,0,45.7852319,16.4522465,0
-1065,"Obres, Koztanyewcz","Obrež, Kostanjevec",4,2,2,orthographic-exact,1,45.7159096,15.9417396,0
-1066,"Obres, Lomnycza","Obrež, Lomnica",4,1,2,singleton,0,45.7159096,15.9417396,0
-1067,Obres - Welkowcz,Jalkovec,2,1,2,manual,1,46.2780556,16.3188889,0
-1068,Odra,Odra,4,6,9,manual,0,45.7297740,15.9925357,0
-1069,"Odra, Bwzyn","Odra, Buzin",4,2,16,orthographic-exact,0,45.7297740,15.9925357,0
-1070,"Odra, Bwzyn, Syllyakowyna","Odra, Buzin, Šiljakovina",4,1,4,singleton,0,45.7297740,15.9925357,0
-1071,"Odra, Syllyakowyna","Odra, Šiljakovina",4,2,3,modern,0,45.7297740,15.9925357,0
-1072,Okchewcz,Općevac,1,1,1,manual,0,45.7280399,16.5571761,0
-1073,Okych,Okić,4,16,40,modern,0,45.7487818,15.7067533,0
-1074,"Okych, Tersych",Okić,4,1,1,singleton,0,45.7487818,15.7067533,0
-1075,Olywercz - Kothnak,Pavlin Kloštar,1,1,1,manual,1,46.0073012,16.8288694,0
-1076,Omelya,Omilje (Blaškovec),4,2,11,manual,0,45.9097981,16.1900805,0
-1077,Omelye,Omelja kod Marče,4,2,10,manual,1,45.7200000,16.3500000,0
-1078,Omylya,Omilje (Blaškovec),4,4,9,manual,0,45.9097981,16.1900805,0
-1079,Omnii Sancti,Mala Pisanica,1,1,4,manual,1,45.7810416,17.0145268,0
-1080,Omnii Sancti (Svi Sveti Sesvete),Sesvete,1,1,2,manual,1,45.6960000,17.0300000,0
-1081,Omnii Sancti ad Monozlo,Moslavina,1,1,1,manual,1,45.6433859,16.6830138,0
-1082,Omnii Sancti-in portu,,4,1,8,singleton,0,,,0
-1083,Opathowcz,Apatovac,1,13,17,manual,0,46.1477000,16.5726000,0
-1084,Opathowyna (dempto Gorzko),Opatija (kod Cvetković Brda),4,1,1,manual,0,45.5850000,15.9760000,0
-1085,Wreucze,Virovitica,3,2,2,manual,0,45.8331404,17.3853376,0
-1086,Opporowcz,Oporovec,4,1,1,singleton,0,45.8523340,16.0622955,0
-1087,Orbona,Obrovnica,1,1,9,manual,0,45.8293983,16.8754274,0
-1088,Orbowcz,Vrbanovec,2,2,2,manual,1,46.2635150,16.5208508,0
-1089,Orehocz,Orehovec,3,1,1,manual,0,46.0721813,16.4613862,0
-1090,Orehowcz,Orehovec,1,5,34,modern,0,46.0721813,16.4613862,0
-1091,Orehoucz cum pertinentiis,Orehovac,3,7,11,manual,1,45.8497688,17.3880479,0
-1092,"Orehowcz, Klenowcz","Orehovec, Klenovec",1,4,9,modern,0,46.0721813,16.4613862,0
-1093,"Orehowcz, Megye","Orehovec, Međa",1,2,8,orthographic-exact,0,46.0721813,16.4613862,0
-1094,"Orehowycza, Graberye","Orehovica , Grabe",2,2,5,orthographic-exact,1,46.1014693,15.9757103,0
-1095,Orehowycza,Orehovica,2,3,15,modern,0,46.1014693,15.9757103,0
-1096,"Orehowycza, Borychewcz","Orehovica, Boričevec",2,3,8,modern,0,46.1014693,15.9757103,0
-1097,Orehowcz,Orehovec,2,1,2,singleton,0,46.1992334,16.3645309,0
-1098,Orehowcz Zent Peter,Orehovec Sveti Petar,1,1,1,singleton,0,46.0721813,16.4613862,0
-1099,"Orehowcz, Polyana","Orehovec, Poljana",1,1,1,singleton,0,46.0721813,16.4613862,0
-1100,Oresya,Orešje (Pitomača),3,1,4,manual,1,45.9681814,17.1957442,0
-1101,Orosowcz,Orlovac Zdenački,1,4,5,manual,0,45.6886553,17.1396612,0
-1102,Orozowcz,Oresije (kod Jakopovca),1,1,1,manual,1,46.023854,16.7881984,0
-1103,Orthonowcz,Orthonowcz (Antunovac kod Lipika?),1,2,4,manual,1,45.5012882,17.0012394,0
-1104,Ostercz,Oštrc,2,8,36,modern,0,46.1664,16.0845,0
-1105,Othnya Zenth Pal,Stari Pavljani,1,1,2,manual,0,45.8605809,16.8746878,0
-1106,Othok,Samoborski Otok,4,1,8,manual,1,45.8372681,15.7319730,0
-1107,Othok,Othok (kod Kluke),4,1,1,manual,1,45.6070000,15.9810000,0
-1108,"Otthok, Jemryhowcz","Otok, Imbriovec",1,1,1,singleton,0,45.7934210,16.5881516,0
-1109,Otthok-superior et inferior Zenthilona apud Zamobor,Samoborski Otok,4,1,1,manual,0,45.8372681,15.7319730,0
-1110,Owar,Starigrad,1,1,1,manual,0,46.1400000,16.8100000,0
-1111,Owar ad Caproncza,Starigrad,1,2,2,manual,0,46.1400000,16.8100000,0
-1112,Owar-waywodatus,Starigrad,1,1,1,manual,0,46.1400000,16.8100000,1
-1113,Ozal-castrum cum pertinentiis,Ozalj,4,7,10,modern,0,45.6144496,15.4784773,0
-1114,Ozterwna,Ostrna,4,4,14,modern,0,45.7941141,16.2711123,0
-1115,Ozwgo,Osuđevo,1,2,5,manual,0,46.0138655,16.6313316,0
-1116,Ozwgyo Zenthgergh,Osekovo (Heller),1,1,1,manual,0,45.5155556,16.6119444,0
-1117,Ozwgyo-cum Zenthgeorgh,Osekovo (Heller),1,1,1,manual,0,45.5155556,16.6119444,0
-1118,Palatha,Čvrstec,1,2,2,manual,1,46.0044639,16.6638832,0
-1119,Palychna Zenth Peter,Severin,1,6,24,manual,0,45.833300,16.966700,0
-1120,Palotha,Čvrstec,1,1,2,manual,1,46.0044639,16.6638832,0
-1121,Palychna,Palešnik,1,1,5,manual,0,45.6364872,16.9776100,0
-1122,Palychna Zenthpeter  Gradysthe,Palešnik,1,1,1,manual,0,45.6364872,16.9776100,0
-1123,Panynch - Chernech - Antholowcz - Thremech,Crnac,3,1,1,manual,1,45.6927000,17.9383000,0
-1124,Paulowcz,Paruževac,1,8,14,modern,0,45.8350330,16.4979893,0
-1125,Parwsowcz ad Belam,Paruževac,1,1,3,manual,1,45.8350330,16.4979893,0
-1126,Parwzowcz,Paruževac,1,1,1,manual,1,45.8350330,16.4979893,0
-1127,Pasahegh,Osijek Vojakovački,1,1,1,manual,1,46.1270325,16.5386404,0
-1128,Paschyncz,Maglenca,1,2,3,manual,1,45.9211719,16.9320077,0
-1129,Pasthincz,Pastyinc,1,1,1,manual,1,45.8448000,17.1020000,0
-1130,Pathak,Potok,1,2,11,modern,0,46.1152597,16.4821263,0
-1131,Paulosancz - Bresowcz,Breza,1,1,1,manual,1,45.8796142,16.7235635,0
-1132,Pavkowcz,,1,1,1,singleton,0,,,0
-1133,Pawlochancz  Brezowcz,Brezovac,1,1,2,manual,0,45.3849241,17.0651291,0
-1134,Pawlowcz - Palche Polye,Korenovo,1,1,1,manual,1,45.8585850,16.8114639,0
-1135,Peherio i Bedenycha,"Psarjevo, Bedenica",4,1,1,singleton,0,45.9434583,16.2203369,0
-1136,Pekercz,Pakrac,1,1,3,manual,0,45.4341899,17.1999511,0
-1137,Peklencze-waywodatus inferior,Pakrac,1,2,3,manual,0,45.4341899,17.1999511,1
-1138,Pekercz-waywodatus medius,Pakrac,1,1,1,manual,0,45.4341899,17.1999511,1
-1139,Pekercz-waywodatus superior,Pakrac,1,2,2,manual,0,45.4341899,17.1999511,1
-1140,Zerdahel,Gornji Sređani,1,2,22,manual,0,45.5271000,17.1602000,0
-1141,Peklenycze,Paklenica,1,2,3,manual,0,45.3271695,17.0187837,0
-1142,Pekrecz,Pakrac,1,1,2,manual,0,45.4341899,17.1999511,0
-1143,Perchinowcz,Peršinovci,1,1,1,manual,1,46.0300000,16.4000000,0
-1144,Perchynowcz - Bywrynowcz ad Nagh Kemlek,Kalnik,1,2,2,manual,1,46.13268,16.48665,0
-1145,Perhoch,Prhoć,4,1,2,manual,0,45.7066059,15.6892126,0
-1146,Persynoucz,Kalnik,1,2,2,manual,1,46.13268,16.48665,0
-1147,Persynowcz,Kobilić,4,1,6,manual,0,45.7319711,16.1012819,0
-1148,Petrwsowcz,Petruševec,2,9,14,modern,0,46.1213711,16.1387745,0
-1149,Peschenycza,Pešćenica,4,5,11,modern,0,45.8123638,16.0078639,0
-1150,Pesthenye,Pištana,1,4,45,manual,0,45.5333333,17.8833333,0
-1151,Pezeryo,Psarjevo,4,6,93,modern,0,45.9434583,16.2203369,0
-1152,Peteryancz,Rastovac,3,3,8,manual,1,45.6834247,17.2777986,0
-1153,Petrowyna,Petrovina,4,6,54,orthographic-exact,0,45.6928387,16.0312510,0
-1154,Petrwsowcz,Petruševec,4,4,5,modern,0,45.7717668,16.0592337,0
-1155,Petrosancz,Petrosancz,3,1,1,manual,1,,,0
-1156,Petrowcz,Petrovac,3,2,8,manual,1,45.8497688,17.3880479,0
-1157,Petrowcz,Dijakovac,1,1,2,manual,1,45.7006,17.3514,0
-1158,Petrowdolecz,,3,1,2,singleton,0,,,0
-1159,Petrowyna,Petrovina,1,2,18,manual,1,45.5271000,17.1602000,0
-1160,Petrowyna in Farkasowcz,Petrovina,1,1,1,manual,1,45.5271000,17.1602000,0
-1161,Pezedolcz ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0
-1162,"Pezeryo, Bukoucz","Psarjevo, Bukovec",4,1,2,singleton,0,45.9434583,16.2203369,0
-1163,Pinchowcz,Pinchowcz (Finčevec),1,1,1,manual,0,46.0983830,16.4273423,0
-1164,Planyna,Planina,4,3,20,modern,0,45.9272658,16.0879858,0
-1165,Pleszo,Pleso,4,2,9,modern,0,45.7402719,16.0722475,0
-1166,"Plezo, Gorycza","Pleso, Gorica",4,2,2,modern,0,45.7402719,16.0722475,0
-1167,Pobresye,Podbrežje,4,6,96,modern,0,45.7687175,15.9688941,0
-1168,"Pobresye, Thernye, Kerchy","Podbrežje, Trnje, Krčevine",4,1,1,singleton,0,45.7687175,15.9688941,0
-1169,"Pobresye, Therye","Podbrežje, Trnje",4,1,1,singleton,0,45.7687175,15.9688941,0
-1170,Podbresye,Čepelovac,1,5,9,manual,0,45.9949728,17.0425162,0
-1171,Podbwkowcz,,1,1,1,singleton,0,,,0
-1172,Podkraych,Pavlin Kloštar,1,2,2,manual,1,46.0073012,16.8288694,0
-1173,Podgorya,Podgorje,1,1,12,manual,0,45.961240,17.063643,0
-1174,Podgorya,Sveta Jana,4,1,8,manual,0,45.4808110,15.8435920,0
-1175,Podgorya ad Zenthlelek,Duhovi,1,1,3,manual,1,45.5172405,17.0080166,0
-1176,Podgorya-plebanatus,Podgorje Susedgradsko,4,1,1,manual,1,45.8209845,15.8307946,0
-1177,Podgorye-de Gorbonok,Kloštar Podravski,1,1,1,manual,1,45.9736940,17.1663312,0
-1178,Podgradie,Blinja,4,1,2,manual,0,45.4225100,16.4572695,0
+855,Labazowcz,Labasowcz (zapadno od Đurđica),1,3,4,manual,1,45.7908804,16.8200000,0
+856,Lachalowcz,Jakopovac,1,1,1,manual,0,46.0238540,16.7881984,0
+857,Ladomercz,Ladomer (kod Laktca),4,5,44,manual,0,45.8584390,16.2302130,0
+858,Ladanye-judicatus,Jastrebarsko,4,1,1,manual,1,45.6716565,15.6503928,0
+859,Ladislawcz,Ladislavec,2,1,1,manual,1,46.1086074,16.0627954,0
+860,Ladyzlawcz,Ladislavec,2,1,2,singleton,0,46.1086074,16.0627954,0
+861,"Ladyzlawcz, Zlatyna",Ladislavec,2,1,2,singleton,0,46.1086074,16.0627954,0
+862,Laskaeghaz,Sveti Ladislav kod Borovljana,1,1,1,manual,1,46.1110000,16.8920000,0
+863,Lazthesyn,Severin,1,4,16,manual,0,45.833300,16.966700,0
+864,Lathcowyna,Zbjegovača,1,1,2,manual,0,45.4677620,16.8862648,0
+865,Lathkowyna,Bršljanica,1,1,1,manual,0,45.5827915,16.8519325,0
+866,Lazachoucz,Ludbreg,1,4,5,manual,1,46.2495239,16.6180913,0
+867,Lazecz,Čemernica Lonjska,1,1,4,manual,0,45.7658591,16.4168812,0
+868,Lazen,Stare Plavnice,1,1,7,manual,0,45.8940344,16.8083834,0
+869,Lazyna,Lazina,4,2,10,modern,0,45.8787204,16.0745122,0
+870,"Lekenyk, Thernowcz",Lekenik,4,3,9,modern,0,45.5842704,16.2106191,0
+871,Leskowcz,Bolč,1,7,11,manual,0,45.8908489,16.6763101,0
+872,Lekanucz ad Lwkawcz,Lekanec kod Lukavca,4,1,17,manual,1,45.6850000,16.0700000,0
+873,Lekenyk,Lekenik,4,5,13,modern,0,45.5842704,16.2106191,0
+874,"Lekenyk, Lwkawecz",Lekenik. Lukavec,4,1,2,singleton,0,45.5842704,16.2106191,0
+875,Lepawez,Lepa Ves,4,7,14,modern,0,46.0101068,15.9920646,0
+876,Lepenyak,,2,1,1,singleton,0,,,0
+877,Lepsincz,Bosiljevo Čazmansko,1,2,2,manual,0,45.7413407,16.5758294,0
+878,Leschan,Bijela,1,1,2,manual,1,45.5627565,17.2903219,0
+879,Lesnekheg,Lještani,1,1,2,manual,0,45.3540530,17.2043230,0
+880,Lestacowcz,Lestakovec (kod Gradeca-Bolča),1,1,1,manual,1,45.94,16.5,0
+881,Lestakowcz,Šemovec,2,1,1,manual,0,46.3008848,16.4777174,0
+882,Lestakowcz - Zwhodoll,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
+883,Lestchancz - Palynowcz ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0
+884,Lesthak,Leštakovec,2,2,2,manual,0,46.2545678,16.4467694,0
+885,Lestakowcz,Šemovec,2,1,1,manual,0,46.3008848,16.4777174,0
+886,Lesthakowcz - Zwhodol,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0
+887,Lesthyan,,1,1,1,singleton,0,,,0
+888,Lethowanych,Letovanić,4,11,19,modern,0,45.5078202,16.1989220,0
+889,Lezkov,,3,1,1,singleton,0,,,0
+890,Libewsthycza,Ljubešćica,1,1,1,manual,0,46.1567579,16.3977018,0
+891,Lypowcz,Lipovec,2,4,14,orthographic-exact,0,46.0529847,16.1323970,0
+892,Lyppa,Lyppa (jugozapadno od Virovitice),3,2,12,manual,1,45.8050000,17.3450000,0
+893,Lywdbreg,Ludbreg,1,13,28,modern,0,46.2495239,16.6180913,0
+894,Lobor,Lobor,2,2,23,modern,0,46.1591018,16.0701328,0
+895,Lochan,Komuševac,1,1,2,manual,0,45.7908706,16.6240677,0
+896,Lochylnycza,Lučelnica,4,1,8,singleton,0,45.5936967,15.9245536,0
+897,"Lochylnycza, Chehy, Jegywdowcz, Mlaka, Nowaky, Bwzyn","Lučelnica, Čehi, Ježdovec, Mlaka, Novaki, Buzin",4,2,4,modern,0,45.5936967,15.9245536,0
+898,"Lochylnycza, Odra","Lučelnica, Odra",4,1,1,singleton,0,45.5936967,15.9245536,0
+899,"Lochylnycza, Podothochye, Odra, Bwzyn","Lučelnica, Podotočje, Odra, Buzin",4,1,1,singleton,0,45.5936967,15.9245536,0
+900,Loka,Luka,1,3,5,modern,0,45.8765214,16.3806102,0
+901,Lwka,Luka,4,7,25,modern,0,45.8301125,16.1086081,0
+902,Lwkawecz,Lukavec,1,2,3,modern,0,46.2429235,16.2152939,0
+903,Loky,Luka,1,1,1,manual,1,45.8765214,16.3806102,0
+904,Lombardya,Lombardya (kod Rogože),1,1,1,manual,1,45.5487456,16.8619831,0
+905,Lompnycza,Lomnica,4,2,5,modern,0,45.7149347,15.9999240,0
+906,"Lomnycza, Koche","Lomnica, Kuče",4,2,8,modern,0,45.7149347,15.9999240,0
+907,Lose,Lužan kod Odre,4,1,2,manual,1,45.7297740,15.9925357,0
+908,Lowchowcz,Lowkowcz (kod Narte),1,3,7,manual,1,45.8332696,16.7884696,0
+909,Lownicza,Lomnica,4,1,1,manual,0,45.7149347,15.9999240,0
+910,Lubena,Lubena,1,2,4,manual,0,45.9213391,16.5160711,0
+911,Lywbeschycha ad Nagh Kemlek,Ljubešćica,1,2,2,manual,0,46.1567579,16.3977018,0
+912,Luchychowcz,,1,1,1,singleton,0,,,0
+913,Lupoglaw,Lupoglav,1,4,4,modern,0,45.7970952,16.3404828,0
+914,Lwbenowcz,Lwbenowcz (kod Rovišća),1,3,4,manual,1,45.9461086,16.7317296,0
+915,Lwbewschycza,Ljubešćica,1,2,3,manual,0,46.1567579,16.3977018,0
+916,Lwchan,Komuševac,1,1,3,manual,0,45.7908706,16.6240677,0
+917,"Lwka, Rechycza","Luka, Rečica",4,3,7,modern,0,45.8301125,16.1086081,0
+918,"Lwkavacz, Obres",Lukavec. Obrež,4,1,1,singleton,0,45.7011134,15.9936241,0
+919,Lowkowcz,Lukovec,1,1,2,manual,0,46.1904178,16.6815076,0
+920,Lwsye,Lomnica,4,1,1,manual,1,45.7149347,15.9999240,0
+921,Lyplan,Bolč,1,2,3,manual,0,45.8908489,16.6763101,0
+922,Lypowecz,Lipovec,1,4,5,modern,0,46.1346564,16.8673583,0
+923,Lypyncz,Lipovo Brdo,1,4,7,manual,0,46.0031214,16.8738864,0
+924,Lyppowcz,Lipovec,4,2,2,modern,0,45.9593136,16.1552144,0
+925,Lyppycha,Čazma,1,2,2,manual,0,45.8383124,16.7079896,0
+926,Lypsycza,Čazma,1,1,1,manual,0,45.8383124,16.7079896,0
+927,Lywbesthycza ad Kemlek,Kalnik,1,1,1,manual,1,46.13268,16.48665,0
+928,Lywblyana,Ljubljanica,4,1,5,singleton,0,45.7969739,15.9351671,0
+929,Lywpkowcz - Zerdahel,Korenovo,1,1,1,manual,1,45.8585850,16.8114639,0
+930,Lyzychyncz,Lisičinci,1,1,1,manual,1,46.1150000,17.0000000,0
+931,Markowcz,Markovac,1,8,28,modern,0,45.9193334,16.8742369,0
+932,Magalowcz,Maglenca,1,2,5,manual,0,45.9211719,16.9320077,0
+933,Magyerlak,Remetinec,1,1,1,manual,1,45.9270441,16.5534121,0
+934,Megwrechye,Međurić,1,8,29,manual,0,45.4569000,16.9381000,0
+935,Magyerlak,Remetinec,1,1,2,manual,1,45.9270441,16.5534121,0
+936,Mahowcz,Mahovo,4,1,4,manual,1,45.5648371,16.4082303,0
+937,Malchewcz,,1,1,1,singleton,0,,,0
+938,Malchewczy,Remete,4,2,5,manual,1,45.8427380,15.9956597,0
+939,Malchewcz-de Reka,Gornja Reka (Mali Kalnik),1,2,2,manual,1,46.2,16.4,0
+940,Malkowch,,4,1,1,singleton,0,,,0
+941,Manchewcz,Mučna,1,1,2,manual,0,46.0689337,16.7375944,0
+942,Marchan,Marčan,2,2,11,modern,0,46.3313541,16.1505918,0
+943,"Marcowcz, Chemerowcz",Markovac,1,1,1,singleton,0,45.9193334,16.8742369,0
+944,Marygolthowcz,Marigutić,2,3,9,modern,0,46.1061764,16.1700226,0
+945,Marthonpathaka,Martinpotok,1,5,19,manual,0,45.6219444,17.6216667,0
+946,Markwssewcz,Markuševec,4,1,1,singleton,0,45.8758347,16.0148138,0
+947,Maroucha,Marocha kod Ivanske,1,2,4,manual,1,45.7822225,16.8061535,0
+948,Zenth Iwan,Sv. Ivan,4,5,7,modern,0,45.9028307,16.2628026,0
+949,Marosolcz - Krysolyan,Križovljan,2,2,2,manual,1,46.2644305,16.5559503,0
+950,Martynyancz,Martijanec,2,5,16,manual,0,46.2667778,16.5423856,0
+951,Marthyncz,Martinec (orehovički),2,4,15,modern,0,46.0891232,15.9626404,0
+952,"Marthynczy, Gwbassewo","Martinec, Gubaševo",2,3,8,modern,0,46.0891232,15.9626404,0
+953,Martyndol,Martyndol (kod Orehovice kod Bedekovčine),2,5,21,manual,1,46.1014693,15.9757103,0
+954,Marthynowcz,Martinac Trojstveni,1,1,2,manual,0,45.9491719,16.9156958,0
+955,Martinzkawez,Martinska Ves,4,9,14,modern,0,45.8805927,16.3975499,0
+956,Marthynzky,Martyndol (kod Orehovice kod Bedekovčine),2,1,1,manual,1,46.1014693,15.9757103,0
+957,Martynoucz,Martynoucz (između Virovitice i Bušetine),3,2,3,manual,1,45.8650000,17.3700000,0
+958,Maryancz,Marijanci,1,1,2,manual,0,45.6566957,18.2853195,0
+959,Maryassowcz,Maruševec,2,3,23,orthographic-exact,0,46.2807993,16.1839860,0
+960,"Maryassowcz, Krysowlyan","Maruševec, Križovljan",2,1,9,singleton,0,46.2807993,16.1839860,0
+961,Maryncz,Jakuševec,4,1,2,manual,1,45.7605543,16.0162815,0
+962,Mathewsowcz,Bjelovar,1,2,2,manual,1,45.9064548,16.8261187,0
+963,Mathwch,Bjelovar,1,1,3,manual,1,45.9064548,16.8261187,0
+964,Mathwsowcz - Marthynowcz,Martinac Trojstveni,1,1,2,manual,1,45.9491719,16.9156958,0
+965,Maykowcz,Kričke,1,2,4,manual,0,45.3641061,17.1114270,0
+966,Mechenycze,Rača,1,1,2,manual,1,45.7988038,16.9521934,0
+967,Medwe,Medvedgrad,4,12,24,modern,0,45.8695479,15.9408864,0
+968,Megereche cum provincia,Međurača,1,1,1,manual,0,45.7945307,16.8940401,0
+969,Magyerlak,Remetinec,1,1,1,manual,1,45.9270441,16.5534121,0
+970,Meglech,Pupelica,1,1,4,manual,0,45.8798969,17.0362289,0
+971,Meglich,Maglenča,1,1,2,manual,0,45.9165841,16.9337181,0
+972,Megwrechye-oppidum,Međurić,1,1,1,manual,0,45.4569000,16.9381000,0
+973,Megye,Međa,1,1,5,singleton,0,46.0505204,16.4656877,0
+974,Megyerlok,,1,1,1,singleton,0,,,0
+975,Mekchenycze,,1,1,1,singleton,0,,,0
+976,Mellesowcz,Palešnik,1,1,2,manual,1,45.6364872,16.9776100,0
+977,Mellesowcz  Palychna,Palešnik,1,1,1,manual,0,45.6364872,16.9776100,0
+978,Melnesowcz,Palešnik,1,2,2,manual,1,45.6364872,16.9776100,0
+979,Myndzenth,Petrovac,3,6,8,manual,0,45.8497688,17.3880479,0
+980,Myndzenth,Velike Sesvete,1,6,43,manual,0,46.0524417,16.6726777,0
+981,Myrynye,Merenje,4,8,18,modern,0,45.9547190,15.7855215,0
+982,Zenthmyhal,Tomašica,1,9,16,manual,0,45.6432165,17.0173219,0
+983,Myholya,Letovanić,4,4,29,manual,0,45.5078202,16.1989220,0
+984,Mikchewcz,Mičevec,4,3,3,modern,0,45.7529444,16.0531946,0
+985,Mikechincz,Sveti Martin (Križevci),1,1,1,manual,0,45.9977247,16.5185702,0
+986,Mykethyncz,Mičetinec,1,4,11,manual,0,46.0075,17.0183,0
+987,Mykwlych,Mikulići,4,9,18,manual,0,45.8472620,15.9288418,0
+988,Mylethyncz,Miletinec,1,4,58,manual,0,45.933300,16.733300,0
+989,Mirina,"Mirkovec, Brezova",4,3,3,orthographic-exact,0,46.0540852,15.9325918,0
+990,Mislenincz,Remetinec Križevački,1,2,3,manual,0,45.9239375,16.5385563,0
+991,Mlaka,Mlaka,1,1,1,singleton,0,45.904094,16.293197,0
+992,Mlaka,Mlaka,4,1,12,singleton,0,45.9040939,16.2931969,0
+993,"Mlaka, Lochylnycza","Mlaka, Lučelnica",4,2,5,modern,0,45.9040939,16.2931969,0
+994,"Mlaka, Nowaky, Zenth Gergh","Mlaka, Novaki, Šišljavić",4,1,1,singleton,0,45.9040939,16.2931969,0
+995,"Mlaka, Syslyanoychi","Mlaka, Šišljavić",4,2,2,modern,0,45.9040939,16.2931969,0
+996,Monchowcz,Galovac,1,2,5,manual,1,45.8439994,16.8524578,0
+997,Mochyla,Močila,1,2,10,manual,0,46.052442,16.672678,0
+998,Mochrycha,Svinjarec,1,1,1,manual,0,45.8022580,16.5670104,0
+999,Mochw,Mučna Reka,1,1,1,manual,0,46.1230874,16.7604671,0
+1000,Mochylo,Sesvete,1,1,4,manual,0,45.6960000,17.0300000,0
+1001,Modrowcz,,1,1,1,manual,1,,,0
+1002,Moghoyna-de Kaproncza,Mogovina,1,2,4,manual,0,46.212333,16.770791,0
+1003,Mogoyna,Koprivnica,1,1,1,manual,0,46.1672461,16.8102183,0
+1004,Mokrycza,Mokrice Miholečke,1,1,3,manual,0,46.0522000,16.3825000,0
+1005,Molwe,Molve,1,1,1,manual,0,46.1057061,17.0305967,0
+1006,Molwycza,Molvice,4,5,10,modern,0,45.7688258,15.7544397,0
+1007,Molywa,Molve,1,1,2,manual,0,46.1057061,17.0305967,0
+1008,Monchewcz,Galovac,1,1,1,manual,0,45.8439994,16.8524578,0
+1009,Monozlo,Moslavina,1,5,27,manual,0,45.6433859,16.6830138,0
+1010,Morawcz,Martinac Trojstveni,1,2,6,manual,0,45.9491719,16.9156958,0
+1011,Mosyna,Pupelica,1,2,5,manual,0,45.8798969,17.0362289,0
+1012,Mosynya  Meglecz,Orovac,1,1,1,manual,0,45.8837762,16.9769859,0
+1013,Moykowcz,Majkovec,4,1,8,singleton,0,45.8787779,16.2805576,0
+1014,"Mraczlin, Korylowcz","Mraclin, Kurilovec",4,2,6,orthographic-exact,0,45.6667778,16.0967312,0
+1015,Mraczlyn,Mraclin,4,1,21,singleton,0,45.6667778,16.0967312,0
+1016,Mwsyna,Šandrovac,1,1,1,manual,0,45.9101143,17.0209868,0
+1017,Myhalaowcz - Lypowcz,Lipovec,1,1,1,manual,1,46.1346564,16.8673583,0
+1018,Myhalencz,Lipovljani,1,1,1,manual,0,45.4028679,16.8825616,0
+1019,Myhalyownicza - Lypowcz,Lipovec,1,1,1,manual,1,46.1346564,16.8673583,0
+1020,Myholcz,Miholec,1,6,9,modern,0,46.0545405,16.4462061,0
+1021,"Myholcz, Fodrowcz","Miholec, Fodorovec",1,2,5,modern,0,46.0545405,16.4462061,0
+1022,Myholnya,Letovanić,4,1,1,manual,0,45.5078202,16.1989220,0
+1023,Mykowcz,Mikovec,1,2,10,orthographic-exact,0,46.0879775,16.4765791,0
+1024,Mykowcz,Mikovec,4,1,1,singleton,0,46.0897231,16.4731708,0
+1025,Mykusewcz,Miklouš,1,1,1,manual,0,45.7266777,16.7043771,0
+1026,Mylethyncz - Camarcha,Miletinec,1,2,2,manual,1,45.933300,16.733300,0
+1027,Myndchenth,Sveti Ivan Žabno,1,1,1,manual,1,45.9464805,16.6055861,0
+1028,Myndzenth,Omnium Sanctorum kod Popovca,4,1,1,manual,1,45.8470000,16.1700000,0
+1029,Myndzenth ad Racham,Velika Pisanica (Mindszent),1,1,1,manual,0,45.7926369,17.0565541,0
+1030,Myrkowcz Brezowa,Mirkovec,2,1,9,manual,0,46.0319444,16.2869444,0
+1031,Nagh Gara,Velika Gora,4,2,4,manual,0,45.9591124,16.1943780,0
+1032,Nagh Thopalocz,Topolovac Vrbovečki,3,2,4,manual,1,45.9000000,16.4000000,0
+1033,Nagh Mlaka,Velika Mlaka,4,5,13,modern,0,45.7359614,16.0300097,0
+1034,Nagh Thabor,Veliki Tabor,2,4,10,modern,0,46.1546586,15.6513664,0
+1035,Naghthapaloch,Topolovica,3,2,4,manual,0,45.7965062,17.2262162,0
+1036,Naghfalw,,1,1,1,singleton,0,,,0
+1037,"Naghy Kemlek, Brezowycza, Gregwrowcz","Kalnik, , Gregurovec",1,1,1,singleton,0,46.13268,16.48665,0
+1038,Narth,Narta,1,1,8,manual,0,45.8333000,16.7885000,0
+1039,Nassenya,Mirkovec,2,4,18,manual,1,46.0319444,16.2869444,0
+1040,"Nedelyancz, Gayancz","Nedeljanec, Gojanec",2,2,6,modern,0,46.2890570,16.2912974,0
+1041,Nezpesa,Nespeš,4,5,27,modern,0,45.9445742,16.2007596,0
+1042,Nesethyno,Nešetino,1,2,4,manual,1,45.8632231,17.5584815,0
+1043,Nethech,Ferdinandovac,1,2,2,manual,0,46.0608291,17.1928025,0
+1044,Neznan,Maglenca,1,1,1,manual,1,45.9211719,16.9320077,0
+1045,Neznanheg,Čepelovac,1,3,4,manual,0,45.9949728,17.0425162,0
+1046,Nobiles unius sessionis,,4,1,41,singleton,0,,,1
+1047,Nofkowcz,Novaki,1,1,1,manual,0,45.8469164,16.5578347,0
+1048,Nouigrad Zdenchecz,Zdenci Brdovečki,4,3,3,manual,0,45.8628953,15.7540367,0
+1049,Nouigrad Zdenchecz Jezero Martinzkawez,Zdenci Brdovečki,4,1,1,manual,0,45.8628953,15.7540367,0
+1050,Nowygrad,Novigrad na Dobri,4,6,7,manual,0,45.4719042,15.4437428,0
+1051,Nova Villa sub Gemlech,Graberje Ivaničko,1,1,1,manual,1,45.7101594,16.4712034,0
+1052,Nowa Zenth Marton,Martinac Trojstveni,1,3,6,manual,0,45.9491719,16.9156958,0
+1053,Nowe Chyche,Nove Čiče,4,6,10,manual,0,45.7033996,16.1271734,0
+1054,Nowak,Novaki,1,2,8,modern,0,45.8469164,16.5578347,0
+1055,Zomzedwara-castrum Nowak,Novaki Bistranski,4,4,9,manual,0,45.8855037,15.8617381,0
+1056,Nowak-ad Achynam,Novaki,1,1,1,manual,1,45.8469164,16.5578347,0
+1057,Nowakowcz,Cerje,4,2,4,manual,0,45.8296604,16.1914690,0
+1058,Obchewcz,Općevac,1,2,3,manual,0,45.7280399,16.5571761,0
+1059,Obed,Obedišće,1,2,7,modern,0,45.7548925,16.3090960,0
+1060,Obranowcz Zenthmichael,Grubišno Polje,1,1,3,manual,1,45.7021875,17.1722368,0
+1061,Obres,Obrež,4,3,8,modern,0,45.7159096,15.9417396,0
+1062,Obres - Chresnew,Sveti Ilija,2,3,8,manual,0,46.2457297,16.3223540,0
+1063,Obres,Obreška,1,2,7,modern,0,45.7852319,16.4522465,0
+1064,"Obres, Koztanyewcz","Obrež, Kostanjevec",4,2,2,orthographic-exact,1,45.7159096,15.9417396,0
+1065,"Obres, Lomnycza","Obrež, Lomnica",4,1,2,singleton,0,45.7159096,15.9417396,0
+1066,Obres - Welkowcz,Jalkovec,2,1,2,manual,1,46.2780556,16.3188889,0
+1067,Odra,Odra,4,6,9,manual,0,45.7297740,15.9925357,0
+1068,"Odra, Bwzyn","Odra, Buzin",4,2,16,orthographic-exact,0,45.7297740,15.9925357,0
+1069,"Odra, Bwzyn, Syllyakowyna","Odra, Buzin, Šiljakovina",4,1,4,singleton,0,45.7297740,15.9925357,0
+1070,"Odra, Syllyakowyna","Odra, Šiljakovina",4,2,3,modern,0,45.7297740,15.9925357,0
+1071,Okchewcz,Općevac,1,1,1,manual,0,45.7280399,16.5571761,0
+1072,Okych,Okić,4,16,40,modern,0,45.7487818,15.7067533,0
+1073,"Okych, Tersych",Okić,4,1,1,singleton,0,45.7487818,15.7067533,0
+1074,Olywercz - Kothnak,Pavlin Kloštar,1,1,1,manual,1,46.0073012,16.8288694,0
+1075,Omelya,Omilje (Blaškovec),4,2,11,manual,0,45.9097981,16.1900805,0
+1076,Omelye,Omelja kod Marče,4,2,10,manual,1,45.7200000,16.3500000,0
+1077,Omylya,Omilje (Blaškovec),4,4,9,manual,0,45.9097981,16.1900805,0
+1078,Omnii Sancti,Mala Pisanica,1,1,4,manual,1,45.7810416,17.0145268,0
+1079,Omnii Sancti (Svi Sveti Sesvete),Sesvete,1,1,2,manual,1,45.6960000,17.0300000,0
+1080,Omnii Sancti ad Monozlo,Moslavina,1,1,1,manual,1,45.6433859,16.6830138,0
+1081,Omnii Sancti-in portu,,4,1,8,singleton,0,,,0
+1082,Opathowcz,Apatovac,1,13,17,manual,0,46.1477000,16.5726000,0
+1083,Opathowyna (dempto Gorzko),Opatija (kod Cvetković Brda),4,1,1,manual,0,45.5850000,15.9760000,0
+1084,Wreucze,Virovitica,3,2,2,manual,0,45.8331404,17.3853376,0
+1085,Opporowcz,Oporovec,4,1,1,singleton,0,45.8523340,16.0622955,0
+1086,Orbona,Obrovnica,1,1,9,manual,0,45.8293983,16.8754274,0
+1087,Orbowcz,Vrbanovec,2,2,2,manual,1,46.2635150,16.5208508,0
+1088,Orehocz,Orehovec,3,1,1,manual,0,46.0721813,16.4613862,0
+1089,Orehowcz,Orehovec,1,5,34,modern,0,46.0721813,16.4613862,0
+1090,Orehoucz cum pertinentiis,Orehovac,3,7,11,manual,1,45.8497688,17.3880479,0
+1091,"Orehowcz, Klenowcz","Orehovec, Klenovec",1,4,9,modern,0,46.0721813,16.4613862,0
+1092,"Orehowcz, Megye","Orehovec, Međa",1,2,8,orthographic-exact,0,46.0721813,16.4613862,0
+1093,"Orehowycza, Graberye","Orehovica , Grabe",2,2,5,orthographic-exact,1,46.1014693,15.9757103,0
+1094,Orehowycza,Orehovica,2,3,15,modern,0,46.1014693,15.9757103,0
+1095,"Orehowycza, Borychewcz","Orehovica, Boričevec",2,3,8,modern,0,46.1014693,15.9757103,0
+1096,Orehowcz,Orehovec,2,1,2,singleton,0,46.1992334,16.3645309,0
+1097,Orehowcz Zent Peter,Orehovec Sveti Petar,1,1,1,singleton,0,46.0721813,16.4613862,0
+1098,"Orehowcz, Polyana","Orehovec, Poljana",1,1,1,singleton,0,46.0721813,16.4613862,0
+1099,Oresya,Orešje (Pitomača),3,1,4,manual,1,45.9681814,17.1957442,0
+1100,Orosowcz,Orlovac Zdenački,1,4,5,manual,0,45.6886553,17.1396612,0
+1101,Orozowcz,Oresije (kod Jakopovca),1,1,1,manual,1,46.023854,16.7881984,0
+1102,Orthonowcz,Orthonowcz (Antunovac kod Lipika?),1,2,4,manual,1,45.5012882,17.0012394,0
+1103,Ostercz,Oštrc,2,8,36,modern,0,46.1664,16.0845,0
+1104,Othnya Zenth Pal,Stari Pavljani,1,1,2,manual,0,45.8605809,16.8746878,0
+1105,Othok,Samoborski Otok,4,1,8,manual,1,45.8372681,15.7319730,0
+1106,Othok,Othok (kod Kluke),4,1,1,manual,1,45.6070000,15.9810000,0
+1107,"Otthok, Jemryhowcz","Otok, Imbriovec",1,1,1,singleton,0,45.7934210,16.5881516,0
+1108,Otthok-superior et inferior Zenthilona apud Zamobor,Samoborski Otok,4,1,1,manual,0,45.8372681,15.7319730,0
+1109,Owar,Starigrad,1,1,1,manual,0,46.1400000,16.8100000,0
+1110,Owar ad Caproncza,Starigrad,1,2,2,manual,0,46.1400000,16.8100000,0
+1111,Owar-waywodatus,Starigrad,1,1,1,manual,0,46.1400000,16.8100000,1
+1112,Ozal-castrum cum pertinentiis,Ozalj,4,7,10,modern,0,45.6144496,15.4784773,0
+1113,Ozterwna,Ostrna,4,4,14,modern,0,45.7941141,16.2711123,0
+1114,Ozwgo,Osuđevo,1,2,5,manual,0,46.0138655,16.6313316,0
+1115,Ozwgyo Zenthgergh,Osekovo (Heller),1,1,1,manual,0,45.5155556,16.6119444,0
+1116,Ozwgyo-cum Zenthgeorgh,Osekovo (Heller),1,1,1,manual,0,45.5155556,16.6119444,0
+1117,Palatha,Čvrstec,1,2,2,manual,1,46.0044639,16.6638832,0
+1118,Palychna Zenth Peter,Severin,1,6,24,manual,0,45.833300,16.966700,0
+1119,Palotha,Čvrstec,1,1,2,manual,1,46.0044639,16.6638832,0
+1120,Palychna,Palešnik,1,1,5,manual,0,45.6364872,16.9776100,0
+1121,Palychna Zenthpeter  Gradysthe,Palešnik,1,1,1,manual,0,45.6364872,16.9776100,0
+1122,Panynch - Chernech - Antholowcz - Thremech,Crnac,3,1,1,manual,1,45.6927000,17.9383000,0
+1123,Paulowcz,Paruževac,1,8,14,modern,0,45.8350330,16.4979893,0
+1124,Parwsowcz ad Belam,Paruževac,1,1,3,manual,1,45.8350330,16.4979893,0
+1125,Parwzowcz,Paruževac,1,1,1,manual,1,45.8350330,16.4979893,0
+1126,Pasahegh,Osijek Vojakovački,1,1,1,manual,1,46.1270325,16.5386404,0
+1127,Paschyncz,Maglenca,1,2,3,manual,1,45.9211719,16.9320077,0
+1128,Pasthincz,Pastyinc,1,1,1,manual,1,45.8448000,17.1020000,0
+1129,Pathak,Potok,1,2,11,modern,0,46.1152597,16.4821263,0
+1130,Paulosancz - Bresowcz,Breza,1,1,1,manual,1,45.8796142,16.7235635,0
+1131,Pavkowcz,,1,1,1,singleton,0,,,0
+1132,Pawlochancz  Brezowcz,Brezovac,1,1,2,manual,0,45.3849241,17.0651291,0
+1133,Pawlowcz - Palche Polye,Korenovo,1,1,1,manual,1,45.8585850,16.8114639,0
+1134,Peherio i Bedenycha,"Psarjevo, Bedenica",4,1,1,singleton,0,45.9434583,16.2203369,0
+1135,Pekercz,Pakrac,1,1,3,manual,0,45.4341899,17.1999511,0
+1136,Peklencze-waywodatus inferior,Pakrac,1,2,3,manual,0,45.4341899,17.1999511,1
+1137,Pekercz-waywodatus medius,Pakrac,1,1,1,manual,0,45.4341899,17.1999511,1
+1138,Pekercz-waywodatus superior,Pakrac,1,2,2,manual,0,45.4341899,17.1999511,1
+1139,Zerdahel,Gornji Sređani,1,2,22,manual,0,45.5271000,17.1602000,0
+1140,Peklenycze,Paklenica,1,2,3,manual,0,45.3271695,17.0187837,0
+1141,Pekrecz,Pakrac,1,1,2,manual,0,45.4341899,17.1999511,0
+1142,Perchinowcz,Peršinovci,1,1,1,manual,1,46.0300000,16.4000000,0
+1143,Perchynowcz - Bywrynowcz ad Nagh Kemlek,Kalnik,1,2,2,manual,1,46.13268,16.48665,0
+1144,Perhoch,Prhoć,4,1,2,manual,0,45.7066059,15.6892126,0
+1145,Persynoucz,Kalnik,1,2,2,manual,1,46.13268,16.48665,0
+1146,Persynowcz,Kobilić,4,1,6,manual,0,45.7319711,16.1012819,0
+1147,Petrwsowcz,Petruševec,2,9,14,modern,0,46.1213711,16.1387745,0
+1148,Peschenycza,Pešćenica,4,5,11,modern,0,45.8123638,16.0078639,0
+1149,Pesthenye,Pištana,1,4,45,manual,0,45.5333333,17.8833333,0
+1150,Pezeryo,Psarjevo,4,6,93,modern,0,45.9434583,16.2203369,0
+1151,Peteryancz,Rastovac,3,3,8,manual,1,45.6834247,17.2777986,0
+1152,Petrowyna,Petrovina,4,6,54,orthographic-exact,0,45.6928387,16.0312510,0
+1153,Petrwsowcz,Petruševec,4,4,5,modern,0,45.7717668,16.0592337,0
+1154,Petrosancz,Petrosancz,3,1,1,manual,1,,,0
+1155,Petrowcz,Petrovac,3,2,8,manual,1,45.8497688,17.3880479,0
+1156,Petrowcz,Dijakovac,1,1,2,manual,1,45.7006,17.3514,0
+1157,Petrowdolecz,,3,1,2,singleton,0,,,0
+1158,Petrowyna,Petrovina,1,2,18,manual,1,45.5271000,17.1602000,0
+1159,Petrowyna in Farkasowcz,Petrovina,1,1,1,manual,1,45.5271000,17.1602000,0
+1160,Pezedolcz ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0
+1161,"Pezeryo, Bukoucz","Psarjevo, Bukovec",4,1,2,singleton,0,45.9434583,16.2203369,0
+1162,Pinchowcz,Pinchowcz (Finčevec),1,1,1,manual,0,46.0983830,16.4273423,0
+1163,Planyna,Planina,4,3,20,modern,0,45.9272658,16.0879858,0
+1164,Pleszo,Pleso,4,2,9,modern,0,45.7402719,16.0722475,0
+1165,"Plezo, Gorycza","Pleso, Gorica",4,2,2,modern,0,45.7402719,16.0722475,0
+1166,Pobresye,Podbrežje,4,6,96,modern,0,45.7687175,15.9688941,0
+1167,"Pobresye, Thernye, Kerchy","Podbrežje, Trnje, Krčevine",4,1,1,singleton,0,45.7687175,15.9688941,0
+1168,"Pobresye, Therye","Podbrežje, Trnje",4,1,1,singleton,0,45.7687175,15.9688941,0
+1169,Podbresye,Čepelovac,1,5,9,manual,0,45.9949728,17.0425162,0
+1170,Podbwkowcz,,1,1,1,singleton,0,,,0
+1171,Podgaycz,Podgajec (Križevci),1,1,1,manual,0,46.0272343,16.4932137,0
+1172,Podgorya,Podgorje,1,1,12,manual,0,45.961240,17.063643,0
+1173,Podgorya,Sveta Jana,4,1,8,manual,0,45.4808110,15.8435920,0
+1174,Podgorya ad Zenthlelek,Duhovi,1,1,3,manual,1,45.5172405,17.0080166,0
+1175,Podgorya-plebanatus,Podgorje Susedgradsko,4,1,1,manual,1,45.8209845,15.8307946,0
+1176,Podgorye-de Gorbonok,Kloštar Podravski,1,1,1,manual,1,45.9736940,17.1663312,0
+1177,Podgradie,Blinja,4,1,2,manual,0,45.4225100,16.4572695,0
+1178,Podkraych,Pavlin Kloštar,1,1,1,manual,1,46.0073012,16.8288694,0
 1179,Podkrayta,Podkrayta (kod Krajne kod Orahovice),1,1,2,manual,1,45.6180236,17.8847077,0
 1180,"Podotoche, Lwchylnycza","Podotočje, Lučilnica",4,3,6,modern,0,45.6953168,16.1460850,0
 1181,Podotochye,Podotočje,4,6,12,modern,0,45.6953168,16.1460850,0
@@ -1361,14 +1361,14 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1360,Sancte Crucis,Križ,1,1,1,singleton,0,45.6632061,16.5204571,0
 1361,Sancte Crucis Insula,,2,1,1,singleton,0,,,0
 1362,Sancti Cosme,Kuzminec,1,1,1,manual,0,46.2369918,16.7567560,0
-1363,Sancti Cosme ad Achynam,Voćin,1,1,1,manual,1,45.616700,17.550000,0
+1363,Sancti Cosme ad Achynam,Kuzma (Voćin),1,1,1,manual,0,45.6302791,17.4839454,0
 1364,Sancti Georgius in Hemowcz,Đurđic (kod Ivanske),1,1,1,manual,0,45.7908804,16.8466694,0
 1365,Sancti Martini-ad Zalathnok,Žabno,1,1,1,manual,0,45.9464805,16.6055861,0
 1366,Sancti Martinus,Sveti Martin pod Okićem,4,1,1,manual,0,45.7483702,15.741691,0
 1367,Sanctus Benedictus,Stare Plavnice (Sanctus Benedictus),1,1,1,manual,0,45.8940344,16.8083834,0
 1368,Sanctus Cosma,Kuzminec,1,1,1,manual,0,46.2369918,16.7567560,0
 1369,Sanctus Crux,Križ,1,1,4,manual,0,45.6632061,16.5204571,0
-1370,Sanctus Dominicus,Domankuš,1,1,1,manual,1,45.9927623,16.7716574,0
+1370,Sanctus Dominicus,Domankuš,1,1,1,manual,0,45.9927623,16.7716574,0
 1371,Sanctus Johannes in Prodawiz,Virje,1,1,1,manual,0,46.0671920,16.9886896,0
 1372,Sanctus Nicolaus,Narta,1,1,3,manual,0,45.8333000,16.7885000,0
 1373,Sanctus Stephanus,,1,1,3,singleton,0,,,0
