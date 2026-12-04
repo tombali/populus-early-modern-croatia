@@ -1254,8 +1254,8 @@ place_id,group_key,canonical_name,modern_place,needs_review
 78,otok_sam,Othok,Samoborski Otok,
 79,otok_sam,Othok,Samoborski Otok,
 81,otok_sam,Othok,Samoborski Otok,
-2343,otok_sam,Othok,Samoborski Otok,
-2346,otok_sam,Othok,Samoborski Otok,
+2343,otok_sam,Othok,Samoborski Otok,1
+2346,otok_sam,Othok,Samoborski Otok,1
 2348,otok_sam_helena,Otthok-superior et inferior Zenthilona apud Zamobor,Samoborski Otok,
 2,abbatia_topusko,Abbatia,Topusko,
 2957,zumberak,Swssomberk,Žumberak,
@@ -1499,7 +1499,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3714,zloboda_moslavina,Zloboda ad Monozlo,Moslavina,1
 1734,lathcowyna_garesnica,Lathcowyna,Garešnica,1
 870,felsochesmice_novoseljani,Felsew Chesmyche,Novoseljani,1
-896,felsochesmice_novoseljani,Felwsew Krayachowcz,Novoseljani,1
+896,krayachowcz_1543,Felwsew Krayachowcz,Felwsew Krayachowcz (kod Radoišća),1
 3139,werzynowcz_berzewcze_c1,Werzynowcz,Werzynowcz (provincia Berzewcze),1
 1079,gregurovec,Gregwrowcz ad Nagh Kemlek,Gregurovec (Gregwrowcz),0
 2963,sydyna_rovisce,Sydyna,Rovišće,1
@@ -1717,7 +1717,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 84,bapca,Bapcha,Črnkovec,1
 800,dwmowcz_dumovec,Dwmowcz,Dumovec
 3784,zthankowo_okic,Zthankowo-judicatus ad Okych,Stankovo,0
-2569,posavje_ssg,Felsew Pozawye Zablathye,Posavje Susedgradsko,1
+2569,posavje_ssg,Pozawya,Posavje Susedgradsko,1
 2595,prethoka_pretoki,Prethoka,Pretoki
 2597,prethoka_pretoki,Prewthoka,Pretoki
 563,chrechan_crecan,Chrechan,Črečan
@@ -1729,7 +1729,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 294,borcz_topusko,Borcz ad Topozka (predium),Topusko,1
 685,dedochay_degoj,Dedochay sub Pokwpye,Lijevi Degoj
 2419,perhoch_prhoc,Perhoch,Prhoć
-2560,posavje_ssg,Felsew Pozawye Zablathye,Posavje Susedgradsko,1
+2560,poszawye_1573,Poszawye,Poszawye (kod Dumovca),1
 3085,threm_beloslavec,Threwm,Beloslavec,1
 427,byenyk_topusko,"Byenyk ad Topozka (predium)",Topusko,1
 2841,sanctamaria_okic,Sancta Maria sub Okych,Okić,1
@@ -2470,3 +2470,38 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1025,graberye_mihovljan,Graberye,Graberje (Mihovljan),0
 2804,rosenyk,Rosenyk,Roždanik (Rosenyk),0
 471,campus_jakusevec,Campus,Campus (Čazma),1
+1620,krakowcz_c1,Krakowcz,Kračevec,0
+408,sib3_408,Bwssocz,Bušetina,0
+203,berkusevina,Berkwssewyna Pokwpya ad Thopozka-cum pertinentiis,Brkiševina,0
+957,grbasevec_c1,Gerwasowcz,Grbaševec,0
+3050,therschan_vocarica,Therschan,Jazavica,0
+2292,virovitica_town_c3,Oppidum,Virovitica,0
+3347,virovitica_town_c3,Wreucze,Virovitica,0
+3557,zenth_jacab_c1,Zenth Jacab,Sveti Jakob Trnovitica,0
+3559,zenth_jacab_c1,Zenth Jacab,Sveti Jakob Trnovitica,0
+3560,zenth_jakab_1533,Zenth Jakab,Sveti Jakob Trnovitica,1
+2856,sanctusnicolaus_kontovec,Sanctus Nicolaus,Narta,0
+397,audit_397,Bwdyndoll,Budinščina - Pomnerovac,0
+2264,omelya_a,Omylya,Omilje (Blaškovec),0
+2270,omelya_a,Omylya,Omilje (Blaškovec),0
+2271,omelya_a,Omylya,Omilje (Blaškovec),0
+2272,omelya_a,Omylya,Omilje (Blaškovec),0
+2553,popowcz_trnpopovac,Popowcz,Trnovitički Popovac,0
+2554,popowcz_krapina,Popowcz,Popowcz (kod Krapine),1
+3035,therschan_vocarica,Therschan,Jazavica,0
+3052,therschan_vocarica,Therschan,Jazavica,0
+1982,maykowcz_kricke,Maykowcz,Kričke,0
+1983,maykowcz_kricke,Maykowcz,Kričke,0
+896,krayachowcz_1543,Felwsew Krayachowcz,Felwsew Krayachowcz (kod Radoišća),1
+874,pozawye_zablatje_1520,Felsew Pozawye Zablathye,Zablatje Posavsko,1
+1721,ladomer_laktec,Ladomercz,Ladomer (kod Laktca),0
+1722,ladomer_laktec,Ladomercz,Ladomer (kod Laktca),0
+1725,ladomer_laktec,Ladomercz,Ladomer (kod Laktca),0
+1727,ladomer_laktec,Ladomercz,Ladomer (kod Laktca),0
+1726,ladomer_laktec,Ladomercz,Ladomer (kod Laktca),0
+1723,ladanye_jastrebarsko,Ladanye-judicatus,Jastrebarsko,1
+74,otok_zaprudski,Athak,Otok (Zaprudski),0
+78,otok_zaprudski,Athak,Otok (Zaprudski),0
+79,otok_zaprudski,Athak,Otok (Zaprudski),0
+81,otok_zaprudski,Athak,Otok (Zaprudski),0
+2346,othok_kluka,Othok,Othok (kod Kluke),1
