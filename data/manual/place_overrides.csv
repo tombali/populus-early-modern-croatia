@@ -53,14 +53,14 @@ place_id,group_key,canonical_name,modern_place,needs_review
 986,pavles_503,Gorbonokfew,Kloštar Podravski
 987,pavles_503,Gorbonokfew,Kloštar Podravski
 990,pavles_503,Gorbonokfew,Kloštar Podravski
-1820,pavles_909,Lowkowcz,Lukovec
-1863,pavles_909,Lowkowcz,Lukovec
+1820,lowchowcz_narta_c1,Lowchowcz,Lowkowcz (kod Narte),1
+1863,lowchowcz_narta_c1,Lowchowcz,Lowkowcz (kod Narte),1
 1864,pavles_909,Lowkowcz,Lukovec
 2618,pavles_1244,Progowcz,Progovec
-2650,pavles_1265,Rachycza Zenth Istwan,Račica
-2653,pavles_1265,Rachycza Zenth Istwan,Račica
-2654,pavles_1265,Rachycza Zenth Istwan,Račica
-2655,pavles_1265,Rachycza Zenth Istwan,Račica
+2650,racica_sv_stjepan,Rachycza Zenth Istwan,Račica sv. Stjepan (kod Bačkovice),1
+2653,racica_sv_stjepan,Rachycza Zenth Istwan,Račica sv. Stjepan (kod Bačkovice),1
+2654,racica_sv_stjepan,Rachycza Zenth Istwan,Račica sv. Stjepan (kod Bačkovice),1
+2655,racica_sv_stjepan,Rachycza Zenth Istwan,Račica sv. Stjepan (kod Bačkovice),1
 2651,pavles_1266,Racha,Račica
 2652,pavles_1266,Racha,Račica
 1167,pavles_598,Hraschan,Raščani
@@ -245,6 +245,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2617,prodaviz,Prodawyz,Virje
 2620,prvgovc,Prwgowcz,Prugovac
 2669,rahoca,Rahocza,Orahovica
+2670,rahoca,Rahocza,Orahovica
 2701,rasa,Rassa,Rača
 3003,terbenie,Terbennye,Turbina
 3103,tracostian,Tracostyan,Trakošćan
@@ -319,9 +320,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 741,donadovc,Donadowcz,Tomodowcz
 742,donadovc,Donadowcz,Tomodowcz
 767,drasimerc,Drasimercz,Draganec
-822,dianfelde,Dyanfelde,Dijankovec
-823,dianfelde,Dyanfelde,Dijankovec
-824,dianfelde,Dyanfelde,Dijankovec
+822,dianfelde,Dyanfelde,Dyanfelde (Kajgana),1
+823,dianfelde,Dyanfelde,Dyanfelde (Kajgana),1
+824,dianfelde,Dyanfelde,Dyanfelde (Kajgana),1
 871,felsevgerzence,Felsew Gerzencze,Gračenica
 909,fintinc,Fynthyncz,Fištinec
 924,fintinc,Fynthyncz,Fištinec
@@ -510,16 +511,16 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1260,jacvpelc,Jacupelcz,Lipovac Lonjski
 1280,jakvpelc,Jakwpelcz,Lipovac Lonjski
 1289,jalkovc,Jalkowcz,Galovac
-1290,jalseva,Jalsewa,Čvrstec
-1291,jalseva,Jalsewa,Čvrstec
-1294,jalseva,Jalsewa,Čvrstec
-1295,jalseva,Jalsewa,Čvrstec
-1296,jalseva,Jalsewa,Čvrstec
-1297,jalseva,Jalsewa,Čvrstec
-1298,jalseva,Jalsewa,Čvrstec
-1299,jalseva,Jalsewa,Čvrstec
-1304,jalseva,Jalsewa,Čvrstec
-1375,jalseva,Jalsewa,Čvrstec
+1290,jalseva_josava,Jalsewa,Stara Jošava (Jalsewa),1
+1291,jalseva,Jalsowcz,Čvrstec
+1294,jalsevica_josava,Jalsewycza,Nova Jošava (Jalsewycza),1
+1295,jalseva,Jalsowcz,Čvrstec
+1296,jalseva,Jalsowcz,Čvrstec
+1297,jalseva,Jalsowcz,Čvrstec
+1298,jalseva,Jalsowcz,Čvrstec
+1299,jalseva,Jalsowcz,Čvrstec
+1304,jalseva,Jalsowcz,Čvrstec
+1375,jalseva,Jalsowcz,Čvrstec
 1325,jarna,Jarna,Kloštar Podravski
 1384,jerosin,Jerosyn,Galovac
 1405,kamaria,Kamarya,Čaire
@@ -877,9 +878,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3568,zenthlaczlo,Zenth Laczlo,Ladislav Sokolovački,1
 2611,prykray,Prykray ad Zenth Gergwara,Prikraj Križevački
 2629,prykray,Prykray ad Zenth Gergwara,Prikraj Križevački
-504,chelycze,Chelycze,Gornji Tkalec,1
-505,chelycze,Chelycze,Gornji Tkalec,1
-653,chelycze,Chelycze,Gornji Tkalec,1
+504,chelycze,Chelycze,Chelycze (kod Orahovice),1
+505,chelycze,Chelycze,Chelycze (kod Orahovice),1
+653,chelycze,Chelycze,Chelycze (kod Orahovice),1
 3801,ztruga,Ztruga,Hlebine,1
 3802,ztruga,Ztruga,Hlebine,1
 3814,ztruga,Ztruga,Hlebine,1
@@ -1066,7 +1067,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 182,djurdjevac_a,Belywdowcz,Đurđevac,
 657,djurdjevac_b,Czerowycza Zentiwan,Đurđevac,
 659,djurdjevac_b,Czerowycza Zentiwan,Đurđevac,
-1134,djurdjic_a,Hemowcz,Đurđic,
+1134,djurdjic_a,Hemowcz,Đurđic (kod Ivanske),1
 1717,djurdjic_b,Labasowcz,Đurđic,
 1718,djurdjic_b,Labasowcz,Đurđic,
 3574,medjuraca,Zenthmargith,Međurača,
@@ -1300,7 +1301,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1254,ivanych_oppidum_lupoglav,Iwanych-oppidum cum pertinentiis,Lupoglav,1
 1255,ivanych_oppidum_lupoglav,Iwanych-oppidum cum pertinentiis,Lupoglav,1
 1253,iwanych_ivanic,Iwanych,Ivanić-Grad,1
-1929,marocha_moravce,Marocha,Moravče,1
+1929,marocha_c1,Marocha,Marocha kod Ivanske,1
 3559,zenth_jacab,Zenth Jacab,Čazma (izgubljeno selo blizu Čazme),1
 3560,zenth_jacab,Zenth Jacab,Čazma (izgubljeno selo blizu Čazme),1
 3412,zagolca_cadavica,Zagolcza,Čađavica,1
@@ -1330,7 +1331,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2081,sib2081,Myhalyownicza - Lypowcz,Lipovec,1
 2454,sib2454,Petrowyna in Farkasowcz,Petrovina,1
 1637,sib1637,Krenyn - Pothna M.,Botinac,1
-29,sib29,Also Jalsewycza,Čvrstec,1
+29,also_jalsevica_josava,Also Jalsewycza,Nova Jošava (Jalsewycza),1
 2388,sib2388,Parwsowcz ad Belam,Paruževac,1
 1981,sib1981,Mathwsowcz - Marthynowcz,Martinac Trojstveni,1
 1636,sib1636,Krenyn - Mathowcz,Botinac,1
@@ -1503,7 +1504,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1079,gregurovec,Gregwrowcz ad Nagh Kemlek,Gregurovec,1
 2963,sydyna_rovisce,Sydyna,Rovišće,1
 737,dombrensi_dubrava,Dombrensi,Dubrava,1
-2722,raynok_djurdjic,Raynok,Đurđic,1
+2722,raynok_djurdjic,Raynok,Raynok (kod Đurđica kod Ivanske),1
 2824,sabnycza_cirkvena,Sabnycza - Bablyak - Czyrquena,Cirkvena,1
 1984,mechenycze_raca,Mechenycze,Rača,1
 2557,posaheg_powasahegh,Posahecz,Powasahegh,1
@@ -1550,7 +1551,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 283,bolethyna_klostarpodravski,Bolethyna,Kloštar Podravski,1
 284,bolethyna_klostarpodravski,Bolethyno,Kloštar Podravski,1
 336,bradechyna_ggaresnica,Bradechyna ad Garych,Gornja Garešnica,1
-2662,radnak_djurdjic,Radnak,Đurđic,1
+2662,raynok_djurdjic,Raynok,Raynok (kod Đurđica kod Ivanske),1
 1823,lubewschycza_kalnik,Lubewschycza ad Nagkemlek,Kalnik,1
 1892,lubewschycza_kalnik,Lywbeschycha ad Nagh Kemlek,Kalnik,1
 2340,othnya_staripavljani,Othnya Zenth Pal,Stari Pavljani,1
@@ -1772,10 +1773,10 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2945,ztolnykowcz_galovac,Stholnikowcz,Galovac,1
 3782,ztolnykowcz_galovac,Zthalnykowcz,Galovac,1
 3807,ztolnykowcz_galovac,Ztolnykowcz,Galovac,1
-1119,gywrsyncz_mucna,Gywrsyncz,Mučna,1
+1119,gywrsyncz_mucna,Gywrsyncz,Gywrsyncz (kod Đurđica kod Ivanske),1
 2500,podgaycz_pavlinklostar,Podkraych,Pavlin Kloštar,1
 3323,wragowcz_brsljanica,Wragowcz,Bršljanica,1
-1109,gywrsyncz_mucna,Gwrsincz,Mučna,1
+1109,gywrsyncz_mucna,Gywrsyncz,Gywrsyncz (kod Đurđica kod Ivanske),1
 2919,sydynna_rovisce,Sidynna,Rovišće,1
 3322,wragowcz_brsljanica,Wragoucz,Bršljanica,1
 1130,hedrihowcz_pavlinklostar,Hedrihowcz,Pavlin Kloštar,1
@@ -1785,9 +1786,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2041,mnochowcz_mucna,Mnochowcz,Mučna,1
 2878,schwkancz_bijelastijena,Schwkancz,"Bijela Stijena",1
 3419,zakowcza_zvekovac,Zakowcza,Zvekovac
-2827,salethyncz_gudovac,Salethyncz,Gudovac,1
+2827,salethyncz_gudovac,Salethyncz,Salethyncz (kod Orahovice),1
 3470,zebenyancz_ivanska,Zebenyancz,Ivanska,1
-2753,remethe_podgaric,Remethe,Podgarić,1
+2753,remethe_podgaric,Remethe,Remethe (kod Orahovice),1
 421,bwyancz_paruzevac,Bwyancz,Paruževac,1
 224,bezchyanowcz_sesvete,Bezchyanowcz,"Velike Sesvete",1
 750,dragatyn_draganec,Dragatyn,Draganec,1
@@ -1972,9 +1973,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 167,belanovoselo_c1,Bellyanowcz,Belanovo selo,1
 180,belanovoselo_c1,Bellyanowcz,Belanovo selo,1
 181,belanovoselo_c1,Bellyanowcz,Belanovo selo,1
-908,filipovec_c1,Filyphfalwa,Filipovec,1
-922,filipovec_c1,Filyphfalwa,Filipovec,1
-2469,filipovec_c1,Filyphfalwa,Filipovec,1
+908,filipovec_c1,Filyphfalwa,Filyphfalwa (kod Orahovice),1
+922,filipovec_c1,Filyphfalwa,Filyphfalwa (kod Orahovice),1
+2469,filipovec_c1,Filyphfalwa,Filyphfalwa (kod Orahovice),1
 949,gedrovec_c1,Gedrocz,Gedrovec,1
 950,gedrovec_c1,Gedrocz,Gedrovec,1
 1902,lisicinci_c1,Lyzychyncz,Lisičinci,1
@@ -2278,7 +2279,8 @@ place_id,group_key,canonical_name,modern_place,needs_review
 3852,zylagh_waywodatus_inferi_r1829,Zylagh-waywodatus inferior ad castrum Valpo,UNKNOWN,1
 3853,zylagh_waywodatus_inferi_r1829,Zylagh-waywodatus inferior ad castrum Valpo,UNKNOWN,1
 1439,kebel_c1,Kebel,Kabel,0
-1176,hrastina_c1,Hrastina,Hrastina,1
+1176,hrastina_c1,Hrastina,Rastovac (Hrastina),1
+1184,hrastina_c1,Hrastina,Rastovac (Hrastina),1
 597,klokochowcz_c1,Klokochowcz,Klokocevac,1
 1462,klokochowcz_c1,Klokochowcz,Klokocevac,1
 1463,klokochowcz_c1,Klokochowcz,Klokocevac,1
@@ -2356,7 +2358,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1737,lazachowcz_ludbreg_c1,Lazachoucz,Ludbreg,1
 1741,lazachowcz_ludbreg_c1,Lazachoucz,Ludbreg,1
 1738,lazachowcz_ludbreg_c1,Lazachoucz,Ludbreg,1
-3386,wywaras_c1,Wywaras,Novigrad Podravski,1
+3386,wywaras_c1,Wywaras,Wywaras (kod Orahovice),1
 1768,leschan_c1,Leschan,Bijela,1
 2527,pokorenowecz_c1,Pokorenowcz,Bijela,1
 2528,pokorenowecz_c1,Pokorenowcz,Bijela,1
@@ -2448,3 +2450,15 @@ place_id,group_key,canonical_name,modern_place,needs_review
 2333,orthonowcz_c1,Orthonowcz,Orthonowcz (Antunovac kod Lipika?),1
 2334,orthonowcz_c1,Orthonowcz,Orthonowcz (Antunovac kod Lipika?),1
 2925,slywercz_c1,Slywercz,Slywercz (kod Trnovitice),1
+1164,hozywfalw_c1,Hozywfalw,Dereza (Hozywfalw),1
+2501,podkrayta_c1,Podkrayta,Podkrayta (kod Krajne kod Orahovice),1
+114,barowcz_c1,Barowcz,Orlovac Zdenački,1
+3360,wyeghaz_c1,Wyeghaz,Blagorodovac (Wyeghaz),1
+17,alberthowyna_c1,Alberthowyna,Subocka (Alberthowyna),1
+1620,krakowcz_c1,Krakowcz,Kračevec,1
+2850,sanctus_martinus_okich_c4,Sancti Martinus,Sveti Martin pod Okićem,1
+2471,pinchowcz_c1,Pinchowcz,Pinchowcz (Finčevec),1
+2659,racica_sv_stjepan,Rachycza Zenth Istwan,Račica sv. Stjepan (kod Bačkovice),1
+561,chowkowyna_c1,Chowkowyna,Chowkowyna (kod Kajgane),1
+562,chowkowyna_c1,Chowkowyna,Chowkowyna (kod Kajgane),1
+1217,hwywaros_c1,Hwywaros,Wywaras (kod Orahovice),1

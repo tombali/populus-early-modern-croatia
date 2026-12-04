@@ -52,8 +52,10 @@ The literature most useful for place-name and location identification
 included Georg Heller's three county gazetteers (*Comitatus Crisiensis*,
 *Zagrabiensis*, *Varasdiensis*), Ranko Pavleš's medieval topography of the
 Koprivnica–Križevci–Kalnik region (by far the largest single source of the
-identifications), and Tamás Pálosfalvi's *The Noble Elite in the County of
-Körös (Križevci) 1400–1526*. See [Literature used for place-name and
+identifications), Tamás Pálosfalvi's *The Noble Elite in the County of
+Körös (Križevci) 1400–1526*, and Pál Engel's digital atlas and settlement
+database *Magyarország a középkor végén* (renewed edition Engel2021), whose
+estate groupings resolved many of the remaining places. See [Literature used for place-name and
 location identification](#literature-used-for-place-name-and-location-identification)
 for the full list.
 
