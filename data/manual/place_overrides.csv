@@ -2846,158 +2846,131 @@ place_id,group_key,canonical_name,modern_place,needs_review
 522,chernecz3,Chernecz,Chernecz (kod Kontovca),1
 526,chernecz3,Chernecz,Chernecz (kod Kontovca),1
 527,chernecz3,Chernecz,Chernecz (kod Kontovca),1
-3877,far_3877,Dobrowych (okolica Donja Bukovica),Dobrowych (okolica Donja Bukovica),1
-3878,far_3878,Captholowcz (okolica Kutina),Captholowcz (okolica Kutina),1
-3879,far_3879,Blagay (okolica Gornji Sređani),Blagay (okolica Gornji Sređani),1
-3880,far_3880,Parwsowcz ad Belam (okolica Pakrac),Parwsowcz ad Belam (okolica Pakrac),1
-3881,far_3881,Zenth Gergh (okolica Crethyn),Zenth Gergh (okolica Crethyn),1
-3882,far_3882,Belyowcz (okolica Hercegovac),Belyowcz (okolica Hercegovac),1
-3883,far_3883,Bekethincz (okolica Bršljanica),Bekethincz (okolica Bršljanica),1
-3884,far_3884,Brezthowcz (okolica Dyanfelde),Brezthowcz (okolica Dyanfelde),1
-3885,far_3885,Zalathnak (okolica Palešnik),Zalathnak (okolica Palešnik),1
-3886,far_3886,Zerdahel (okolica Komuševac),Zerdahel (okolica Komuševac),1
-3887,far_3887,Brezoycza (okolica Gregurovec),Brezoycza (okolica Gregurovec),1
-3888,far_3888,Dwbowcz (okolica Čemernica Lonjska),Dwbowcz (okolica Čemernica Lonjska),1
-3889,far_3889,Gorycza (okolica Trnovitički Popovac),Gorycza (okolica Trnovitički Popovac),1
-3890,far_3890,Loka (okolica Đurđevac),Loka (okolica Đurđevac),1
-3891,far_3891,Orehoucz (okolica Donja Gračenica),Orehoucz (okolica Donja Gračenica),1
-3892,far_3892,Orehovcz (okolica Kutina),Orehovcz (okolica Kutina),1
-3893,far_3893,Bwyancz (okolica Duhovi),Bwyancz (okolica Duhovi),1
-3894,far_3894,Myndzenth (okolica Novska),Myndzenth (okolica Novska),1
-3895,far_3895,Myndzenth (okolica Kreštelovac),Myndzenth (okolica Kreštelovac),1
-3896,far_3896,Zenthgerg (okolica Badljevina),Zenthgerg (okolica Badljevina),1
-3897,far_3897,Chernesoucz (okolica Bijela),Chernesoucz (okolica Bijela),1
-3898,far_3898,Iwanusowcz (okolica Dimičkovina),Iwanusowcz (okolica Dimičkovina),1
-3899,far_3899,Hrusocz (okolica Jartholowcz),Hrusocz (okolica Jartholowcz),1
-3900,far_3900,Opathowina (okolica Dyanfelde),Opathowina (okolica Dyanfelde),1
-3901,far_3901,Bekethyncz (okolica Popwd Podgorya),Bekethyncz (okolica Popwd Podgorya),1
-3902,far_3902,Iwanheg (okolica Sywecz),Iwanheg (okolica Sywecz),1
-3903,far_3903,Brezyna (okolica Patkovac),Brezyna (okolica Patkovac),1
-3904,far_3904,Mahowcz (okolica Donja Stubica),Mahowcz (okolica Donja Stubica),1
-3905,far_3905,Nowak (okolica Vaška),Nowak (okolica Vaška),1
-3906,far_3906,Zwha Mlaka (okolica Pištana),Zwha Mlaka (okolica Pištana),1
-3907,far_3907,Vyllyo (okolica Donji Miholjac),Vyllyo (okolica Donji Miholjac),1
-3908,far_3908,Farkadyn (okolica Brezovica Gradina),Farkadyn (okolica Brezovica Gradina),1
-3909,far_3909,Megyerechye (okolica Bartolovec),Megyerechye (okolica Bartolovec),1
-3910,far_3910,Decze (okolica Zabok),Decze (okolica Zabok),1
-3911,far_3911,Myholcz (okolica Gornji Sređani),Myholcz (okolica Gornji Sređani),1
-3912,far_3912,Kwpyncz (okolica Kreštelovac),Kwpyncz (okolica Kreštelovac),1
-3913,far_3913,Wragowcz (okolica Ruševac),Wragowcz (okolica Ruševac),1
-3914,far_3914,Bezchyanowcz (okolica Chowkowyna),Bezchyanowcz (okolica Chowkowyna),1
-3915,far_3915,Gywrethyncz (okolica Sveti Jakob Trnovitica),Gywrethyncz (okolica Sveti Jakob Trnovitica),1
-3916,far_3916,Lwkawecz (okolica Voćin),Lwkawecz (okolica Voćin),1
-3917,far_3917,Zenthmyklos (okolica Pištana),Zenthmyklos (okolica Pištana),1
-3918,far_3918,Willyo (okolica Orahovica),Willyo (okolica Orahovica),1
-3919,far_3919,Obres (okolica Brezovica Gradina),Obres (okolica Brezovica Gradina),1
-3920,far_3920,Zenthgergh (okolica Bačevac),Zenthgergh (okolica Bačevac),1
-3921,far_3921,Nagh Thopalocz (okolica Kraljevac),Nagh Thopalocz (okolica Kraljevac),1
-3922,far_3922,Rokonok (okolica Biškupec Zelinski),Rokonok (okolica Biškupec Zelinski),1
-3923,far_3923,Othok (okolica Kuzminec),Othok (okolica Kuzminec),1
-3924,far_3924,Dubrawa (okolica Opatija),Dubrawa (okolica Opatija),1
-422,far_422,Bwyanowcz,Bwyanowcz (okolica Petrovina),1
+3877,far_3877,Paulowcz (okolica Velika Barna),Paulowcz (okolica Velika Barna),1
+3878,far_3878,Dobrowych (okolica Donja Bukovica),Dobrowych (okolica Donja Bukovica),1
+3879,far_3879,Iwanusowcz (okolica Čađavica),Iwanusowcz (okolica Čađavica),1
+3880,far_3880,Iwanusowcz (okolica Dimičkovina),Iwanusowcz (okolica Dimičkovina),1
+3881,far_3881,Chakowcz (okolica Severin),Chakowcz (okolica Severin),1
+3882,far_3882,Captholowcz (okolica Kutina),Captholowcz (okolica Kutina),1
+3883,far_3883,Bekethincz ad Belam (okolica Pakrac),Bekethincz ad Belam (okolica Pakrac),1
+3884,far_3884,Bekethincz (okolica Bršljanica),Bekethincz (okolica Bršljanica),1
+3885,far_3885,Brezthowcz (okolica Dišnik),Brezthowcz (okolica Dišnik),1
+3886,far_3886,Zalathnak (okolica Trnovitički Popovac),Zalathnak (okolica Trnovitički Popovac),1
+3887,far_3887,Zerdahel (okolica Komuševac),Zerdahel (okolica Komuševac),1
+3888,far_3888,Brezoycza (okolica Gregurovec),Brezoycza (okolica Gregurovec),1
+3889,far_3889,Dwbowcz (okolica Čemernica Lonjska),Dwbowcz (okolica Čemernica Lonjska),1
+3890,far_3890,Orehoucz (okolica Gračenica),Orehoucz (okolica Gračenica),1
+3891,far_3891,Orehovcz (okolica Kutina),Orehovcz (okolica Kutina),1
+3892,far_3892,Chernesoucz (okolica Bijela),Chernesoucz (okolica Bijela),1
+3893,far_3893,Jarthalowcz (okolica Ruševac),Jarthalowcz (okolica Ruševac),1
+3894,far_3894,Hrusocz (okolica Kreštelovac),Hrusocz (okolica Kreštelovac),1
+3895,far_3895,Opathowina (okolica Dyanfelde),Opathowina (okolica Dyanfelde),1
+3896,far_3896,Bekethyncz (okolica Dišnik),Bekethyncz (okolica Dišnik),1
+3897,far_3897,Gorycza (okolica Trnovitički Popovac),Gorycza (okolica Trnovitički Popovac),1
+3898,far_3898,Iwanheg (okolica Palešnik),Iwanheg (okolica Palešnik),1
+3899,far_3899,Zenth Myklos (okolica Slatinski Drenovac),Zenth Myklos (okolica Slatinski Drenovac),1
+3900,far_3900,Dobryncz (okolica Pištana),Dobryncz (okolica Pištana),1
+3901,far_3901,Mahowcz (okolica Donja Stubica),Mahowcz (okolica Donja Stubica),1
+3902,far_3902,Janosowcz (okolica Slatinski Drenovac),Janosowcz (okolica Slatinski Drenovac),1
+3903,far_3903,Zwha Mlaka (okolica Pištana),Zwha Mlaka (okolica Pištana),1
+3904,far_3904,Nowak (okolica Gornji Miholjac),Nowak (okolica Gornji Miholjac),1
+3905,far_3905,Farkadyn (okolica Brezovica Gradina),Farkadyn (okolica Brezovica Gradina),1
+3906,far_3906,Welyke (okolica Međurić),Welyke (okolica Međurić),1
+3907,far_3907,Myndzenth (okolica Kričke),Myndzenth (okolica Kričke),1
+3908,far_3908,Kwpyncz (okolica Kreštelovac),Kwpyncz (okolica Kreštelovac),1
+3909,far_3909,Zenth Gergh (okolica Hercegovac),Zenth Gergh (okolica Hercegovac),1
+3910,far_3910,Bezchyanowcz (okolica Dišnik),Bezchyanowcz (okolica Dišnik),1
+3911,far_3911,Gywrethyncz (okolica Trnovitički Popovac),Gywrethyncz (okolica Trnovitički Popovac),1
+3912,far_3912,Iwanhegh (okolica Trnovitički Popovac),Iwanhegh (okolica Trnovitički Popovac),1
+3913,far_3913,Zenthmyklos (okolica Vaška),Zenthmyklos (okolica Vaška),1
+3914,far_3914,Zenthmyklos (okolica Slatinski Drenovac),Zenthmyklos (okolica Slatinski Drenovac),1
+3915,far_3915,Bozyas (okolica Pištana),Bozyas (okolica Pištana),1
+3916,far_3916,Willyo (okolica Orahovica),Willyo (okolica Orahovica),1
+3917,far_3917,Obres (okolica Brezovica Gradina),Obres (okolica Brezovica Gradina),1
+3918,far_3918,Obres (okolica Kopačevac),Obres (okolica Kopačevac),1
+3919,far_3919,Nagh Thopalocz (okolica Virovitica),Nagh Thopalocz (okolica Virovitica),1
+3920,far_3920,Garazdyncz (okolica Velike Sesvete),Garazdyncz (okolica Velike Sesvete),1
+3921,far_3921,Razynya (okolica Mali Zdenci),Razynya (okolica Mali Zdenci),1
+3922,far_3922,Thernowcz (okolica Kostel),Thernowcz (okolica Kostel),1
+3923,far_3923,Rokonok (okolica Biškupec Zelinski),Rokonok (okolica Biškupec Zelinski),1
+3924,far_3924,Othok (okolica Imbriovec),Othok (okolica Imbriovec),1
+3925,far_3925,Dubrawa (okolica Jamnica),Dubrawa (okolica Jamnica),1
+3926,far_3926,Dwbrawa (okolica Opatija),Dwbrawa (okolica Opatija),1
+3927,far_3927,Jaztrebarzka (okolica Bistrica),Jaztrebarzka (okolica Bistrica),1
+103,far_103,Banczy,Banczy (okolica Kutina),1
+3122,far_3122,Twtwsewyna superior,Twtwsewyna superior (okolica Kutina),1
+3216,far_3216,Welyke-oppidum cum pertinentiis,Welyke-oppidum cum pertinentiis (okolica Kutina),1
 2294,far_2294,Opporowcz ad Belam-castellum,Opporowcz ad Belam-castellum (okolica Kozarice),1
 3578,far_3578,Zenth Michael,Zenth Michael (okolica Brezovac Subocki),1
-1447,far_1447,Kerhennyna-waywodatus superior,Kerhennyna-waywodatus superior (okolica Bukovčani),1
-136,far_136,Bekethincz ad Belam,Bekethincz ad Belam (okolica Čaglić),1
+1447,far_1447,Kerhennyna-waywodatus superior,Kerhennyna-waywodatus superior (okolica Pakrac),1
+110,far_110,Bara ad Belam,Bara ad Belam (okolica Ivanec),1
+726,far_726,Dolyan ad Belam,Dolyan ad Belam (okolica Beketinec),1
 1240,far_1240,Iwahnowcz ad Belam,Iwahnowcz ad Belam (okolica Pakrac),1
 2276,far_2276,Opathowyna,Opathowyna (okolica Tomašica),1
 1258,far_1258,Izdencz,Izdencz (okolica Pavlovac),1
 1879,far_1879,Lyppowcz,Lyppowcz (okolica Jastrebarsko),1
 2077,far_2077,Myhalencz,Myhalencz (okolica Čemernica Lonjska),1
 1260,far_1260,Jacupelcz,Jacupelcz (okolica Lipovac Lonjski),1
-843,far_843,Endercowcz,Endercowcz (okolica Ivanska),1
 2400,far_2400,"Pawlochancz, Brezowcz","Pawlochancz, Brezowcz (okolica Korenovo)",1
-3384,far_3384,Wythkowcz,Wythkowcz (okolica Bijela),1
-241,far_241,Blasew Werh,Blasew Werh (okolica Breznica),1
+1772,far_1772,Lestakowcz,Lestakowcz (okolica Dobra Kuća),1
 2500,far_2500,Podkraych,Podkraych (okolica Nova Jošava),1
 803,far_803,Dworyancz,Dworyancz (okolica Vaška),1
-2296,far_2296,Orbowcz,Orbowcz (okolica Radoboj),1
+826,far_826,Dymitrowcz,Dymitrowcz (okolica Stari Gradec),1
 2139,far_2139,Nag Tapalowcz,Nag Tapalowcz (okolica Virovitica),1
 3321,far_3321,Wradchya,Wradchya (okolica Brkiševina),1
 2,far_2,Abbatia,Abbatia (okolica Podbrežje),1
 1875,far_1875,Lypowecz,Lypowecz (okolica Čemernica Lonjska),1
-2955,far_2955,Swmechecz,Swmechecz (okolica Čvrstec),1
+2955,far_2955,Swmechecz,Swmechecz (okolica Raščani),1
+2081,far_2081,"Myhalyownicza, Lypowcz","Myhalyownicza, Lypowcz (okolica Čemernica Lonjska)",1
 1280,far_1280,Jakwpelcz,Jakwpelcz (okolica Čemernica Lonjska),1
 2840,far_2840,Sancta Katharina,Sancta Katharina (okolica Svinjarec),1
 643,far_643,Cryznychycha-ad Zenthywan dicata,Cryznychycha-ad Zenthywan dicata (okolica Vojakovac),1
 1489,far_1489,Kochan,Kochan (okolica Starigrad),1
 3033,far_3033,"Therbenye, Lwkawecz","Therbenye, Lwkawecz (okolica Voćin)",1
-642,far_642,Crysthesawcz-ad Galgowcz,Crysthesawcz-ad Galgowcz (okolica Vaška),1
+642,far_642,Crysthesawcz-ad Galgowcz,Crysthesawcz-ad Galgowcz (okolica Jugovac),1
 3611,far_3611,Zenthgyergh,Zenthgyergh (okolica Brezovica Gradina),1
-3161,far_3161,Vrbowcz,Vrbowcz (okolica Škarićevo),1
-2297,far_2297,Orehocz,Orehocz (okolica Petrovac),1
-999,far_999,Gorycza,Gorycza (okolica Lacina),1
+3161,far_3161,Vrbowcz,Vrbowcz (okolica Bušin),1
 2697,far_2697,Ramachawelgh,Ramachawelgh (okolica Donja Gračenica),1
-614,far_614,Crachowcz,Crachowcz (okolica Duhovi),1
-821,far_821,Dyakowcz,Dyakowcz (okolica Gornji Sređani),1
+821,far_821,Dyakowcz,Dyakowcz (okolica Duhovi),1
 70,far_70,Apporowcz,Apporowcz (okolica Bijela Stijena),1
-701,far_701,Dobochecz,Dobochecz (okolica Bijela),1
-2288,far_2288,Oppathowyna,Oppathowyna (okolica Dišnik),1
 3032,far_3032,"Therbenye, Lwkaucz","Therbenye, Lwkaucz (okolica Voćin)",1
-2200,far_2200,Nowak-ad Achynam,Nowak-ad Achynam (okolica Voćin),1
 482,far_482,"Chakowcz, Brezyna","Chakowcz, Brezyna (okolica Patkovac)",1
-1572,far_1572,Kowachowcz,Kowachowcz (okolica Haganj),1
+1572,far_1572,Kowachowcz,Kowachowcz (okolica Sveti Ivan Žabno),1
+2076,far_2076,"Myhalaowcz, Lypowcz","Myhalaowcz, Lypowcz (okolica Čemernica Lonjska)",1
 2815,far_2815,Rypach,Rypach (okolica Zagreb - Grič),1
-2614,far_2614,Processus Georgii Pyzacz ultra Kwppam,Processus Georgii Pyzacz ultra Kwppam (okolica Zajezda),1
 3232,far_3232,Werhowch,Werhowch (okolica Bedenica),1
 3234,far_3234,Werhowcz,Werhowcz (okolica Bedenica),1
 2957,far_2957,Swssomberk,Swssomberk (okolica Žitomir),1
+3340,far_3340,Wratza,Wratza (okolica Brkiševina),1
+2526,far_2526,Pokopzky Verh,Pokopzky Verh (okolica Globočec),1
 1005,far_1005,"Gorycza, Pleszo","Gorycza, Pleszo (okolica Kurilovec Ilovenjak)",1
-3059,far_3059,Thomasewcz,Thomasewcz (okolica Cesargrad),1
-3877,far_3877,Dobrowych (okolica Donja Bukovica),Dobrowych (okolica Donja Bukovica),1
-3925,far_3925,Parwsowcz ad Belam (okolica Čaglić),Parwsowcz ad Belam (okolica Čaglić),1
-3881,far_3881,Zenth Gergh (okolica Crethyn),Zenth Gergh (okolica Crethyn),1
-3926,far_3926,Hrwsowcz (okolica Jartholowcz),Hrwsowcz (okolica Jartholowcz),1
-3927,far_3927,Belyowcz (okolica Tomašica),Belyowcz (okolica Tomašica),1
-3928,far_3928,Zalathnak (okolica Trnovitički Popovac),Zalathnak (okolica Trnovitički Popovac),1
-3886,far_3886,Zerdahel (okolica Komuševac),Zerdahel (okolica Komuševac),1
-3929,far_3929,Dwbowcz (okolica Dwbowcz),Dwbowcz (okolica Dwbowcz),1
-3930,far_3930,Bwyancz (okolica Bwyancz),Bwyancz (okolica Bwyancz),1
-3931,far_3931,Chernesoucz (okolica Bijela kod Sirača),Chernesoucz (okolica Bijela kod Sirača),1
-3932,far_3932,Zalathnok (okolica Gorycza),Zalathnok (okolica Gorycza),1
-3933,far_3933,Zwha Mlaka (okolica Zwha Mlaka),Zwha Mlaka (okolica Zwha Mlaka),1
-3934,far_3934,Farkadyn (okolica Ivanac),Farkadyn (okolica Ivanac),1
-3935,far_3935,Megyerechye (okolica Megyerechye),Megyerechye (okolica Megyerechye),1
-3910,far_3910,Decze (okolica Zabok),Decze (okolica Zabok),1
-3895,far_3895,Myndzenth (okolica Kreštelovac),Myndzenth (okolica Kreštelovac),1
-3936,far_3936,Bezchyanowcz (okolica Bezchyanowcz),Bezchyanowcz (okolica Bezchyanowcz),1
-3937,far_3937,Zlathnok (okolica Voćin),Zlathnok (okolica Voćin),1
-3938,far_3938,Zenthmyklos (okolica Slatinski Drenovac),Zenthmyklos (okolica Slatinski Drenovac),1
-3939,far_3939,Bozyas (okolica Zenthmyklos),Bozyas (okolica Zenthmyklos),1
-3940,far_3940,Willyo (okolica Pištana),Willyo (okolica Pištana),1
-3941,far_3941,Obres (okolica Zenthgergh),Obres (okolica Zenthgergh),1
-3942,far_3942,Nagh Thopalocz (okolica Petrovac),Nagh Thopalocz (okolica Petrovac),1
-3943,far_3943,Rokonok (okolica Rokonok),Rokonok (okolica Rokonok),1
-3944,far_3944,Dubrawa (okolica Dubrawa),Dubrawa (okolica Dubrawa),1
-2318,far_2318,"Orehowcz, Tharnowcz","Orehowcz, Tharnowcz (okolica Garešnica)",1
-232,far_232,Blagay,Blagay (okolica Petrovina),1
-1836,far_1836,Lwca ad Belam,Lwca ad Belam (okolica Petrovina),1
-1873,far_1873,Lypowcz,Lypowcz (okolica Jacupelcz),1
-2298,far_2298,Orehoucz,Orehoucz (okolica Orehovcz),1
-180,far_180,Belyancz,Belyancz (okolica Iwanusowcz),1
-1196,far_1196,Hrusocz,Hrusocz (okolica Jartholowcz),1
+3878,far_3878,Dobrowych (okolica Donja Bukovica),Dobrowych (okolica Donja Bukovica),1
+3928,far_3928,Parwsowcz ad Belam (okolica Pakrac),Parwsowcz ad Belam (okolica Pakrac),1
+3929,far_3929,Belyowcz (okolica Hercegovac),Belyowcz (okolica Hercegovac),1
+3887,far_3887,Zerdahel (okolica Komuševac),Zerdahel (okolica Komuševac),1
+3889,far_3889,Dwbowcz (okolica Čemernica Lonjska),Dwbowcz (okolica Čemernica Lonjska),1
+3930,far_3930,Iwanusowcz (okolica Pištana),Iwanusowcz (okolica Pištana),1
+3931,far_3931,Pesthenye (okolica Crešnjevica),Pesthenye (okolica Crešnjevica),1
+3901,far_3901,Mahowcz (okolica Donja Stubica),Mahowcz (okolica Donja Stubica),1
+3902,far_3902,Janosowcz (okolica Slatinski Drenovac),Janosowcz (okolica Slatinski Drenovac),1
+3903,far_3903,Zwha Mlaka (okolica Pištana),Zwha Mlaka (okolica Pištana),1
+3932,far_3932,Farkadyn (okolica Jugovac),Farkadyn (okolica Jugovac),1
+3909,far_3909,Zenth Gergh (okolica Hercegovac),Zenth Gergh (okolica Hercegovac),1
+3933,far_3933,Chernareka (okolica Ivanec Križevački),Chernareka (okolica Ivanec Križevački),1
+3910,far_3910,Bezchyanowcz (okolica Dišnik),Bezchyanowcz (okolica Dišnik),1
+3914,far_3914,Zenthmyklos (okolica Slatinski Drenovac),Zenthmyklos (okolica Slatinski Drenovac),1
+3934,far_3934,Willyo (okolica Pištana),Willyo (okolica Pištana),1
+3935,far_3935,Zenthgergh (okolica Bačevac),Zenthgergh (okolica Bačevac),1
+3919,far_3919,Nagh Thopalocz (okolica Virovitica),Nagh Thopalocz (okolica Virovitica),1
+3936,far_3936,Myndzenth (okolica Duhovi),Myndzenth (okolica Duhovi),1
+3923,far_3923,Rokonok (okolica Biškupec Zelinski),Rokonok (okolica Biškupec Zelinski),1
+3925,far_3925,Dubrawa (okolica Jamnica),Dubrawa (okolica Jamnica),1
+2298,far_2298,Orehoucz,Orehoucz (okolica Donja Gračenica),1
+1196,far_1196,Hrusocz,Hrusocz (okolica Kreštelovac),1
 2275,far_2275,Opathowina,Opathowina (okolica Dyanfelde),1
-1245,far_1245,Iwanheg,Iwanheg (okolica Iwanheg),1
-3172,far_3172,Vyllyo,Vyllyo (okolica Donji Miholjac),1
-1114,far_1114,Gywrethyncz,Gywrethyncz (okolica Sveti Jakob Trnovitica),1
-3072,far_3072,Thopozka,Thopozka (okolica Črnkovec),1
-3877,far_3877,Dobrowych (okolica Donja Bukovica),Dobrowych (okolica Donja Bukovica),1
-3945,far_3945,Orehowcz (okolica Gornja Garešnica),Orehowcz (okolica Gornja Garešnica),1
-3881,far_3881,Zenth Gergh (okolica Crethyn),Zenth Gergh (okolica Crethyn),1
-3926,far_3926,Hrwsowcz (okolica Jartholowcz),Hrwsowcz (okolica Jartholowcz),1
-3946,far_3946,Captholowcz (okolica Orehoucz),Captholowcz (okolica Orehoucz),1
-3930,far_3930,Bwyancz (okolica Bwyancz),Bwyancz (okolica Bwyancz),1
-3933,far_3933,Zwha Mlaka (okolica Zwha Mlaka),Zwha Mlaka (okolica Zwha Mlaka),1
-3947,far_3947,Farkadyn (okolica Farkadyn),Farkadyn (okolica Farkadyn),1
-3935,far_3935,Megyerechye (okolica Megyerechye),Megyerechye (okolica Megyerechye),1
-3938,far_3938,Zenthmyklos (okolica Slatinski Drenovac),Zenthmyklos (okolica Slatinski Drenovac),1
-3948,far_3948,Myndzenth (okolica Myndzenth),Myndzenth (okolica Myndzenth),1
-3944,far_3944,Dubrawa (okolica Dubrawa),Dubrawa (okolica Dubrawa),1
-1845,far_1845,Lwka ad Belam,Lwka ad Belam (okolica Petrovina),1
-2388,far_2388,Parwsowcz ad Belam,Parwsowcz ad Belam (okolica Čaglić),1
-181,far_181,Belyowcz,Belyowcz (okolica Belyowcz),1
-529,far_529,Chernesoucz,Chernesoucz (okolica Wythkowcz),1
-3690,far_3690,Zlathnok,Zlathnok (okolica Voćin),1
-3260,far_3260,Willyo,Willyo (okolica Pištana),1
-2149,far_2149,Nagh Thopalocz,Nagh Thopalocz (okolica Nagh Thopalocz),1
-2780,far_2780,Rokonok,Rokonok (okolica Rokonok),1
+1245,far_1245,Iwanheg,Iwanheg (okolica Palešnik),1
+720,far_720,Dobryncz,Dobryncz (okolica Pištana),1
+614,far_614,Crachowcz,Crachowcz (okolica Duhovi),1
+641,far_641,Crysthalowcz,Crysthalowcz (okolica Velike Sesvete),1
+1246,far_1246,Iwanhegh,Iwanhegh (okolica Hercegovac),1
+1355,far_1355,Jaztrebarzka-castrum cum pertinentiis,Jaztrebarzka-castrum cum pertinentiis (okolica Bistrica),1
