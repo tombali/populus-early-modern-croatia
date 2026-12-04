@@ -411,9 +411,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 186,benedikovc,Benedikowcz,Bršljanica
 187,benedikovc,Benedikowcz,Bršljanica
 188,benedikovc,Benedikowcz,Bršljanica
-292,borsovc,Borsowcz,Galovec
-297,borsovc,Borsowcz,Galovec
-300,borsovc,Borsowcz,Galovec
+292,barowcz_c1,Barowcz,Orlovac Zdenački,1
+297,barowcz_c1,Barowcz,Orlovac Zdenački,1
+300,borsovc,Borsowcz,Borsowcz (kod Galovca),1
 324,botcafeld,Bothcafeld,Mikleuška
 351,brestoica,Brestoycha,Kobasičari
 385,bvkovc,Bukovcz,Zvonik
@@ -1783,7 +1783,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 183,benchethyncz_djurdjevac,Benchethyncz,Đurđevac,1
 3717,benchethyncz_djurdjevac,Zobkethyncz,Đurđevac,1
 3839,zwsycze_djurdjevac,Zwsycze,Đurđevac,1
-2041,mnochowcz_mucna,Mnochowcz,Mučna,1
+2041,moncovc,Monchowcz,Galovac,1
 2878,schwkancz_bijelastijena,Schwkancz,"Bijela Stijena",1
 3419,zakowcza_zvekovac,Zakowcza,Zvekovac
 2827,salethyncz_gudovac,Salethyncz,Salethyncz (kod Orahovice),1
@@ -2462,3 +2462,4 @@ place_id,group_key,canonical_name,modern_place,needs_review
 561,chowkowyna_c1,Chowkowyna,Chowkowyna (kod Kajgane),1
 562,chowkowyna_c1,Chowkowyna,Chowkowyna (kod Kajgane),1
 1217,hwywaros_c1,Hwywaros,Wywaras (kod Orahovice),1
+1373,jalkovc,Jalkowcz,Galovac,1
