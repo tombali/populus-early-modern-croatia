@@ -131,3 +131,10 @@ Overrides the automatic person name-normalisation
 it to merge spelling variants that fold differently (e.g. a dropped vowel), or
 to set a preferred canonical spelling. Auto-merging is exact-fold only, so this
 is where cross-fold family-name merges go.
+
+## `map_notes.csv`
+
+Curator notes shown in the map popup (`web/build_web.py`). Columns:
+`source_row` (the entry the note belongs to) and `note` (plain text). The note
+is attached to that entry's place in that entry's census year; the build stops
+if a `source_row` has no entry.

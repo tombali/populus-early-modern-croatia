@@ -76,6 +76,8 @@ svg{width:100%;height:auto;display:block;touch-action:none}
 .popup .pr b{font-weight:600}
 .popup .pc{margin-top:6px;color:var(--ink2);font-size:12px;
   display:flex;align-items:center;gap:6px}
+.popup .pn{margin-top:8px;padding-top:6px;border-top:1px solid var(--border-line);
+  color:var(--ink2);font-size:12px;line-height:1.4}
 .popup-x{position:absolute;top:6px;right:6px;width:22px;height:22px;padding:0;
   border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;
   cursor:pointer;border-radius:4px}

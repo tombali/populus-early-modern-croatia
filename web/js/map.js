@@ -175,8 +175,10 @@
   pop.className="popup"; pop.setAttribute("role","dialog"); pop.hidden=true;
   document.body.appendChild(pop);
   function closePopup(){pop.hidden=true;}
+  const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   function popupHtml(r,tier,year){
     const p=r.p;
+    const note=((DATA.notes||{})[year]||{})[p.id];
     const loc=p.tier===2
       ? `<div class="pc">No coordinates — placed near the county town</div>`
       : `<div class="pc">Coordinates ${(+p.lat).toFixed(4)}, ${(+p.lon).toFixed(4)}</div>`;
@@ -188,7 +190,8 @@
         +(r.ab>0?` · abandoned <b>${fmt(r.ab)}</b>`:"")+`</div>`
       +loc
       +`<div class="pc"><span class="dot" style="background:var(--${TIER[tier].k})">`
-      +`</span>${TIER[tier].label}</div>`;
+      +`</span>${TIER[tier].label}</div>`
+      +(note?`<div class="pn">${esc(note)}</div>`:"");
   }
   function showPopup(r,tier,year,ev){
     pop.innerHTML=popupHtml(r,tier,year);

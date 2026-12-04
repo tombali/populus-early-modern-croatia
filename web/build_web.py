@@ -112,6 +112,21 @@ def build():
         trends.setdefault(str(r["cty"]), []).append(
             [r["year"], r["taxable"] or 0, r["abandoned"] or 0, r["n"]])
 
+    # --- curator notes shown in the popup (data/manual/map_notes.csv) -------
+    notes = {}
+    notes_path = os.path.join(ROOT, "data", "manual", "map_notes.csv")
+    if os.path.exists(notes_path):
+        import csv
+        with open(notes_path, encoding="utf-8") as fh:
+            for n in csv.DictReader(fh):
+                r = cur.execute(
+                    "SELECT year, authority_id FROM v_entries_authority "
+                    "WHERE source_row = ?", (int(n["source_row"]),)).fetchone()
+                if r is None or r["authority_id"] is None:
+                    raise SystemExit(f"map_notes.csv: source_row "
+                                     f"{n['source_row']} has no entry")
+                notes.setdefault(str(r["year"]), {})[str(r["authority_id"])] = n["note"]
+
     years = sorted({int(y) for y in burden})
     con.close()
 
@@ -130,6 +145,7 @@ def build():
         "burden": burden,
         "trends": trends,
         "tierCounts": tier_counts,
+        "notes": notes,
         "geo": geo,
     }
 
