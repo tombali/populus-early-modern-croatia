@@ -366,8 +366,7 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 **Primary:**
 - Pál Engel, *Magyarország a középkor végén. Digitális térkép és adatbázis
   a középkori Magyar Királyság településeiről* (CD-ROM, Budapest, 2001;
-  renewed edition "Engel2021", ELTE BTK / HUN-REN BTK TTI) — settlement
-  database (KOD, modern name, Heller references) used for identifications
+  renewed edition "Engel2021", ELTE BTK / HUN-REN BTK TTI)
 - Éva B. Halász & Suzana Miljan (eds.), *Diplomatarium comitum terrestrium
   Crisiensium (1274–1439)*, Subsidia ad historiam medii aevi Hungariae
   inquirendam 6 (Budapest–Zagreb, 2014)
@@ -411,7 +410,7 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 - Ivan Bojničić, "Kraljevske darovnice, odnoseće se na Hrvatsku. Iz
   kraljevskih registraturnih knjiga 'Libri Regii'", *Vjesnik Kr.
   hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 7 (1905), 178 ff.,
-  237 ff. (via Hungaricana library)
+  237 ff.
 - Josip Bösendorfer, *Crtice iz slavonske povijesti* (Osijek, 1910)
 - Branimir Brgles, "Kratki uvod u kasnosrednjovjekovnu zagrebačku
   toponimiju", *Kaj* 51, 5–6 (2018), 45–58
@@ -438,8 +437,7 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 - Vjekoslav Klaić, "Topografske sitnice", *Vjesnik Arheološkog muzeja u
   Zagrebu* 9/1 (1907), 185–193
 - Vjekoslav Klaić, "Popis ratne daće u Slavoniji godine 1543", *Vjesnik Kr.
-  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 9 (1907), 74–94 (via
-  Hungaricana library)
+  hrvatsko-slavonsko-dalmatinskog zemaljskog arkiva* 9 (1907), 74–94
 - Pavao Krmpotić, "Povijesna toponimija Turopolja", *Folia Onomastica
   Croatica* 34 (2025), 59–82
 - Franjo Pajur, "Rakovec (Rokonuk) kao središnji posjed okolice", *Kaj*
