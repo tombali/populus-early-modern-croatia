@@ -359,7 +359,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 358,Brezoycha-ad Nagh Kemlek,1,178,manual,1
 359,Brezoycza,1,179,manual,0
 360,Brezoycza,4,174,modern,0
-361,Brezt,2,180,singleton,0
+361,Brezt,2,180,manual,1
 362,Brezth,4,181,manual,0
 363,Brezthowcz,1,177,modern,0
 364,"Brezthowcz, Dechyna",1,182,manual,1
@@ -1980,1078 +1980,1078 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1979,"Mathewsowcz, Zerdahel",1,970,manual,1
 1980,Mathwch,1,971,manual,1
 1981,"Mathwsowcz, Marthynowcz",1,972,manual,1
-1982,Maycowcz,1,933,modern,0
-1983,Maykowcz,1,933,modern,0
-1984,Mechenycze,1,973,manual,1
-1985,Medue,4,974,modern,0
-1986,Medvevara,4,974,modern,0
-1987,Medvewar,4,974,modern,0
-1988,Medwe,4,974,modern,0
-1989,Medwe-bona castri,4,974,modern,0
-1990,Medwe-castrum (bona),4,974,modern,0
-1991,Medwe-pertinentie ad castrum,4,974,modern,0
-1992,Medwedwar,4,974,modern,0
-1993,Medwedwara cum pertinentiis,4,974,modern,0
-1994,Medwewar,4,974,modern,0
-1995,"Medwewar,Sczezhwpnycze, Zlanowch-cum pertinentiis",4,974,modern,0
-1996,Medwewara,4,974,modern,0
+1982,Maycowcz,1,973,manual,1
+1983,Maykowcz,1,973,manual,1
+1984,Mechenycze,1,974,manual,1
+1985,Medue,4,975,modern,0
+1986,Medvevara,4,975,modern,0
+1987,Medvewar,4,975,modern,0
+1988,Medwe,4,975,modern,0
+1989,Medwe-bona castri,4,975,modern,0
+1990,Medwe-castrum (bona),4,975,modern,0
+1991,Medwe-pertinentie ad castrum,4,975,modern,0
+1992,Medwedwar,4,975,modern,0
+1993,Medwedwara cum pertinentiis,4,975,modern,0
+1994,Medwewar,4,975,modern,0
+1995,"Medwewar,Sczezhwpnycze, Zlanowch-cum pertinentiis",4,975,modern,0
+1996,Medwewara,4,975,modern,0
 1997,Megereche,1,936,manual,0
-1998,Megereche cum provincia,1,975,manual,0
-1999,Megerlak,1,976,manual,1
-2000,Meglech,1,977,manual,0
-2001,Meglich,1,978,manual,1
+1998,Megereche cum provincia,1,976,manual,0
+1999,Megerlak,1,977,manual,1
+2000,Meglech,1,978,manual,0
+2001,Meglich,1,979,manual,1
 2002,Megwrechya,1,936,manual,0
 2003,Megwrechye,1,936,manual,0
-2004,Megwrechye-oppidum,1,979,manual,0
-2005,Megye,1,980,singleton,0
+2004,Megwrechye-oppidum,1,980,manual,0
+2005,Megye,1,981,singleton,0
 2006,Megyerechye,1,936,manual,0
-2007,Megyerlok,1,981,singleton,0
+2007,Megyerlok,1,982,singleton,0
 2008,Megyrechya,1,936,manual,0
 2009,Megywreche,1,936,manual,0
 2010,Megywrechye,1,936,manual,0
-2011,Mekchenycze,1,982,singleton,0
-2012,Mellesowcz,1,983,manual,1
-2013,"Mellesowcz, Palychna",1,984,manual,0
-2014,Mellessowcz,1,985,manual,1
-2015,Melnesowcz,1,985,manual,1
-2016,Mendzent,3,986,manual,0
-2017,Mendzenth,1,987,manual,0
-2018,Mendzenth,3,986,manual,0
-2019,Meryna,4,988,modern,0
-2020,Merynnya,4,988,modern,0
-2021,Mihalowcz,1,989,manual,0
-2022,Miholya,4,990,manual,0
-2023,Miholya-prioratus Auranae,4,990,manual,0
-2024,Mikchewcz,4,991,modern,0
-2025,Mikechincz,1,992,manual,0
-2026,Miketincz,1,993,manual,0
-2027,Mikwlych,4,994,orthographic-fuzzy,1
-2028,Mikwlychy sub Medwe,4,994,orthographic-fuzzy,1
-2029,Milethyncz,1,995,manual,0
-2030,Mindzenth,1,987,manual,0
-2031,Mirina,4,996,orthographic-exact,0
-2032,Mirynna,4,996,orthographic-exact,0
-2033,Mislenincz,1,997,manual,0
-2034,Mlaka,1,998,singleton,0
-2035,Mlaka,4,999,singleton,0
-2036,"Mlaka, Lochylnycza",4,1000,modern,0
-2037,"Mlaka, Lochynycha",4,1000,modern,0
-2038,"Mlaka, Nowaky, Zenth Gergh",4,1001,singleton,0
-2039,"Mlaka, Syslyanoychi",4,1002,modern,0
-2040,"Mlaka, Sysslyawychy",4,1002,modern,0
-2041,Mnochowcz,1,1003,manual,1
-2042,Mochila,1,1004,manual,0
-2043,Mochrycha,1,1005,manual,0
-2044,Mochw,1,1006,manual,0
-2045,Mochyla,1,1004,manual,0
-2046,Mochylo,1,1007,manual,0
-2047,Modrowcz,1,1008,manual,1
-2048,Moghoyna-de Kaproncza,1,1009,manual,0
-2049,Mogowina ad Kaproncza,1,1009,manual,0
-2050,Mogoyna,1,1010,manual,0
-2051,Mokrycza,1,1011,manual,0
-2052,Molwe ad Zenth Gergwara,1,1012,manual,1
-2053,Molwycza,4,1013,modern,0
-2054,Molwycze,4,1013,modern,0
-2055,Molwycze ad Okych,4,1013,modern,0
-2056,Molwycze-judicatus ad castrum Okych,4,1013,modern,0
-2057,Molywa,1,1014,manual,0
-2058,Molywycza,4,1013,modern,0
-2059,Monchewcz,1,1015,manual,0
-2060,Monchowcz,1,1016,manual,0
-2061,Monozlo,1,1017,manual,0
-2062,Monozlo cum pertinentiis,1,1017,manual,0
-2063,Monozlo-cum pertinentiis,1,1017,manual,0
-2064,Monozlo-cum pertinentiss,1,1017,manual,0
-2065,Monozlo-in pertinentiis,1,1017,manual,0
-2066,Morawcz,1,1018,manual,0
-2067,Morawecz,1,1018,manual,0
-2068,Mosyna,1,1019,manual,0
-2069,Mosynya,1,1019,manual,0
-2070,"Mosynya, Meglecz",1,1020,manual,0
-2071,Moykowcz,4,1021,singleton,0
-2072,"Mraczlin, Korylowcz",4,1022,orthographic-exact,0
-2073,Mraczlyn,4,1023,singleton,0
-2074,"Mraczlyn, Korylowcz",4,1022,orthographic-exact,0
-2075,Mwsyna,1,1024,manual,0
-2076,"Myhalaowcz, Lypowcz",1,1025,manual,1
-2077,Myhalencz,1,1026,manual,0
-2078,Myhalewcz,1,989,manual,0
-2079,Myhalewcz*,1,989,manual,0
-2080,Myhalowcz,1,989,manual,0
-2081,"Myhalyownicza, Lypowcz",1,1027,manual,1
-2082,Myhawlancz-ad Galgoncza,1,1028,modern,0
-2083,Myhola,4,990,manual,0
-2084,Myholancz,1,1028,modern,0
-2085,Myholcz,1,1028,modern,0
-2086,"Myholcz oppidum, Fodorocz",1,1029,modern,0
-2087,"Myholcz, Fodrowcz",1,1029,modern,0
-2088,Myholczi,1,1028,modern,0
-2089,Myholnya,4,1030,manual,0
-2090,Myholya,4,990,manual,0
-2091,Myholyancz,1,1028,modern,0
-2092,Myhowlancz-ad Galgoncza,1,1028,modern,0
-2093,Mykchecz-cum pertinentiis,4,991,modern,0
-2094,Mykchowcz cum pertinentiis,4,991,modern,0
-2095,Mykethincz,1,993,manual,0
-2096,Mykethyncz,1,993,manual,0
-2097,Myketyncz,1,993,manual,0
-2098,Mykolych,4,994,orthographic-fuzzy,1
-2099,Mykolychy,4,994,orthographic-fuzzy,1
-2100,Mykoucz,1,1031,orthographic-exact,0
-2101,Mykowcz,1,1031,orthographic-exact,0
-2102,Mykowcz,4,1032,singleton,0
-2103,Mykusewcz,1,1033,manual,0
-2104,Mykwlch,4,994,orthographic-fuzzy,1
-2105,Mykwlich,4,994,orthographic-fuzzy,1
-2106,Mykwlwch,4,994,orthographic-fuzzy,1
-2107,Mykwlych,4,994,orthographic-fuzzy,1
-2108,Mykwlychy,4,994,orthographic-fuzzy,1
-2109,Mylethincz,1,995,manual,0
-2110,Mylethynch,1,995,manual,0
-2111,"Mylethynch, Kamarcha",1,1034,manual,1
-2112,Mylethyncz,1,995,manual,0
-2113,"Mylethyncz, Camarcha",1,1034,manual,1
-2114,Myndchenth,1,1035,manual,1
-2115,Myndczenth,3,986,manual,0
-2116,Myndczenth cum pertinentiis,3,986,manual,0
-2117,Myndczenth-cum pertinentiis,3,986,manual,0
-2118,Myndzeenth,1,987,manual,0
-2119,Myndzenth,1,987,manual,0
-2120,Myndzenth,3,986,manual,0
-2121,Myndzenth,4,1036,manual,1
-2122,Myndzenth-ad Racham,1,1037,manual,1
-2123,Mynthzenth,1,987,manual,0
-2124,Mynzenth,1,987,manual,0
-2125,Myrenye,4,988,modern,0
+2011,Mekchenycze,1,983,singleton,0
+2012,Mellesowcz,1,984,manual,1
+2013,"Mellesowcz, Palychna",1,985,manual,0
+2014,Mellessowcz,1,986,manual,1
+2015,Melnesowcz,1,986,manual,1
+2016,Mendzent,3,987,manual,0
+2017,Mendzenth,1,988,manual,0
+2018,Mendzenth,3,987,manual,0
+2019,Meryna,4,989,modern,0
+2020,Merynnya,4,989,modern,0
+2021,Mihalowcz,1,990,manual,0
+2022,Miholya,4,991,manual,0
+2023,Miholya-prioratus Auranae,4,991,manual,0
+2024,Mikchewcz,4,992,modern,0
+2025,Mikechincz,1,993,manual,0
+2026,Miketincz,1,994,manual,0
+2027,Mikwlych,4,995,orthographic-fuzzy,1
+2028,Mikwlychy sub Medwe,4,995,orthographic-fuzzy,1
+2029,Milethyncz,1,996,manual,0
+2030,Mindzenth,1,988,manual,0
+2031,Mirina,4,997,orthographic-exact,0
+2032,Mirynna,4,997,orthographic-exact,0
+2033,Mislenincz,1,998,manual,0
+2034,Mlaka,1,999,singleton,0
+2035,Mlaka,4,1000,singleton,0
+2036,"Mlaka, Lochylnycza",4,1001,modern,0
+2037,"Mlaka, Lochynycha",4,1001,modern,0
+2038,"Mlaka, Nowaky, Zenth Gergh",4,1002,singleton,0
+2039,"Mlaka, Syslyanoychi",4,1003,modern,0
+2040,"Mlaka, Sysslyawychy",4,1003,modern,0
+2041,Mnochowcz,1,1004,manual,1
+2042,Mochila,1,1005,manual,0
+2043,Mochrycha,1,1006,manual,0
+2044,Mochw,1,1007,manual,0
+2045,Mochyla,1,1005,manual,0
+2046,Mochylo,1,1008,manual,0
+2047,Modrowcz,1,1009,manual,1
+2048,Moghoyna-de Kaproncza,1,1010,manual,0
+2049,Mogowina ad Kaproncza,1,1010,manual,0
+2050,Mogoyna,1,1011,manual,0
+2051,Mokrycza,1,1012,manual,0
+2052,Molwe ad Zenth Gergwara,1,1013,manual,1
+2053,Molwycza,4,1014,modern,0
+2054,Molwycze,4,1014,modern,0
+2055,Molwycze ad Okych,4,1014,modern,0
+2056,Molwycze-judicatus ad castrum Okych,4,1014,modern,0
+2057,Molywa,1,1015,manual,0
+2058,Molywycza,4,1014,modern,0
+2059,Monchewcz,1,1016,manual,0
+2060,Monchowcz,1,1017,manual,0
+2061,Monozlo,1,1018,manual,0
+2062,Monozlo cum pertinentiis,1,1018,manual,0
+2063,Monozlo-cum pertinentiis,1,1018,manual,0
+2064,Monozlo-cum pertinentiss,1,1018,manual,0
+2065,Monozlo-in pertinentiis,1,1018,manual,0
+2066,Morawcz,1,1019,manual,0
+2067,Morawecz,1,1019,manual,0
+2068,Mosyna,1,1020,manual,0
+2069,Mosynya,1,1020,manual,0
+2070,"Mosynya, Meglecz",1,1021,manual,0
+2071,Moykowcz,4,1022,singleton,0
+2072,"Mraczlin, Korylowcz",4,1023,orthographic-exact,0
+2073,Mraczlyn,4,1024,singleton,0
+2074,"Mraczlyn, Korylowcz",4,1023,orthographic-exact,0
+2075,Mwsyna,1,1025,manual,0
+2076,"Myhalaowcz, Lypowcz",1,1026,manual,1
+2077,Myhalencz,1,1027,manual,0
+2078,Myhalewcz,1,990,manual,0
+2079,Myhalewcz*,1,990,manual,0
+2080,Myhalowcz,1,990,manual,0
+2081,"Myhalyownicza, Lypowcz",1,1028,manual,1
+2082,Myhawlancz-ad Galgoncza,1,1029,modern,0
+2083,Myhola,4,991,manual,0
+2084,Myholancz,1,1029,modern,0
+2085,Myholcz,1,1029,modern,0
+2086,"Myholcz oppidum, Fodorocz",1,1030,modern,0
+2087,"Myholcz, Fodrowcz",1,1030,modern,0
+2088,Myholczi,1,1029,modern,0
+2089,Myholnya,4,1031,manual,0
+2090,Myholya,4,991,manual,0
+2091,Myholyancz,1,1029,modern,0
+2092,Myhowlancz-ad Galgoncza,1,1029,modern,0
+2093,Mykchecz-cum pertinentiis,4,992,modern,0
+2094,Mykchowcz cum pertinentiis,4,992,modern,0
+2095,Mykethincz,1,994,manual,0
+2096,Mykethyncz,1,994,manual,0
+2097,Myketyncz,1,994,manual,0
+2098,Mykolych,4,995,orthographic-fuzzy,1
+2099,Mykolychy,4,995,orthographic-fuzzy,1
+2100,Mykoucz,1,1032,orthographic-exact,0
+2101,Mykowcz,1,1032,orthographic-exact,0
+2102,Mykowcz,4,1033,singleton,0
+2103,Mykusewcz,1,1034,manual,0
+2104,Mykwlch,4,995,orthographic-fuzzy,1
+2105,Mykwlich,4,995,orthographic-fuzzy,1
+2106,Mykwlwch,4,995,orthographic-fuzzy,1
+2107,Mykwlych,4,995,orthographic-fuzzy,1
+2108,Mykwlychy,4,995,orthographic-fuzzy,1
+2109,Mylethincz,1,996,manual,0
+2110,Mylethynch,1,996,manual,0
+2111,"Mylethynch, Kamarcha",1,1035,manual,1
+2112,Mylethyncz,1,996,manual,0
+2113,"Mylethyncz, Camarcha",1,1035,manual,1
+2114,Myndchenth,1,1036,manual,1
+2115,Myndczenth,3,987,manual,0
+2116,Myndczenth cum pertinentiis,3,987,manual,0
+2117,Myndczenth-cum pertinentiis,3,987,manual,0
+2118,Myndzeenth,1,988,manual,0
+2119,Myndzenth,1,988,manual,0
+2120,Myndzenth,3,987,manual,0
+2121,Myndzenth,4,1037,manual,1
+2122,Myndzenth-ad Racham,1,1038,manual,1
+2123,Mynthzenth,1,988,manual,0
+2124,Mynzenth,1,988,manual,0
+2125,Myrenye,4,989,modern,0
 2126,Myrkocz,2,154,manual,0
 2127,Myrkoucz,2,154,manual,0
 2128,Myrkowcz,2,154,manual,0
 2129,"Myrkowcz, Beleyczy",2,154,manual,0
-2130,"Myrkowcz, Brezowa",2,1038,manual,0
-2131,Myryna,4,996,orthographic-exact,0
-2132,Myryne,4,988,modern,0
-2133,Myrynne,4,988,modern,0
-2134,Myrynnye,4,988,modern,0
-2135,Myrynye,4,988,modern,0
-2136,Myrynye (Zomzed-castrum),4,988,modern,0
-2137,Myslenynch,1,997,manual,0
-2138,Nag Gara,4,1039,manual,0
-2139,Nag Tapalowcz,3,1040,manual,1
-2140,Nagh Gara,4,1039,manual,0
+2130,"Myrkowcz, Brezowa",2,1039,manual,0
+2131,Myryna,4,997,orthographic-exact,0
+2132,Myryne,4,989,modern,0
+2133,Myrynne,4,989,modern,0
+2134,Myrynnye,4,989,modern,0
+2135,Myrynye,4,989,modern,0
+2136,Myrynye (Zomzed-castrum),4,989,modern,0
+2137,Myslenynch,1,998,manual,0
+2138,Nag Gara,4,1040,manual,0
+2139,Nag Tapalowcz,3,1041,manual,1
+2140,Nagh Gara,4,1040,manual,0
 2141,Nagh Kemlek,1,727,modern,0
 2142,"Nagh Kemlek, Brezowecz",1,727,modern,0
 2143,"Nagh Kemlek, Gregwrowcz",1,727,modern,0
 2144,"Nagh Kemlek, sub",1,727,modern,0
-2145,Nagh Mlaka,4,1041,modern,0
-2146,Nagh Tabor,2,1042,modern,0
-2147,Nagh Thabor,2,1042,modern,0
-2148,Nagh Thapalocz,3,1043,manual,0
-2149,Nagh Thopalocz,3,1040,manual,1
-2150,Naghfalw,1,1044,singleton,0
+2145,Nagh Mlaka,4,1042,modern,0
+2146,Nagh Tabor,2,1043,modern,0
+2147,Nagh Thabor,2,1043,modern,0
+2148,Nagh Thapalocz,3,1044,manual,0
+2149,Nagh Thopalocz,3,1041,manual,1
+2150,Naghfalw,1,1045,singleton,0
 2151,Naghkemlek,1,727,modern,0
 2152,"Naghkemlek, Brezowycza",1,727,modern,0
 2153,"Naghkemlek, sub",1,727,modern,0
-2154,Naghmlaka,4,1041,modern,0
-2155,Naghthapaloch,3,1043,manual,0
-2156,"Naghy Kemlek, Brezowycza, Gregwrowcz",1,1045,singleton,0
-2157,NaghyMlaka,4,1041,modern,0
+2154,Naghmlaka,4,1042,modern,0
+2155,Naghthapaloch,3,1044,manual,0
+2156,"Naghy Kemlek, Brezowycza, Gregwrowcz",1,1046,singleton,0
+2157,NaghyMlaka,4,1042,modern,0
 2158,Nagkemlek,1,727,modern,0
-2159,Nagy Thabor,2,1042,modern,0
+2159,Nagy Thabor,2,1043,modern,0
 2160,Nagykemlek,1,727,modern,0
-2161,Nagymlaka,4,1041,modern,0
-2162,Nagythabor,2,1042,modern,0
-2163,Narth,1,1046,manual,1
-2164,Nasenyna,2,1047,manual,1
-2165,Naseuyna,2,1047,manual,1
-2166,Nassenya,2,1047,manual,1
-2167,Nassenyna,2,1047,manual,1
-2168,"Nedelancz, Gayancz",2,1048,modern,0
-2169,"Nedelyancz, Gayancz",2,1048,modern,0
-2170,Nepesa,4,1049,modern,0
-2171,Nesethyno,1,1050,manual,1
-2172,Nethech,1,1051,manual,0
-2173,Nethecz,1,1051,manual,0
-2174,Nezethyno,1,1050,manual,1
-2175,Neznan,1,1052,manual,1
-2176,Neznanheg,1,1053,manual,0
-2177,Neznanhege,1,1053,manual,0
-2178,Neznanhegh,1,1053,manual,0
-2179,Nezpesa,4,1049,modern,0
-2180,Nezpessa,4,1049,modern,0
-2181,Nezpest,4,1049,modern,0
-2182,Nezpesya,4,1049,modern,0
-2183,Nobiles unius sessionis,4,1054,singleton,0
-2184,Nofkowcz,1,1055,manual,0
-2185,"Nouigrad, Zdenchecz",4,1056,manual,0
-2186,"Nouigrad, Zdenchecz, Jezero, Martinzkawez",4,1057,manual,0
-2187,Nouigrad-castrum cum pertinantiis,4,1058,manual,0
-2188,Nova Villa sub Gemlech,1,1059,manual,1
-2189,Nova Zenth Marthon,1,1060,manual,0
-2190,Nove Chiche,4,1061,orthographic-fuzzy,1
-2191,Nove Chyche,4,1061,orthographic-fuzzy,1
-2192,Novechyche,4,1061,orthographic-fuzzy,1
-2193,Novigrad,4,1058,manual,0
-2194,Novigrad-castellum cum pertinentiis,4,1058,manual,0
-2195,Nowa Zenth Marton,1,1060,manual,0
-2196,Nowak,1,1062,modern,0
-2197,Nowak,4,1063,manual,0
-2198,Nowak ad Zenth Gergwara,1,1062,modern,0
-2199,"Nowak, Thernowycha",4,1063,manual,0
-2200,Nowak-ad Achynam,1,1064,manual,1
-2201,Nowakowcz,4,1065,manual,0
-2202,Nowakowecz,4,1065,manual,0
-2203,Nowazenthmarton,1,1060,manual,0
-2204,Nowe Chyche,4,1061,orthographic-fuzzy,1
-2205,Nowe Chychye,4,1061,orthographic-fuzzy,1
-2206,Nowechyche,4,1061,orthographic-fuzzy,1
-2207,Nowygrad,4,1058,manual,0
-2208,Nowygrad aliter Zdenchecz,4,1056,manual,0
-2209,Nowygrad cum pertinentiis,4,1058,manual,0
-2210,"Nowygrad, Zdenchecz",4,1056,manual,0
-2211,Nowygrad-castellum cum pertinentiis,4,1058,manual,0
-2212,Obchewch,1,1066,manual,0
-2213,Obchewcz,1,1066,manual,0
-2214,Obed,1,1067,modern,0
-2215,Obed-St. Trinitas,1,1067,modern,0
-2216,Obranowcz Zenthmichael,1,1068,manual,1
-2217,Obrecz,4,1069,modern,0
-2218,Obrees,2,1070,manual,0
-2219,Obrees,4,1069,modern,0
-2220,Obres,1,1071,modern,0
-2221,Obres,2,1070,manual,0
-2222,Obres,4,1069,modern,0
+2161,Nagymlaka,4,1042,modern,0
+2162,Nagythabor,2,1043,modern,0
+2163,Narth,1,1047,manual,1
+2164,Nasenyna,2,1048,manual,1
+2165,Naseuyna,2,1048,manual,1
+2166,Nassenya,2,1048,manual,1
+2167,Nassenyna,2,1048,manual,1
+2168,"Nedelancz, Gayancz",2,1049,modern,0
+2169,"Nedelyancz, Gayancz",2,1049,modern,0
+2170,Nepesa,4,1050,modern,0
+2171,Nesethyno,1,1051,manual,1
+2172,Nethech,1,1052,manual,0
+2173,Nethecz,1,1052,manual,0
+2174,Nezethyno,1,1051,manual,1
+2175,Neznan,1,1053,manual,1
+2176,Neznanheg,1,1054,manual,0
+2177,Neznanhege,1,1054,manual,0
+2178,Neznanhegh,1,1054,manual,0
+2179,Nezpesa,4,1050,modern,0
+2180,Nezpessa,4,1050,modern,0
+2181,Nezpest,4,1050,modern,0
+2182,Nezpesya,4,1050,modern,0
+2183,Nobiles unius sessionis,4,1055,singleton,0
+2184,Nofkowcz,1,1056,manual,0
+2185,"Nouigrad, Zdenchecz",4,1057,manual,0
+2186,"Nouigrad, Zdenchecz, Jezero, Martinzkawez",4,1058,manual,0
+2187,Nouigrad-castrum cum pertinantiis,4,1059,manual,0
+2188,Nova Villa sub Gemlech,1,1060,manual,1
+2189,Nova Zenth Marthon,1,1061,manual,0
+2190,Nove Chiche,4,1062,orthographic-fuzzy,1
+2191,Nove Chyche,4,1062,orthographic-fuzzy,1
+2192,Novechyche,4,1062,orthographic-fuzzy,1
+2193,Novigrad,4,1059,manual,0
+2194,Novigrad-castellum cum pertinentiis,4,1059,manual,0
+2195,Nowa Zenth Marton,1,1061,manual,0
+2196,Nowak,1,1063,modern,0
+2197,Nowak,4,1064,manual,0
+2198,Nowak ad Zenth Gergwara,1,1063,modern,0
+2199,"Nowak, Thernowycha",4,1064,manual,0
+2200,Nowak-ad Achynam,1,1065,manual,1
+2201,Nowakowcz,4,1066,manual,0
+2202,Nowakowecz,4,1066,manual,0
+2203,Nowazenthmarton,1,1061,manual,0
+2204,Nowe Chyche,4,1062,orthographic-fuzzy,1
+2205,Nowe Chychye,4,1062,orthographic-fuzzy,1
+2206,Nowechyche,4,1062,orthographic-fuzzy,1
+2207,Nowygrad,4,1059,manual,0
+2208,Nowygrad aliter Zdenchecz,4,1057,manual,0
+2209,Nowygrad cum pertinentiis,4,1059,manual,0
+2210,"Nowygrad, Zdenchecz",4,1057,manual,0
+2211,Nowygrad-castellum cum pertinentiis,4,1059,manual,0
+2212,Obchewch,1,1067,manual,0
+2213,Obchewcz,1,1067,manual,0
+2214,Obed,1,1068,modern,0
+2215,Obed-St. Trinitas,1,1068,modern,0
+2216,Obranowcz Zenthmichael,1,1069,manual,1
+2217,Obrecz,4,1070,modern,0
+2218,Obrees,2,1071,manual,0
+2219,Obrees,4,1070,modern,0
+2220,Obres,1,1072,modern,0
+2221,Obres,2,1071,manual,0
+2222,Obres,4,1070,modern,0
 2223,"Obres, Athak, Temeryo",1,435,modern,0
-2224,"Obres, Chresnew",2,1070,manual,0
-2225,"Obres, Koren",1,1071,modern,0
-2226,"Obres, Koztanyewcz",4,1072,orthographic-exact,1
-2227,"Obres, Kozthanyewcz",4,1072,orthographic-exact,1
-2228,"Obres, Lomnycza",4,1073,singleton,0
-2229,"Obres, Welkowcz",2,1074,manual,1
-2230,Odra,4,1075,manual,0
-2231,Odra Zenth Georgh,4,1075,manual,0
-2232,Odra Zenth Ghergh,4,1075,manual,0
-2233,"Odra, Buzyn",4,1076,orthographic-exact,0
-2234,"Odra, Bwzyn",4,1076,orthographic-exact,0
-2235,"Odra, Bwzyn, Syllyakowyna",4,1077,singleton,0
-2236,"Odra, Sellyakowyna",4,1078,modern,0
-2237,"Odra, Syllyakowyna",4,1078,modern,0
-2238,Odra-Zenthgyergy,4,1075,manual,0
-2239,Odrazenthgergh,4,1075,manual,0
-2240,Odrazenthghergh,4,1075,manual,0
-2241,Okchewcz,1,1079,manual,0
-2242,Okych,4,1080,modern,0
-2243,Okych cum pertinentiis,4,1080,modern,0
-2244,"Okych, Tersych",4,1081,singleton,0
-2245,"Okych, sub",4,1080,modern,0
-2246,Okych-castrum / Czwethkowychy,4,1080,modern,0
-2247,Okych-castrum / Draganych,4,1080,modern,0
-2248,Okych-castrum / Ladanye,4,1080,modern,0
-2249,Okych-castrum / Pwrgarya,4,1080,modern,0
-2250,Okych-castrum / Zdenchyna,4,1080,modern,0
-2251,Okych-castrum / Zthankowa,4,1080,modern,0
-2252,Okych-castrum cum pertinantiis,4,1080,modern,0
-2253,Okych-castrum cum pertinentiis,4,1080,modern,0
-2254,Okych-castrum cum pertinentiis et judicatibus,4,1080,modern,0
-2255,"Okych-castrum cum pertinentiis, curia nobilitarii Kerezthynecz",4,1080,modern,0
-2256,"Okych-castrum, Molwicza",4,1080,modern,0
-2257,Okych-cum pertinentiis,4,1080,modern,0
-2258,Okych-in pertinentiis castri et plebanorum,4,1080,modern,0
-2259,"Olywercz, Kothnak",1,1082,manual,1
-2260,Omellya,4,1083,manual,1
-2261,Omellye,4,1084,manual,1
-2262,Omelya,4,1083,manual,1
-2263,Omelye,4,1084,manual,1
-2264,Omilia,4,1085,manual,1
-2265,Omnii Sancti,1,1086,manual,1
-2266,"Omnii Sancti (Svi Sveti, Sesvete)",1,1087,manual,1
-2267,Omnii Sancti ad Monozlo,1,1088,manual,1
+2224,"Obres, Chresnew",2,1071,manual,0
+2225,"Obres, Koren",1,1072,modern,0
+2226,"Obres, Koztanyewcz",4,1073,orthographic-exact,1
+2227,"Obres, Kozthanyewcz",4,1073,orthographic-exact,1
+2228,"Obres, Lomnycza",4,1074,singleton,0
+2229,"Obres, Welkowcz",2,1075,manual,1
+2230,Odra,4,1076,manual,0
+2231,Odra Zenth Georgh,4,1076,manual,0
+2232,Odra Zenth Ghergh,4,1076,manual,0
+2233,"Odra, Buzyn",4,1077,orthographic-exact,0
+2234,"Odra, Bwzyn",4,1077,orthographic-exact,0
+2235,"Odra, Bwzyn, Syllyakowyna",4,1078,singleton,0
+2236,"Odra, Sellyakowyna",4,1079,modern,0
+2237,"Odra, Syllyakowyna",4,1079,modern,0
+2238,Odra-Zenthgyergy,4,1076,manual,0
+2239,Odrazenthgergh,4,1076,manual,0
+2240,Odrazenthghergh,4,1076,manual,0
+2241,Okchewcz,1,1080,manual,0
+2242,Okych,4,1081,modern,0
+2243,Okych cum pertinentiis,4,1081,modern,0
+2244,"Okych, Tersych",4,1082,singleton,0
+2245,"Okych, sub",4,1081,modern,0
+2246,Okych-castrum / Czwethkowychy,4,1081,modern,0
+2247,Okych-castrum / Draganych,4,1081,modern,0
+2248,Okych-castrum / Ladanye,4,1081,modern,0
+2249,Okych-castrum / Pwrgarya,4,1081,modern,0
+2250,Okych-castrum / Zdenchyna,4,1081,modern,0
+2251,Okych-castrum / Zthankowa,4,1081,modern,0
+2252,Okych-castrum cum pertinantiis,4,1081,modern,0
+2253,Okych-castrum cum pertinentiis,4,1081,modern,0
+2254,Okych-castrum cum pertinentiis et judicatibus,4,1081,modern,0
+2255,"Okych-castrum cum pertinentiis, curia nobilitarii Kerezthynecz",4,1081,modern,0
+2256,"Okych-castrum, Molwicza",4,1081,modern,0
+2257,Okych-cum pertinentiis,4,1081,modern,0
+2258,Okych-in pertinentiis castri et plebanorum,4,1081,modern,0
+2259,"Olywercz, Kothnak",1,1083,manual,1
+2260,Omellya,4,1084,manual,1
+2261,Omellye,4,1085,manual,1
+2262,Omelya,4,1084,manual,1
+2263,Omelye,4,1085,manual,1
+2264,Omilia,4,1086,manual,1
+2265,Omnii Sancti,1,1087,manual,1
+2266,"Omnii Sancti (Svi Sveti, Sesvete)",1,1088,manual,1
+2267,Omnii Sancti ad Monozlo,1,1089,manual,1
 2268,Omnii Sancti in Prodauiz,1,316,manual,1
-2269,Omnii Sancti-in portu,4,1089,singleton,0
-2270,Omyla,4,1085,manual,1
-2271,Omylia,4,1085,manual,1
-2272,Omylya,4,1085,manual,1
-2273,Opathoucz,1,1090,manual,0
-2274,Opathowcz,1,1090,manual,0
-2275,Opathowina,1,1090,manual,0
-2276,Opathowyna,1,1090,manual,0
-2277,Opathowyna,4,1091,manual,1
-2278,Opathowyna (dempto Gorzko),4,1092,manual,1
+2269,Omnii Sancti-in portu,4,1090,singleton,0
+2270,Omyla,4,1086,manual,1
+2271,Omylia,4,1086,manual,1
+2272,Omylya,4,1086,manual,1
+2273,Opathoucz,1,1091,manual,0
+2274,Opathowcz,1,1091,manual,0
+2275,Opathowina,1,1091,manual,0
+2276,Opathowyna,1,1091,manual,0
+2277,Opathowyna,4,1092,manual,1
+2278,Opathowyna (dempto Gorzko),4,1093,manual,1
 2279,"Opathowyna, Kopam",4,4,modern,0
-2280,Opathychyncz inferior,1,1090,manual,0
-2281,Opathychyncz superior,1,1090,manual,0
-2282,Opathynchyncz-inferior,1,1090,manual,0
-2283,Opathynchyncz-superior,1,1090,manual,0
-2284,Opathyncz,1,1090,manual,0
-2285,Opathyncz Inferior,1,1090,manual,0
-2286,Opathyncz Superior,1,1090,manual,0
-2287,Oporovcz,1,1090,manual,0
-2288,Oppathowyna,1,1090,manual,0
-2289,Oppathowyna,4,1091,manual,1
+2280,Opathychyncz inferior,1,1091,manual,0
+2281,Opathychyncz superior,1,1091,manual,0
+2282,Opathynchyncz-inferior,1,1091,manual,0
+2283,Opathynchyncz-superior,1,1091,manual,0
+2284,Opathyncz,1,1091,manual,0
+2285,Opathyncz Inferior,1,1091,manual,0
+2286,Opathyncz Superior,1,1091,manual,0
+2287,Oporovcz,1,1091,manual,0
+2288,Oppathowyna,1,1091,manual,0
+2289,Oppathowyna,4,1092,manual,1
 2290,"Oppathowyna, Ad Kopam",4,4,modern,0
 2291,"Oppathowyna, Ad Koppam",4,4,modern,0
-2292,Oppidum,3,1093,manual,1
-2293,Opporowcz,4,1094,singleton,0
+2292,Oppidum,3,1094,manual,1
+2293,Opporowcz,4,1095,singleton,0
 2294,Opporowcz ad Belam-castellum,1,32,manual,1
-2295,Orbona,1,1095,manual,0
-2296,Orbowcz,2,1096,manual,1
-2297,Orehocz,3,1097,manual,0
-2298,Orehoucz,1,1098,modern,0
-2299,Orehoucz,3,1099,manual,1
-2300,Orehoucz cum pertinentiis,3,1099,manual,1
-2301,"Orehoucz, Klenoucz",1,1100,modern,0
-2302,"Orehoucz, Megye",1,1101,orthographic-exact,0
-2303,"Orehouicza, Graberye",2,1102,orthographic-exact,1
-2304,Orehouycza,2,1103,modern,0
-2305,"Orehouycza, Borycheucz",2,1104,modern,0
-2306,Orehovcz,1,1098,modern,0
-2307,Orehowcz,1,1098,modern,0
-2308,Orehowcz,2,1105,singleton,0
-2309,Orehowcz,3,1099,manual,1
-2310,"Orehowcz Wlady, uterque Rawenyk",3,1099,manual,1
-2311,Orehowcz Zent Peter,1,1106,singleton,0
-2312,"Orehowcz, Klemowcz",1,1100,modern,0
-2313,"Orehowcz, Klenawcz",1,1100,modern,0
-2314,"Orehowcz, Klenowcz",1,1100,modern,0
-2315,"Orehowcz, Leczkowcz",1,1098,modern,0
-2316,"Orehowcz, Megye",1,1101,orthographic-exact,0
-2317,"Orehowcz, Polyana",1,1107,singleton,0
-2318,"Orehowcz, Tharnowcz",1,1098,modern,0
-2319,"Orehowcz, Wlachyn, utraque Rawennyk",3,1099,manual,1
-2320,"Orehowcz,Rawennyk",3,1099,manual,1
-2321,"Orehowcz,Wlachyn, utraque Rawennyk",3,1099,manual,1
-2322,Orehowycza,2,1103,modern,0
-2323,"Orehowycza, Borychewcz",2,1104,modern,0
-2324,"Orehowycza, Boychewcz",2,1104,modern,0
-2325,"Orehowycza, Graberye",2,1102,orthographic-exact,1
-2326,Orehowycza-portio,2,1103,modern,0
-2327,Oresya,3,1108,manual,1
-2328,Orosowcz,1,1109,manual,0
-2329,Orossowcz,1,1109,manual,0
-2330,"Orossowcz, Chakawcz",1,1109,manual,0
-2331,Orozowcz,1,1110,manual,1
-2332,Orrosowcz,1,1109,manual,0
-2333,Orthonowcz,1,1111,orthographic-fuzzy,1
-2334,Ortunoucz,1,1111,orthographic-fuzzy,1
+2295,Orbona,1,1096,manual,0
+2296,Orbowcz,2,1097,manual,1
+2297,Orehocz,3,1098,manual,0
+2298,Orehoucz,1,1099,modern,0
+2299,Orehoucz,3,1100,manual,1
+2300,Orehoucz cum pertinentiis,3,1100,manual,1
+2301,"Orehoucz, Klenoucz",1,1101,modern,0
+2302,"Orehoucz, Megye",1,1102,orthographic-exact,0
+2303,"Orehouicza, Graberye",2,1103,orthographic-exact,1
+2304,Orehouycza,2,1104,modern,0
+2305,"Orehouycza, Borycheucz",2,1105,modern,0
+2306,Orehovcz,1,1099,modern,0
+2307,Orehowcz,1,1099,modern,0
+2308,Orehowcz,2,1106,singleton,0
+2309,Orehowcz,3,1100,manual,1
+2310,"Orehowcz Wlady, uterque Rawenyk",3,1100,manual,1
+2311,Orehowcz Zent Peter,1,1107,singleton,0
+2312,"Orehowcz, Klemowcz",1,1101,modern,0
+2313,"Orehowcz, Klenawcz",1,1101,modern,0
+2314,"Orehowcz, Klenowcz",1,1101,modern,0
+2315,"Orehowcz, Leczkowcz",1,1099,modern,0
+2316,"Orehowcz, Megye",1,1102,orthographic-exact,0
+2317,"Orehowcz, Polyana",1,1108,singleton,0
+2318,"Orehowcz, Tharnowcz",1,1099,modern,0
+2319,"Orehowcz, Wlachyn, utraque Rawennyk",3,1100,manual,1
+2320,"Orehowcz,Rawennyk",3,1100,manual,1
+2321,"Orehowcz,Wlachyn, utraque Rawennyk",3,1100,manual,1
+2322,Orehowycza,2,1104,modern,0
+2323,"Orehowycza, Borychewcz",2,1105,modern,0
+2324,"Orehowycza, Boychewcz",2,1105,modern,0
+2325,"Orehowycza, Graberye",2,1103,orthographic-exact,1
+2326,Orehowycza-portio,2,1104,modern,0
+2327,Oresya,3,1109,manual,1
+2328,Orosowcz,1,1110,manual,0
+2329,Orossowcz,1,1110,manual,0
+2330,"Orossowcz, Chakawcz",1,1110,manual,0
+2331,Orozowcz,1,1111,manual,1
+2332,Orrosowcz,1,1110,manual,0
+2333,Orthonowcz,1,1112,orthographic-fuzzy,1
+2334,Ortunoucz,1,1112,orthographic-fuzzy,1
 2335,Oskoucz,2,796,modern,0
 2336,Oskowcz,2,796,modern,0
-2337,Ostercz,2,1112,modern,0
-2338,Ostercz-oppidum-cum pertinentiis,2,1112,modern,0
-2339,Osthercz,2,1112,modern,0
-2340,Othnya Zenth Pal,1,1113,manual,1
+2337,Ostercz,2,1113,modern,0
+2338,Ostercz-oppidum-cum pertinentiis,2,1113,modern,0
+2339,Osthercz,2,1113,modern,0
+2340,Othnya Zenth Pal,1,1114,manual,1
 2341,Othok,1,34,modern,0
 2342,Othok,2,634,manual,1
 2343,Othok,4,35,manual,0
 2344,Otok,2,634,manual,1
 2345,Otthok,1,34,modern,0
 2346,Otthok,4,35,manual,0
-2347,"Otthok, Jemryhowcz",1,1114,singleton,0
-2348,"Otthok-superior et inferior, Zenthilona apud Zamobor",4,1115,manual,0
-2349,Owar,1,1116,manual,0
-2350,Owar ad Caproncza,1,1117,manual,0
-2351,Owar ad Koproncza,1,1117,manual,0
-2352,Owar-waywodatus,1,1118,manual,0
-2353,Ozal,4,1119,modern,0
-2354,Ozal-castrum cum 7 judicatibus,4,1119,modern,0
-2355,Ozal-castrum cum pertinantiis,4,1119,modern,0
-2356,Ozal-castrum cum pertinentiis,4,1119,modern,0
-2357,Ozal-castrum cum pertinentiis et judicatibus,4,1119,modern,0
-2358,Ozall,4,1119,modern,0
-2359,Ozally,4,1119,modern,0
-2360,Oztercz,2,1112,modern,0
-2361,Oztercz-castrum cum pertinentiis,2,1112,modern,0
-2362,Ozterna,4,1120,modern,0
-2363,Ozterwna,4,1120,modern,0
-2364,Ozterwna (Bosyako),4,1120,modern,0
-2365,Ozthercz,2,1112,modern,0
-2366,Ozthercz-castrum cum pertinentiis,2,1112,modern,0
-2367,"Ozthercz-provincia, oppidum",2,1112,modern,0
-2368,Oztherwna,4,1120,modern,0
-2369,Ozwgo,1,1121,manual,0
-2370,Ozwgyo,1,1121,manual,0
-2371,"Ozwgyo, Zenthgergh",1,1122,manual,1
-2372,Ozwgyo-cum Zenthgeorgh,1,1123,manual,1
-2373,Palata,1,1124,manual,1
-2374,Palatha,1,1124,manual,1
-2375,Palichna Zenthpeter,1,1125,manual,0
-2376,Palotha,1,1126,manual,1
-2377,Palychna,1,1127,manual,0
-2378,Palychna Zenth Peter,1,1125,manual,0
-2379,Palychna Zenth Pether,1,1125,manual,0
-2380,Palychna Zenthpeter,1,1125,manual,0
-2381,"Palychna Zenthpeter, Gradysthe",1,1128,manual,0
-2382,Palychna Zenthpether,1,1125,manual,0
-2383,Palychnazenth Peter,1,1125,manual,0
-2384,"Panynch, Chernech, Antholowcz, Thremech",3,1129,manual,1
-2385,Parusovcz,1,1130,modern,0
-2386,Parusowcz,1,1130,modern,0
-2387,Parwsowcz,1,1130,modern,0
-2388,Parwsowcz ad Belam,1,1131,manual,1
-2389,"Parwzowcz, Kwrenowcz, Blasowcz",1,1132,manual,1
-2390,Parwzowhcz,1,1130,modern,0
-2391,Pasahegh,1,1133,manual,1
-2392,Paschyn,1,1134,manual,1
-2393,Paschyncz,1,1134,manual,1
-2394,Pasthincz,1,1135,manual,1
-2395,Pathak,1,1136,modern,0
-2396,"Pathak, Sybrynowcz",1,1136,modern,0
-2397,"Paulosancz, Bresowcz",1,1137,manual,1
-2398,Paulowcz,1,1130,modern,0
-2399,Pavkowcz,1,1138,singleton,0
-2400,"Pawlochancz, Brezowcz",1,1139,manual,0
-2401,Pawloucz,1,1130,modern,0
-2402,"Pawlowcz, Palche Polye",1,1140,manual,1
-2403,Pawlysewcz,1,1130,modern,0
-2404,Pawlyssowcz,1,1130,modern,0
-2405,Peherio i Bedenycha,4,1141,singleton,0
-2406,Pekercz,1,1142,manual,0
-2407,Pekercz-waywodatus inferior,1,1143,manual,0
-2408,Pekercz-waywodatus medius,1,1144,manual,0
-2409,Pekercz-waywodatus superior,1,1145,manual,0
-2410,Pekerzerdahel,1,1146,manual,0
-2411,Peklencze,1,1147,manual,0
-2412,Peklencze-waywodatus inferior,1,1143,manual,0
-2413,Peklencze-waywodatus superior,1,1145,manual,0
-2414,Peklenycze,1,1147,manual,0
-2415,Pekrecz,1,1148,manual,0
-2416,Perchinowcz,1,1149,manual,1
-2417,Perchinowcz cum Nagkemlek,1,1150,manual,1
-2418,"Perchynowcz, Bywrynowcz-ad Nagh Kemlek",1,1150,manual,1
-2419,Perhoch,4,1151,manual,0
-2420,Persinowcz,1,1152,manual,1
-2421,Persynoucz,1,1152,manual,1
-2422,Persynowcz,4,1153,manual,0
-2423,Pertwssowcz,2,1154,modern,0
-2424,Peschenicza,4,1155,modern,0
-2425,Peschenycha,4,1155,modern,0
-2426,Peschenycza,4,1155,modern,0
-2427,Peschenycze,4,1155,modern,0
-2428,Peschienycza,4,1155,modern,0
-2429,Pestenne,1,1156,manual,0
-2430,Pestenneye,1,1156,manual,0
-2431,Pesthenye,1,1156,manual,0
-2432,Pesthyene,1,1156,manual,0
-2433,Peszerwara,4,1157,modern,0
-2434,Peszeryo,4,1157,modern,0
-2435,Peteryanch,3,1158,manual,1
-2436,Peteryancz,3,1158,manual,1
-2437,Pethrossowcz,2,1154,modern,0
-2438,Pethrouyna,4,1159,orthographic-exact,0
-2439,Pethrowyna,4,1159,orthographic-exact,0
-2440,Pethrwssocz,2,1154,modern,0
-2441,Pethrwssowcz,2,1154,modern,0
-2442,Pethrwssowcz,4,1160,modern,0
-2443,Petrisowcz,4,1160,modern,0
-2444,Petrosancz,3,1161,manual,1
-2445,Petrosowcz,2,1154,modern,0
-2446,Petrovina,4,1159,orthographic-exact,0
-2447,Petrowch,3,1162,manual,1
-2448,Petrowcz,1,1163,manual,1
-2449,Petrowcz,3,1162,manual,1
-2450,Petrowdolecz,3,1164,singleton,0
-2451,Petrowina,4,1159,orthographic-exact,0
-2452,Petrowyna,1,1165,manual,1
-2453,Petrowyna,4,1159,orthographic-exact,0
-2454,Petrowyna in Farkasowcz,1,1166,manual,1
-2455,Petrusoucz,2,1154,modern,0
-2456,Petrussoucz,2,1154,modern,0
-2457,Petrwsowcz,2,1154,modern,0
-2458,Petrwsowcz,4,1160,modern,0
-2459,Petrwssowcz,4,1160,modern,0
-2460,Petryancz,3,1158,manual,1
-2461,Petthrowyna,1,1165,manual,1
-2462,Petthrowyna,4,1159,orthographic-exact,0
-2463,Pezedolcz ad Belam,1,1167,manual,1
-2464,Pezerio,4,1157,modern,0
-2465,Pezerwara,4,1157,modern,0
-2466,Pezerya,4,1157,modern,0
-2467,Pezeryo,4,1157,modern,0
-2468,"Pezeryo, Bukoucz",4,1168,singleton,0
+2347,"Otthok, Jemryhowcz",1,1115,singleton,0
+2348,"Otthok-superior et inferior, Zenthilona apud Zamobor",4,1116,manual,0
+2349,Owar,1,1117,manual,0
+2350,Owar ad Caproncza,1,1118,manual,0
+2351,Owar ad Koproncza,1,1118,manual,0
+2352,Owar-waywodatus,1,1119,manual,0
+2353,Ozal,4,1120,modern,0
+2354,Ozal-castrum cum 7 judicatibus,4,1120,modern,0
+2355,Ozal-castrum cum pertinantiis,4,1120,modern,0
+2356,Ozal-castrum cum pertinentiis,4,1120,modern,0
+2357,Ozal-castrum cum pertinentiis et judicatibus,4,1120,modern,0
+2358,Ozall,4,1120,modern,0
+2359,Ozally,4,1120,modern,0
+2360,Oztercz,2,1113,modern,0
+2361,Oztercz-castrum cum pertinentiis,2,1113,modern,0
+2362,Ozterna,4,1121,modern,0
+2363,Ozterwna,4,1121,modern,0
+2364,Ozterwna (Bosyako),4,1121,modern,0
+2365,Ozthercz,2,1113,modern,0
+2366,Ozthercz-castrum cum pertinentiis,2,1113,modern,0
+2367,"Ozthercz-provincia, oppidum",2,1113,modern,0
+2368,Oztherwna,4,1121,modern,0
+2369,Ozwgo,1,1122,manual,0
+2370,Ozwgyo,1,1122,manual,0
+2371,"Ozwgyo, Zenthgergh",1,1123,manual,1
+2372,Ozwgyo-cum Zenthgeorgh,1,1124,manual,1
+2373,Palata,1,1125,manual,1
+2374,Palatha,1,1125,manual,1
+2375,Palichna Zenthpeter,1,1126,manual,0
+2376,Palotha,1,1127,manual,1
+2377,Palychna,1,1128,manual,0
+2378,Palychna Zenth Peter,1,1126,manual,0
+2379,Palychna Zenth Pether,1,1126,manual,0
+2380,Palychna Zenthpeter,1,1126,manual,0
+2381,"Palychna Zenthpeter, Gradysthe",1,1129,manual,0
+2382,Palychna Zenthpether,1,1126,manual,0
+2383,Palychnazenth Peter,1,1126,manual,0
+2384,"Panynch, Chernech, Antholowcz, Thremech",3,1130,manual,1
+2385,Parusovcz,1,1131,modern,0
+2386,Parusowcz,1,1131,modern,0
+2387,Parwsowcz,1,1131,modern,0
+2388,Parwsowcz ad Belam,1,1132,manual,1
+2389,"Parwzowcz, Kwrenowcz, Blasowcz",1,1133,manual,1
+2390,Parwzowhcz,1,1131,modern,0
+2391,Pasahegh,1,1134,manual,1
+2392,Paschyn,1,1135,manual,1
+2393,Paschyncz,1,1135,manual,1
+2394,Pasthincz,1,1136,manual,1
+2395,Pathak,1,1137,modern,0
+2396,"Pathak, Sybrynowcz",1,1137,modern,0
+2397,"Paulosancz, Bresowcz",1,1138,manual,1
+2398,Paulowcz,1,1131,modern,0
+2399,Pavkowcz,1,1139,singleton,0
+2400,"Pawlochancz, Brezowcz",1,1140,manual,0
+2401,Pawloucz,1,1131,modern,0
+2402,"Pawlowcz, Palche Polye",1,1141,manual,1
+2403,Pawlysewcz,1,1131,modern,0
+2404,Pawlyssowcz,1,1131,modern,0
+2405,Peherio i Bedenycha,4,1142,singleton,0
+2406,Pekercz,1,1143,manual,0
+2407,Pekercz-waywodatus inferior,1,1144,manual,0
+2408,Pekercz-waywodatus medius,1,1145,manual,0
+2409,Pekercz-waywodatus superior,1,1146,manual,0
+2410,Pekerzerdahel,1,1147,manual,0
+2411,Peklencze,1,1148,manual,0
+2412,Peklencze-waywodatus inferior,1,1144,manual,0
+2413,Peklencze-waywodatus superior,1,1146,manual,0
+2414,Peklenycze,1,1148,manual,0
+2415,Pekrecz,1,1149,manual,0
+2416,Perchinowcz,1,1150,manual,1
+2417,Perchinowcz cum Nagkemlek,1,1151,manual,1
+2418,"Perchynowcz, Bywrynowcz-ad Nagh Kemlek",1,1151,manual,1
+2419,Perhoch,4,1152,manual,0
+2420,Persinowcz,1,1153,manual,1
+2421,Persynoucz,1,1153,manual,1
+2422,Persynowcz,4,1154,manual,0
+2423,Pertwssowcz,2,1155,modern,0
+2424,Peschenicza,4,1156,modern,0
+2425,Peschenycha,4,1156,modern,0
+2426,Peschenycza,4,1156,modern,0
+2427,Peschenycze,4,1156,modern,0
+2428,Peschienycza,4,1156,modern,0
+2429,Pestenne,1,1157,manual,0
+2430,Pestenneye,1,1157,manual,0
+2431,Pesthenye,1,1157,manual,0
+2432,Pesthyene,1,1157,manual,0
+2433,Peszerwara,4,1158,modern,0
+2434,Peszeryo,4,1158,modern,0
+2435,Peteryanch,3,1159,manual,1
+2436,Peteryancz,3,1159,manual,1
+2437,Pethrossowcz,2,1155,modern,0
+2438,Pethrouyna,4,1160,orthographic-exact,0
+2439,Pethrowyna,4,1160,orthographic-exact,0
+2440,Pethrwssocz,2,1155,modern,0
+2441,Pethrwssowcz,2,1155,modern,0
+2442,Pethrwssowcz,4,1161,modern,0
+2443,Petrisowcz,4,1161,modern,0
+2444,Petrosancz,3,1162,manual,1
+2445,Petrosowcz,2,1155,modern,0
+2446,Petrovina,4,1160,orthographic-exact,0
+2447,Petrowch,3,1163,manual,1
+2448,Petrowcz,1,1164,manual,1
+2449,Petrowcz,3,1163,manual,1
+2450,Petrowdolecz,3,1165,singleton,0
+2451,Petrowina,4,1160,orthographic-exact,0
+2452,Petrowyna,1,1166,manual,1
+2453,Petrowyna,4,1160,orthographic-exact,0
+2454,Petrowyna in Farkasowcz,1,1167,manual,1
+2455,Petrusoucz,2,1155,modern,0
+2456,Petrussoucz,2,1155,modern,0
+2457,Petrwsowcz,2,1155,modern,0
+2458,Petrwsowcz,4,1161,modern,0
+2459,Petrwssowcz,4,1161,modern,0
+2460,Petryancz,3,1159,manual,1
+2461,Petthrowyna,1,1166,manual,1
+2462,Petthrowyna,4,1160,orthographic-exact,0
+2463,Pezedolcz ad Belam,1,1168,manual,1
+2464,Pezerio,4,1158,modern,0
+2465,Pezerwara,4,1158,modern,0
+2466,Pezerya,4,1158,modern,0
+2467,Pezeryo,4,1158,modern,0
+2468,"Pezeryo, Bukoucz",4,1169,singleton,0
 2469,Philipfalwa,1,470,manual,1
 2470,Phylethyncz,1,480,manual,1
-2471,Pinchowcz,1,1169,singleton,0
-2472,Planina,4,1170,modern,0
-2473,Planyna,4,1170,modern,0
-2474,Plawnyna,4,1170,modern,0
-2475,Pleszo,4,1171,modern,0
-2476,"Pleszo, Gorycza",4,1172,modern,0
-2477,Plezo,4,1171,modern,0
-2478,"Plezo, Gorycza",4,1172,modern,0
-2479,Pobresie,4,1173,modern,0
-2480,Pobressie,4,1173,modern,0
-2481,Pobresye,4,1173,modern,0
-2482,"Pobresye, Thernye, Kerchy",4,1174,singleton,0
-2483,"Pobresye, Therye",4,1175,singleton,0
-2484,Pobrezye,4,1173,modern,0
-2485,Pobylo,1,1176,manual,0
-2486,Podbresya,4,1173,modern,0
-2487,Podbresye,1,1176,manual,0
-2488,Podbresye,4,1173,modern,0
-2489,Podbrezya,1,1176,manual,0
-2490,Podbrezye,1,1176,manual,0
-2491,Podbryzya,1,1176,manual,0
-2492,Podbwkowcz,1,1177,singleton,0
-2493,Podgaycz,1,1178,manual,1
-2494,Podgorya,1,1179,manual,0
-2495,Podgorya,4,1180,manual,0
-2496,Podgorya-ad Zenthlelek,1,1181,manual,1
-2497,Podgorya-plebanatus,4,1182,manual,1
-2498,Podgorye-de Gorbonok,1,1183,manual,1
-2499,Podgradie,4,1184,manual,0
-2500,Podkraych,1,1178,manual,1
-2501,Podkrayta,1,1185,manual,1
-2502,"Podothoch, Lwchylnycza",4,1186,modern,0
-2503,Podothoche,4,1187,modern,0
-2504,"Podothoche, Odra Zenthgergh",4,1187,modern,0
-2505,"Podothochie, Odra, Lochylnycza",4,1187,modern,0
-2506,Podothochya,4,1187,modern,0
-2507,Podothochye,4,1187,modern,0
-2508,"Podothochye, Bwzyn",4,1188,singleton,0
-2509,"Podothochye, Lochylnycza",4,1186,modern,0
-2510,"Podothochye, Odra, Bwzyn, Lochynlycza",4,1189,modern,0
-2511,"Podothochye, Odra, Bwzyn, Lwchylnycza",4,1189,modern,0
-2512,"Podotoche, Lwchylnycza",4,1186,modern,0
-2513,"Podotoche, Odra, Bwzyn, Lochylnycza, Lekenyk",4,1190,modern,0
-2514,"Podotochie, Luchilnycza",4,1191,singleton,0
-2515,Podotochye,4,1187,modern,0
-2516,"Podotochye, Odra, Bwzyn, Lochylnycza, Lekenyk",4,1190,modern,0
-2517,Podwerh,4,1192,manual,1
-2518,Poganchecz,1,1193,modern,0
-2519,Poganchez,1,1193,modern,0
-2520,"Poganchez, Zenth Dienes",1,1194,singleton,0
-2521,Poganecz,1,1193,modern,0
-2522,"Pohakowcz, Czyglenycze",2,1195,singleton,0
-2523,Poklechan,2,1196,manual,0
-2524,Poklechancz,2,1197,manual,1
-2525,Pokopye,4,1198,modern,0
-2526,Pokopzky Verh,4,1199,manual,1
-2527,Pokorenowcz,1,1200,manual,1
-2528,Pokorenowecz,1,1200,manual,1
-2529,Pokoronowcz,1,1200,manual,1
-2530,Pokwpia,4,1198,modern,0
-2531,Pokwpia cum pertinentiis,4,1198,modern,0
-2532,Pokwpsky Werh,4,1199,manual,1
-2533,Pokwpya,4,1198,modern,0
-2534,Pokwpya cum pertinentiis,4,1198,modern,0
-2535,Pokwpya-pertinentiis,4,1198,modern,0
-2536,Pokwpye,4,1198,modern,0
-2537,Pokwpye (na dobrima topličke opatije),4,1198,modern,0
-2538,Pokwpzky,4,1198,modern,0
-2539,Pokwpzkywerh,4,1199,manual,1
-2540,Polana,1,1201,modern,0
-2541,Polanya,1,1201,modern,0
-2542,Polatha,1,1201,modern,0
-2543,Polena,1,1201,modern,0
-2544,Polosythycza,1,1202,manual,0
-2545,Polyana,1,1201,modern,0
-2546,Polyana,2,1203,manual,0
-2547,"Polyana, Danadowcz",1,1201,modern,0
-2548,"Polyana, Gwrgysche",1,1201,modern,0
-2549,Polye,1,1204,singleton,0
-2550,Pomperiowcz,2,1205,manual,0
-2551,Pomperowcz,2,1206,manual,1
-2552,Ponkowcz,1,1207,singleton,0
-2553,Popowcz,1,1208,manual,1
-2554,Popowcz,1,1208,manual,1
-2555,Popwd,1,1209,manual,0
-2556,Popwd Podgorya,1,1210,manual,1
-2557,Posahecz,1,1211,manual,1
-2558,Posaheg,1,1212,manual,0
-2559,Posahegh,1,1212,manual,0
+2471,Pinchowcz,1,1170,singleton,0
+2472,Planina,4,1171,modern,0
+2473,Planyna,4,1171,modern,0
+2474,Plawnyna,4,1171,modern,0
+2475,Pleszo,4,1172,modern,0
+2476,"Pleszo, Gorycza",4,1173,modern,0
+2477,Plezo,4,1172,modern,0
+2478,"Plezo, Gorycza",4,1173,modern,0
+2479,Pobresie,4,1174,modern,0
+2480,Pobressie,4,1174,modern,0
+2481,Pobresye,4,1174,modern,0
+2482,"Pobresye, Thernye, Kerchy",4,1175,singleton,0
+2483,"Pobresye, Therye",4,1176,singleton,0
+2484,Pobrezye,4,1174,modern,0
+2485,Pobylo,1,1177,manual,0
+2486,Podbresya,4,1174,modern,0
+2487,Podbresye,1,1177,manual,0
+2488,Podbresye,4,1174,modern,0
+2489,Podbrezya,1,1177,manual,0
+2490,Podbrezye,1,1177,manual,0
+2491,Podbryzya,1,1177,manual,0
+2492,Podbwkowcz,1,1178,singleton,0
+2493,Podgaycz,1,1179,manual,1
+2494,Podgorya,1,1180,manual,0
+2495,Podgorya,4,1181,manual,0
+2496,Podgorya-ad Zenthlelek,1,1182,manual,1
+2497,Podgorya-plebanatus,4,1183,manual,1
+2498,Podgorye-de Gorbonok,1,1184,manual,1
+2499,Podgradie,4,1185,manual,0
+2500,Podkraych,1,1179,manual,1
+2501,Podkrayta,1,1186,manual,1
+2502,"Podothoch, Lwchylnycza",4,1187,modern,0
+2503,Podothoche,4,1188,modern,0
+2504,"Podothoche, Odra Zenthgergh",4,1188,modern,0
+2505,"Podothochie, Odra, Lochylnycza",4,1188,modern,0
+2506,Podothochya,4,1188,modern,0
+2507,Podothochye,4,1188,modern,0
+2508,"Podothochye, Bwzyn",4,1189,singleton,0
+2509,"Podothochye, Lochylnycza",4,1187,modern,0
+2510,"Podothochye, Odra, Bwzyn, Lochynlycza",4,1190,modern,0
+2511,"Podothochye, Odra, Bwzyn, Lwchylnycza",4,1190,modern,0
+2512,"Podotoche, Lwchylnycza",4,1187,modern,0
+2513,"Podotoche, Odra, Bwzyn, Lochylnycza, Lekenyk",4,1191,modern,0
+2514,"Podotochie, Luchilnycza",4,1192,singleton,0
+2515,Podotochye,4,1188,modern,0
+2516,"Podotochye, Odra, Bwzyn, Lochylnycza, Lekenyk",4,1191,modern,0
+2517,Podwerh,4,1193,manual,1
+2518,Poganchecz,1,1194,modern,0
+2519,Poganchez,1,1194,modern,0
+2520,"Poganchez, Zenth Dienes",1,1195,singleton,0
+2521,Poganecz,1,1194,modern,0
+2522,"Pohakowcz, Czyglenycze",2,1196,singleton,0
+2523,Poklechan,2,1197,manual,0
+2524,Poklechancz,2,1198,manual,1
+2525,Pokopye,4,1199,modern,0
+2526,Pokopzky Verh,4,1200,manual,1
+2527,Pokorenowcz,1,1201,manual,1
+2528,Pokorenowecz,1,1201,manual,1
+2529,Pokoronowcz,1,1201,manual,1
+2530,Pokwpia,4,1199,modern,0
+2531,Pokwpia cum pertinentiis,4,1199,modern,0
+2532,Pokwpsky Werh,4,1200,manual,1
+2533,Pokwpya,4,1199,modern,0
+2534,Pokwpya cum pertinentiis,4,1199,modern,0
+2535,Pokwpya-pertinentiis,4,1199,modern,0
+2536,Pokwpye,4,1199,modern,0
+2537,Pokwpye (na dobrima topličke opatije),4,1199,modern,0
+2538,Pokwpzky,4,1199,modern,0
+2539,Pokwpzkywerh,4,1200,manual,1
+2540,Polana,1,1202,modern,0
+2541,Polanya,1,1202,modern,0
+2542,Polatha,1,1202,modern,0
+2543,Polena,1,1202,modern,0
+2544,Polosythycza,1,1203,manual,0
+2545,Polyana,1,1202,modern,0
+2546,Polyana,2,1204,manual,0
+2547,"Polyana, Danadowcz",1,1202,modern,0
+2548,"Polyana, Gwrgysche",1,1202,modern,0
+2549,Polye,1,1205,singleton,0
+2550,Pomperiowcz,2,1206,manual,0
+2551,Pomperowcz,2,1207,manual,1
+2552,Ponkowcz,1,1208,singleton,0
+2553,Popowcz,1,1209,manual,1
+2554,Popowcz,1,1209,manual,1
+2555,Popwd,1,1210,manual,0
+2556,Popwd Podgorya,1,1211,manual,1
+2557,Posahecz,1,1212,manual,1
+2558,Posaheg,1,1213,manual,0
+2559,Posahegh,1,1213,manual,0
 2560,Poszawye,4,461,manual,1
-2561,Pothkraycz,1,1185,manual,1
-2562,Powsahegh,1,1212,manual,0
-2563,Powsevcz,3,1213,singleton,0
-2564,Powsincz,1,1214,orthographic-exact,0
-2565,Powsynch,3,1215,manual,1
-2566,Powsyncz,1,1214,orthographic-exact,0
-2567,Powsyncz,3,1215,manual,1
-2568,Pozavye,4,1216,manual,1
+2561,Pothkraycz,1,1186,manual,1
+2562,Powsahegh,1,1213,manual,0
+2563,Powsevcz,3,1214,singleton,0
+2564,Powsincz,1,1215,orthographic-exact,0
+2565,Powsynch,3,1216,manual,1
+2566,Powsyncz,1,1215,orthographic-exact,0
+2567,Powsyncz,3,1216,manual,1
+2568,Pozavye,4,1217,manual,1
 2569,Pozawya,4,461,manual,1
-2570,Pozawye,4,1217,manual,1
-2571,Pozrednye Zelo,1,1218,singleton,0
-2572,Prachowcz,1,1219,modern,0
-2573,Praschowcz,1,1219,modern,0
-2574,Prasnicza,1,1220,manual,0
-2575,Prasnycha,1,1220,manual,0
-2576,Prasnycza,1,1220,manual,0
-2577,Prasnycza-fortalitium novum,1,1221,manual,1
-2578,Prassnycza,1,1220,manual,0
-2579,Prasthowcz,1,1222,manual,0
-2580,Prasthyowcz*,1,1222,manual,0
-2581,Prastowcz,1,1222,manual,0
-2582,Praznycha,1,1223,manual,0
-2583,Prebinowcz,1,1224,manual,1
-2584,Prechech,1,1225,orthographic-exact,0
-2585,Prechecz,1,1225,orthographic-exact,0
-2586,Predriho,1,1226,manual,0
-2587,Predryho,1,1226,manual,0
-2588,Pregory,2,1227,singleton,0
-2589,Prelezye,1,1228,manual,0
-2590,Prennar,2,1229,singleton,0
-2591,Prepwsthowcz,2,1230,orthographic-exact,0
-2592,Prepwstowcz,2,1230,orthographic-exact,0
-2593,Preseka,1,1231,modern,0
-2594,Preszechno,1,1232,modern,0
-2595,Prethoka,4,1233,manual,0
-2596,Pretrwsowcz,2,1154,modern,0
-2597,Prewthoka,4,1233,manual,0
-2598,Prezechna,1,1232,modern,0
-2599,Prezechnafew,1,1232,modern,0
-2600,Prezechnafew*,1,1232,modern,0
-2601,Prezechno,1,1232,modern,0
-2602,Prezeka,1,1231,modern,0
-2603,Prezeka ad Rokonog-vilicatus,1,1231,modern,0
-2604,Prezeka ad Rokonok-vilicatus,1,1231,modern,0
-2605,"Prezeka, Welyka",1,1234,singleton,0
-2606,Prezeka-vilicatus,1,1231,modern,0
-2607,Prezeka-villicatus ad Rokonok,1,1231,modern,0
-2608,Prezeka-villicatus ad Rokonok pertinens,1,1231,modern,0
-2609,Prezovicha-oppidum sub Nagkemlek,1,1235,manual,1
-2610,Prikray,4,1236,manual,1
-2611,Prikray ad Zenthgeorghwara,1,1237,manual,0
-2612,Pristawcz,1,1238,manual,0
-2613,Priulaka,1,1239,manual,1
-2614,Processus Georgii Pyzacz ultra Kwppam,4,1240,manual,1
-2615,Procurancia domini episcopi (Capella-villicatus),1,1241,manual,1
-2616,Prodauiz,1,1242,manual,0
-2617,Prodawyz,1,1242,manual,0
-2618,Progowcz,1,1243,manual,0
-2619,Provinica domini episcopi,1,1244,manual,1
-2620,Prwgowcz,1,1245,manual,0
-2621,Prybychy,4,1246,manual,0
-2622,Prychrethye,1,1247,manual,1
-2623,Pryeszeka,1,1231,modern,0
-2624,Pryezeka,1,1231,modern,0
-2625,Prygorya,2,1248,modern,0
-2626,Prygorye,2,1248,modern,0
-2627,Prykray,1,1249,manual,0
-2628,Prykray,4,1250,manual,1
-2629,Prykray ad Zenth Gergwara,1,1237,manual,0
-2630,Prykraye,4,1251,manual,1
-2631,Prystawcz,1,1238,manual,0
-2632,Pryztawcz,1,1252,manual,0
-2633,Pryzthawcz,1,1252,manual,0
-2634,Pwhakowcz,2,1253,manual,1
-2635,"Pwhakowcz, Czyglena",2,1254,modern,0
-2636,"Pwhakowcz, Czyglenycza",2,1254,modern,0
-2637,"Pwhakowcz, Zyglenycze",2,1254,modern,0
-2638,Pwnek,1,1255,manual,1
-2639,Pwnekowcz,1,1256,manual,1
-2640,"Pwnekowcz, Myklwsowcz",1,1257,manual,1
-2641,Pwschya,4,1258,manual,1
-2642,"Pwztha Dwssycza, Hergowych Uterque",4,1259,singleton,0
-2643,Pwztha Dwsycza,4,1260,manual,0
-2644,"Pwztha Dwsycza, Hergoychy-ad Hrazthowycza pertinentes",4,1261,manual,0
-2645,Pychulinch,1,1262,manual,1
-2646,Pychwlyncz,1,1262,manual,1
-2647,Pylethyncz,1,1263,manual,1
-2648,Pyskopowczy,4,1264,manual,0
-2649,Pzaryewo,4,1265,manual,0
-2650,Racchycza Zenth Istwan,1,1266,manual,0
-2651,Racha,1,1267,manual,0
-2652,Rachchya,1,1267,manual,0
-2653,Rachycza Zenth Isthwan,1,1266,manual,0
-2654,Rachycza Zenth Istwan,1,1266,manual,0
-2655,Rachycza Zenth Iwan,1,1266,manual,0
-2656,Rachythoych,4,1268,manual,0
-2657,Radessych,1,1269,manual,1
-2658,"Radessych, Dywrynowcz-ad Kemlek",1,1270,manual,1
-2659,Radhycza Zenth Iwan,1,1271,singleton,0
-2660,Radmancz,4,1272,manual,0
-2661,Radmanczy,4,1272,manual,0
-2662,Radnak,1,1273,manual,1
-2663,Radoboya,2,1274,manual,0
-2664,Radoysche,1,1275,manual,0
-2665,Radoyschye,1,1275,manual,0
-2666,Radozlawcz,1,1276,singleton,0
-2667,Ragonok,1,1277,modern,0
-2668,Ragonuk-provincia superior,1,1277,modern,0
-2669,Rahocza,1,1278,manual,0
-2670,Rahowcza,1,1277,modern,0
-2671,Rakariae,4,1279,modern,0
-2672,Rakarie,4,1279,modern,0
-2673,Rakarya,4,1279,modern,0
-2674,Rakarye,4,1279,modern,0
-2675,"Rakitowcz, Pertwssewcz",4,1280,modern,0
-2676,Rakonok,1,1277,modern,0
-2677,Rakonuk,1,1277,modern,0
-2678,Rakunuk,1,1277,modern,0
-2679,Rakunuk superior,1,1277,modern,0
-2680,Rakwsowcz,1,1281,singleton,0
-2681,Rakythnicha,1,1282,orthographic-exact,0
-2682,Rakythnycza,1,1282,orthographic-exact,0
-2683,"Rakythowch, Petrwssowch",4,1283,modern,0
-2684,Rakythowcz,4,1284,modern,0
-2685,"Rakythowcz, Nag Mlaka",4,1285,orthographic-exact,0
-2686,"Rakythowcz, Pethrwssewcz",4,1283,modern,0
-2687,"Rakythowcz, Pethrwssewcz, Gerdowschyak",4,1280,modern,0
-2688,"Rakythowcz, Petrwssewcz",4,1283,modern,0
-2689,"Rakythowcz, Petrwssowcz",4,1283,modern,0
-2690,"Rakythowcz, Petthrwssewcz, Gerdowschyak",4,1280,modern,0
-2691,"Rakythowcz,Pethrwssewcz",4,1283,modern,0
-2692,Rakythowecz,4,1284,modern,0
-2693,Rakytowcz,4,1284,modern,0
-2694,"Rakytowcz, Nagh Mlaka",4,1285,orthographic-exact,0
-2695,"Rakytowcz, Petrwssowcz",4,1283,modern,0
-2696,Ramacha Welge,1,1286,manual,0
-2697,Ramachawelgh,1,1286,manual,0
-2698,Ramagawelge,1,1287,manual,1
-2699,Rampolcz,1,1288,manual,1
-2700,"Ranyncz, Chernecz, Antholowcz, Thremecz",3,1289,manual,1
-2701,Rassa,1,1290,manual,0
-2702,Rathkolcz,2,1291,manual,1
-2703,"Rathkowcz, Germchar",2,1292,modern,0
-2704,"Rathkowcz, Germchiar",2,1292,modern,0
-2705,"Rathkowcz, Gernchar",2,1292,modern,0
-2706,"Rathkowcz, Karlowcz",2,1293,modern,0
-2707,"Rathkowcz, Kolarowcz",2,1293,modern,0
-2708,"Rathkowcz, Kolarowcz, Myrkowcz",2,1293,modern,0
-2709,"Rathkowcz, Kolarowcz, Rawno",2,1293,modern,0
-2710,"Rathkowcz, Myrkowcz",2,1294,singleton,0
-2711,Rathkowelge,1,1295,singleton,0
-2712,"Ratkowcz, Gerenchar",2,1292,modern,0
-2713,"Ratkowcz, Kolarowcz",2,1293,modern,0
-2714,"Ratthkoucz, Kolaroucz",2,1293,modern,0
-2715,"Rauencz, Chernyncz, Anthalowcz, Tremecz",3,1296,manual,1
-2716,Raven,1,1297,orthographic-exact,0
-2717,Rawen,1,1297,orthographic-exact,0
-2718,"Rawen, Kozthanyowez",1,1298,singleton,0
-2719,Ray,1,1299,singleton,0
-2720,"Ray, Chepyn",1,1300,singleton,0
-2721,Raykowcz,1,1301,singleton,0
-2722,Raynok,1,1302,manual,1
-2723,Razmerowcz,1,1303,manual,1
-2724,Raznethyne,1,1304,manual,1
-2725,Razossya,1,1305,manual,0
-2726,Razthoka,4,1306,modern,0
-2727,Razthoke,4,1306,modern,0
-2728,Razyna,1,1307,modern,0
-2729,Razyna-oppidum cum pertinentiis,1,1307,modern,0
-2730,"Razynnya, Kuzmyncz, Koledyncz cum eorundem pertinentiis",1,1308,modern,0
-2731,"Razynnya, Kuzmyncz, Koledyncz cum eorundem pertinentiis, Jelkowcz",1,1308,modern,0
-2732,"Razynnya, Kwzmyncz, Koledyncz cum eorundem pertinentiis",1,1308,modern,0
-2733,Razynya,1,1307,modern,0
-2734,Razynya cum pertinentiis,1,1307,modern,0
-2735,"Razynya, Gorycza",1,1309,singleton,0
-2736,"Razynya, Kwzmyncz cum pertinentiis",1,1310,singleton,0
-2737,"Razynya, Kwzmyncz, Koledyncz",1,1308,modern,0
-2738,"Razynya, Kwzmyncz, Koledyncz, Jelkowcz",1,1311,singleton,0
-2739,Recchycza,4,1312,modern,0
-2740,Reche,1,1313,manual,0
-2741,Reche-Suppanatus,1,1314,manual,1
-2742,Reche-Vayuodatus,1,1315,manual,1
-2743,Rechycha,4,1312,modern,0
-2744,Rechycza,4,1312,modern,0
-2745,"Rechycza, Lwka",4,1316,singleton,0
-2746,Regaryowecz,1,1317,manual,1
-2747,Regowcz,1,1318,manual,1
-2748,Regowecz,1,1318,manual,1
-2749,Reka,4,1319,manual,0
-2750,Reka cum pertinentiis Kys Kemlek,1,1320,manual,0
-2751,Reka cum pertinetiis Kys Kemlek,1,1320,manual,0
+2570,Pozawye,4,1218,manual,1
+2571,Pozrednye Zelo,1,1219,singleton,0
+2572,Prachowcz,1,1220,modern,0
+2573,Praschowcz,1,1220,modern,0
+2574,Prasnicza,1,1221,manual,0
+2575,Prasnycha,1,1221,manual,0
+2576,Prasnycza,1,1221,manual,0
+2577,Prasnycza-fortalitium novum,1,1222,manual,1
+2578,Prassnycza,1,1221,manual,0
+2579,Prasthowcz,1,1223,manual,0
+2580,Prasthyowcz*,1,1223,manual,0
+2581,Prastowcz,1,1223,manual,0
+2582,Praznycha,1,1224,manual,0
+2583,Prebinowcz,1,1225,manual,1
+2584,Prechech,1,1226,orthographic-exact,0
+2585,Prechecz,1,1226,orthographic-exact,0
+2586,Predriho,1,1227,manual,0
+2587,Predryho,1,1227,manual,0
+2588,Pregory,2,1228,singleton,0
+2589,Prelezye,1,1229,manual,0
+2590,Prennar,2,1230,singleton,0
+2591,Prepwsthowcz,2,1231,orthographic-exact,0
+2592,Prepwstowcz,2,1231,orthographic-exact,0
+2593,Preseka,1,1232,modern,0
+2594,Preszechno,1,1233,modern,0
+2595,Prethoka,4,1234,manual,0
+2596,Pretrwsowcz,2,1155,modern,0
+2597,Prewthoka,4,1234,manual,0
+2598,Prezechna,1,1233,modern,0
+2599,Prezechnafew,1,1233,modern,0
+2600,Prezechnafew*,1,1233,modern,0
+2601,Prezechno,1,1233,modern,0
+2602,Prezeka,1,1232,modern,0
+2603,Prezeka ad Rokonog-vilicatus,1,1232,modern,0
+2604,Prezeka ad Rokonok-vilicatus,1,1232,modern,0
+2605,"Prezeka, Welyka",1,1235,singleton,0
+2606,Prezeka-vilicatus,1,1232,modern,0
+2607,Prezeka-villicatus ad Rokonok,1,1232,modern,0
+2608,Prezeka-villicatus ad Rokonok pertinens,1,1232,modern,0
+2609,Prezovicha-oppidum sub Nagkemlek,1,1236,manual,1
+2610,Prikray,4,1237,manual,1
+2611,Prikray ad Zenthgeorghwara,1,1238,manual,0
+2612,Pristawcz,1,1239,manual,0
+2613,Priulaka,1,1240,manual,1
+2614,Processus Georgii Pyzacz ultra Kwppam,4,1241,manual,1
+2615,Procurancia domini episcopi (Capella-villicatus),1,1242,manual,1
+2616,Prodauiz,1,1243,manual,0
+2617,Prodawyz,1,1243,manual,0
+2618,Progowcz,1,1244,manual,0
+2619,Provinica domini episcopi,1,1245,manual,1
+2620,Prwgowcz,1,1246,manual,0
+2621,Prybychy,4,1247,manual,0
+2622,Prychrethye,1,1248,manual,1
+2623,Pryeszeka,1,1232,modern,0
+2624,Pryezeka,1,1232,modern,0
+2625,Prygorya,2,1249,modern,0
+2626,Prygorye,2,1249,modern,0
+2627,Prykray,1,1250,manual,0
+2628,Prykray,4,1251,manual,1
+2629,Prykray ad Zenth Gergwara,1,1238,manual,0
+2630,Prykraye,4,1252,manual,1
+2631,Prystawcz,1,1239,manual,0
+2632,Pryztawcz,1,1253,manual,0
+2633,Pryzthawcz,1,1253,manual,0
+2634,Pwhakowcz,2,1254,manual,1
+2635,"Pwhakowcz, Czyglena",2,1255,modern,0
+2636,"Pwhakowcz, Czyglenycza",2,1255,modern,0
+2637,"Pwhakowcz, Zyglenycze",2,1255,modern,0
+2638,Pwnek,1,1256,manual,1
+2639,Pwnekowcz,1,1257,manual,1
+2640,"Pwnekowcz, Myklwsowcz",1,1258,manual,1
+2641,Pwschya,4,1259,manual,1
+2642,"Pwztha Dwssycza, Hergowych Uterque",4,1260,singleton,0
+2643,Pwztha Dwsycza,4,1261,manual,0
+2644,"Pwztha Dwsycza, Hergoychy-ad Hrazthowycza pertinentes",4,1262,manual,0
+2645,Pychulinch,1,1263,manual,1
+2646,Pychwlyncz,1,1263,manual,1
+2647,Pylethyncz,1,1264,manual,1
+2648,Pyskopowczy,4,1265,manual,0
+2649,Pzaryewo,4,1266,manual,0
+2650,Racchycza Zenth Istwan,1,1267,manual,0
+2651,Racha,1,1268,manual,0
+2652,Rachchya,1,1268,manual,0
+2653,Rachycza Zenth Isthwan,1,1267,manual,0
+2654,Rachycza Zenth Istwan,1,1267,manual,0
+2655,Rachycza Zenth Iwan,1,1267,manual,0
+2656,Rachythoych,4,1269,manual,0
+2657,Radessych,1,1270,manual,1
+2658,"Radessych, Dywrynowcz-ad Kemlek",1,1271,manual,1
+2659,Radhycza Zenth Iwan,1,1272,singleton,0
+2660,Radmancz,4,1273,manual,0
+2661,Radmanczy,4,1273,manual,0
+2662,Radnak,1,1274,manual,1
+2663,Radoboya,2,1275,manual,0
+2664,Radoysche,1,1276,manual,0
+2665,Radoyschye,1,1276,manual,0
+2666,Radozlawcz,1,1277,singleton,0
+2667,Ragonok,1,1278,modern,0
+2668,Ragonuk-provincia superior,1,1278,modern,0
+2669,Rahocza,1,1279,manual,0
+2670,Rahowcza,1,1278,modern,0
+2671,Rakariae,4,1280,modern,0
+2672,Rakarie,4,1280,modern,0
+2673,Rakarya,4,1280,modern,0
+2674,Rakarye,4,1280,modern,0
+2675,"Rakitowcz, Pertwssewcz",4,1281,modern,0
+2676,Rakonok,1,1278,modern,0
+2677,Rakonuk,1,1278,modern,0
+2678,Rakunuk,1,1278,modern,0
+2679,Rakunuk superior,1,1278,modern,0
+2680,Rakwsowcz,1,1282,singleton,0
+2681,Rakythnicha,1,1283,orthographic-exact,0
+2682,Rakythnycza,1,1283,orthographic-exact,0
+2683,"Rakythowch, Petrwssowch",4,1284,modern,0
+2684,Rakythowcz,4,1285,modern,0
+2685,"Rakythowcz, Nag Mlaka",4,1286,orthographic-exact,0
+2686,"Rakythowcz, Pethrwssewcz",4,1284,modern,0
+2687,"Rakythowcz, Pethrwssewcz, Gerdowschyak",4,1281,modern,0
+2688,"Rakythowcz, Petrwssewcz",4,1284,modern,0
+2689,"Rakythowcz, Petrwssowcz",4,1284,modern,0
+2690,"Rakythowcz, Petthrwssewcz, Gerdowschyak",4,1281,modern,0
+2691,"Rakythowcz,Pethrwssewcz",4,1284,modern,0
+2692,Rakythowecz,4,1285,modern,0
+2693,Rakytowcz,4,1285,modern,0
+2694,"Rakytowcz, Nagh Mlaka",4,1286,orthographic-exact,0
+2695,"Rakytowcz, Petrwssowcz",4,1284,modern,0
+2696,Ramacha Welge,1,1287,manual,0
+2697,Ramachawelgh,1,1287,manual,0
+2698,Ramagawelge,1,1288,manual,1
+2699,Rampolcz,1,1289,manual,1
+2700,"Ranyncz, Chernecz, Antholowcz, Thremecz",3,1290,manual,1
+2701,Rassa,1,1291,manual,0
+2702,Rathkolcz,2,1292,manual,1
+2703,"Rathkowcz, Germchar",2,1293,modern,0
+2704,"Rathkowcz, Germchiar",2,1293,modern,0
+2705,"Rathkowcz, Gernchar",2,1293,modern,0
+2706,"Rathkowcz, Karlowcz",2,1294,modern,0
+2707,"Rathkowcz, Kolarowcz",2,1294,modern,0
+2708,"Rathkowcz, Kolarowcz, Myrkowcz",2,1294,modern,0
+2709,"Rathkowcz, Kolarowcz, Rawno",2,1294,modern,0
+2710,"Rathkowcz, Myrkowcz",2,1295,singleton,0
+2711,Rathkowelge,1,1296,singleton,0
+2712,"Ratkowcz, Gerenchar",2,1293,modern,0
+2713,"Ratkowcz, Kolarowcz",2,1294,modern,0
+2714,"Ratthkoucz, Kolaroucz",2,1294,modern,0
+2715,"Rauencz, Chernyncz, Anthalowcz, Tremecz",3,1297,manual,1
+2716,Raven,1,1298,orthographic-exact,0
+2717,Rawen,1,1298,orthographic-exact,0
+2718,"Rawen, Kozthanyowez",1,1299,singleton,0
+2719,Ray,1,1300,singleton,0
+2720,"Ray, Chepyn",1,1301,singleton,0
+2721,Raykowcz,1,1302,singleton,0
+2722,Raynok,1,1303,manual,1
+2723,Razmerowcz,1,1304,manual,1
+2724,Raznethyne,1,1305,manual,1
+2725,Razossya,1,1306,manual,0
+2726,Razthoka,4,1307,modern,0
+2727,Razthoke,4,1307,modern,0
+2728,Razyna,1,1308,modern,0
+2729,Razyna-oppidum cum pertinentiis,1,1308,modern,0
+2730,"Razynnya, Kuzmyncz, Koledyncz cum eorundem pertinentiis",1,1309,modern,0
+2731,"Razynnya, Kuzmyncz, Koledyncz cum eorundem pertinentiis, Jelkowcz",1,1309,modern,0
+2732,"Razynnya, Kwzmyncz, Koledyncz cum eorundem pertinentiis",1,1309,modern,0
+2733,Razynya,1,1308,modern,0
+2734,Razynya cum pertinentiis,1,1308,modern,0
+2735,"Razynya, Gorycza",1,1310,singleton,0
+2736,"Razynya, Kwzmyncz cum pertinentiis",1,1311,singleton,0
+2737,"Razynya, Kwzmyncz, Koledyncz",1,1309,modern,0
+2738,"Razynya, Kwzmyncz, Koledyncz, Jelkowcz",1,1312,singleton,0
+2739,Recchycza,4,1313,modern,0
+2740,Reche,1,1314,manual,0
+2741,Reche-Suppanatus,1,1315,manual,1
+2742,Reche-Vayuodatus,1,1316,manual,1
+2743,Rechycha,4,1313,modern,0
+2744,Rechycza,4,1313,modern,0
+2745,"Rechycza, Lwka",4,1317,singleton,0
+2746,Regaryowecz,1,1318,manual,1
+2747,Regowcz,1,1319,manual,1
+2748,Regowecz,1,1319,manual,1
+2749,Reka,4,1320,manual,0
+2750,Reka cum pertinentiis Kys Kemlek,1,1321,manual,0
+2751,Reka cum pertinetiis Kys Kemlek,1,1321,manual,0
 2752,"Reka, Malchez",1,941,manual,1
-2753,Remethe,1,1321,manual,1
-2754,Remethincz,1,1322,modern,0
-2755,"Remethincz, Magerowcz",1,1323,manual,1
-2756,Remethynch prope Zagrabiam,4,1324,modern,0
-2757,Remethyncz,1,1322,modern,0
-2758,"Remethyncz, Magerlak-ad castrum Greben",1,1322,modern,0
-2759,Remethyncz- sub Garygh,1,1322,modern,0
-2760,Remethyncz-ad castrum Greben,1,1322,modern,0
-2761,Remethyncz-sub Medwewar,4,1324,modern,0
-2762,Remetyncz,1,1322,modern,0
-2763,Repincz,1,1325,modern,0
-2764,Repych,1,1325,modern,0
-2765,Repynch,1,1325,modern,0
-2766,Repyncz,1,1325,modern,0
-2767,"Repyncz-fortalitium, Megye",1,1326,singleton,0
-2768,"Rethkowcz, Erdowcz",1,1327,singleton,0
-2769,Rewche,1,1328,manual,0
-2770,Rewchycza,4,1312,modern,0
-2771,Rewchycza-ad Zthennychnyak,4,1312,modern,0
-2772,Rodmanczy,4,1272,manual,0
-2773,Rogaryewcz,1,1329,manual,1
-2774,Rogaryowcz,1,1329,manual,1
-2775,Rogozna,1,1330,manual,0
-2776,Rokonak,1,1331,manual,0
-2777,Rokonak castrum,1,1331,manual,0
-2778,Rokonog-provincia superior,1,1331,manual,0
-2779,Rokonok,1,1331,manual,0
-2780,Rokonok,4,1332,singleton,0
-2781,Rokonok cum pertinentiis,1,1331,manual,0
-2782,Rokonok-castrum,1,1331,manual,0
-2783,"Rokonok-castrum, vilicatus",1,1331,manual,0
-2784,"Rokonok-castrum, villicatus",1,1331,manual,0
-2785,Rokonok-in pertinentiis,1,1331,manual,0
-2786,Rokonok-oppidum castri,1,1331,manual,0
-2787,Rokonok-oppidum cum pertinentiis,1,1331,manual,0
-2788,"Rokonok-oppidum, Nyegouczy",1,1331,manual,0
-2789,Rokonok-provincia superior,1,1331,manual,0
-2790,Rokonok-superior provincia,1,1331,manual,0
-2791,Rokonok-superior provincia ad,1,1331,manual,0
-2792,Rokonok-villicatus Poganchecz,1,1331,manual,0
-2793,Rokonok-villicatus inferior,1,1331,manual,0
-2794,Rokonok-villicatus superior,1,1331,manual,0
-2795,Rokonuk,1,1331,manual,0
-2796,Rokwnuk,1,1331,manual,0
-2797,"Romethincz, Garych, Solyn",1,1333,manual,1
-2798,Rosanycza,4,1334,modern,0
-2799,Rosenik,1,1335,manual,0
-2800,Rosenycza,4,1334,modern,0
-2801,Rosenyk,1,1335,manual,0
-2802,Rosewcz,1,1336,singleton,0
-2803,Rosoncz,1,1337,manual,0
-2804,Rossethnyk,1,1335,manual,0
-2805,Rostenycza,4,1334,modern,0
-2806,Rowno,2,1338,manual,1
-2807,Roycha,1,1339,manual,0
-2808,Royche,1,1340,manual,0
-2809,Royche-supanatus,1,1314,manual,1
-2810,Royche-waywodatus,1,1315,manual,1
-2811,Rwchlewcz,1,1341,singleton,0
-2812,Rwdynwelge,2,1342,singleton,0
-2813,Ryeka,1,1343,manual,0
-2814,Ryeka,4,1319,manual,0
-2815,Rypach,4,1344,manual,1
-2816,Sabacz,2,1345,manual,1
-2817,Sabnicha,1,1346,modern,0
-2818,Sabnicza,1,1346,modern,0
-2819,Sabnycha,1,1346,modern,0
-2820,Sabnycza,1,1346,modern,0
-2821,Sabnycza Zenth Iwan,1,1346,modern,0
-2822,Sabnycza Zenthywan,1,1346,modern,0
-2823,"Sabnycza, Mindchenth",1,1347,manual,1
-2824,"Sabnycza,Bablyak, Czyrquena",1,1348,manual,1
-2825,Sabnycza-in Markowcz,1,1349,manual,1
-2826,Sabnyk Zenthberthalam,2,1350,manual,1
-2827,Salethyncz,1,1351,manual,1
-2828,Salgo,1,1352,singleton,0
-2829,Salmocz,2,1353,singleton,0
-2830,Samobor,4,1354,modern,0
-2831,Sampssynowcz,4,1355,modern,0
-2832,Sampsynowcz,4,1355,modern,0
-2833,Samsonowcz,4,1355,modern,0
-2834,Samssynowcz,4,1355,modern,0
-2835,Samsynowcz,4,1355,modern,0
-2836,Sancta Anna (Wragoucz),1,1356,manual,1
-2837,Sancta Clara,1,1357,manual,1
-2838,Sancta Clara-area prope Zawam,4,1358,singleton,0
-2839,Sancta Elena,4,1359,manual,1
-2840,Sancta Katharina,1,1360,manual,1
-2841,Sancta Maria sub Okych,4,1361,manual,1
-2842,Sancta Maria-plebanatus,4,1362,singleton,0
-2843,Sancte Anna,1,1363,manual,0
-2844,Sancte Crucis,1,1364,singleton,0
-2845,Sancte Crucis Insula,2,1365,singleton,0
-2846,Sancti Cosme,1,1366,manual,1
-2847,Sancti Cosme-ad Achynam,1,1367,manual,1
-2848,Sancti Georgius-in Hemowcz,1,1368,manual,1
-2849,Sancti Martini-ad Zalathnok,1,1369,manual,0
-2850,Sancti Martinus,4,1370,singleton,0
-2851,Sanctus Benedictus,1,1371,manual,1
-2852,Sanctus Cosma,1,1372,manual,1
-2853,Sanctus Crux,1,1373,manual,1
-2854,Sanctus Dominicus,1,1374,manual,1
-2855,Sanctus Johannes in Prodawiz,1,1375,manual,1
-2856,Sanctus Nicolaus,1,1376,manual,1
-2857,Sanctus Stephanus,1,1377,singleton,0
-2858,Saranowcz,1,1378,singleton,0
-2859,Sassyn,4,1379,modern,0
-2860,Sassyna,4,1379,modern,0
-2861,Sassyncz ad Thopozka,4,1379,modern,0
-2862,Sassynna,4,1379,modern,0
-2863,Sassynna ad Gora,4,1379,modern,0
-2864,Sasyn,4,1379,modern,0
-2865,Sasyna,4,1379,modern,0
-2866,Sasyna ad Gara,4,1379,modern,0
-2867,Sasyncz,4,1379,modern,0
-2868,Sasyncz ad Thopozka (predium),4,1379,modern,0
-2869,Sasyncz ad Thopozka pertinens (predium),4,1379,modern,0
-2870,Satran,1,1380,manual,0
-2871,"Scherbyncz, Geremchar, Rathkowcz",2,1381,orthographic-exact,0
-2872,"Scherbyncz, Geremchar, Ratkowcz",2,1381,orthographic-exact,0
-2873,"Scherbyncz, Germchar",2,1382,manual,1
-2874,"Scherbyncz, Germchiary",2,1383,manual,1
-2875,"Scherbyncz, Ghermchar",2,1384,manual,1
-2876,"Scherbyncz, Ratkowcz, Bathyna",2,1385,singleton,0
-2877,Schitario,4,1386,modern,0
-2878,Schwkancz,1,1387,manual,1
-2879,Schytario,4,1386,modern,0
-2880,Schytaryevo,4,1386,modern,0
-2881,Schytaryio,4,1386,modern,0
-2882,"Schytaryio, Chernkowcz",4,1388,modern,0
-2883,Schytaryo,4,1386,modern,0
-2884,"Schytaryo, Chernkowcz",4,1388,modern,0
-2885,"Schytaryo, Chernokowcz",4,1388,modern,0
-2886,Schytharyewo,4,1386,modern,0
-2887,Schytharyo,4,1386,modern,0
-2888,"Sczezhwpnycze, Zlanowch sub Medwewar",4,1389,manual,0
+2753,Remethe,1,1322,manual,1
+2754,Remethincz,1,1323,modern,0
+2755,"Remethincz, Magerowcz",1,1324,manual,1
+2756,Remethynch prope Zagrabiam,4,1325,modern,0
+2757,Remethyncz,1,1323,modern,0
+2758,"Remethyncz, Magerlak-ad castrum Greben",1,1323,modern,0
+2759,Remethyncz- sub Garygh,1,1323,modern,0
+2760,Remethyncz-ad castrum Greben,1,1323,modern,0
+2761,Remethyncz-sub Medwewar,4,1325,modern,0
+2762,Remetyncz,1,1323,modern,0
+2763,Repincz,1,1326,modern,0
+2764,Repych,1,1326,modern,0
+2765,Repynch,1,1326,modern,0
+2766,Repyncz,1,1326,modern,0
+2767,"Repyncz-fortalitium, Megye",1,1327,singleton,0
+2768,"Rethkowcz, Erdowcz",1,1328,singleton,0
+2769,Rewche,1,1329,manual,0
+2770,Rewchycza,4,1313,modern,0
+2771,Rewchycza-ad Zthennychnyak,4,1313,modern,0
+2772,Rodmanczy,4,1273,manual,0
+2773,Rogaryewcz,1,1330,manual,1
+2774,Rogaryowcz,1,1330,manual,1
+2775,Rogozna,1,1331,manual,0
+2776,Rokonak,1,1332,manual,0
+2777,Rokonak castrum,1,1332,manual,0
+2778,Rokonog-provincia superior,1,1332,manual,0
+2779,Rokonok,1,1332,manual,0
+2780,Rokonok,4,1333,singleton,0
+2781,Rokonok cum pertinentiis,1,1332,manual,0
+2782,Rokonok-castrum,1,1332,manual,0
+2783,"Rokonok-castrum, vilicatus",1,1332,manual,0
+2784,"Rokonok-castrum, villicatus",1,1332,manual,0
+2785,Rokonok-in pertinentiis,1,1332,manual,0
+2786,Rokonok-oppidum castri,1,1332,manual,0
+2787,Rokonok-oppidum cum pertinentiis,1,1332,manual,0
+2788,"Rokonok-oppidum, Nyegouczy",1,1332,manual,0
+2789,Rokonok-provincia superior,1,1332,manual,0
+2790,Rokonok-superior provincia,1,1332,manual,0
+2791,Rokonok-superior provincia ad,1,1332,manual,0
+2792,Rokonok-villicatus Poganchecz,1,1332,manual,0
+2793,Rokonok-villicatus inferior,1,1332,manual,0
+2794,Rokonok-villicatus superior,1,1332,manual,0
+2795,Rokonuk,1,1332,manual,0
+2796,Rokwnuk,1,1332,manual,0
+2797,"Romethincz, Garych, Solyn",1,1334,manual,1
+2798,Rosanycza,4,1335,modern,0
+2799,Rosenik,1,1336,manual,0
+2800,Rosenycza,4,1335,modern,0
+2801,Rosenyk,1,1336,manual,0
+2802,Rosewcz,1,1337,singleton,0
+2803,Rosoncz,1,1338,manual,0
+2804,Rossethnyk,1,1336,manual,0
+2805,Rostenycza,4,1335,modern,0
+2806,Rowno,2,1339,manual,1
+2807,Roycha,1,1340,manual,0
+2808,Royche,1,1341,manual,0
+2809,Royche-supanatus,1,1315,manual,1
+2810,Royche-waywodatus,1,1316,manual,1
+2811,Rwchlewcz,1,1342,singleton,0
+2812,Rwdynwelge,2,1343,singleton,0
+2813,Ryeka,1,1344,manual,0
+2814,Ryeka,4,1320,manual,0
+2815,Rypach,4,1345,manual,1
+2816,Sabacz,2,1346,manual,1
+2817,Sabnicha,1,1347,modern,0
+2818,Sabnicza,1,1347,modern,0
+2819,Sabnycha,1,1347,modern,0
+2820,Sabnycza,1,1347,modern,0
+2821,Sabnycza Zenth Iwan,1,1347,modern,0
+2822,Sabnycza Zenthywan,1,1347,modern,0
+2823,"Sabnycza, Mindchenth",1,1348,manual,1
+2824,"Sabnycza,Bablyak, Czyrquena",1,1349,manual,1
+2825,Sabnycza-in Markowcz,1,1350,manual,1
+2826,Sabnyk Zenthberthalam,2,1351,manual,1
+2827,Salethyncz,1,1352,manual,1
+2828,Salgo,1,1353,singleton,0
+2829,Salmocz,2,1354,singleton,0
+2830,Samobor,4,1355,modern,0
+2831,Sampssynowcz,4,1356,modern,0
+2832,Sampsynowcz,4,1356,modern,0
+2833,Samsonowcz,4,1356,modern,0
+2834,Samssynowcz,4,1356,modern,0
+2835,Samsynowcz,4,1356,modern,0
+2836,Sancta Anna (Wragoucz),1,1357,manual,1
+2837,Sancta Clara,1,1358,manual,1
+2838,Sancta Clara-area prope Zawam,4,1359,singleton,0
+2839,Sancta Elena,4,1360,manual,1
+2840,Sancta Katharina,1,1361,manual,1
+2841,Sancta Maria sub Okych,4,1362,manual,1
+2842,Sancta Maria-plebanatus,4,1363,singleton,0
+2843,Sancte Anna,1,1364,manual,0
+2844,Sancte Crucis,1,1365,singleton,0
+2845,Sancte Crucis Insula,2,1366,singleton,0
+2846,Sancti Cosme,1,1367,manual,1
+2847,Sancti Cosme-ad Achynam,1,1368,manual,1
+2848,Sancti Georgius-in Hemowcz,1,1369,manual,1
+2849,Sancti Martini-ad Zalathnok,1,1370,manual,0
+2850,Sancti Martinus,4,1371,singleton,0
+2851,Sanctus Benedictus,1,1372,manual,1
+2852,Sanctus Cosma,1,1373,manual,1
+2853,Sanctus Crux,1,1374,manual,1
+2854,Sanctus Dominicus,1,1375,manual,1
+2855,Sanctus Johannes in Prodawiz,1,1376,manual,1
+2856,Sanctus Nicolaus,1,1377,manual,1
+2857,Sanctus Stephanus,1,1378,singleton,0
+2858,Saranowcz,1,1379,singleton,0
+2859,Sassyn,4,1380,modern,0
+2860,Sassyna,4,1380,modern,0
+2861,Sassyncz ad Thopozka,4,1380,modern,0
+2862,Sassynna,4,1380,modern,0
+2863,Sassynna ad Gora,4,1380,modern,0
+2864,Sasyn,4,1380,modern,0
+2865,Sasyna,4,1380,modern,0
+2866,Sasyna ad Gara,4,1380,modern,0
+2867,Sasyncz,4,1380,modern,0
+2868,Sasyncz ad Thopozka (predium),4,1380,modern,0
+2869,Sasyncz ad Thopozka pertinens (predium),4,1380,modern,0
+2870,Satran,1,1381,manual,0
+2871,"Scherbyncz, Geremchar, Rathkowcz",2,1382,orthographic-exact,0
+2872,"Scherbyncz, Geremchar, Ratkowcz",2,1382,orthographic-exact,0
+2873,"Scherbyncz, Germchar",2,1383,manual,1
+2874,"Scherbyncz, Germchiary",2,1384,manual,1
+2875,"Scherbyncz, Ghermchar",2,1385,manual,1
+2876,"Scherbyncz, Ratkowcz, Bathyna",2,1386,singleton,0
+2877,Schitario,4,1387,modern,0
+2878,Schwkancz,1,1388,manual,1
+2879,Schytario,4,1387,modern,0
+2880,Schytaryevo,4,1387,modern,0
+2881,Schytaryio,4,1387,modern,0
+2882,"Schytaryio, Chernkowcz",4,1389,modern,0
+2883,Schytaryo,4,1387,modern,0
+2884,"Schytaryo, Chernkowcz",4,1389,modern,0
+2885,"Schytaryo, Chernokowcz",4,1389,modern,0
+2886,Schytharyewo,4,1387,modern,0
+2887,Schytharyo,4,1387,modern,0
+2888,"Sczezhwpnycze, Zlanowch sub Medwewar",4,1390,manual,0
 2889,Sebastyanowcz,2,412,manual,1
-2890,Selin cum pertinentiis,4,1390,modern,0
-2891,Selyn,4,1390,modern,0
-2892,Selyn cum pertinenciis,4,1390,modern,0
-2893,Selyn cum pertinentiis,4,1390,modern,0
-2894,Selyn-castrum / Bwkewye,4,1390,modern,0
-2895,Selyn-castrum / Dernek,4,1390,modern,0
-2896,Selyn-castrum / Jagodno,4,1390,modern,0
-2897,Selyn-castrum / Krawarska,4,1390,modern,0
-2898,Selyn-castrum / Nowechyche,4,1390,modern,0
-2899,Selyn-castrum / Peschenycza,4,1390,modern,0
-2900,Selyn-castrum / Zablathya,4,1390,modern,0
-2901,"Selyn-castrum cum Krawarzka, Zablatya, Horogwycza ad id pertinentiis",4,1390,modern,0
-2902,Selyn-castrum cum judicatibus pertinentiarum suarum,4,1390,modern,0
-2903,"Selyn-castrum cum pertinentiis, Kravarzka, Zablathya",4,1390,modern,0
-2904,"Selyn-castrum cum pertinentiis, Krawarzka, Zablathya",4,1390,modern,0
-2905,"Selyn-castrum, Welessewcz, Syllyakowyna",4,1390,modern,0
-2906,Selyn-cum pertinentiis,4,1390,modern,0
-2907,Selynok,1,1391,singleton,0
-2908,"Semocz, Zwhodol",2,1392,modern,0
-2909,Semoucz,2,1392,modern,0
-2910,Semowcz,2,1392,modern,0
-2911,"Semowcz, Zwhodol",2,1392,modern,0
-2912,"Semowcz, Zwhodoll",2,1392,modern,0
-2913,Senkowcz,4,1393,manual,0
-2914,Serdethyncz,2,1394,singleton,0
-2915,Seryanwyncz- judicatus inferior,4,1395,modern,0
-2916,Seryawynch,4,1395,modern,0
-2917,Seryawyncz,4,1395,modern,0
-2918,Sidina,1,1396,manual,1
-2919,Sidynna,1,1396,manual,1
-2920,Simonoucz,3,1397,manual,1
-2921,Simonowcz,4,1398,manual,0
-2922,Simonwelge,3,1399,manual,1
-2923,Simwnowcz,4,1398,manual,0
-2924,Sittomeria,4,1400,modern,0
-2925,Slywercz,1,1401,singleton,0
-2926,Sokowcz,1,1402,manual,1
-2927,Soploncza,1,1403,manual,0
-2928,Soproncha,1,1404,manual,0
-2929,Soproncza,1,1404,manual,0
-2930,Sopronncza,1,1404,manual,0
-2931,Sosemberk,4,1405,manual,0
-2932,Sosen,1,1406,manual,1
-2933,Sosomberg,4,1405,manual,0
-2934,Sosomberk,4,1405,manual,0
-2935,Soswmberk,4,1405,manual,0
-2936,Spanicz,1,1407,manual,1
-2937,Srachyncz,2,1408,manual,1
-2938,Steffancz,2,1409,modern,0
-2939,"Steffancz, Zenth Kelemen",2,1409,modern,0
-2940,Stenyowcz,4,1410,manual,1
-2941,Stephancz,1,1411,manual,1
-2942,Stephancz,2,1409,modern,0
-2943,"Stephancz, Zenth Kelemen",2,1409,modern,0
-2944,"Sthepanowcz, Zywynossa",2,1409,modern,0
-2945,Stholnikowcz,1,1412,manual,1
+2890,Selin cum pertinentiis,4,1391,modern,0
+2891,Selyn,4,1391,modern,0
+2892,Selyn cum pertinenciis,4,1391,modern,0
+2893,Selyn cum pertinentiis,4,1391,modern,0
+2894,Selyn-castrum / Bwkewye,4,1391,modern,0
+2895,Selyn-castrum / Dernek,4,1391,modern,0
+2896,Selyn-castrum / Jagodno,4,1391,modern,0
+2897,Selyn-castrum / Krawarska,4,1391,modern,0
+2898,Selyn-castrum / Nowechyche,4,1391,modern,0
+2899,Selyn-castrum / Peschenycza,4,1391,modern,0
+2900,Selyn-castrum / Zablathya,4,1391,modern,0
+2901,"Selyn-castrum cum Krawarzka, Zablatya, Horogwycza ad id pertinentiis",4,1391,modern,0
+2902,Selyn-castrum cum judicatibus pertinentiarum suarum,4,1391,modern,0
+2903,"Selyn-castrum cum pertinentiis, Kravarzka, Zablathya",4,1391,modern,0
+2904,"Selyn-castrum cum pertinentiis, Krawarzka, Zablathya",4,1391,modern,0
+2905,"Selyn-castrum, Welessewcz, Syllyakowyna",4,1391,modern,0
+2906,Selyn-cum pertinentiis,4,1391,modern,0
+2907,Selynok,1,1392,singleton,0
+2908,"Semocz, Zwhodol",2,1393,modern,0
+2909,Semoucz,2,1393,modern,0
+2910,Semowcz,2,1393,modern,0
+2911,"Semowcz, Zwhodol",2,1393,modern,0
+2912,"Semowcz, Zwhodoll",2,1393,modern,0
+2913,Senkowcz,4,1394,manual,0
+2914,Serdethyncz,2,1395,singleton,0
+2915,Seryanwyncz- judicatus inferior,4,1396,modern,0
+2916,Seryawynch,4,1396,modern,0
+2917,Seryawyncz,4,1396,modern,0
+2918,Sidina,1,1397,manual,1
+2919,Sidynna,1,1397,manual,1
+2920,Simonoucz,3,1398,manual,1
+2921,Simonowcz,4,1399,manual,0
+2922,Simonwelge,3,1400,manual,1
+2923,Simwnowcz,4,1399,manual,0
+2924,Sittomeria,4,1401,modern,0
+2925,Slywercz,1,1402,singleton,0
+2926,Sokowcz,1,1403,manual,1
+2927,Soploncza,1,1404,manual,0
+2928,Soproncha,1,1405,manual,0
+2929,Soproncza,1,1405,manual,0
+2930,Sopronncza,1,1405,manual,0
+2931,Sosemberk,4,1406,manual,0
+2932,Sosen,1,1407,manual,1
+2933,Sosomberg,4,1406,manual,0
+2934,Sosomberk,4,1406,manual,0
+2935,Soswmberk,4,1406,manual,0
+2936,Spanicz,1,1408,manual,1
+2937,Srachyncz,2,1409,manual,1
+2938,Steffancz,2,1410,modern,0
+2939,"Steffancz, Zenth Kelemen",2,1410,modern,0
+2940,Stenyowcz,4,1411,manual,1
+2941,Stephancz,1,1412,manual,1
+2942,Stephancz,2,1410,modern,0
+2943,"Stephancz, Zenth Kelemen",2,1410,modern,0
+2944,"Sthepanowcz, Zywynossa",2,1410,modern,0
+2945,Stholnikowcz,1,1413,manual,1
 2946,Sthupicza Inferior,4,27,modern,0
 2947,Sthupicza Inferior cum pertinentiis,4,27,modern,0
-2948,Stwpnyk,4,1413,manual,0
-2949,Supa,1,1414,singleton,0
-2950,Supancz,1,1415,manual,1
-2951,Superior Opathyncz,1,1416,singleton,0
+2948,Stwpnyk,4,1414,manual,0
+2949,Supa,1,1415,singleton,0
+2950,Supancz,1,1416,manual,1
+2951,Superior Opathyncz,1,1417,singleton,0
 2952,Superior Wolawlya,4,25,modern,0
 2953,Superiori Dworysche,4,427,modern,0
-2954,Swkowcz,1,1417,manual,1
-2955,Swmechecz,1,1418,manual,1
-2956,Swpancz ad Zenth Gergwara,1,1415,manual,1
-2957,Swssomberk,4,1419,manual,0
-2958,Swystowcz,1,1420,manual,0
-2959,Sybrinowcz,1,1421,manual,0
-2960,"Sybrynocz, Jalsovcz",1,1422,manual,1
-2961,Sybrynowcz,1,1421,manual,0
-2962,Sybrynowhcz,1,1421,manual,0
-2963,Sydyna,1,1423,manual,1
-2964,Sydynna,1,1396,manual,1
-2965,Sylakowyna,4,1424,singleton,0
-2966,"Syllyakowyna, Odra",4,1425,orthographic-exact,0
-2967,"Sylyakowyna, Odra",4,1425,orthographic-exact,0
-2968,Symonowcz,4,1398,manual,0
-2969,"Symonowcz, Zelyna",4,1426,singleton,0
-2970,Symonowecz,4,1398,manual,0
-2971,Symonwelge,3,1427,singleton,0
-2972,"Symuncheucz, Zawersye",4,1398,manual,0
-2973,Symwchowcz,1,1428,manual,1
-2974,Symwnocz,4,1398,manual,0
-2975,Symwnowch,4,1398,manual,0
-2976,Symwnowcz,4,1398,manual,0
-2977,Synchewcz,1,1429,manual,1
-2978,Sypak,4,1430,singleton,0
-2979,Syprak,1,1431,singleton,0
-2980,Syslawichy,4,1432,modern,0
-2981,Syslawych,4,1432,modern,0
-2982,Syslawychi,4,1432,modern,0
-2983,Syslawychy,4,1432,modern,0
-2984,Syslyawchy,4,1432,modern,0
-2985,Syslyawychy,4,1432,modern,0
-2986,Syssyncz,4,1433,modern,0
-2987,Sysyncz,4,1433,modern,0
-2988,Sysynczy,4,1433,modern,0
-2989,Sysynowcz,4,1433,modern,0
-2990,Sysynzc,4,1433,modern,0
-2991,Sythomeer,4,1400,modern,0
-2992,Sythomer,4,1400,modern,0
-2993,Sythomerye,4,1400,modern,0
-2994,Sythomyer,4,1400,modern,0
-2995,Sytomerye,4,1400,modern,0
-2996,Sywecz,1,1434,manual,1
-2997,Szyszek-castrum-oppidum-provincia-judicati,4,1435,modern,0
-2998,Szyzek-castrum-oppidum-provincia superior et inferior,4,1435,modern,0
-2999,Tabor,2,1436,modern,0
-3000,Tarnovcz,2,1437,modern,0
-3001,"Temerye, Czezarowcz",1,1438,manual,1
-3002,"Temerye, Mylethyncz",1,1439,manual,1
-3003,Terbennye,1,1440,manual,1
-3004,"Terbyne, Lokawecz",1,1441,manual,1
-3005,Ternocz,2,1437,modern,0
-3006,"Ternocz, Kochan",2,1442,modern,0
-3007,Ternowcz,4,1443,manual,0
-3008,Ternowycza,4,1443,manual,0
-3009,Tesnahege,1,1444,manual,1
-3010,Thabor,2,1436,modern,0
-3011,Thabor-castrum cum pertinentiis,2,1436,modern,0
-3012,Thalanoucz,3,1445,manual,1
-3013,Thallocz,3,1446,manual,0
-3014,"Thallocz, Lyppa, Martinowcz",3,1446,manual,0
-3015,Thaloucz,3,1446,manual,0
-3016,"Tharnocz, Berethyncz",2,1447,modern,0
-3017,"Tharnocz, Kochan",2,1442,modern,0
-3018,Tharnowcz,1,1448,manual,1
-3019,Tharnowcz,2,1437,modern,0
-3020,"Tharnowcz, Berethyancz",2,1447,modern,0
-3021,"Tharnowcz, Berethyncz",2,1447,modern,0
-3022,"Tharnowcz, Kochan",2,1442,modern,0
-3023,"Tharnowcz, Kochyan",2,1442,modern,0
-3024,Thassolcz,4,1449,manual,0
-3025,Thechenyk,1,1450,singleton,0
-3026,Themennycze,1,1451,manual,1
-3027,Themerye,1,1452,manual,0
-3028,"Themerye, Zdenchan",1,1453,manual,1
-3029,"Themerye, Zenth Iwan",1,1454,manual,1
-3030,Themeryen,1,1455,manual,1
-3031,"Themeryen,Cherarocz",1,1456,manual,1
-3032,"Therbenye, Lwkaucz",1,1457,manual,1
-3033,"Therbenye, Lwkawecz",1,1457,manual,1
-3034,Therchech,1,1458,manual,0
-3035,Therchyan,1,1459,singleton,0
-3036,Thermchan ad Gemlech,1,1460,manual,1
-3037,Thernawa,1,1461,manual,0
-3038,"Thernawa, Nowaki",4,1462,manual,1
-3039,Thernocz,2,1437,modern,0
-3040,"Thernocz, Korylowcz",4,1463,modern,0
-3041,Thernowcz,2,1437,modern,0
-3042,Thernowcz,4,1443,manual,0
-3043,"Thernowcz, Berethyncz",2,1447,modern,0
-3044,"Thernowcz, Beretyncz",2,1447,modern,0
-3045,"Thernowcz, Kochan",2,1442,modern,0
-3046,"Thernowcz, Korylowcz",4,1463,modern,0
-3047,"Thernowcz, Rakythowcz",4,1464,singleton,0
-3048,"Thernowcz, Rakythowcz, Mraczlyn",4,1465,singleton,0
-3049,"Thernowcz, Zobachlaz",4,1466,manual,1
-3050,Therschan,1,1467,manual,1
-3051,Thersich,4,1468,manual,0
-3052,Thersthyan,1,1469,singleton,0
-3053,Thersych,4,1468,manual,0
+2954,Swkowcz,1,1418,manual,1
+2955,Swmechecz,1,1419,manual,1
+2956,Swpancz ad Zenth Gergwara,1,1416,manual,1
+2957,Swssomberk,4,1420,manual,0
+2958,Swystowcz,1,1421,manual,0
+2959,Sybrinowcz,1,1422,manual,0
+2960,"Sybrynocz, Jalsovcz",1,1423,manual,1
+2961,Sybrynowcz,1,1422,manual,0
+2962,Sybrynowhcz,1,1422,manual,0
+2963,Sydyna,1,1424,manual,1
+2964,Sydynna,1,1397,manual,1
+2965,Sylakowyna,4,1425,singleton,0
+2966,"Syllyakowyna, Odra",4,1426,orthographic-exact,0
+2967,"Sylyakowyna, Odra",4,1426,orthographic-exact,0
+2968,Symonowcz,4,1399,manual,0
+2969,"Symonowcz, Zelyna",4,1427,singleton,0
+2970,Symonowecz,4,1399,manual,0
+2971,Symonwelge,3,1428,singleton,0
+2972,"Symuncheucz, Zawersye",4,1399,manual,0
+2973,Symwchowcz,1,1429,manual,1
+2974,Symwnocz,4,1399,manual,0
+2975,Symwnowch,4,1399,manual,0
+2976,Symwnowcz,4,1399,manual,0
+2977,Synchewcz,1,1430,manual,1
+2978,Sypak,4,1431,singleton,0
+2979,Syprak,1,1432,singleton,0
+2980,Syslawichy,4,1433,modern,0
+2981,Syslawych,4,1433,modern,0
+2982,Syslawychi,4,1433,modern,0
+2983,Syslawychy,4,1433,modern,0
+2984,Syslyawchy,4,1433,modern,0
+2985,Syslyawychy,4,1433,modern,0
+2986,Syssyncz,4,1434,modern,0
+2987,Sysyncz,4,1434,modern,0
+2988,Sysynczy,4,1434,modern,0
+2989,Sysynowcz,4,1434,modern,0
+2990,Sysynzc,4,1434,modern,0
+2991,Sythomeer,4,1401,modern,0
+2992,Sythomer,4,1401,modern,0
+2993,Sythomerye,4,1401,modern,0
+2994,Sythomyer,4,1401,modern,0
+2995,Sytomerye,4,1401,modern,0
+2996,Sywecz,1,1435,manual,1
+2997,Szyszek-castrum-oppidum-provincia-judicati,4,1436,modern,0
+2998,Szyzek-castrum-oppidum-provincia superior et inferior,4,1436,modern,0
+2999,Tabor,2,1437,modern,0
+3000,Tarnovcz,2,1438,modern,0
+3001,"Temerye, Czezarowcz",1,1439,manual,1
+3002,"Temerye, Mylethyncz",1,1440,manual,1
+3003,Terbennye,1,1441,manual,1
+3004,"Terbyne, Lokawecz",1,1442,manual,1
+3005,Ternocz,2,1438,modern,0
+3006,"Ternocz, Kochan",2,1443,modern,0
+3007,Ternowcz,4,1444,manual,0
+3008,Ternowycza,4,1444,manual,0
+3009,Tesnahege,1,1445,manual,1
+3010,Thabor,2,1437,modern,0
+3011,Thabor-castrum cum pertinentiis,2,1437,modern,0
+3012,Thalanoucz,3,1446,manual,1
+3013,Thallocz,3,1447,manual,0
+3014,"Thallocz, Lyppa, Martinowcz",3,1447,manual,0
+3015,Thaloucz,3,1447,manual,0
+3016,"Tharnocz, Berethyncz",2,1448,modern,0
+3017,"Tharnocz, Kochan",2,1443,modern,0
+3018,Tharnowcz,1,1449,manual,1
+3019,Tharnowcz,2,1438,modern,0
+3020,"Tharnowcz, Berethyancz",2,1448,modern,0
+3021,"Tharnowcz, Berethyncz",2,1448,modern,0
+3022,"Tharnowcz, Kochan",2,1443,modern,0
+3023,"Tharnowcz, Kochyan",2,1443,modern,0
+3024,Thassolcz,4,1450,manual,0
+3025,Thechenyk,1,1451,singleton,0
+3026,Themennycze,1,1452,manual,1
+3027,Themerye,1,1453,manual,0
+3028,"Themerye, Zdenchan",1,1454,manual,1
+3029,"Themerye, Zenth Iwan",1,1455,manual,1
+3030,Themeryen,1,1456,manual,1
+3031,"Themeryen,Cherarocz",1,1457,manual,1
+3032,"Therbenye, Lwkaucz",1,1458,manual,1
+3033,"Therbenye, Lwkawecz",1,1458,manual,1
+3034,Therchech,1,1459,manual,0
+3035,Therchyan,1,1460,manual,1
+3036,Thermchan ad Gemlech,1,1461,manual,1
+3037,Thernawa,1,1462,manual,0
+3038,"Thernawa, Nowaki",4,1463,manual,1
+3039,Thernocz,2,1438,modern,0
+3040,"Thernocz, Korylowcz",4,1464,modern,0
+3041,Thernowcz,2,1438,modern,0
+3042,Thernowcz,4,1444,manual,0
+3043,"Thernowcz, Berethyncz",2,1448,modern,0
+3044,"Thernowcz, Beretyncz",2,1448,modern,0
+3045,"Thernowcz, Kochan",2,1443,modern,0
+3046,"Thernowcz, Korylowcz",4,1464,modern,0
+3047,"Thernowcz, Rakythowcz",4,1465,singleton,0
+3048,"Thernowcz, Rakythowcz, Mraczlyn",4,1466,singleton,0
+3049,"Thernowcz, Zobachlaz",4,1467,manual,1
+3050,Therschan,1,1468,manual,1
+3051,Thersich,4,1469,manual,0
+3052,Thersthyan,1,1460,manual,1
+3053,Thersych,4,1469,manual,0
 3054,Thersych ad Okych,4,1470,manual,0
 3055,Thersych-oppidum ad Okych,4,1471,manual,1
 3056,Therzthenycze,1,1472,manual,1
@@ -3159,7 +3159,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3158,Vrboucz,1,1529,modern,0
 3159,Vrboucz-provincia superior,1,1529,modern,0
 3160,Vrbowcz,1,1529,modern,0
-3161,Vrbowcz,2,1096,manual,1
+3161,Vrbowcz,2,1097,manual,1
 3162,Vrbowcz -oppidum ad Rokonok,1,1529,modern,0
 3163,Vrbowcz ad Rokonok,1,1529,modern,0
 3164,Vrbowcz-provincia ad,1,1529,modern,0
@@ -3210,7 +3210,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3209,Wellesewcz,4,1547,manual,1
 3210,Wellessewcz,4,1547,manual,1
 3211,Welyka,1,1510,modern,0
-3212,Welyka Mlaka,4,1041,modern,0
+3212,Welyka Mlaka,4,1042,modern,0
 3213,Welyke,1,1510,modern,0
 3214,"Welyke, Dwlepzka",1,1549,singleton,0
 3215,Welyke-oppidum antiquum,1,1510,modern,0
@@ -3345,7 +3345,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3344,"Wrbowcz, Poganecz",1,1529,modern,0
 3345,Wrbowcz-oppidum cum pertinentiis,1,1529,modern,0
 3346,"Wrbowcz-provincia (Michael Lewak in dicatione sua prescripta defalcatus facit fumos 89,5)",1,1529,modern,0
-3347,Wreucze,3,1093,manual,1
+3347,Wreucze,3,1094,manual,1
 3348,Wrnoch,4,1530,modern,0
 3349,Wrnocz,4,1530,modern,0
 3350,Wrnowcz,4,1530,modern,0
@@ -3438,9 +3438,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3437,Zamlatthya,2,1613,modern,0
 3438,Zamlattya,2,1613,modern,0
 3439,"Zamlyacha, Nedelyancz",2,1614,modern,0
-3440,Zamobor,4,1354,modern,0
-3441,"Zamobor, villa Kladye",4,1354,modern,0
-3442,Zamobor-castrum cum pertinentiis,4,1354,modern,0
+3440,Zamobor,4,1355,modern,0
+3441,"Zamobor, villa Kladye",4,1355,modern,0
+3442,Zamobor-castrum cum pertinentiis,4,1355,modern,0
 3443,Zanowcz,3,1616,manual,1
 3444,Zanyenowcz,1,1617,singleton,0
 3445,Zavamelleky,1,1618,manual,1
@@ -3512,8 +3512,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3511,Zenaharazthya,1,1651,manual,0
 3512,Zenclara,1,1652,manual,1
 3513,Zendywan,1,1653,manual,1
-3514,Zenkovcz,4,1393,manual,0
-3515,Zenkowcz,4,1393,manual,0
+3514,Zenkovcz,4,1394,manual,0
+3515,Zenkowcz,4,1394,manual,0
 3516,Zent Dyenes,1,1654,orthographic-fuzzy,1
 3517,Zent Ilona,4,1655,orthographic-fuzzy,1
 3518,Zent Jacab,2,1656,orthographic-exact,0
@@ -3533,9 +3533,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3532,Zenth Berthalam cum pertinentiis,3,1664,manual,0
 3533,Zenth Berthalam-insula,2,258,modern,0
 3534,Zenth Berthalan,2,258,modern,0
-3535,Zenth Clara,1,1357,manual,1
-3536,Zenth Cosma,1,1307,modern,0
-3537,Zenth Cozma (Rasinja),1,1307,modern,0
+3535,Zenth Clara,1,1358,manual,1
+3536,Zenth Cosma,1,1308,modern,0
+3537,Zenth Cozma (Rasinja),1,1308,modern,0
 3538,Zenth Demetrius,1,1665,manual,1
 3539,Zenth Dienes,1,1654,orthographic-fuzzy,1
 3540,Zenth Dyanes,1,1654,orthographic-fuzzy,1
@@ -3579,8 +3579,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3578,Zenth Michael,1,1687,manual,0
 3579,Zenth Mihal sub Komor,2,1688,manual,0
 3580,Zenth Miklos,4,1689,modern,0
-3581,Zenth Mohal,1,989,manual,0
-3582,Zenth Myhal,1,989,manual,0
+3581,Zenth Mohal,1,990,manual,0
+3582,Zenth Myhal,1,990,manual,0
 3583,Zenth Myhal,2,1690,manual,1
 3584,Zenth Myklos,1,1691,manual,0
 3585,Zenth Myklos,4,1689,modern,0
@@ -3632,9 +3632,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3631,Zenthmarthon,4,1658,manual,0
 3632,Zenthmarton,1,1685,modern,0
 3633,Zenthmarton,4,1658,manual,0
-3634,Zenthmihal,1,989,manual,0
-3635,Zenthmihal-villicatus ad Zenthlazlo,1,989,manual,0
-3636,Zenthmyhal,1,989,manual,0
+3634,Zenthmihal,1,990,manual,0
+3635,Zenthmihal-villicatus ad Zenthlazlo,1,990,manual,0
+3636,Zenthmyhal,1,990,manual,0
 3637,Zenthmyklos,1,1691,manual,0
 3638,Zenthmyklos,4,1689,modern,0
 3639,Zenthnedelye,4,1659,orthographic-fuzzy,1
@@ -3655,7 +3655,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3654,Zenzki Werh,4,1650,manual,1
 3655,Zerchewcz,1,1708,manual,1
 3656,Zerchewecz,1,1708,manual,1
-3657,Zerdahel,1,1146,manual,0
+3657,Zerdahel,1,1147,manual,0
 3658,"Zerdahel, Koren",1,1709,manual,1
 3659,"Zerdahel, Meghwreche",1,1710,manual,1
 3660,"Zerdahel, Megywrechye",1,1710,manual,1
@@ -3670,10 +3670,10 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3669,Zeyana Harazthya,1,1651,manual,0
 3670,Zeyanahrazthya,1,1651,manual,0
 3671,Zeyanohrazthye,1,1714,manual,1
-3672,Ziszek-castrum-oppidum-provincia superior et inferior,4,1435,modern,0
-3673,Zizek,4,1435,modern,0
-3674,Zizek-castrum,4,1435,modern,0
-3675,Zizia,4,1435,modern,0
+3672,Ziszek-castrum-oppidum-provincia superior et inferior,4,1436,modern,0
+3673,Zizek,4,1436,modern,0
+3674,Zizek-castrum,4,1436,modern,0
+3675,Zizia,4,1436,modern,0
 3676,Zkakala,3,1715,manual,1
 3677,Zkakalo,3,1715,manual,1
 3678,Zkakolo,3,1715,manual,1
@@ -3725,12 +3725,12 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3724,Zomszedvara,4,1736,modern,0
 3725,Zomzed cum pertinentiis,4,1736,modern,0
 3726,Zomzed-castrum / Berdowcz,4,99,manual,0
-3727,Zomzed-castrum / Nowak,4,1063,manual,0
+3727,Zomzed-castrum / Nowak,4,1064,manual,0
 3728,Zomzed-castrum / Podgorya,4,1737,manual,1
 3729,Zomzed-castrum / Pwscha,4,1738,manual,0
 3730,Zomzed-castrum / Zaprezechna,4,1739,manual,0
 3731,Zomzed-castrum / Ztenyowcz,4,1740,manual,0
-3732,Zomzed-castrum / Ztopnyk,4,1413,manual,0
+3732,Zomzed-castrum / Ztopnyk,4,1414,manual,0
 3733,Zomzedwar,4,1736,modern,0
 3734,Zomzedwar-castrum cum pertinentiis,4,1736,modern,0
 3735,Zomzedwara,4,1736,modern,0
@@ -3741,7 +3741,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3740,"Zomzedwara-castrum / Judicati Ztenyowcz, Ztopnyk, Nowak, Zapreszeche, Berdowcz, Pwscha",4,1742,manual,1
 3741,"Zomzedwara-castrum / Judicati podgorya, villa Nowak, Jablanowcz",4,1741,manual,0
 3742,"Zomzedwara-castrum / Judicatibus Stenyowcz, Stopnyk, Nowaky, Zaprezeche, Berdowcz, Pwscha",4,1742,manual,1
-3743,Zomzedwara-castrum / Nowak,4,1063,manual,0
+3743,Zomzedwara-castrum / Nowak,4,1064,manual,0
 3744,Zomzedwara-castrum / Podgoria,4,1737,manual,1
 3745,Zomzedwara-castrum / Podgorya,4,1737,manual,1
 3746,Zomzedwara-castrum / Podgorye,4,1737,manual,1
@@ -3751,7 +3751,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3750,Zomzedwara-castrum / Zapreszechye,4,1739,manual,0
 3751,Zomzedwara-castrum / Zaprezechye,4,1739,manual,0
 3752,Zomzedwara-castrum / Ztenyowcz,4,1740,manual,0
-3753,Zomzedwara-castrum / Ztopnyk,4,1413,manual,0
+3753,Zomzedwara-castrum / Ztopnyk,4,1414,manual,0
 3754,Zomzedwara-castrum cum pertinentiis,4,1736,modern,0
 3755,Zomzedwara-castrum cum pertinentiis (excepta Jakowlya),4,1736,modern,0
 3756,Zomzedwara-cum pertinentiis,4,1736,modern,0
@@ -3780,7 +3780,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3779,Ztanowcz,3,1616,manual,1
 3780,Ztare Chyche,4,1755,modern,0
 3781,Ztare Chychye,4,1755,modern,0
-3782,Zthalnykowcz,1,1412,manual,1
+3782,Zthalnykowcz,1,1413,manual,1
 3783,Zthankowo ad Okych,4,1756,manual,0
 3784,Zthankowo-judicatus ad Okych,4,1757,manual,1
 3785,Zthara,1,1758,singleton,0
@@ -3802,10 +3802,10 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3801,Zthrunga,1,1766,manual,1
 3802,Zthrwgha,1,1766,manual,1
 3803,Zthwbycza,4,1762,modern,0
-3804,Zthwpnik,4,1413,manual,0
-3805,Zthwpnych-ad Zomzedwara,4,1413,manual,0
-3806,Zthwpnyk,4,1413,manual,0
-3807,Ztolnykowcz,1,1412,manual,1
+3804,Zthwpnik,4,1414,manual,0
+3805,Zthwpnych-ad Zomzedwara,4,1414,manual,0
+3806,Zthwpnyk,4,1414,manual,0
+3807,Ztolnykowcz,1,1413,manual,1
 3808,Ztopnychky Werh,4,1650,manual,1
 3809,Ztopnychkywerh,4,1650,manual,1
 3810,Ztrelcha Zela,4,1638,modern,0
@@ -3821,7 +3821,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3820,Zuha Mlacha,1,1770,manual,1
 3821,Zuha Mlaka,1,1771,manual,0
 3822,Zuhamlacha,1,1772,manual,1
-3823,Zuhodol,2,1392,modern,0
+3823,Zuhodol,2,1393,modern,0
 3824,Zuhodol,4,1773,manual,1
 3825,Zwchowcz,1,1774,manual,0
 3826,"Zwdowchez, Wynarcz",1,1775,singleton,0
@@ -3829,7 +3829,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3828,Zwha Mlaka,1,1771,manual,0
 3829,Zwhamlaka,1,1771,manual,0
 3830,Zwhodol,1,1776,manual,0
-3831,Zwhodol,2,1392,modern,0
+3831,Zwhodol,2,1393,modern,0
 3832,Zwhodol,4,1773,manual,1
 3833,Zwinarcz,1,1777,modern,0
 3834,Zwmzedwar cum pertinentiis,4,1736,modern,0
@@ -3858,10 +3858,10 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3857,Zystan,1,1790,manual,0
 3858,Zysthyan,1,1790,manual,0
 3859,Zythecz,4,1791,manual,0
-3860,Zyzek,4,1435,modern,0
-3861,Zyzek-castrum,4,1435,modern,0
-3862,Zyzek-castrum cum pertinentiis,4,1435,modern,0
-3863,"Zyzek-castrum, Superiori, Inferiori provincia, oppidum",4,1435,modern,0
-3864,"Zyzek-castrum, provincia",4,1435,modern,0
-3865,Zyzek-provincia castri,4,1435,modern,0
+3860,Zyzek,4,1436,modern,0
+3861,Zyzek-castrum,4,1436,modern,0
+3862,Zyzek-castrum cum pertinentiis,4,1436,modern,0
+3863,"Zyzek-castrum, Superiori, Inferiori provincia, oppidum",4,1436,modern,0
+3864,"Zyzek-castrum, provincia",4,1436,modern,0
+3865,Zyzek-provincia castri,4,1436,modern,0
 3866,Zyzsthan,1,1790,manual,0
