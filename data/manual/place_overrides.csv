@@ -497,7 +497,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1135,herbotovc,Herbothowcz,Fuka
 1136,herbotovc,Herbothowcz,Fuka
 1141,herbotovc,Herbothowcz,Fuka
-1145,heretinc,Herethyncz,Galovac
+1145,heresyncz_heresin,Heressyncz,Heressyncz (kod Pavljana),1
 1156,horeovc,Horeowcz,Gračenica
 1161,hotova,Hothowa,Djurdjevac
 1195,hromkovc,Hromkowcz,Stare Plavnice
@@ -522,7 +522,7 @@ place_id,group_key,canonical_name,modern_place,needs_review
 1304,jalseva,Jalsowcz,Čvrstec
 1375,jalseva,Jalsowcz,Čvrstec
 1325,jarna,Jarna,Kloštar Podravski
-1384,jerosin,Jerosyn,Galovac
+1384,jarosina,Jarosyna,Herešin
 1405,kamaria,Kamarya,Čaire
 1450,kernin,Kernyn,Botinac
 1476,knesanc,Knesancz,Maglenca
@@ -2182,9 +2182,9 @@ place_id,group_key,canonical_name,modern_place,needs_review
 991,gorbonokfew_podgradje,Gorbonokfew,Podgrađe,0
 1125,hatko,Hathko,Hotko,0
 1127,hatko,Hathko,Hotko,0
-1143,heresyncz_heresin,Herysynch,Herešin,0
-1144,heresyncz_heresin,Herysynch,Herešin,0
-1150,heresyncz_heresin,Herysynch,Herešin,0
+1143,heresyncz_heresin,Heressyncz,Heressyncz (kod Pavljana),1
+1144,heresyncz_heresin,Heressyncz,Heressyncz (kod Pavljana),1
+1150,heresyncz_heresin,Heressyncz,Heressyncz (kod Pavljana),1
 1222,ilova_a,Ilowa,Ilova kod Grubišnog Polja,0
 1253,iwanych_ivanic,Iwanych,Ivanić-Grad,0
 1773,audit_1773,Lestakowcz,Šemovec,0
