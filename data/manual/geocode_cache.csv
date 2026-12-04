@@ -45,7 +45,7 @@ county,query,lat,lon,display_name,source
 1,IVANEC,46.2175711,16.1204500,"Ivanec, Grad Ivanec, Varaždinska županija, 42240, Hrvatska",nominatim
 1,JAKOPOVEC,46.2456352,16.4116646,"Jakopovec, Općina Jalžabet, Varaždinska županija, Hrvatska",nominatim
 1,JALŠEVEC,46.2078577,16.4827167,"Jalševec Svibovečki, Grad Varaždinske Toplice, Varaždinska županija, Hrvatska",nominatim
-1,KABEL,45.8380099,16.0553609,"NK Dubrava Tim Kabel, Dankovečka ulica, Dubrava, Mjesni odbor Klaka, Gradska četvrt Gornja Dubrava, Zagreb, Grad Zagreb, 10141, Hrvatska",nominatim
+1,KABEL,45.8579626,16.6395779,"Kabal, Općina Farkaševac, Zagrebačka županija, Hrvatska (was wrongly NK Dubrava Tim Kabel, Zagreb)",manual
 1,KALNIK,46.1326845,16.4866507,"Kalnik, Općina Kalnik, Koprivničko-križevačka županija, Hrvatska",nominatim
 1,KAMEŠNICA,46.0164481,16.4654737,"Kamešnica, Srednji Dubovec, Grad Križevci, Koprivničko-križevačka županija, Hrvatska",nominatim
 1,KAPELA,45.9897100,16.8443705,"Kapela, Općina Kapela, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
@@ -68,7 +68,7 @@ county,query,lat,lon,display_name,source
 1,LUBINOVEC,,,,nominatim
 1,LUDBREG,46.2495239,16.6180913,"Ludbreg, Grad Ludbreg, Varaždinska županija, 42230, Hrvatska",nominatim
 1,LUKA,45.8765214,16.3806102,"Luka, Grad Vrbovec, Zagrebačka županija, Hrvatska",nominatim
-1,LUKAVEC,46.2429235,16.2152939,"Lukavec, Grad Ivanec, Varaždinska županija, 42242, Hrvatska",nominatim
+1,LUKAVEC,45.6810080,17.6137475,"Lukavac, Grad Slatina - Engel 3KÖ96 Lukavac (Heller Ver. 109), Čazma chapter 1517; our Lwkawecz/Lokawecz 1507-1517 listed with Zalathnok (Slatina), Marthonpathaka (Martinpotok), Bakowcza, Terbyne. Was Lukavec (Ivanec, Varaždin county) ~150 km away",manual
 1,LUPOGLAV,45.7970952,16.3404828,"Lupoglav, Općina Brckovljani, Zagrebačka županija, Hrvatska",nominatim
 1,MARKOVAC,45.9193334,16.8742369,"Trojstveni Markovac, Grad Bjelovar, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,MEĐA,46.0505204,16.4656877,"Međa, Općina Sveti Petar Orehovec, Koprivničko-križevačka županija, Hrvatska",nominatim
@@ -137,7 +137,7 @@ county,query,lat,lon,display_name,source
 1,ZAVRŠJE,,,,nominatim
 1,ZELINA,45.9597901,16.2430942,"Sveti Ivan Zelina, Grad Sveti Ivan Zelina, Zagrebačka županija, Hrvatska",nominatim
 1,ČANJEVO,46.1063890,16.3394440,"Čanjevo, Općina Visoko, Varaždinska županija, Hrvatska",nominatim
-1,ČAZMA,45.8383124,16.7079896,"Česma, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
+1,ČAZMA,45.7483719,16.6132008,"Čazma, Grad Čazma, Bjelovarsko-bilogorska županija (was the Česma river point ~13 km NE)",manual
 1,ČVRSNEC,,,,nominatim
 1,ĐELEKOVEC,46.2506365,16.8637838,"Općina Đelekovec, Koprivničko-križevačka županija, Hrvatska",nominatim
 1,ŠTEFANEC,46.3031360,16.4579003,"Štefanec, Općina Trnovec Bartolovečki, Varaždinska županija, Hrvatska",nominatim
@@ -169,7 +169,7 @@ county,query,lat,lon,display_name,source
 2,JAKOPOVEC,46.2456352,16.4116646,"Jakopovec, Općina Jalžabet, Varaždinska županija, Hrvatska",nominatim
 2,JALŠEVEC,46.2078577,16.4827167,"Jalševec Svibovečki, Grad Varaždinske Toplice, Varaždinska županija, Hrvatska",nominatim
 2,JURKETINEC,46.2829955,16.2184004,"Jurketinec, Općina Maruševec, Varaždinska županija, Hrvatska",nominatim
-2,KALNIK,46.1648888,16.5306474,"Kalničko gorje, Koprivničko-križevačka županija, Hrvatska",nominatim
+2,KALNIK,46.1326845,16.4866507,"Kalnik, Općina Kalnik, Koprivničko-križevačka županija (was the Kalničko gorje range centroid)",manual
 2,KARLOVEC,,,,nominatim
 2,KNEGINEC,46.2567690,16.3719611,"Gornji Kneginec, Općina Gornji Kneginec, Varaždinska županija, 42204, Hrvatska",nominatim
 2,KOMOR,46.1122725,16.0191713,"Mali Komor, Općina Mače, Krapinsko-zagorska županija, Hrvatska",nominatim
@@ -177,7 +177,7 @@ county,query,lat,lon,display_name,source
 2,KOSNICA,,,,nominatim
 2,KOSTEL,46.1839785,15.7256223,"Kostel, Grad Pregrada, Krapinsko-zagorska županija, Hrvatska",nominatim
 2,KOŠKOVEC,46.2506981,16.1643217,"Koškovec, Općina Maruševec, Varaždinska županija, Hrvatska",nominatim
-2,KRAPINA,46.0983218,15.9377404,"Krapinsko-zagorska županija, Hrvatska",nominatim
+2,KRAPINA,46.1640284,15.8700586,"Krapina, Grad Krapina, Krapinsko-zagorska županija (was the county centroid)",manual
 2,KRIŽANEC,46.2451850,16.3427013,"Križanec, Doljan, Općina Sveti Ilija, Varaždinska županija, 42214, Hrvatska",nominatim
 2,KRIŽOVLJAN,46.2633287,16.5545664,"Križovljan, Općina Martijanec, Varaždinska županija, 42232, Hrvatska",nominatim
 2,KUĆE,,,,nominatim
@@ -402,7 +402,7 @@ county,query,lat,lon,display_name,source
 4,SV. MARTIN,45.9977247,16.5185702,"[via 'Sveti MARTIN'] Sveti Martin, Grad Križevci, Koprivničko-križevačka županija, 48260, Hrvatska",nominatim
 4,SV. NEDJELJA,45.7968126,15.7769140,"[via 'Sveta NEDJELJA'] Sveta Nedelja, Grad Sveta Nedelja, Zagrebačka županija, 10431, Hrvatska",nominatim
 4,SVETA HELENA,45.8112168,15.7096321,"Sveta Helena, Samobor, Grad Samobor, Zagrebačka županija, Hrvatska",nominatim
-4,TOPLICA,45.2943011,15.9707037,"Općina Topusko, Sisačko-moslavačka županija, 44415, Hrvatska",nominatim
+4,TOPLICA,45.7064202,15.5714045,"Toplice (Jastrebarsko) - Engel 27ZB59; our Chernylewch, Thoplychycha listed with Jastrebarsko, Klinča Sela, Podgorje, Prhoć (was Općina Topusko)",manual
 4,TRNOVEC,46.2942784,16.3992728,"Trnovec, Općina Trnovec Bartolovečki, Varaždinska županija, Hrvatska",nominatim
 4,TURKOVČINA,46.0440084,16.2455029,"Turkovčina, Općina Bedenica, Zagrebačka županija, Hrvatska",nominatim
 4,VELEŠOVEC,,,,nominatim
@@ -625,7 +625,7 @@ county,query,lat,lon,display_name,source
 1,Tomašica,45.6432165,17.0173219,"Tomašica, Hercegovac, Općina Hercegovac, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1,Zvonik,45.8983710,16.6365112,"Zvonik, Općina Farkaševac, Zagrebačka županija, 10344, Hrvatska",nominatim
 1,Čaire,45.5557797,16.7990067,"Čaire, Grad Kutina, Sisačko-moslavačka županija, Hrvatska",nominatim
-1,Čazma,45.8383124,16.7079896,"Česma, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
+1,Čazma,45.7483719,16.6132008,"Čazma, Grad Čazma, Bjelovarsko-bilogorska županija (was the Česma river point ~13 km NE)",manual
 1,Ivanska Žabno,,,,nominatim
 1,Medjurača,,,,nominatim
 1,Novoselec,45.6529782,16.5345145,"Novoselec, Općina Križ, Moslavina (HTRS96 E502690 N5057010)",manual
@@ -1139,7 +1139,7 @@ county,query,lat,lon,display_name,source
 2,Martinic,46.2415706,16.7061366,"Marthynzky = Martinic, Opcina Mali Bukovec (Heller, Comitatus Varasdiensis p.108: 1501 Marthynancz, 1517 Marthynyncz -- brackets the 1513 census).",manual
 1,Velika Trnava,45.6775138,17.0284875,"Tharnowcz = Velika Trnava, Opcina Hercegovac (Heller, Comitatus Crisiensis p.121: 1495/1517 Tharnowcz [Popisi 9,97] -> 1973 Velika Trnava. Replaces a wrong pin near Varazdin, outside county 1).",manual
 1,Vrhovac Sokolovacki,46.1496409,16.6868923,"Wehowlan = Vrhovac Sokolovacki, Opcina Sokolovac (Heller, Comitatus Crisiensis p.124: 1512 Wehowlan [Popisi 52] -> 1973 Vrhovac Sokolovacki; matches the entry's own 1512 campaign year. Distinct from the nearby, separately-attested Vrhovec Rakovecki). Replaces a wrong 'Marinkovec' guess 68km away.",manual
-1,Kabel,45.8380099,16.0553609,"Kebel = Kabel (Heller, Comitatus Crisiensis p.108: 1507/20 Kebel prov Dombrensis [Popisi 25] -> 1973 Kabal). Restores the original identification -- it was already correct.",manual
+1,Kabel,45.8579626,16.6395779,"Kebel = Kabal, Općina Farkaševac; Engel 21KÖ166 Kebel = Kabal (Heller, Comitatus Crisiensis p.108: 1507/20 Kebel prov Dombrensis [Popisi 25] -> 1973 Kabal). Restores the original identification -- it was already correct.",manual
 1,Hrastina Brdovecka,45.9061111,15.7361111,"Hrastina = Hrastina Brdovecka (Heller, Comitatus Zagrabiensis A-L: 1808 Hraschina pag; 1973 Hrastina Brdovecka, O Marija Gorica). Restores the original identification.",manual
 1,Klokocevac,45.9183700,16.7866656,"Klokochowcz/Klokowcz = Klokocevac, Grad Bjelovar (Heller, Comitatus Crisiensis p.117: '1495 Clokochewcz, Klokowcz, Zenth Hyklos plebani [Popisi 13]' -- direct citation of this exact census; also 1513/1517 [Popisi 55,61,96]; settles 1973 Klokocevac, MA: AD Kamarcha. Replaces the wrong 'Klokocevec' near Samobor, a different village entirely).",manual
 1,Czazma,45.7483719,16.6132008,"Zenth Clara = Czazma (Heller, Comitatus Crisiensis p.165: parish of 'Zenth Clara' at Kamarcha/Czazma, citing this exact census -- '1495 ...plebani Zenth Clara [Popisi 13]; 1507 Kamarcza plebani [Popisi 28]; 1513 Zenclara, Kamarchya [ibid.61]; 1517 plebani de Zenthclara [ibid.96]'. Replaces the wrong Zagreb-city 'Sveta Klara' district).",manual
@@ -1493,3 +1493,9 @@ county,query,lat,lon,display_name,source
 1,Crysthalowcz (okolica Velike Sesvete),46.0524417,16.6726777,"FUZZY - map outlier: all rows (3866) listed with Opčevac; Ruševac; Velike Sesvete; Sv. Đurđ, far from Kreštelovac. No source identification; pinned at the list area (~Velike Sesvete)",manual
 1,Iwanhegh (okolica Hercegovac),45.6553617,17.0090772,"FUZZY - map outlier: all rows (3912) listed with Trnovitički Popovac; Čaire; Grbavac; Hercegovac, far from Ivanec. No source identification; pinned at the list area (~Hercegovac)",manual
 4,Jaztrebarzka-castrum cum pertinentiis (okolica Bistrica),45.9972059,16.1227427,"FUZZY - map outlier: all rows (11012) listed with Toplice (Jastrebarsko); Reka; Bistrica; Globočec; Žitomir; Sušobreg, far from Jastrebarsko. No source identification; pinned at the list area (~Bistrica)",manual
+3,Topolovica,45.7826523,17.2271459,"Heller Crisiensis p.239: 1416 Thapalouch PN c-t Wereuche ... 1481 Thapalowcz p c-t Werewche; 1496 Kistapalocz, Nagtapalocz p; 1517 (The)polyancz (Popisi 99); 1806/08 Topolovicza; 1910/1973 Topolovica - MA: c-t Veroecensis. The '1973 Topolovac Vrbovečki' read earlier belongs to the preceding Heller entry (OCR column). Our 1520 Nagh Thopalocz is in the Virovitica county list with Werewcze (Virovitica), Oresya, Wolowlya (Lozan). Was Topolovac Vrbovečki (45.9, 16.4)",manual
+3,Orehovac (Orehocz),45.8497688,17.3880479,"FUZZY - 1513 Orehocz in the Virovitica county list next to Orehowcz, Wlach (Orehovac, Petrovac/Svi Sveti area per Adamček/Cimin), Powsyncz (Pivnica), Wlachyn (Lacina), Wogrynincz (Ugrinovac); same area anchor at Petrovac. Was Orehovec (Križevci), ~75 km away",manual
+3,Gorycza (okolica Ilova),45.69,17.15,"FUZZY - 1513 Gorycza in the Virovitica county list with Petrowdolecz, Chyztahrazthya, Brezynacz, Ilowa (Ilova kod Grubišnog Polja), Wlachyn (Lacina); no source identification (Engel 3KÖ7 Gorica is at Rasinja, Heller Var. 50). Pinned at Ilova. Was Gorica (Rasinja), ~66 km away",manual
+3,Also Bakwa (kod Špišić Bukovice),45.8489,17.4247,"FUZZY - Also Bakwa (Lower Bakva) 1507-1520 is always listed with Felsew Bakwa (Engel 1VC5 Felsőbakva = Špišić Bukovica), Zenth Berthalam, Lyppa, Peteryancz in the Virovitica county list; Engel also has Doroszlóbakva = Turnašica (1KÖ144) and Bakva near Lozan (2VC5) nearby, so Lower Bakva is in this cluster. Pinned at Špišić Bukovica. Was Donja Bukovica (Nova Bukovica), ~43 km away",manual
+1,Zaversya (okolica Severin),45.8333,16.9667,"FUZZY - our 1513/1517 Zawersya/Zaversya (Križevci county) is listed with Palychna Zenth (Severin), Bwthkafeld (Patkovac), Meglech (Pupelica), Orbona (Obrovnica), Rogozna (Rogoža), Megyerechye (Međurić). Engel has no Završje in Križevci county (the Varaždin ones are 3VD10, 2VD12). Pinned at Severin. Was Završje (Varaždin county, 46.2161 16.2711), ~70 km away",manual
+1,Lukavac (Slatina),45.681008,17.6137475,"Engel 3KÖ96 Lukavac (Heller Ver. 109), Čazma chapter 1517; our Lwkawecz/Lokawecz 1507-1517 listed with Zalathnok (Slatina), Marthonpathaka (Martinpotok), Terbyne. Was Lukavec (Ivanec, Varaždin county)",manual
