@@ -18,6 +18,10 @@ TEMPLATE = os.path.join(ROOT, "web", "template.html")
 OUT = os.path.join(ROOT, "web", "map.html")
 
 SKIP_YEARS = (1578, 1675)          # single-row transcription typos
+# A list whose year note carries this word is a second record of a census
+# already on the map (e.g. Popisi doc 37 = doc 36, 1517 Varaždin): it stays in
+# the database but is left out of the map, so nothing is counted twice.
+DUPLICATE_MARK = "duplikat"
 
 # county_id -> short label, modern capital [lat, lon], and categorical colors
 # (reference palette slots 1-4; color follows the entity, not its rank).
@@ -90,7 +94,11 @@ def build():
                ROUND(SUM(abandoned_selista), 1) AS abandoned
         FROM v_entries_authority
         WHERE year IS NOT NULL AND authority_id IS NOT NULL
-        GROUP BY year, authority_id"""):
+          AND entry_id NOT IN (
+              SELECT e.entry_id FROM tax_entries e
+              JOIN census_campaigns c ON c.campaign_id = e.campaign_id
+              WHERE c.year_note LIKE '%' || :dup || '%')
+        GROUP BY year, authority_id""", {"dup": DUPLICATE_MARK}):
         if r["year"] in SKIP_YEARS:
             continue
         burden.setdefault(str(r["year"]), []).append(
@@ -106,7 +114,8 @@ def build():
         FROM tax_entries e
         JOIN census_campaigns c ON c.campaign_id = e.campaign_id
         WHERE c.year IS NOT NULL AND e.county_id IS NOT NULL
-        GROUP BY c.year, e.county_id"""):
+          AND COALESCE(c.year_note, '') NOT LIKE '%' || :dup || '%'
+        GROUP BY c.year, e.county_id""", {"dup": DUPLICATE_MARK}):
         if r["year"] in SKIP_YEARS:
             continue
         trends.setdefault(str(r["cty"]), []).append(

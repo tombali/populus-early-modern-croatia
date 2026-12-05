@@ -159,3 +159,850 @@ source_row,year_raw,tax_raw,county_raw,district_raw,place_raw,modern_place_raw,f
 100158,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zrepycher,,,,,Varasd-civitas,,2,,,63,198,2,insula; villa noviter erecta
 100159,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Varasdiensis-civitas,,,,,,,800,,,63,198,200,Civitas Warasdiensis fumi 800. Promisit et reliquos in brevi administrare. fn.: solvit fl. 200. The editors note that the town's hearths are left out of the page and county totals.
 100160,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Varasdiensis-civitas,,,,,Plebanus et prebendarius,,1.5,,,63,198,1.5,Ibidem plebani cum prebendario
+100161,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezeka,,Georgius,Simonffy,,,,2,,,32,89,,solvit
+100162,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezeka,,,,,Župnik (plebanus),,2,,,32,89,,
+100163,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezeka,,Stephanus,Wythez,,,,4,,,32,89,,
+100164,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezeka,,,Garazda,Filii,,,4,,,32,89,,filiorum Garazda; solvit
+100165,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezeka,,Franciscus,Zelynay,,,,13,,,32,89,,
+100166,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Poganchecz,,Thomas,,,,,8,,,32,89,,
+100167,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Welyke,,Jane,,,,,15,,,32,89,,first name printed 'Jane' (genitive) kept as printed
+100168,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Belowarcz,,Johannes,,,,,8,,,32,89,,
+100169,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Dworysche,,Gregorius,,Relicta,,,8,,,32,89,,
+100170,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Welyke,,Nicolaus,Palffy,,,,6,,,32,89,,solvit; Rectificati 1
+100171,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Dwlepzka,,Johannes,Horwath,,,,8,,,32,89,,
+100172,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rokonok,,Mathias,Pwchych,,,,26,,,32,89,,solvit
+100173,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rokonok,,Georgius,Pwchych,Relicta,,,26,,,32,89,,solvit
+100174,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezeka,,Marchio,,,,,13,,Dominus,32,89,,
+100175,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rakonok-provincia,,,,,,,31,,,32,89,,Superior provincia
+100176,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rakonok-oppidum,,,,,,,70,,,32,89,,
+100177,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rakonok,,,,,Župnik (plebanus),,5,,,32,89,,
+100178,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Dulepzka,,,Kasnar,Relicta,,,18,,,32,89,,
+100179,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenth Dyenes,,Nicolaus,Boruthwa,,,,5,,,32,89,,solvit
+100180,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthdyenes,,Stephanus,Boruthva,Relicta,,,7,,,32,89,,
+100181,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthdyenes,,Antonius,Boruthua,,,,5,,,32,89,,solvit
+100182,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthdyenes,,Sigismundus,Boruthua,,,,3,,,32,89,,
+100183,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthdyenes,,Johannes,Boruthua,Relicta,,,2,,,32,89,,solvit
+100184,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthdyenes,,Georgius,Boruthua,,,,1,,,32,89,,solvit
+100185,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthdyenes,,Marchio,,,,,8,,Dominus,32,89,,
+100186,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wrbowcz-provincia,,,,,,,59,,,32,89,,
+100187,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wrbowcz-oppidum,,,,,,,94,,,32,89,,
+100188,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wrbowcz,,,,,Župnik (plebanus),,21,,,32,89,,Plebani de WRBOWCZ
+100189,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wrbowcz,,,Madaraz,,,,2,,,32,89,,
+100190,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wrbowcz,,Philippus,,,,,1,,,32,89,,
+100191,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Iwanich-oppidum,,,,,,,117,,,32,89,,section: Provincia Iwanich episcopi Zagrabiensis
+100192,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lwpoglawa-ad Iwanych,,,,,,,46,,,32,89,,section: Provincia Iwanich episcopi Zagrabiensis
+100193,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Superior Opathyncz,,,,,,,12,,,32,89,,section: Provincia Iwanich episcopi Zagrabiensis
+100194,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Inferior Opathyncz,,,,,,,33,,,32,89,,section: Provincia Iwanich episcopi Zagrabiensis
+100195,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Polyana, Danadowcz",,Franciscus,Keczer,quondam,,,20,,,32,89,,condam Francisci Keczer; section: Provincia Iwanich episcopi Zagrabiensis
+100196,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Obed,,,,,Župnik (plebanus),,15,,,32,89,,Plebani in OBED; section: Provincia Iwanich episcopi Zagrabiensis
+100197,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zelcze,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,51,,,32,89,,domini episcopi; section: Provincia Iwanich episcopi Zagrabiensis
+100198,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Obed-villicatus,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,66,,,32,89,,domini episcopi; section: Provincia Iwanich episcopi Zagrabiensis
+100199,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sancte Crucis-oppidum,,,,,,,54,,,32,89,,section: Provincia Iwanich episcopi Zagrabiensis
+100200,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Regowcz-villicatus,,,,,,,12,,,32,89,,section: Provincia Iwanich episcopi Zagrabiensis
+100201,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Draschya-ad Gemlech,,,,,,,6,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100202,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Iwanych,,,,,Župnik (plebanus),,6,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100203,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Omnium Sanctorum,,,,,Župnik (plebanus),,6,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100204,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Ebres,,Petrus,Horwath,,,,2,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100205,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Obchewcz,,,,,Prebendar (prebendarius),,5,,,32,90,,prebendarii; section: Provincia Iwanich episcopi Zagrabiensis
+100206,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prechecz,,Mathias,,,,,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100207,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Myhalyowcz, Lypowcz",,Franciscus,Zalay,,,,8,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100208,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Benedykowcz,,,Chychynay,Relicta,,,8,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100209,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Benedykowcz,,Thomas,,,,,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100210,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Benedykowcz,,Gregorius,,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100211,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Benedykowcz,,Johannes,,,,,2,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100212,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zerchewcz,,Martinus,,,,Ladislaus,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100213,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lazecz,,Gregorius,,,,,2,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100214,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wydyncz,,Antonius,,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100215,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chemernycza,,Georgius,,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100216,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chemernycza,,Gregorius,,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100217,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jakwpelcz,,Georgius,,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100218,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Draschya,,Blasius,Wgryn,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100219,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Ray,,Stephanus,Thrombethas,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100220,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Ray,,Johannes,,,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100221,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gywrgekowcz,,Nicodemus,,,,,2,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100222,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gywrgekowcz,,Leonardus,,Relicta,,,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100223,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kwzmowcz,,Johannes,,Relicta,,,6,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100224,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Thremecz,,Georgius,Mykwlasych,,Judex nobilium,,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100225,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Graberye,,Blasius,,,,,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100226,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Draschya,,,Syprak,,,,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100227,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Thremecz,,Clemens,,,Spanus,,2,,,32,90,,Clementis spani; section: Provincia Iwanich episcopi Zagrabiensis
+100228,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kozak,,Stephanus,Pergarych,,,,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100229,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zlathyna,,Balthasar,,,,,5,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100230,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zlathyna,,Vitus,,,,,5,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100231,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zrednyawez,,Adamus,,,,,4,,,32,90,,Ade; section: Provincia Iwanich episcopi Zagrabiensis
+100232,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lepsyncz,,Stephanus,,,,,7,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100233,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wyfalw-ad Gemlech,,,,,,,6,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100234,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gerdakowcz-ad Gemlech,,,,,,,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100235,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Trwbetharyewcz,,,Lwdwayzky,,,,2,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100236,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wynarcz,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,26,,,32,90,,"domini episcopi, libera; section: Provincia Iwanich episcopi Zagrabiensis"
+100237,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,,,,Nobiles unius sessionis,,72,,,32,90,,no toponym printed; section: Provincia Iwanich episcopi Zagrabiensis
+100238,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Monozlo,,,,,,,258,,,32,90,,cum pertinentiis; section: Provincia Iwanich episcopi Zagrabiensis
+100239,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zawa Melleke-ad Monozlo,,,,,,,155,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100240,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Monozlo,,,,,Župnik (plebanus),,3,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100241,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zloboda,,,,,Župnik (plebanus),,4,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100242,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Monozlo,,,,,Prebendar (prebendarius),,2,,,32,90,,Prebendarii in MONOZLO; section: Provincia Iwanich episcopi Zagrabiensis
+100243,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Omnium Sanctorum,,,,,Župnik (plebanus),,4,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100244,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Warallya,,,,,Župnik (plebanus),,12,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100245,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Warallya,,,,,Prebendar (prebendarius),,3,,,32,90,,Prebendarii in WARALLYA; section: Provincia Iwanich episcopi Zagrabiensis
+100246,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Werthlyn,,,,,Župnik (plebanus),,1,,,32,90,,section: Provincia Iwanich episcopi Zagrabiensis
+100247,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Monozlo,,,,,Nobiles unius sessionis,,32,,,32,90,,in pertinentiis MONOZLO; section: Provincia Iwanich episcopi Zagrabiensis
+100248,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Byenyk,,,,,Prepošt (praepositus),,40,,,32,90,,prepositi Chasmensis; solvit; section: Provincia Iwanich episcopi Zagrabiensis
+100249,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Byenyk,,,,,Župnik (plebanus),,4,,,32,90,,solvit; section: Provincia Iwanich episcopi Zagrabiensis
+100250,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Komosowcz,,Petrus,Fekethew,,Judex nobilium,,9,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100251,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zerdahel-oppidum,,,,,,,65,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100252,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zerdahel,,,,,Župnik (plebanus),,7,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100253,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Narth,,,,,Župnik (plebanus),,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100254,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lwkowcz,,Stephanus,Bradach,,,,5,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100255,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zelna,,Georgius,Mykwulasych,,Judex nobilium,,4,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100256,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gregorchyncz,,Johannes,Tharnok,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100257,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sancti Stephani,,,,,Župnik (plebanus),,8,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100258,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Raykowcz,,Nicolaus,Wynczethych,,,,4,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100259,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Marocha,,Ladislaus,Iwanwschych,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100260,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Fabyanchowcz,,Petrus,,,,,1,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100261,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Raynok,,Nicolaus,Barsoczy,,,,8,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100262,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Raynok,,Petrus,,,,,8,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100263,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lowkowcz,,,Bradach,Relicta,,,11,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100264,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hrazthyna,,,Lewak,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100265,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lazen,,Antonius,,,,,3,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100266,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lazen,,Gasparus,Spanych,,,,5,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100267,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hemowcz,,,Brodarich,,,,5,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100268,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bywrsyncz,,Johannes,,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100269,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,Stephanus,Rakarych,,,,1,,,32,90,,no toponym printed (follows BYWRSYNCZ); section: Provincia Chasmensis domini episcopi Zagrabiensis
+100270,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hemowcz,,,Pathykas,,,,1,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100271,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zwchowcz,,Martinus,,,,,1,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100272,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Podgorya,,Ladislaus,Zlywarych,,,,8,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100273,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Derkowcz,,Blasius,,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100274,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Labasowcz,,Bernardus,Saffarych,,,,3,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100275,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zebyncz,,Georgius,Saffarych,,,,3,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100276,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zebyncz,,David,,Relicta,,,3,,,32,90,,Relicte Dauidis ibidem; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100277,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Monchowcz,,,Czybak,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100278,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jelkowcz,,Sophia,,Relicta,,,2,,,32,90,,relicte Sophie; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100279,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Galowcz,,,Repych,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100280,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Ztolnykowcz,,Lucas,,,,,4,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100281,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Borsowcz,,,Drasymerych,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100282,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gorycza,,Georgius,,,,,2,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100283,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gergyanowcz,,Thomas,Zlywarych,,Dicator,,4,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100284,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hemowcz,,,,,Župnik (plebanus),,5,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100285,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zysthan,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,24,,,32,90,,domini episcopi; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100286,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Narth,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,36,,,32,90,,domini episcopi; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100287,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gradchyna-ad Gharych,,,,,,,15,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100288,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zloboda-ad Chasmam,,,,,,,6,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100289,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Enderkowcz-ad Gharych,,,,,,,12,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100290,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kopozowcz,,,Kerecheny,,,,6,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100291,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lyppycza,,Leonardus,,Relicta,,,1,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100292,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gorycza,,Dominicus,,,,Petrus,3,,,32,90,,Dominici cum Petro; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100293,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma-oppidum,,,,,,,35,,,32,90,,section: Provincia Chasmensis domini episcopi Zagrabiensis
+100294,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma-oppidum,,,,,,,46,,,32,90,,Alias combusti et pro restauratione eorundem per Regiam Maiestatem littteris mediantibus exempti (exempted hearths; counted in the printed column sum); section: Provincia Chasmensis domini episcopi Zagrabiensis
+100295,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Georgius,,,Prebendar (prebendarius),,3,,,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Georgii prebendarii hospitalis; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100296,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Georgius,,,Prebendar (prebendarius),,1,,,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Alterius Georgii prebendarii hospitalis; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100297,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Fratres predicatores,,5,,,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Fratrum predicatorum; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100298,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,Zkopchych,,,,2,,Dominus,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100299,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Župnik (plebanus),,4,,,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Plebani Chasmensis; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100300,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Magister hospitalis,,8,,,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100301,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Martinus,,,,,1,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100302,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Cantoratus Sancte Crucis,,2,,,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100303,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Custos,,4,,Dominus,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Domini custodis; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100304,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Nicolaus,Sybryn,,,,1,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100305,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Valentinus,,,,,2,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100306,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Mathewz,,,,,2,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Magistri Mathewz; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100307,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Organista,,1,,Dominus,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Domini Organistae; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100308,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Michael,,,,,2,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100309,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Prepošt (praepositus),,2,,Dominus,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Domini prepositi Chasmensis; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100310,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Johannes,,,,,1,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Magistri Johanis; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100311,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Stephanus,Hwbethych,,,,1,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100312,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,Gabriel,,,,,1,,Magister,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100313,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chasma,,,,,Fratres predicatores,,9,,Domini,32,91,,"place inferred: Chasma (Čazma clergy, listed straight after Chasma-oppidum); Dominorum predicatorum Chasmensium; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100314,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,,,,Župnik (plebanus),,6,,,32,91,,Plebani beate Marie in Campo; no toponym printed; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100315,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,,,,Prebendar (prebendarius),,4,,,32,91,,Prebendariorum Sancte Katherine; no toponym printed; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100316,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hromchowcz,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,17,,,32,91,,"domini episcopi, libera; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100317,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zwynarcz,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,28,,,32,91,,"eiusdem, libera; section: Provincia Chasmensis domini episcopi Zagrabiensis"
+100318,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,,,,Nobiles unius sessionis,,43,,,32,91,,in provincia Chasmensi; section: Provincia Chasmensis domini episcopi Zagrabiensis
+100319,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Dombro-oppidum,,,,,,,106,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100320,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Globochycza, Rethkowcz",,Ladislaus,Zermeg,,,,3,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100321,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Athak,,Stephanus,Praschoczy,,Judex nobilium,,14,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100322,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Herbolthowcz,,Stephanus,,,,,3,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100323,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hagen,,Alie,,,,,6,,,32,91,,first name printed 'Alie' (genitive) kept as printed; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100324,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Remethyncz,,,,,Eremiti (Fratres heremitae),,5,,,32,91,,fratrum heremitarum; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100325,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Myslenyncz,,,Saffar,,,,1,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100326,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sokowcz,,Stephanus,,,,,2,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100327,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Wgrynowcz, Markowcz",,,Zekyra,,,,2,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100328,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kebel,,Mathias,,,,,1,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100329,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lyplyan,,,Dobrowolych,,,,1,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100330,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bolch,,Georgius,Werbanych,,,,3,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100331,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bolch,,,,,Župnik (plebanus),,5,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100332,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Farkasowcz,,Petrus,,,,,3,,Magister,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100333,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Capella-villicatus,,,,,,,11,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100334,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,13,,,32,91,,Procuratia domini episcopi; no toponym printed; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100335,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Czyglena-villicatus,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,25,,,32,91,,domini episcopi; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100336,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lesthakowcz,,,,,Župnik (plebanus),,7,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100337,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kolaryowcz,,,Kolarych,Relicta,,,1,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100338,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Inoskowcz,,Stephanus,de Praschowcz,,Judex nobilium,,7,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100339,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Foryanowcz,,,Zowynowych,,,,4,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100340,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rogaryewcz,,Gasparus,,,,,5,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100341,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Markowcz,,Petrus,Horwath,,,,2,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100342,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chernchan-ad Gemlech,,,,,,,5,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100343,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bahonyn,,Michael,,,,,4,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100344,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Werhowlyan,,Johannes,,,,,6,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100345,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Knesecz,,Johannes,,,,,4,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100346,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zekowcz,,Johannes,,,,,2,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100347,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Fabyanowcz,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,8,,,32,91,,domini episcopi; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100348,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Parwsowcz,,Johannes,Zalay,,,,5,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100349,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Parwsowcz, Kwrowcz",,Petrus,Horwath,,,,8,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100350,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Markowcz,,,Kerechyny,,,,7,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100351,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Fwka,,Blasius,,,,,3,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100352,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Brezowcz,,Laurentius,,,,,7,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100353,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Brezowcz,,,Lahkoych,,,,4,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100354,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zaberdye,,Paulus,Horwath,quondam,,,8,,,32,91,,condam Pauli Horwath; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100355,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Belchowcz,,David,,Relicta,,,1,,,32,91,,relicte Dauidis; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100356,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Grabrych,,,Myklasych,,,,5,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100357,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lwbena,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,27,,,32,91,,domini episcopi; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100358,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gywrkowcz,,Petrus,Krychych,,,,3,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100359,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gradecz,,,,,Župnik (plebanus),,4,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100360,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gradecz,,Johannes,,,,,12,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100361,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wezelkowcz,,,Bwbanych,Relicta,,,3,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100362,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jalez,,Ladislaus,,,,,4,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100363,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Repyncz,,Urbanus,,,,,5,,,32,91,,Vrbani; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100364,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Repyncz,,Balthasar,,,,,1,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100365,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Fynthycz,,,Bwbanych,,,,5,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100366,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Korythno,,Petrus,Fynthych,,,,5,,,32,91,,section: Provincia Dombrensis domini episcopi Zagrabiensis
+100367,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zwynarcz,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,22,,,32,91,,"domini episcopi, libera; section: Provincia Dombrensis domini episcopi Zagrabiensis"
+100368,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Mokrycza,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,26,,,32,91,,"eiusdem, libera; section: Provincia Dombrensis domini episcopi Zagrabiensis"
+100369,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Dombro, Zenth Myhal",,,,,Nobiles unius sessionis,,32,,,32,91,,Nobiles unius sessionis in Dombro et Zenth Myhal; section: Provincia Dombrensis domini episcopi Zagrabiensis
+100370,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthleryncz,,,Bochkay,Relicta,,,42,,,32,91,,solvit
+100371,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthleryncz,,,,,Prebendar (prebendarius),,1,,,32,91,,Prebendarii in ZENTHLERYNCZ; solvit
+100372,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wyhel,,Johannes,Castellanffy,,,,31,,,32,91,,
+100373,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wyhel,,,,,Župnik (plebanus),,1,,,32,91,,solvit
+100374,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wyhel,,,,,Prebendar (prebendarius),,1,,,32,91,,Prebendarii in WYHEL; solvit
+100375,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bykzad,,Johannes,Castellanffy,,,,30,,,32,91,,
+100376,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bykzad,,,,,Župnik (plebanus),,1,,,32,91,,solvit
+100377,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zlawschyna,,Gregorius,,,,,2,,,32,91,,solvit
+100378,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Graberyancz, Wynnychno",,Johannes,,Relicta,,,7,,,32,91,,Salarium judicis nobilium (italic remark printed under this entry)
+100379,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Krachowcz,,Marcus,,,Litteratus,,5,,,32,92,,
+100380,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wyzoka,,,Wokozlawych,,,,3,,,32,92,,
+100381,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Haznarcz,,Sophia,,,,,2,,,32,92,,Sophie
+100382,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Remethyncz,,Balthasar,de Bathyan,,Vicebanus,,16,,Dominus,32,92,,
+100383,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Magerlak,,,Homzky,Relicta,,,6,,,32,92,,cum plebano ibidem existente; Relaxationem Homzky habet fumi 3
+100384,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Grayan,,Johannes,Golecz,,,,5,,,32,92,,
+100385,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Grayan,,Elena,,,,,2,,Domina,32,92,,domine Elene; solvit
+100386,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Chanyo,,Stephanus,,,Judex nobilium,,4,,,32,92,,
+100387,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wyzoka,,Michael,,,Vicecomes,,1,,,32,92,,
+100388,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wyzoka,,Johannes,,,Vicejudex nobilium,,1,,,32,92,,
+100389,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezechnaffew,,,Supanych,Relicta,,,7,,,32,92,,
+100390,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezechna,,Blasius,Kos,,,,1,,,32,92,,solvit
+100391,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezechna,,,Sydynnay,Relicta,,,1,,,32,92,,solvit
+100392,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prezechna,,Andreas,Osegh,,,,2,,,32,92,,
+100393,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kozthanyowcz,,Joseph,,,,,5,,,32,92,,solvit
+100394,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kozthanyowcz,,Michael,,,,,6,,,32,92,,solvit
+100395,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kozthanyowcz,,Stephanus,Zaecz,,,,2,,,32,92,,solvit
+100396,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kys Kemlek,,,Balsa,,,,28,,Domini duces,32,92,,dominorum Balsa ducum; solvit
+100397,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Reka, Malchewcz",,,,,Župnik (plebanus),,5,,,32,92,,Plebani sub Kys Kemlek in REKA et MALCHEWCZ
+100398,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenth Myhal,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,30,,,32,92,,domini episcopi Zagrabiensis
+100399,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Globochecz,,Georgius,,,,,5,,,32,92,,solvit
+100400,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Globochecz,,Johannes,Zalay,,,,1,,,32,92,,
+100401,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kalecz-ad Galgoncza,,,,,Prepošt (praepositus),,25,,,32,92,,prepositi; solvit
+100402,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kalecz,,,,,Župnik (plebanus),,2,,,32,92,,solvit
+100403,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Dwbowcz,,Johannes,Gyulay,,,,36,,Dominus,32,92,,
+100404,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Dobowcz,,,,,Župnik (plebanus),,4,,,32,92,,Plebani in DOBOWCZ
+100405,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Malchewcz,,Nicolaus,Feyer,,,,1,,,32,92,,
+100406,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Fynchowcz, Breztoycza",,,Chwonoczy,,,,2,,,32,92,,
+100407,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zelyancz,,Petrus,,,Litteratus,,2,,,32,92,,
+100408,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Sybryanowcz, Zelyancz",,Michael,,,Litteratus,,3,,,32,92,,
+100409,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Fodorowcz,,Nicolaus,,,,,7,,,32,92,,
+100410,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Fodorowcz,,Georgius,,,,,5,,,32,92,,
+100411,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Fodorowcz,,Mathias,,Relicta,,,2,,,32,92,,
+100412,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wgrynowcz,,Petrus,Boghachoy,,,,1,,,32,92,,
+100413,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wgrynowcz,,,Pwchych,Relicta,,,1,,,32,92,,
+100414,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jalsowcz,,,Ozel,,,,1,,,32,92,,
+100415,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jalsowcz,,,Pethethych,,,,1,,,32,92,,solvit
+100416,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jalsowcz,,,Rybych,,,,1,,,32,92,,solvit
+100417,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jalsowcz,,Ladislaus,Therek,,,,1,,,32,92,,
+100418,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Erdowcz,,Petrus,Pathaky,,,,1,,,32,92,,solvit
+100419,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Pryzthawcz,,Thomas,Nemes,,,,6,,,32,92,,solvit
+100420,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Koroska,,Petrus,Erdewdy,,,,14,,Dominus,32,92,,
+100421,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Erdowcz,,Elena,,,,,2,,Domina,32,92,,domine Elene; solvit
+100422,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Erdowcz,,Benedictus,Brada,,,,1,,,32,92,,solvit
+100423,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Orehowcz,,Melchior,,,,,3,,,32,92,,'Per dominum Fanchy relaxata' printed on its own (roman) line between ERDOWCZ Benedicti Brada and this entry; may refer to either
+100424,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Orehowcz,,Gasparus,,,,Balthasar,10,,,32,92,,
+100425,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Kwscherowcz, Bekethyncz, Prezechna",,,Bochkay,Relicta,,prebendarii,48,,,32,92,,"relicte Bochkay cum BEKETHYNCZ, PREZECHNA et prebendarii"
+100426,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Orehowcz,,,Kerechyny,,,,14,,,32,92,,solvit
+100427,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zamladyncz,,Andreas,,,Vicecomes,,1,,,32,92,,
+100428,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kwscherowcz,,,,,Župnik (plebanus),,2,,,32,92,,solvit
+100429,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gregorowcz-villicatus,,,,,Vicebanus,,39,,,32,92,,Villicatus GREGOROWCZ ad Nagh Kemlek vicebani; section: Castrum Nagh Kemlek
+100430,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kamechnycha,,,,,Vicebanus,,38,,,32,92,,eiusdem; section: Castrum Nagh Kemlek
+100431,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Brezoycza-oppidum,,,,,Vicebanus,,49,,,32,92,,eiusdem; section: Castrum Nagh Kemlek
+100432,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lwbensthycza,,,,,Vicebanus,,7,,,32,92,,eiusdem; section: Castrum Nagh Kemlek
+100433,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Radesych, Gywrynowcz",,,,,Vicebanus,,12,,,32,92,,eiusdem; section: Castrum Nagh Kemlek
+100434,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Naghkemlek,,,,,Župnik (plebanus),,4,,,32,92,,Plebani de NAGHKEMLEK; section: Castrum Nagh Kemlek
+100435,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Czeraberdya,,Franciscus,Banffy,,,,13,,,32,92,,solvit
+100436,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Czeraberdya,,Johannes,Banffy,,,,11,,,32,92,,solvit
+100437,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Palotha,,,,,Župnik (plebanus),,3,,,32,92,,
+100438,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenth Iwan,,,,,Prioratus,,89,,,32,92,,
+100439,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenth Iwan,,,,,Župnik (plebanus),,5,,,32,92,,
+100440,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Galgoncza-oppidum,,,,,Prepošt (praepositus),,16,,,32,92,,prepositi; solvit
+100441,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Galgoncza-provincia,,,,,,,30,,,32,92,,Provincia ad GALGONCZA; solvit
+100442,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Dersowcz,,Sigismundus,Pogan,,,,2,,,32,92,,
+100443,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Opathowcz,,,,,Abbas,,13,,,32,92,,abbatis; solvit
+100444,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Lazachowcz,,,,,Župnik (plebanus),,4,,,32,92,,plebani de Lywdbregh
+100445,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gragyena,,Franciscus,Banffy,,,,4,,,32,92,,solvit
+100446,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gragyena,,Johannes,Banffy,,,,5,,,32,92,,
+100447,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gragyena,,,,,Župnik (plebanus),,1,,,32,92,,
+100448,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Byczkelethyncz,,Johannes,Ernust de Chakthornya,,,,7,,Magnificus dominus,32,92,,
+100449,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Posaheg,,Johannes,Banffy,,,,16,,,32,92,,
+100450,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Posaheg,,Franciscus,Banffy,,,,15,,,32,92,,solvit
+100451,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Posaheg,,,,,Župnik (plebanus),,2,,,32,92,,
+100452,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Posaheg,,Stephanus,Bochkay,,,,1,,,32,92,,
+100453,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bradna,,,de Hassad,,,,39,,Domini,32,92,,solvit
+100454,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wechezlawcz,,Mathias,,,,,1,,,32,92,,solvit
+100455,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Wechezlawcz,,Johannes,,,,,1,,,32,92,,solvit
+100456,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hrwssowcz,,Johannes,Thahy,,,,3,,,32,92,,
+100457,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Cherzthwecz,,Petrus,Zlywarych,,,,1,,,32,92,,
+100458,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Cherzthwecz,,Nicolaus,Zlywarych,,,,1,,,32,92,,solvit
+100459,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Werhowlyan,,Blasius,Kos,,,,2,,,32,92,,fn.: sallarium judicis nobilium
+100460,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hraschyan,,Georgius,,,,,3,,,32,93,,fn.: sallarium vicebani
+100461,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Cherzthweczfew,,Detricus,,,,,2,,,32,93,,Detrici; fn.: sallarium vicebani
+100462,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Cherzthweczfew,,,Alchy,Relicta,,,1,,,32,93,,
+100463,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Cherzthweczfew,,Blasius,Lahowych,,,,1,,,32,93,,solvit
+100464,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Cherzthweczfew,,Blasius,,,Vicejudex nobilium,,1,,,32,93,,
+100465,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Brezthowycza,,Gregorius,Horwath,,,,3,,,32,93,,solvit
+100466,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Mynthzenth,,Paulus,,,Litteratus,,6,,,32,93,,
+100467,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Blyzafew,,Andreas,Budor,,,,2,,,32,93,,solvit
+100468,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Mynthzent,,,Ablancza,Relicta,,,2,,,32,93,,fn.: ad sallarium domini vicebani
+100469,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Mynthzenth,,,Wgrynya,,,,2,,,32,93,,
+100470,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gwnnyak,,Johannes,,,,,1,,,32,93,,solvit
+100471,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Gwnnyak,,Andreas,,,,,1,,,32,93,,solvit
+100472,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Mynthzenth,,Thomas,Drogh,,,,1,,,32,93,,solvit
+100473,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Cherzthwecz,,,,,Župnik (plebanus),,1,,,32,93,,solvit
+100474,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,Paulus,Kelemynoych,,,,1,,,32,93,,no toponym printed; solvit
+100475,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Werhowlyan,,Georgius,Wr,,,,1,,,32,93,,surname printed 'Wr' (abbreviated/truncated in edition)
+100476,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Mathias,Brodarych,,,,5,,,32,93,,solvit
+100477,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Blasius,Arky,,,,1,,,32,93,,
+100478,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Gallus,,,Institor,,1,,,32,93,,Galli institoris
+100479,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Stephanus,Magos,,,,1,,,32,93,,solvit
+100480,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,,,,Magister hospitalis,,1,,,32,93,,magistri hospitalis; solvit
+100481,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Michael,Fachar,,,,1,,,32,93,,solvit
+100482,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kengyelowcz,,Nicolaus,,,Litteratus,,4,,,32,93,,fn.: ad sallarium domini vicebani
+100483,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kengyelowcz,,,Korenzka,Relicta,,,1,,,32,93,,solvit
+100484,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kengyelowcz,,Petrus,Hwzar,,,,1,,,32,93,,
+100485,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Markowcz,,Michael,,Relicta,,,1,,,32,93,,
+100486,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Herethyncz,,Michael,Benkoych,,,,2,,,32,93,,solvit
+100487,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza Zenth Iwan,,Paulus,Iwanwschych,,,Ladislaus,4,,,32,93,,Pauli et Ladislai Iwanwschych
+100488,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza Zenth Iwan,,Georgius,Kwskoczy,,,,2,,,32,93,,
+100489,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza Zenth Iwan,,Antonius,Boruthwa,,,,1,,,32,93,,
+100490,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza Zenth Iwan,,Mathias,Horwath,Relicta,,,2,,,32,93,,
+100491,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hwzarcz,,Michael,Thomadoczy,,Judex nobilium,,4,,,32,93,,
+100492,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Sabnycza, Hwzarcz",,Johannes,,,,,5,,,32,93,,solvit
+100493,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Sabnycza, Hwzarcz",,Stephanus,,,,,3,,,32,93,,solvit
+100494,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hwzarcz,,Andreas,,,,,8,,,32,93,,solvit
+100495,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza Zenth Iwan,,,Kandalyna,Relicta,,,3,,,32,93,,relicte Kandalyna; fn.: sallarium vicebani
+100496,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza,,Johannes,,,Litteratus,,1,,,32,93,,
+100497,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Georgius,Sartoris,,,,1,,,32,93,,fn.: sallarium judicis nobilium
+100498,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Johannes,Hegen,,,,1,,,32,93,,solvit
+100499,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Werhowlyan,,Gasparus,Spanych,,,,1,,,32,93,,solvit
+100500,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,,Spanych,Relicta,,,1,,,32,93,,solvit
+100501,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,,Pethosa,,,,1,,,32,93,,"solvit? (footnote mark faint: read as 1, possibly 4 = ad sallarium domini vicebani)"
+100502,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,,Thwrchych,Relicta,,,1,,,32,93,,solvit
+100503,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,Mathias,Spani,,,,1,,,32,93,,solvit
+100504,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,Johannes,Tharnok,,,,1,,,32,93,,solvit
+100505,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,,Lenardych,Relicta,,,2,,,32,93,,fn.: sallarium judicis nobilium
+100506,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,Ilyska,,,,,1,,Domina,32,93,,domine Ilyska; solvit
+100507,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,Petrus,Lenardych,,,,2,,,32,93,,solvit
+100508,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,Mathias,Spanych,Orphani,,,1,,,32,93,,orphanorum condam Mathie Spanych; solvit
+100509,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,Thomas,Lenardych,,,,1,,,32,93,,
+100510,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Bedowcz,,Michael,Spanych,,,,2,,,32,93,,solvit
+100511,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Swmechecz,,,Dersffy,,,,1,,,32,93,,
+100512,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prasnycza,,Mathias,,,,,1,,,32,93,,solvit
+100513,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prasnycza,,Petrus,,,,,1,,,32,93,,solvit
+100514,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Prasnycza,,Franciscus,,,,,1,,,32,93,,solvit
+100515,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Ozwgyo,,Balthasar,de Bathyan,,Vicebanus,,3,,Dominus,32,93,,
+100516,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Ozwgyo,,Benedictus,Drogh,,,,1,,,32,93,,Dominus relaxavit (italic remark printed under this entry)
+100517,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Pwnekowcz, Myklowsowcz",,Bernardus,Pwnek,,,,6,,,32,93,,solvit
+100518,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Pwnekowcz, Myklowsowcz",,Johannes,,Relicta,,,5,,,32,93,,solvit
+100519,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Pwnekowcz, Myklosowcz",,Petrus,,,,,4,,,32,93,,solvit
+100520,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Berzyncz,,Johannes,,,,,2,,,32,93,,solvit
+100521,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Hegen,,,,,Župnik (plebanus),,2,,,32,93,,solvit
+100522,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Kopynno,,,de Hassad,,,,18,,Domini,32,93,,solvit
+100523,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rawen,,Michael,,,,,17,,,32,93,,solvit
+100524,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rawen,,Joseph,,,,,8,,,32,93,,solvit
+100525,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rawen,,Stephanus,Zaecz,,,,3,,,32,93,,solvit
+100526,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rawen,,Georgius,Fynthych,,,,2,,,32,93,,solvit
+100527,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Rawen,,,Pathykas,,,,1,,,32,93,,solvit
+100528,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Horzowa,,,Thompe,,,,5,,,32,93,,solvit
+100529,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza,,,Simonffy,,,,2,,,32,93,,solvit
+100530,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza,,Stephanus,Bradach,,,,2,,,32,93,,solvit
+100531,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza,,Michael,Sartoris,,,,1,,,32,93,,
+100532,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza,,Georgius,Schapecz,,,,2,,,32,93,,solvit
+100533,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza,,,Chychynay,Relicta,,,1,,,32,93,,
+100534,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Thremecz,,Gasparus,,,,,6,,,32,93,,solvit
+100535,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Thremecz,,Ladislaus,,,,,6,,,32,93,,solvit
+100536,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Bwsthyncz, Hrwssowcz",,Elias,Bosnyak,Relicta,,,9,,,32,93,,relicte Elie Bosnyak; solvit
+100537,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,"Praschowcz, Sabnycza, Pwnekowcz",,Stephanus,,,Judex nobilium,,22,,,32,93,,Stephani judicis nobilium
+100538,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Czyrquena,,Paulus,Kerechyny,,,,31,,,32,93,,solvit
+100539,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Horzowa,,,Czygan,Relicta,,,2,,,32,93,,solvit
+100540,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zdenchecz,,Thomas,Saffar,,,,1,,,32,93,,
+100541,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zdenchecz,,Nicolaus,Lywben,,,,2,,,32,94,,solvit
+100542,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza,,,Progocza,,,,2,,,32,94,,fn.: Salarium domini vicebani
+100543,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Sabnycza Zenth Iwan,,Fabianus,,,,,10,,,32,94,,solvit
+100544,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Pathak,,Benedictus,,,,,2,,Magister,32,94,,
+100545,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Mykethyncz,,Paulus,,,,,5,,,32,94,,solvit
+100546,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Mykethyncz,,,Gerebenzka,Relicta,,,7,,,32,94,,solvit
+100547,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jalsowcz,,,Erwenczey,,Vicecomes,,1,,,32,94,,
+100548,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Zenthgergh,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,25,,,32,94,,domini episcopi Zagrabiensis
+100549,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Crisiensis-civitas,,,,,,,63,,,32,94,,Superior civitas CRISIENSIS
+100550,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Crisiensis-civitas,,,,,,,109,,,32,94,,Inferior civitas CRISIENSIS
+100551,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Crisiensis,,,,,Župnik (plebanus),,11,,,32,94,,Plebani CRISIENSIS
+100552,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Crisiensium,,,,,Fratres,,21,,,32,94,,Fratrum CRISIENSIUM
+100553,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Polyana,,Petrus,Fynthych,,,,2,,,32,94,,solvit
+100554,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,Georgius,Wzdar,,,,1,,,32,94,,no toponym printed (follows POLYANA)
+100555,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,,,Michael,Wzdar,,,,1,,,32,94,,no toponym printed (follows POLYANA)
+100556,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Stephanus Praschoczy,Jemchowcz,,Johannes,Gywlay,,,,1,,,32,94,,
+100557,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zela,,Nicolaus,Dersffy,,,,10,,,33,94,,
+100558,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bessenowcz,,Nicolaus,Dersffy,,,,9,,,33,94,,eiusdem
+100559,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Royche,,Nicolaus,Dersffy,,,,10,,,33,94,,eiusdem
+100560,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Royche,,,,,Župnik (plebanus),,1,,,33,94,,Ibidem plebani
+100561,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Royche,,,,,Prebendar (prebendarius),,1,,,33,94,,Ibidem prebendarii
+100562,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Royche-wayvodatus,,Nicolaus,Dersffy,,,,12,,,33,94,,"Wayvodatus eiusdem; place not printed, taken from preceding Royche"
+100563,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Royche-supanatus,,Nicolaus,Dersffy,,,,20,,,33,94,,"Supanatus eiusdem; place not printed, taken from preceding Royche"
+100564,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Konzka,,Nicolaus,Dersffy,,,,10,,,33,94,,eiusdem
+100565,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Sydynna,,Matheus (Mathias),,Relicta,,,8,,,33,94,,relicte Mathei
+100566,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Sydynna,,Balthasar,Bathian,,,,4,,Dominus,33,94,,
+100567,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Hedryhowcz,,Paulus,Zewld,,,,2,,,33,94,,
+100568,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Orozowcz,,Michael,Fych,,,,2,,,33,94,,
+100569,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Orozowcz,,Nicolaus,Lywben,,,,3,,,33,94,,no place printed ('Nicolai Lywben'); previous place assumed
+100570,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Danowcz,,Petrus,,Relicta,,,2,,,33,94,,
+100571,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Belywdowcz-villicatus ad Zenthgyerghwara,,,,,,,27,,,33,94,,Villicatus Belywdowcz ad Zenthgyerghwara
+100572,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Sancte Crucis,,,,,Župnik (plebanus),,5,,,33,94,,Plebani Sancte Crucis
+100573,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mathwssowcz,,Matheus (Mathias),,,,,1,,,33,94,,
+100574,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mathwssowcz,,Stephanus,,,,,1,,,33,94,,Ibidem
+100575,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Konzka,,Petrus,,,,,13,,,33,94,,
+100576,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Prybynowcz,,Petrus,Lowaz,,,,3,,,33,94,,
+100577,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Herborthya,,Sigismundus,Pogan,,,,75,,,33,94,,
+100578,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Herborthya,,,,,Župnik (plebanus),,3,,,33,94,,Ibidem plebani
+100579,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Opathowcz,,Sigismundus,Pogan,,,,12,,,33,94,,eiusdem Sigismundi
+100580,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zlayna,,Franciscus,Kecher,Relicta,,,41,,,33,94,,
+100581,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kryssowlyan,,Franciscus,Kecher,Relicta,,,23,,,33,94,,eiusdem
+100582,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kryssowlyan,,,,,Župnik (plebanus),,1,,,33,94,,Ibidem plebani
+100583,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Krysnychya-ad Galgoncza,,,,,,,10,,,33,94,,Krysnychya ad Galgoncza; no holder named
+100584,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Karlowcz,,Johannes,Hasagi,,,,15,,,33,94,,
+100585,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Lywdbreg-oppidum,,,Thwroczy,Relicta,,,42,,,33,94,,
+100586,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Lywdbreg-provincia superior,,,Thwroczy,Relicta,,,88,,,33,94,,Superior provincia eiusdem
+100587,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Lywdbreg-provincia inferior,,,Thwroczy,Relicta,,,78,,,33,94,,Inferior provincia eiusdem
+100588,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Kapolna, Kelyanowcz",,,Lawsyngeris,,,,17,,,33,94,,surname printed in genitive 'Lawsyngeris'
+100589,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bednye,,Sigismundus,Frodnohar,,,,95,,,33,94,,
+100590,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bednye,,Leonardus,,,,,29,,,33,94,,Ibidem
+100591,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kothnyak,,Johannes,Woykffy,,,,14,,,33,94,,
+100592,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kothnyak,,Gasparus,Borothwa,,,,2,,,33,94,,Ibidem
+100593,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Brezthowcz,,Andreas,,Relicta,,,1,,,33,94,,
+100594,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Athak,,Petrus,de Fylethyncz,,,,2,,,33,94,,
+100595,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Razynya,,Franciscus,Keczer,Relicta,,,50,,,33,94,,
+100596,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Razynya,,Lodovicus,,Relicta,,,61,,,33,94,,Ibidem relicte Lodovici
+100597,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Razynya,,Stephanus,Bochkay,,,,56,,,33,94,,Ibidem
+100598,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Sancti Cosme,,,,,Župnik (plebanus),,2,,,33,94,,Plebani SANCTI COSME
+100599,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gerwassowcz,,Petrus,,,,,13,,,33,94,,
+100600,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Ebres,,Christophorus,Madaraz,,,,2,,,33,94,,
+100601,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Ebres,,Synko,,,,,1,,,33,94,,Ibidem Synkonis
+100602,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Ebres,,Petrus,Zlywarych,,,,6,,,33,94,,"Ibidem Petri Zlywarych, Zerdahel et Lywbkowcz (Zerdahel, Lywbkowcz not capitalised by editors)"
+100603,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Ebres,,Nicolaus,Harmyczar,,,,1,,,33,94,,Ibidem Nicolai filii Ambrosii Harmyczar
+100604,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Ebres,,Blasius,Kos,,,,1,,,33,94,,Ibidem
+100605,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Ebres, Koren",,Johannes,Bochkay,,,,2,,,33,94,,Ibidem cum KOREN Johanis Bochkay
+100606,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Ebres, Koren",,,Pernezyna,Relicta,,,1,,,33,95,,Ibidem relicte Pernezyna
+100607,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Ebres, Koren",,,Gyerghwr,,,,1,,,33,95,,Ibidem Gyerghwr
+100608,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Ebres, Koren",,Margaretha,,Relicta,,,1,,,33,95,,Ibidem relicte Margarethe
+100609,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Ebres, Koren",,Ladislaus,Nadasdy,,,,6,,,33,95,,Ibidem Ladislai Nadasdy cum Zerdahel
+100610,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zobothycza,,Sigismundus,Pogany,,,,12,,,33,95,,
+100611,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zobothycza,,Lodovicus,,Relicta,,,10,,,33,95,,Ibidem relicte Lodovici
+100612,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zobothycza,,Johannes,Hasagy,,,,11,,,33,95,,Ibidem
+100613,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Dolyancz,,Franciscus,Banffy,,,,5,,,33,95,,
+100614,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Dolyancz,,Philippus,Horwath,,,,2,,,33,95,,Ibidem Philipi Horwath
+100615,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bwthynowcz,,,,,Kaptol čazmanski (Capitulum Chasmense),,16,,,33,95,,
+100616,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mogowyna,,,,,Fratres,,6,,,33,95,,Fratrum de Kaproncza
+100617,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mogowyna,,Nicolaus,,,Prebendar (prebendarius),,2,,,33,95,,Ibidem Nicolai prebendarii in Kaproncza
+100618,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Jarosyna,,Mathias,Brodarych,,,,9,,,33,95,,
+100619,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Jarosyna,,Franciscus,Brodarych,,,,2,,,33,95,,Ibidem
+100620,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Czerowycza Zenth Iwan-ad Zenthgyerghwara,,,,,,,16,,,33,95,,CZEROWYCZA ZENTH IWAN ad Zenthgyerghwara; no holder named
+100621,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Janenowcz,,Andreas,Podlowsych,,,,1,,,33,95,,
+100622,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Jalsowcz, Czerowycza Zenth Iwan",,Gasparus,Klobwk,Relicta,,,8,,,33,95,,
+100623,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Banowcz,,Johannes,Hasagy,,,,10,,,33,95,,
+100624,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Jalsowcz superior,,Georgius,Gregsyth,,,,6,,,33,95,,
+100625,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Chezthylowcz,,Michael,,,,,1,,,33,95,,
+100626,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Gregsyncz, Cerowycza-Zenthiwan",,Georgius,,,,,3,,,33,95,,
+100627,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mwchno,,Michael,d. d.,,,,12,,Dominus,33,95,,domini Michaelis d. d. (abbreviation unexpanded)
+100628,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kaznethyna,,Michael,d. d.,,,,8,,Dominus,33,95,,eiusdem
+100629,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kochan,,Nicolaus,Petrosa,,,,4,,,33,95,,
+100630,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Owar,,,,,Župnik (plebanus),,30,,,33,95,,plebani de Kaproncza
+100631,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Popowcz,,,,,Župnik (plebanus),,11,,,33,95,,eiusdem (plebani de Kaproncza)
+100632,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Zdenchecz, Kaproncha",,,,,,,41,,,33,95,,no holder named
+100633,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bresancz,,,,,,,7,,,33,95,,ad idem
+100634,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthpeter,,,,,,,34,,,33,95,,ad idem
+100635,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kaproncha-vayvodatus,,,,,,,61,,,33,95,,"Vayvodatus ad idem; place not printed, taken from preceding 'ad idem' (Kaproncha)"
+100636,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kaproncza-civitas,,,,,,,65,,,33,95,,Civitas KAPRONCZA
+100637,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Themerye,,Johannes,,Relicta,,,2,,,33,95,,relicte condam Johannis
+100638,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Themerye, Athak",,Andreas,Bwdor,,,,5,,,33,95,,
+100639,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Themerye,,Balthasar,Laky,,,,1,,,33,95,,
+100640,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Blaccha,,Michael,Bwdor,,,,1,,,33,95,,
+100641,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Themerye, Prybyzlawcz, Mathewssowcz",,Ladislaus,Benczych,,,,15,,,33,95,,THEMERYE et PRYBYZLAWCZ cum MATHEWSSOWCZ
+100642,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Themerye,,Gregorius,,,,,1,,,33,95,,figure printed with a damaged/odd glyph; read 1 (confirmed by editors' corrected subtotal 452)
+100643,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Belosowcz,,Johannes,Thahy,,,,18,,,33,95,,
+100644,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Themerye, Czezarowcz",,Andreas,,,,Matheus (Mathias),3,,,33,95,,Andree et Mathei
+100645,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthlazlo-oppidum,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,33,,,33,95,,
+100646,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthlazlo-villicatus,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,46,,,33,95,,Villicatus ad idem
+100647,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthlazlo,,,,,Župnik (plebanus),,2,,,33,95,,Plebani in ZENTHLAZLO
+100648,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Prykray-ad Zenthgyerghwar,,Johannes,Ernusth,,,,75,,Dominus,33,95,,
+100649,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zredysche,,Johannes,Ernusth,,,,37,,Dominus,33,95,,eiusdem
+100650,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Ztrwga,,Johannes,Ernusth,,,,87,,Dominus,33,95,,eiusdem
+100651,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Nowak,,Johannes,Ernusth,,,,3,,Dominus,33,95,,eiusdem
+100652,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Swpancz,,Johannes,Ernusth,,,,11,,Dominus,33,95,,eiusdem
+100653,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthpal,,Johannes,Ernusth,,,,17,,Dominus,33,95,,eiusdem
+100654,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Molwa,,Johannes,Ernusth,,,,28,,Dominus,33,95,,eiusdem
+100655,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthgyergh-oppidum,,Johannes,Ernusth,,,,32,,Dominus,33,95,,eiusdem
+100656,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gorbonokffew,,Johannes,Ernusth,,,,21,,Dominus,33,95,,eiusdem
+100657,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zwsycza,,Johannes,Ernusth,,,,20,,Dominus,33,95,,eiusdem
+100658,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Hothowa,,Johannes,Ernusth,,,,17,,Dominus,33,95,,eiusdem
+100659,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Jaworowcz,,Johannes,Ernusth,,,,20,,Dominus,33,95,,eiusdem
+100660,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Prodawyz-oppidum,,Johannes,Ernusth,,,,121,,Dominus,33,95,,eiusdem
+100661,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gregoryancz,,Georgius,,,Litteratus,,2,,,33,95,,
+100662,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zthrwga,,,,,Župnik (plebanus),,3,,,33,95,,
+100663,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zwsycza,,,,,Župnik (plebanus),,2,,,33,95,,
+100664,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Prodawyz,,Petrus,,,Prebendar (prebendarius),,1,,,33,95,,Petri prebendarii in PRODAWYZ
+100665,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Prodawyz,,Stephanus,,,Prebendar (prebendarius),,1,,,33,95,,Stephani prebendarii ibidem
+100666,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Iwanowcz,,Benedictus,,,,,1,,,33,95,,
+100667,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Prodawyz,,Balthasar,,,Prebendar (prebendarius),,12,,,33,95,,Balthasaris prebendarii in PRODAWYZ
+100668,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gorbonokfew,,,,,Župnik (plebanus),,2,,,33,95,,
+100669,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Prodawyz,,Paulus,,,Prebendar (prebendarius),,2,,,33,95,,Pauli prebendarii in PRODAWYZ
+100670,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthclara,,,,,Župnik (plebanus),,2,,,33,95,,Plebani de Zenthclara
+100671,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Jakopowcz,,Johannes,Zedemmer,,,,2,,,33,95,,
+100672,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zredysche,,,,,Župnik (plebanus),,1,,,33,95,,
+100673,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Loka,,Michael,d. d.,,,,12,,,33,95,,Michaelis d. d. LOKA
+100674,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthgyergh,,,,,Župnik (plebanus),,10,,,33,95,,Plebanatus eiusdem de Zenthgyergh
+100675,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Athak, Themerye, Kamarcha",,Ladislaus,Kyzelycza,,,,4,,,33,95,,
+100676,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthpal,,,,,Župnik (plebanus),,4,,,33,95,,
+100677,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bekethyncz,,Franciscus,,,,,2,,,33,95,,
+100678,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bekethyncz,,Johannes,Tompa,,,,2,,,33,95,,Ibidem
+100679,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gedwwcz-predium,,Johannes,Tompa,,,,3,,,33,95,,Predium GEDWWCZ eiusdem
+100680,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zdenchan,,Michael,Thomady,,,,3,,,33,95,,
+100681,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kamarcha,,,Balsych,,,,2,,,33,95,,
+100682,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Kamarcha, Kalebyncz",,Valentinus,,,,,1,,,33,95,,Ibidem KALEBYNCZ Valentini
+100683,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Olywercz, Kothnyak",,Michael,Zeklych,,Vicejudex nobilium,,2,,,33,95,,
+100684,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Olywercz,,Thomas,,,Litteratus,,3,,,33,95,,Thome literati
+100685,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zthreza,,Nicolaus,Dersfy,,,,18,,,33,95,,
+100686,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zthreza,,,,,Župnik (plebanus),,4,,,33,96,,Ibidem plebani
+100687,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Monchowcz, Morawcz",,Matheus (Mathias),,,,,2,,,33,96,,
+100688,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zthreza,,,,,Eremiti (Fratres heremitae),,28,,,33,96,,fratrum heremitarum
+100689,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Thwlowa,,Ladislaus,,Relicta,,,2,,,33,96,,
+100690,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Fwrmegewcz,,Stephanus,Prazecz,,Judex nobilium,,3,,,33,96,,judicis nobilium
+100691,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Morawcz,,Ladislaus,,,Litteratus,,2,,,33,96,,Ladislai literati
+100692,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Morawcz,,Andreas,Horwath,,,,1,,,33,96,,Ibidem
+100693,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Morawcz,,Petrus,Horwath,,,,1,,,33,96,,Ibidem
+100694,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Also Chezmycze,,,,,Biskup kninski (Episcopus Thiniensis),,17,,,33,96,,episcopi Thininiensis (sic)
+100695,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Also Chezmycze,,Johannes,Chezmyczey,,,,7,,,33,96,,Ibidem
+100696,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gregoryowcz,,Johannes,Kopynczy,,,,12,,,33,96,,
+100697,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zlobochyna,,,,,Kaptol čazmanski (Capitulum Chasmense),,42,,,33,96,,
+100698,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zlobochyna,,,,,Župnik (plebanus),,2,,,33,96,,Ibidem plebani
+100699,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Othnya Zenthpal,,,,,Župnik (plebanus),,9,,,33,96,,
+100700,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Felsew Chezmycze,,Michael,Gywlay,,,,7,,,33,96,,
+100701,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Felsew Chezmycze,,Balthasar,de Bathyan,,,,13,,,33,96,,Ibidem
+100702,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Felsew Chezmycze,,Michael,,Relicta,,,12,,,33,96,,Ibidem relicte Michaelis litterati
+100703,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Felsew Chezmycze,,Ladislaus,Myhalfy,,,,9,,,33,96,,Ibidem
+100704,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Malykowcz,,Andreas,Horwath,,,,2,,,33,96,,
+100705,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Werh,,Stephanus,Symonffy,,,,1,,,33,96,,
+100706,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Werh, Zerdahel",,G.,Mykwlas,,,,5,,,33,96,,first name abbreviated 'G.' in print
+100707,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Koren, Zdelya",,,Alosy,Relicta,,,2,,,33,96,,
+100708,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Koren, Zdelya",,Detricus,,,,,4,,,33,96,,Detrici
+100709,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Koren,,Thomas,,,Litteratus,,3,,,33,96,,
+100710,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Koren,,Blasius,Nagh,,,,1,,,33,96,,Ibidem
+100711,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Pawlochancz, Brezowcz",,Georgius,Byssay,,,,20,,,33,96,,
+100712,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Drasowcz,,Johannes,Berzych,,,,3,,,33,96,,
+100713,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Drasowcz,,Johannes,Pastrowych,,,,3,,,33,96,,Ibidem
+100714,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenth Marthon,,Ladislaus,Wythez,,,,8,,,33,96,,
+100715,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kernyn,,Paulus,Bwbanych,,,,5,,,33,96,,
+100716,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kernyn,,Philippus,,,Litteratus,Stephanus filius,4,,,33,96,,Ibidem Philipi literati et Stephani filii eiusdem
+100717,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kernyn,,Andreas,Zele,Relicta,,,2,,,33,96,,Ibidem
+100718,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kernyn,,Johannes,Oswalchych,,,,6,,,33,96,,Ibidem
+100719,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Mylethyncz, Themerye",,Gasparus,,,Litteratus,,2,,,33,96,,
+100720,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Mylethyncz, Themerye",,Georgius,Grexych,,,,1,,,33,96,,Ibidem
+100721,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Markowcz,,Stephanus,de Bwschyncz,,Litteratus,,6,,,33,96,,Stephani litterati de Bwschyncz
+100722,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zerdahel,,Paulus,Fwrmeg,,,,1,,,33,96,,
+100723,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Klokochewcz,,Johannes,Sampwzych,,,,5,,,33,96,,
+100724,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Klokochewcz,,,Chawlowyna,Relicta,,,2,,,33,96,,Ibidem relicte Chawlowyna
+100725,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Klokochewcz,,Jose,Tersek,,,,4,,,33,96,,
+100726,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Klokochewcz,,,,,Župnik (plebanus),,1,,,33,96,,Ibidem plebani
+100727,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Werhowcz,,Johannes,Erwenczey,,,,2,,,33,96,,
+100728,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Johannes,Simonffy,,,,1,,,33,96,,
+100729,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gwdowcz,,,,,Prebendar (prebendarius),,1,,,33,96,,GWDOWCZ prebendarii
+100730,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Johannes,Kerhnyeych,,,,1,,,33,96,,
+100731,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Ladislaus,Kerhnyeych,,,,2,,,33,96,,Ibidem
+100732,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Dyakowcz,,Nicolaus,,,,,1,,,33,96,,
+100733,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Ladislaus,Zrakar,,,,6,,,33,96,,
+100734,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Johannes,Hernek,,,,2,,,33,96,,Ibidem
+100735,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Petrus,Kelemyncheych,,,,2,,,33,96,,Ibidem
+100736,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Nicolaus,Wynczethych,,,,1,,,33,96,,Ibidem
+100737,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Paulus,Grexych,,,,1,,,33,96,,Ibidem
+100738,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Nicolaus,Ozel,,,,3,,,33,96,,Ibidem
+100739,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Benedictus,Drogh,,,,1,,,33,96,,Ibidem
+100740,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Georgius,Zekel,,,,1,,,33,96,,Ibidem
+100741,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Gregorius,Zekyra,,,,6,,,33,96,,Ibidem
+100742,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Stephanus,Thyslyar,,,,1,,,33,96,,Ibidem
+100743,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,,Falyna,Relicta,,,2,,,33,96,,Ibidem relicte Falyna
+100744,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Pawlowcz, Palche Polye",,,,,Nadbiskup (archiepiscopus),,11,,Dominus,33,96,,domini archiepiscopi
+100745,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Zerdahel, Koren",,Stephanus,,,Litteratus,Emericus litteratus,15,,,33,96,,Stephani et Emerici litterati
+100746,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Petrus,Dobychak,Relicta,,,2,,,33,96,,
+100747,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Stephanus,Bradach,,,,1,,,33,96,,Ibidem
+100748,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Johannes,Pohwath,,,,1,,,33,96,,Ibidem
+100749,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Babynschyna, Koren",,Mathias,Othawlych,,,,2,,,33,96,,
+100750,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Gwdowcz-cum pertinentiis,,Stephanus,,,,,75,,,33,96,,GWDOWCZ cum pertinentii Stephani
+100751,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Mylethyncz, Kamarcha",,Ladislaus,Dobychak,,,,10,,,33,96,,
+100752,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Mylethyncz, Kamarcha",,Johannes,Orgowan,,,,1,,,33,96,,Ibidem
+100753,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Zdelya, Kamarcha",,Matheus (Mathias),Symonffy,,,,2,,,33,96,,
+100754,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Fylethyncz,,Simon,Horwath,,,,4,,,33,96,,
+100755,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Brezthowcz, Deklynya",,Johannes,Woykffy,,,,23,,,33,96,,
+100756,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Johannes,Swazthych,,,,1,,,33,96,,
+100757,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Mylethyncz,,Petrus,Swazthych,,,,2,,,33,96,,Ibidem
+100758,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Kamarcha, Twlowa",,Ladislaus,,,,,9,,,33,96,,
+100759,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Zerdahel, Meghyrethye",,Johannes,Hasagy,,,,6,,,33,96,,
+100760,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Zenthbenedek,,,,,Župnik (plebanus),,2,,,33,96,,
+100761,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Mathewssowcz, Mylethyncz",,Stephanus,de Bwsthynch,,Litteratus,,6,,,33,96,,Stephani litterati de Bwsthynch
+100762,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,"Mathewssowcz, Mylethyncz",,Andreas,Radozlaw Mylethyncz,,,,1,,,33,96,,Ibidem Andree Radozlaw Mylethyncz
+100763,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Plawnycza Zenth Marthon,,Michael,Thomady,,Judex nobilium,,6,,,33,96,,judicis nobilium
+100764,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Kernyn,,Michael,Thomady,,Judex nobilium,,5,,,33,97,,eiusdem
+100765,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bochyncz,,Petrus,Lachoych,,,,5,,,33,97,,
+100766,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bochyncz,,Michael,Bochka,,,,1,,,33,97,,Ibidem
+100767,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bochyncz,,,Gasparicza,Relicta,,,1,,,33,97,,Ibidem relicte Gasparicza
+100768,1517,Dica-50 denara,Križevačka županija (Comitatus Crisiensis),Michael de Thomadas,Bekethyncz,,Nicolaus,Chehych,,,,3,,,33,97,,
+100769,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Kochan,,,,,Fratres-Varasd,,21.5,,,36,105,,fratrum Warasdiensium; fn.: dominus Marchio accepit
+100770,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Leztakowcz,,Georgius,Lyssay,,,,4,,,36,105,,solvit
+100771,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Thernowtz,,Marchio,,,,,24,,Dominus,36,105,,villa domini Marchionis
+100772,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zenth Bartholon,,,,,Varasd-civitas,,20,,,36,105,,villa civitatis Warasdiensis; fn.: dominus Marchio accepit
+100773,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zendt Bartholon,,,,,Župnik (plebanus),,2,,,36,105,,fn.: dominus Marchio accepit
+100774,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Stephancz, Ozeka, Zwynywssa",,,Thwrowczy,,,,21,,Dominus,36,105,,fn.: habet litteras expeditorias
+100775,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Semowtz,,Blasius,,Relicta,,,1,,,36,105,,solvit
+100776,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Semowtz,,Ambrosius,,,,,1,,,36,105,,familiaris domini Bathyany. idem dominus suus ei relaxavit
+100777,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Egywdowtz, Polyana, Chargowtz",,,Madaraz,,,,10,,,36,105,,fn.: judex nobilium accepit
+100778,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Martynyancz,,Johannes,Hasaghy,,,,16,,,36,105,,
+100779,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Martynyancz,,,,,Župnik (plebanus),,2,,,36,105,,fn.: judex nobilium accepit
+100780,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Verbanovcz,,Johannes,Hasagy,,,,38,,,36,105,,solvit
+100781,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,,More,Relicta,,,8,,,36,105,,solvit
+100782,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Stephanus,Makotep,,Vicejudex nobilium,,3,,,36,105,,"fn.: vicejudex nobilium, liber"
+100783,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,,Polak,Relicta,,,2,,,36,105,,solvit
+100784,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Petrus,Wragoych,,,,1,,,36,105,,solvit
+100785,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Stephanus,Laurenay,,,,2.5,,,36,105,,solvit
+100786,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Leonardus,,Relicta,,,2,,,36,105,,solvit
+100787,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Clemens,,Relicta,,,1.5,,,36,105,,solvit
+100788,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,,,,Župnik (plebanus),,2,,,36,105,,solvit
+100789,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,,,,Župnik (plebanus),,1,,,36,105,,plebani domini Turowczy; fn.: habet litteras expeditorias
+100790,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,Nicolaus,Kernyak,,,,1,,,36,105,,domini Twrowczi; fn.: habet litteras expeditorias
+100791,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,Stephanus,Prassowczy,,,,2,,,36,105,,solvit
+100792,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,Paulus,Gregsych,,,,1,,,36,105,,solvit; ed.: according to MDAB 104645 the total (Kochan..here) is 187 1/2
+100793,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zentkelemen,,,,,Župnik (plebanus),,1,,,36,105,,solvit
+100794,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Emrihowcz,,,,,Kaptol zagrebački (Capitulum Zagrabiense),,5,,,36,105,,fn.: habet litteras expeditorias
+100795,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Zbelyo, Goricza, Dolyantz",,Georgius,Herkffy,,,,5,,,36,105,,solvit
+100796,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Zbelyo, Goricza, Dolyancz",,Stephanus,Herkffy,Relicta,,,8,,,36,105,,solvit
+100797,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,,,Blasius,"Hogh, de",,,,1,,,36,106,,no toponym printed; familiaris dominorum Bathyan. idem dominus relaxavit
+100798,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Lestakowcz,,Anna,,,,,1,,Domina,36,106,,solvit
+100799,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Lestakowcz,,Stephanus,Lestak,,Judex nobilium,,4,,,36,106,,"judicis nobilium, liber"
+100800,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zent Jacob,,,Bathyany,,,,4,,Domini,36,106,,dominorum Bathyany
+100801,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zent Jacob,,,,,Župnik (plebanus),,1,,,36,106,,plebani eiusdem
+100802,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Toplica-oppidum,,,,,,,18,,,36,106,,fn.: habet litteras expeditorias
+100803,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Toplicza,,,,,Župnik (plebanus),,9,,,36,106,,fn.: habet litteras expeditorias
+100804,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Toplica-provincia,,,,,,,100,,,36,106,,fn.: habet litteras expeditorias
+100805,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Knegyncz,,,,,Varasd-civitas,,36,,,36,106,,villa civitatis Warasdiensis; fn.: dominus Marchio accepit
+100806,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd-civitas,,Marchio,,,,,300,,Dominus,36,106,,"Civitas WARASD libera, domini Marchionis"
+100807,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Poklechan,,Marchio,,,,,5,,Dominus,36,106,,
+100808,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,,,,Župnik (plebanus),,2,,,36,106,,fn.: dominus Marchio accepit
+100809,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,,,,Fratres,,4,,,36,106,,Fratrum WARASD; fn.: dominus Marchio accepit
+100810,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,,,,Altare Corporis Christi,,1,,,36,106,,fn.: dominus Marchio accepit
+100811,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,,,,Prebendar (prebendarius),,2,,,36,106,,prebendarii; fn.: dominus Marchio accepit
+100812,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Biskopowcz, Chernecz, Thomassowcz",,,,,Cardinalis,,20,,Dominus,36,106,,"domini Cardinalis; ed.: u popisu piše: »Biskwpowcz, Chernecz, Thomasocz, Velkowcz Georgii Kesser ... 24« (MDAB, 104645)"
+100813,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Velkocz,,Georgius,Kerser,,,,4,,,36,106,,solvit
+100814,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Thernowcz,,Christophorus,Bekoych,,Judex nobilium,,12,,,36,106,,"judicis nobilium prefati Cristoffori, liber (surname = the judge's, not printed here); ed.: zbroj iznosi 543 (MDAB, 104645)"
+100815,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Beletincz, Ozthrice",,,Bathyany,,,,12,,Domini,36,106,,dominorum Bathyany
+100816,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,,,Stephanus,"Hom, de",Relicta,,,1,,,36,106,,no toponym printed; dominus Franciscus relaxavit
+100817,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Berethyncz,,Johannes,Golecz,,,,2,,,36,106,,dominus Thesaurarius relaxavit
+100818,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Chrezneyo,,Stephanus,Herkffy,Relicta,,,6,,,36,106,,solvit
+100819,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Chrezneyo,,Georgius,Herkffy,,,,6,,,36,106,,solvit
+100820,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Zamlacha, Obres",,,Bathyany,,,,37,,Domini,36,106,,"dominorum Bathyany; ed.: U popisu: Zamlacha Zenthelia domini Balthasaris (MDAB, 104645)"
+100821,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zent Vidt,,,,,Župnik (plebanus),,1,,,36,106,,solvit
+100822,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zent Vidt,,Stephanus,Herkffy,Relicta,,,10,,,36,106,,fn.: judex nobilium accepit
+100823,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zent Vidt,,Georgius,Herkffy,,,,10,,,36,106,,solvit
+100824,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Zent Vidt, Zayezda",,Antonius,Zekel,,,,2,,,36,106,,fn.: judex nobilium accepit
+100825,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Jwrkethyncz,,Benedictus,Ratkay,,,,13,,,36,106,,fn.: habet litteras expeditorias
+100826,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Zent Kerest, Marosowcz",,Petrus,Wragoych,,,,15,,,36,106,,"solvit (fn. on ZENT KEREST); ed.: u popisu: »Maryassowcz« (MDAB, 104645)"
+100827,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Marosowcz,,,,,Župnik (plebanus),,1,,,36,106,,"solvit; ed.: u popisu: »Maryassowcz« (MDAB, 104645)"
+100828,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Chalincz,,Paulus,Nezpeschy,,Vicecomes Zagrabiensis,,2,,,36,106,,"fn.: est vicecomes Zagrabiensis, liber"
+100829,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Marchana,,Clara,,Relicta,,,3,,Domina,36,106,,solvit
+100830,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Kozkowcz,,Andreas,Kos,Relicta,,,1,,,36,106,,solvit
+100831,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Kozkowcz,,Blasius,Kos,,,,1,,,36,106,,"solvit; ed.: u popisu: »3« (MDAB, 104645)"
+100832,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Druzkowcz,,Johannes,,,,,2,,,36,106,,"solvit (fn. on DRUZKOWCZ); ed.: u popisu: »3« (MDAB, 104645)"
+100833,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Vinicza-castrum,,Johannes,Gywlay,,Vicecomes,,500,,Dominus,36,106,,cum suis pertinentiis domini Johannis Gywlay vicecomitis (vicecomitis in italic)
+100834,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zent Marcus,,,,,Župnik (plebanus),,6,,,36,106,,"plebani in Vinicza; ed.: u popisu: »Zenth Kerezth« (MDAB, 104645)"
+100835,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,"Trakonstan, Kamynycza",,Johannes,Gywlay,,Vicecomes,,210,,Dominus,36,106,,"fn.: vicecomitis; ed.: zbroj iznosi 844 (MDAB, 104645)"
+100836,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zenth Maria,,,,,Župnik (plebanus),,4,,,36,106,,plebani eiusdem domini vicecomitis
+100837,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Lepoglawa,,,,,Eremiti (Fratres heremitae),,90,,,36,106,,fratrum heremitarum
+100838,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Benkowcz,,Michael,Horwadt,,,,2,,,36,106,,fn.: judex nobilium accepit
+100839,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Rardowcz,,Petrus,,,Judex nobilium,,5,,,36,106,,"Petri literati; fn.: judex nobilium liber; ed.: u popisu: »Rathkowcz« (MDAB, 104645)"
+100840,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,"Zotezka, Machin",,Johannes,Golecz,,,,10,,,36,106,,dominus thesaurarius relaxavit
+100841,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Bwdindol,,Bartholomeus,,Relicta,Litteratus,,4,,,36,106,,fn.: vicecomes accepit
+100842,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,"Prepostowcz, Lypowcz",,,Prener,,,,2,,,36,106,,solvit
+100843,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Ostricz-oppidum,,,,,,,8,,,36,106,,Opidum castri OSTRICZ; solvit
+100844,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Ostricz-provincia,,,,,,,63,,,36,106,,Provincia castri OSTRICZ; solvit
+100845,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zenth Marthon,,,,,Župnik (plebanus),,3,,,36,107,,solvit
+100846,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Belecz-castrum,,,Thwrowczy,,,,35,,Dominus,36,107,,cum pertinenciis; fn.: habet litteras expeditorias
+100847,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zenth Gywrgh,,,,,Župnik (plebanus),,1,,,36,107,,plebani eiusdem
+100848,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Lobor-castrum,,,Beryzlo,,,,225,,Dominus,36,107,,cum pertinenciis
+100849,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Lobor,,,,,Župnik (plebanus),,1,,,36,107,,Plebani eiusdem sub LOBOR; ed.: nije u popisu br. 104645
+100850,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Borkowcz,,Johannes,,Relicta,,,5,,,36,107,,"fn.: judex nobilium accepit; ed.: u popisu »relicte Fodroczy« (MDAB, 104645)"
+100851,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Rathkowcz,,Paulus,Busanych,Relicta,,,5,,,36,107,,"fn.: judex nobilium accepit; ed.: u popisu »relicte Fodroczy« (MDAB, 104645)"
+100852,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zlatina,,Michael,,,,,1,,,36,107,,
+100853,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Pomperowcz,,Albertus,,,Vicejudex nobilium,,1,,,36,107,,vicejudicis nobilium
+100854,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zawersya,,Vincentius,,,,,1,,,36,107,,solvit
+100855,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zelnycza,,Petrus,Konczky,,Vicecomes,,21,,,36,107,,"vicecomitis, liber"
+100856,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,,,Laurentius,Zebowechky,,,,1,,,36,107,,no toponym printed
+100857,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zayezda,,,,,Župnik (plebanus),,1,,,36,107,,fn.: vicecomes accepit
+100858,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zayezda,,Georgius,Herkffy,,,,10,,,36,107,,fn.: vicecomes accepit
+100859,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zayezda,,Stephanus,Herkffy,Relicta,,,9,,,36,107,,fn.: vicecomes accepit
+100860,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Gothalowcz,,Nicolaus,Gothal,Relicta,,,2,,,36,107,,"relicte condam; solvit; ed.: zbroj iznosi 509 (MDAB, 104645)"
+100861,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Bela-castrum,,Thomas,Petheffy,,,,50,,Dominus,36,107,,cum pertinentiis ad partem domini Thome Petheffy
+100862,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Bela-castrum,,Benedictus,"Rathka, de",,,,50,,Dominus,36,107,,cum pertinentiis ad partem domini Benedicti de Rathka; fn.: habet litteras expeditorias
+100863,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Krapina-oppidum,,Marchio,,,,,40,,Dominus,36,107,,
+100864,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Krapina-provincia,,Marchio,,,,,260,,Dominus,36,107,,Provincia KRAPINA ac plebanorum et prebendariorum domini Marchionis
+100865,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Bwssyn,,Marchio,,,,,10,,Dominus,36,107,,
+100866,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,"Werbowcz, Zwrmancz, Vesenye",,Marchio,,,,,56,,Dominus,36,107,,
+100867,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Koztel-castrum,,,,,,,100,,,36,107,,cum pertinenciis
+100868,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zabok,,Johannes,Bolthisarich,,,,8,,,36,107,,solvit
+100869,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Thabor,,Benedictus,Ratkay,,,,103,,,36,107,,fn.: habet litteras expeditorias
+100870,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Rathkowcz,,Erhardus,,,,,3,,,36,107,,solvit
+100871,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Chazarwar-castrum,,,,,,,380,,,36,107,,solvit
+100872,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Toplicza,,Stephanus,Skarta,,,,2,,,36,107,,solvit
+100873,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Gregoriancz,,Vincentius,,,Litteratus,,2,,,36,107,,solvit
+100874,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Gwbazewo,,Johannes,,,,,5,,,36,107,,solvit
+100875,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zabok,,Kolomanus,,,Vicejudex nobilium,,12,,,36,107,,"vicejudicis nobilium, liber"
+100876,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zabok,,Simon,,Relicta,,,2,,,36,107,,fn.: judex nobilium accepit
+100877,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Kryssancz,,Georgius,Spychko,Relicta,,,2,,,36,107,,"solvit (fn. on Georgii); ed.: u popisu »Georgii Spychko ... 4« (MDAB, 104645)"
+100878,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Kryssancz,,Michael,Spychko,,,,6,,,36,107,,solvit
+100879,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Myrkowcz,,Johannes,,,Judex nobilium,,20,,,36,107,,"judicis nobilium, liber"
+100880,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Komor,,Franciscus,,Relicta,,,10,,,36,107,,fn.: judex nobilium accepit
+100881,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Orehowycza,,,Dwdych,,,,21,,,36,107,,ipsorum Dwdych; fn.: habet litteras domini bani.
+100882,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zadrowcz,,,Verich,Relicta,,,1,,,36,107,,"solvit (fn. on relicte); ed.: u popisu »Zwdrocz« ... 2 (MDAB, 104645)"
+100883,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthynczy,,Christophorus,Dwdich,Relicta,,,3,,,36,107,,"relicte Cristoffori ipsorum Dwdich; fn.: habet litteras expeditorias; ed.: u popisu »4« (MDAB, 104645)"
+100884,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Ferkolevechky,,,,,,,1,,,36,107,,familiaris domini Marchionis
+100885,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthin Dol,,Stephanus,Prasecz,,,,2,,,36,107,,solvit
+100886,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthin Dol,,Paulus,Gregsych,,,,2,,,36,107,,solvit
+100887,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthin Dol,,,Thwrowczy,Orphani,,,2,,Dominus,36,107,,"orfanorum domini Thwrowczy, liber"
+100888,1517,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,,,Gasparus,Orewhoweczky,,,,1,,,36,107,,"no toponym printed; ed.: u popisu »2« (MDAB, 104645) [note mark on the name]; ed.: zbroj iznosi 1159 (MDAB, 104645)"
+100889,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Kochan,,,,,Fratres-Varasd,Deserte ibidem per pestilentiam 7,21.5,,,37,108,,fratrum Warasdiensium
+100890,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Lesthakowcz,,Georgius,Byssay,,,"Deserte ibidem 5, pauperes 2",4,,,37,108,,
+100891,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Thremowcz,,Marchio,,,,"Liberi et pauperes 5, deserte ibidem 4",24,,Dominus,37,108,,domini Marchionis
+100892,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Szent Bertalam,,,,,Župnik (plebanus),"Pauperes ibidem 2, deserta 1",2,,,37,108,,
+100893,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zenth Barthalam,,,,,Varasd-civitas,"Pauperes ibidem 6, deserte 5",20,,,37,108,,civium Warasdiensium
+100894,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Sthepancz, Ozeka, Zwynywssa",,Bernaldus,"Thwrocz, de",Relicta,,"Liberi et pauperes 6, deserte ibidem 9",21,,,37,108,,relicte condam Bernaldi de Thwrocz
+100895,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Salmowcz,,Blasius,,Relicta,,"Liberi et pauperes 3, deserte ibidem 2",1,,,37,108,,solvit
+100896,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Salmowcz,,Ambrosius,,,,"Pauperes ibidem 2, deserta 1",1,,,37,108,,fn.: dominus Bachiani relaxavit
+100897,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Egywdowcz, Polyana, Chargowcz",,Christophorus,Madaraz,,,"Liberi ibidem 4, pauperes 2, deserte 3",10,,,37,108,,"fn.: judex nobilium accepit; printed 'EGYWDOWCZ, POLYANA CHAR-GOWCZ' (no comma between Polyana and Chargowcz; separate villages in doc 36)"
+100898,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Marthynyancz,,Johannes,Hassady,,,"Liberi ibidem 9, pauperes 3",16,,,37,108,,
+100899,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Martynyancz,,,,,Župnik (plebanus),"Pauper ibidem 1, deserte 3",2,,,37,108,,italic: 'judex nobilium accepit' (with fn. mark 3); fn.: judex nobilium accepit; sub-lines printed at top of next column
+100900,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Wrebowcz,,Johannes,Hassady,,,Liberi et pauperes 8,38,,,37,108,,solvit
+100901,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Johannes,,Relicta,,"Liberi ibidem 2, pauperes 4, deserte 3",8,,Domina,37,108,,solvit; domine Katherine relicte condam Johannis judicis
+100902,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Stephanus,Makotep,,Vicejudex nobilium,"Deserte ibidem 2, pauper 1",3,,,37,108,,"vicejudicis nobilium, liber"
+100903,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Petrus,Polyak,Relicta,,"Pauperes ibidem 2, deserte 3",2,,,37,108,,solvit; relicte condam Petri Polyak
+100904,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Petrus,Wragowyth,,,"Liber ibidem 1, pauperes 2",1,,,37,108,,solvit
+100905,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Stephanus,,,,"Deserte ibidem 2, pauperes 2",2.5,,,37,108,,solvit; Stephani filii condam Laurentii
+100906,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Leonardus,,Relicta,,"Deserte ibidem 2, pauperes 2",2,,,37,108,,solvit; relicte condam Leonardi
+100907,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,Clemens,,Relicta,,,1.5,,Domina,37,108,,solvit (fn. on condam); fn.: In tercia vero sessione sola ipsa commorat (fn. on Clementis); domine Katherine relicte condam Clementis
+100908,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zwhodol,,,,,Župnik (plebanus),"Pauperes ibidem 2, deserta 1",2,,,37,108,,solvit
+100909,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,,Thwroczi,,Župnik (plebanus),"Pauperes ibidem 2, deserte 2",1,,Dominus,37,108,,plebani domini Thwroczi
+100910,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,Nicolaus,Krenyak,,,"Pauperes 2, deserta 1",1,,,37,108,,Nicolai Krenyak ibidem domini Thwroczi
+100911,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,Stephanus,Praschyolczy,Orphani,,"Pauperes ibidem 2, deserta 1",2,,,37,109,,solvit; orfane Stephani Praschyolczy
+100912,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Polyana,,Paulus,Grexych,,,"Pauperes ibidem 2, deserta 1",1,,,37,109,,solvit
+100913,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zenth Kelemen,,,,,Župnik (plebanus),"Pauperes ibidem 3, deserte 2",1,,,37,109,,solvit
+100914,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Emryhowcz,,,,,Kaptol zagrebački (Capitulum Zagrabiense),"Pauperes ibidem 3, deserte 5",5,,,37,109,,Capituli ecclesie Zagrabiensis
+100915,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Zbelyo, Gorycza, Dolyancz",,Georgius,Herkowych,,,"Pauperes ibidem 4, deserte 2",5,,,37,109,,solvit
+100916,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,"Zbelyo, Gorycza, Dolyancz",,Stephanus,Herkoych,Relicta,,"Pauperes ibidem 2, deserte 2",8,,,37,109,,solvit; relicte condam Stephani Herkoych
+100917,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,,,Blasius,"Hegh, de",,,"Pauperes ibidem 3, deserte 4",1,,,37,109,,no toponym printed; familiaris dominorum Bachyan
+100918,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Lesthakowcz,,Anna,,,,Deserta ibidem 1,1,,Domina,37,109,,solvit
+100919,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Lesthakowcz,,Stephanus,Lesthak,,Judex nobilium,"Deserte 2, pauper 1",4,,,37,109,,"Stephani judicis nobilium (surname = the judge's, from the processus heading; not printed here)"
+100920,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zenth Jakab,,,,,Župnik (plebanus),"Pauperes ibidem 3, deserte 4",1,,,37,109,,
+100921,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Zenth Jakab,,Balthasar,,,Banus,"Pauperes ibidem 3, deserte ibidem 4",4,,Dominus,37,109,,domini Balthasaris bani
+100922,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Thoplycha-oppidum,,,,,,"Liberi et pauperes 16, deserte ibidem 11",18,,,37,109,,Oppidum THOPLYCHA
+100923,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Thoplicza,,,,,Župnik (plebanus),"Liberi et pauperes 8, deserte ibidem 4",9,,,37,109,,
+100924,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Thoplicensis-provincia,,,,,,"Pauperes et liberi 20, deserte ibidem 12",100,,,37,109,,Provincia THOPLICENSIS
+100925,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Knyegyncz,,,,,Varasd-civitas,"Liberi ibidem 2, pauperes 8, deserte 3",36,,,37,109,,civium Warasdiensium
+100926,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd-civitas,,,,,,"Liberi domini Marchionis 12, liberi civitatis 6",300,,,37,109,,Civitas WARASDIENSIS
+100927,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Poclychan,,Marchio,,,,Pauperes ibidem 3,5,,Dominus,37,109,,domini Marchionis
+100928,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,,,,Župnik (plebanus),"Pauperes ibidem 2, deserte 2",2,,,37,109,,WARASD plebani
+100929,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,,,,Fratres,Pauperes 4,4,,,37,109,,WARASD fratrum
+100930,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,Clemens,,,Prebendar (prebendarius),Deserta ibidem 1,2,,,37,109,,WARASD Clementis prebendarii
+100931,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Stephanus Leztak,Varasd,,,,,Altare Corporis Christi,,1,,,37,109,,WARASD altare Corporis Christi
+100932,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Byskwpowcz, Chernecz, Thomassowcz",,,,,,,20,,,37,109,,no holder printed
+100933,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Welkocz,,Georgius,Kesser,,,"Pauperes ibidem 5, liberi 3, deserte ibidem 5",4,,,37,109,,solvit
+100934,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Threnowcz,,Christophorus,Bekowyth,,Judex nobilium,"Pauperes ibidem 3, deserte 2, liber 1",12,,,37,109,,"Christofori Bekowyth, judicis nobilium"
+100935,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Belethyncz, Ozthrycze",,Balthasar,"Bathyan, de",,Vicebanus,"Pauperes ibidem 6, liberi 4, deserte 5",12,,,37,109,,Balthasaris de Bathyan vicebani
+100936,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,,,Stephanus,"Hom, de",Relicta,,Deserte ibidem 1,1,,,37,109,,no toponym printed; Relicte condam Stephani de Hom
+100937,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Berethyncz,,Johannes,Golecz,,,"Pauperes ibidem 3, liber 1",2,,,37,109,,
+100938,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Chresnyo,,Stephanus,Herkoych,Relicta,,"Pauperes ibidem 3, liberi 2, deserte 4",6,,,37,109,,solvit
+100939,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Chresnyo,,Georgius,Herkoyth,,,"Deserte ibidem 3, pauperes 3",6,,,37,109,,solvit
+100940,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Zamlache, Zenthilia",,Balthasar,,,Vicebanus,"Pauperes ibidem 8, factores et liberi 6",37,,Dominus,37,109,,domini Balthasaris vicebani; printed 'ZAMLACHE ZENTHILIA' without comma; sub-lines printed at top of p. 110
+100941,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zenth Wyd,,,,,Župnik (plebanus),"Pauperes ibidem 2, deserte 3",1,,,37,110,,solvit
+100942,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zenth Wyd,,Stephanus,Herkoyth,Relicta,,"Liberi ibidem 4, pauperes 3, novicius 1",10,,,37,110,,fn.: judex nobilium accepit
+100943,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zenth Wyd,,Georgius,Herkoyth,,,"Liberi ibidem 4, pauperes 3, novicius 1",10,,,37,110,,solvit
+100944,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Zenth Wyd, Zayezda",,Antonius,Zekel,,,"Pauperes ibidem 3, deserte 3, novicii 3",2,,,37,110,,fn.: judex nobilium accepit; printed 'ZENTH WYD ZAYEZDA Anthonii Zekel'
+100945,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Gyewrkethyncz,,Benedictus,"Rathka, de",,,"Liberi et pauperes 4, deserta 1",13,,,37,110,,
+100946,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,"Zenth Kerezth, Maryassowcz",,Petrus,Wragowyth,,,"Pauperes ibidem 8, factores et liberi 6, deserte 3",15,,,37,110,,solvit
+100947,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Maryassowcz,,,,,Župnik (plebanus),"Pauperes ibidem 3, deserte 2",1,,,37,110,,solvit
+100948,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Chalyncz,,Paulus,Nezpesay,,Vicecomes Zagrabiensis,"Pauperes ibidem 2, deserte 3",2,,,37,110,,vicecomitis Zagrabiensis
+100949,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Marchan,,Clara,,Relicta,,"Deserte ibidem 4, pauperes 3",3,,,37,110,,solvit
+100950,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Koskocz,,Andreas,,Relicta,,,1,,,37,110,,solvit
+100951,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Koskocz,,Blasius,Kos,,,"Pauperes ibidem 2, deserte 3",1,,,37,110,,solvit; no toponym printed on this line (follows KOSKOCZ; doc 36 has both at Kozkowcz)
+100952,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Drwskowcz,,Johannes,,,,"Pauperes ibidem 4, deserte 3",3,,,37,110,,solvit
+100953,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Wynnycza-castrum,,Johannes,"Gywla, de",,,,500,,,37,110,,Castrum WYNNYCZA cum suis pertinenciis Johannis de Gywla
+100954,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bekoych,Zenth Marcus,,,,,Župnik (plebanus),,6,,,37,110,,"followed by an unnumbered line 'VYNNYCZE domini vicecomitis', read as qualifier of this entry (cf. doc 36 'plebani in Vinicza')"
+100955,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,"Thrakostyan, Kamenycza",,Johannes,"Gywlay, de",,,Liberi et inquilini 15,210,,Dominus,37,110,,
+100956,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zenthmaria,,,,,Župnik (plebanus),Deserte ibidem 2,4,,,37,110,,plebani in BRUNYE
+100957,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Lepaglawa,,,,,Eremiti (Fratres heremitae),"Factores et liberi 12, deserte ibidem 15",90,,,37,110,,fratrum heremitarum
+100958,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Benkowcz,,Michael,Horwath,,,"Johannes Draskowczy; Pauperes ibidem 2, deserte 2",2,,,37,110,,fn.: judex nobilium accepit (fn. on Draskowczy)
+100959,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Rardocz,,Petrus,Hozywhegh,,Judex nobilium,,5,,,37,110,,Petri litterati judicis nobilium (surname from the processus heading; not printed here)
+100960,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,"Zothezka, Mache",,Johannes,Golecz,,,Factores et famuli 4,10,,,37,110,,
+100961,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Bwdyndol,,Bartholomeus,,Relicta,Litteratus,"Liberi 3, pauperes 2, deserta 1",4,,,37,110,,"fn.: vicecomes accepit; 'deserta 1' printed at top of the next column, after the processus heading"
+100962,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,"Preposthowcz, Lypowcz",,Marcus,Plennar,,,Pauperes 3,2,,,37,110,,solvit
+100963,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Osthercz-oppidum,,,,,,Pauperes ibidem 7,8,,,37,110,,Oppidum castri OSTHERCZ; solvit
+100964,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Osthercz-castrum,,,,,,"Factores, liberi et famuli 17, pauperes 5, deserte ibidem 20",63,,,37,110,,cum pertinenciis; solvit
+100965,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zenthmarthon,,,,,Župnik (plebanus),"Pauperes ibidem 3, factor 1",3,,,37,110,,solvit
+100966,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Belecz-castrum,,,,,,"Liberi et famuli 10, pauperes ibidem 3",35,,,37,110,,cum pertinenciis
+100967,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zenthgyewrgh,,,,,Župnik (plebanus),Pauperes 3,1,,,37,110,,
+100968,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Lobor-castrum,,Franciscus,Beryzlo,,,,225,,,37,110,,cum suis pertinentiis
+100969,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Lobor,,,,,Župnik (plebanus),Deserta 1,1,,,37,110,,Plebani ibidem
+100970,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Borkocz,,Johannes,Fodroczy,Relicta,,"Pauperes ibidem 3, deserte 3",5,,,37,111,,fn.: judex nobilium accepit
+100971,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,"Rathkowcz, Chrenychan",,Paulus,Bwsanych,Relicta,,"Pauperes ibidem 4, liberi 3",5,,,37,111,,fn.: judex nobilium accepit; relicte condam Pauli Bwsanych
+100972,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zlathyna,,Michael,,,,"Pauper 1, deserte ibidem 3",1,,,37,111,,
+100973,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Pomperowcz,,Albertus,,,Vicejudex nobilium,,1,,,37,111,,vicejudicis nobilium
+100974,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zaversya,,Vincentius,,,,,1,,,37,111,,solvit; printed Vincencii
+100975,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zelnycza,,Petrus,Konzkay,,,Pauperes ibidem 5,21,,,37,111,,
+100976,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,,,Laurentius,Czebowechky,,,Pauper ibidem 1,1,,,37,111,,no toponym printed; solvit
+100977,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zayezda,,,,,Župnik (plebanus),Pauperes ibidem 3,1,,,37,111,,fn.: vicecomes accepit
+100978,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zayezda,,Georgius,Herkoyth,,,"Pauperes ibidem 4, liberi 2",10,,,37,111,,fn.: vicecomes accepit
+100979,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Zayezda,,Stephanus,Herkoych,Relicta,,"Pauperes ibidem 4, liberi 3, deserta 1",9,,,37,111,,fn.: vicecomes accepit
+100980,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Gothalowcz,,Nicolaus,Gothal,Relicta,,"Pauperes ibidem 4, liberi 2",2,,,37,111,,relicte condam Nicolai Gothal
+100981,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Petrus litteratus,Bela-castrum,,,,,,"Walpotus et rychtar simulcum vigilatoribus et aliis liberis 17, pauperes ibidem 10",100,,,37,111,,cum pertinenciis
+100982,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Krapyna-oppidum,,,,,,,40,,,37,111,,
+100983,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Krapyna-provincia,,,,,,Factores et liberi 18,260,,,37,111,,Provincia KRAPYNA ac plebanorum et prebendariorum
+100984,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Bwssyn,,Marchio,,,,Deserte ibidem 4,10,,Dominus,37,111,,domini Marchyonis
+100985,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,"Wrebowcz, Swswrancz, Jezenyew",,Marchio,,,,,56,,Dominus,37,111,,domini Marchionis
+100986,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zabok,,Johannes,Bolthisarych,,,"Pauperes ibidem 4, liberi 2, deserte 3",8,,,37,111,,solvit
+100987,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Kozthel-castrum,,,,,,"Factores et liberi 20, deserte ibidem 15",100,,,37,111,,cum suis pertinentiis
+100988,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Thabor,,Benedictus,Rathkay,,,"Factores et liberi 20, pauperes ibidem 16, deserte 10",103,,,37,111,,
+100989,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,"Rathkowcz, Kolarowcz",,Herhardus,,,,Pauperes ibidem 5,3,,,37,111,,solvit; printed Herhardy
+100990,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Chazarwara-castrum,,,,,,"Factores et liberi 11, deserte ibidem 32",380,,,37,111,,
+100991,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Thoplycza,,Stephanus,,,,"Pauperes ibidem 3, deserte 2",2,,,37,111,,solvit
+100992,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Gregoryewcz,,Vincentius,,,Litteratus,"Pauperes ibidem 4, deserte 3",2,,,37,111,,solvit; Vincencii litterati
+100993,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Chabwssowcz,,Johannes,,,,,5,,,37,111,,solvit
+100994,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zabok,,Colomanus,,,Vicejudex nobilium,Pauperes ibidem 2,12,,,37,111,,"Colomani, vicejudicis nobilium"
+100995,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zabok,,Simon,,Relicta,,"Pauperes ibidem 3, deserte 5, pauperes ibidem 5",2,,,37,111,,fn.: judex nobilium accepit; 'pauperes ibidem' printed twice (3 and 5)
+100996,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Krysancz,,Georgius,Spychko,Relicta,,Pauperes ibidem 4,2,,,37,111,,solvit
+100997,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Krysancz,,Michael,Spychko,,,relicta Iwan Spychko,6,,,37,111,,solvit; Michaelis Spychko et relicte Iwan similiter Spychko
+100998,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Myrkowcz,,Johannes,Myrkoczy,,Judex nobilium,"Andreas (frater eiusdem); Factores et pauperes 4, deserte ibidem 3",20,,,37,111,,Johannis judicis nobilium et Andree fratris eiusdem (surname from the processus heading; not printed here)
+100999,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Komor,,Franciscus,,Relicta,,"Pauperes ibidem 5, liberi 3",10,,,37,111,,
+101000,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Orehowcza,,Janko,Dwdyth,,,"Pauperes ibidem 4, factores et liberi 8",21,,,37,111,,
+101001,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Zwdrocz,,,Weryth,Relicta,,Pauperes ibidem 2,1,,,37,112,,solvit
+101002,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthynczy,,Christophorus,Dudych,Relicta,,,3,,,37,112,,fn.: habet expeditorias; relicte Cristhofori Dudych
+101003,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,,,,Ferkolewechky,,,,1,,,37,112,,"no toponym printed; printed 'Ferkolewechky' in lower case (a name, not a toponym); doc 36 has 'Ferkolevechky familiaris domini Marchionis'"
+101004,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthyndol,,Stephanus,Prazecz,,,,2,,,37,112,,solvit
+101005,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthyndol,,Paulus,Grexych,,,,2,,,37,112,,solvit
+101006,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,Marthyndol,,,,Orphani,,,2,,,37,112,,orfanorum
+101007,1517 connumeratio - duplikat popisa 36,Dica-50 denara,Varaždinska županija (Comitatus Varasdiensis),Johannes Myrkowczy,,,Gasparus,Horeowechky,,,Pauper ibidem 1,1,,,37,112,,no toponym printed

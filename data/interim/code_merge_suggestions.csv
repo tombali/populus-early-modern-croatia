@@ -70,6 +70,7 @@ institution_codes,Magister,Magister protonotharius
 institution_codes,Magister capelle,Magister capelle Laurentii ducis
 institution_codes,Magister hospitalis,Magister hospitalis de Wereucze
 institution_codes,Magister hospitalis,Magister hospitalis in Monozlo
+institution_codes,Nadbiskup (archiepiscopus),Nadbiskup (Archiepiscopus ad Monozlo)
 institution_codes,Nobiles praediales,Nobiles praediales de Samssynowcz
 institution_codes,Nobiles unius sessionis,Nobiles unius sessionis ad Monozlo
 institution_codes,Nobiles unius sessionis,Nobiles unius sessionis in provincia Chasmensi
@@ -114,6 +115,7 @@ institution_codes,Rector,Rector capelle
 institution_codes,Rector,Rector hospitalis
 institution_codes,Varasd-cives,Varasd-cives civitatis
 institution_codes,Vicebanus,"Vicebanus, dicator"
+institution_codes,Vicecomes,Vicecomes Zagrabiensis
 institution_codes,Vicecomes,"Vicecomes, dicator"
 institution_codes,Vicecomes,"Vicecomes, juratus"
 institution_codes,Vicejudex,Vicejudex nobilium
@@ -303,6 +305,7 @@ institution_codes,Župnik (plebanus)-St. Martinus,"Župnik (plebanus)-St. Martin
 title_codes,Comes,Comes de Frangepanibus
 title_codes,Domina,Domina despotissa
 title_codes,Domina,Domina ducissa
+title_codes,Domini,Domini duces
 title_codes,Domini,"Domini, comites"
 title_codes,Dominus,Dominus Capituli Chasmensis
 title_codes,Dominus,Dominus dux

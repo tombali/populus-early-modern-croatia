@@ -164,12 +164,27 @@ them like any other source row.
     none;
   - `note`, the list's own Latin remark, verbatim, or a transcriber's remark.
 
-Done so far: doc 63, the 1566 Varaždin county list (pp. 193–198), 160 rows.
-Its hearths add up to the printed sums of all four processus (518½, 321,
-203½ and 90½). The paid amounts add up to the county total of 956½ fl. The
-town of Varaždin's 800 hearths are listed but kept out of the printed totals,
-as the edition notes. Still to do: 1517, docs 32 and 33 (Križevci,
-pp. 89–97) and doc 36 (Varaždin, pp. 105–112).
+This CSV is the source of record. Documents are in the order doc 63, 32,
+33, 36, 37, and new ones are only ever appended, so existing `source_row`s never
+change. Supplement-only places are numbered in order of first appearance, so
+a new document never moves an earlier place's ID.
+
+| Popisi doc | List | Pages | Rows | Check against printed sums |
+|---|---|---|---|---|
+| 63 | 1566 Varaždin county | 193–198 | 160 | All four processus sums (518½, 321, 203½, 90½); paid amounts add up to the county total of 956½ fl. The town of Varaždin's 800 hearths are listed but kept out of the totals, as the edition notes. |
+| 32 | 1517 Križevci, judge Stephanus Praschoczy | 89–94 | 396 | 17 of 18 column sums. The 18th matches the editors' corrected figure, "zbroj iznosi 249". |
+| 33 | 1517 Križevci, judge Michael de Thomadas | 94–97 | 212 | All 11 segment sums, four of them as the editors' corrected figures. |
+| 36 | 1517 Varaždin county, four processus (Leztak, Bekoych, Petrus litteratus, Myrkowczy) | 105–107 | 120 | All of the editors' page sums. The hearths marked "solvit" add up to the editors' corrected 622. |
+| 37 | 1517 Varaždin county, the count ("connumeratio") of the same census as doc 36 | 108–112 | 119 | Prints no sums; spot-checked against the scan. |
+
+- **Doc 37:** it lists, for each entry, the poor, free and deserted households,
+  comma-joined in `other_holders_raw` as the compilers did for doc 31. Its
+  `year_raw` reads "1517 connumeratio - duplikat popisa 36". `web/build_web.py`
+  (`DUPLICATE_MARK`) leaves out of the map any list whose year note contains
+  "duplikat", so 1517 Varaždin is not counted twice.
+- **Doc 32, lines with no place printed:** the Čazma clergy and canons are
+  assigned to "Chasma", with a note saying so. Other such lines keep an empty
+  place.
 
 ## `value_corrections.csv`
 

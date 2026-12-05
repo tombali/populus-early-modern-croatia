@@ -19,124 +19,130 @@ district_id,judge_name,county_id
 18,Christopherus Bedekowych,2
 19,Christophorus Bedekowych,2
 20,Christophorus Bedekoych,2
-21,Christophorus Palffy,2
-22,Christophorus Palffy de Kapolna,2
-23,Cosma Korenzky,1
-24,Cosma Korenzky (alias Martinus Plemenyty),1
-25,Demetrius,1
-26,Drwskoczy-processus,2
-27,Franciscus Ztholnykowych,4
-28,Franciscus Ztolnykowyth,4
-29,Franciscus-notarius*,3
-30,Gaspar Kasnar,4
-31,Gasparus Kasnar (prije Georgius Dobychak),4
-32,Georgius Drobycchak,4
-33,Georgius Herkffy,2
-34,Georgius Madaraz,2
-35,Georgius Mykwlassych,1
-36,Georgius Prascheych,1
-37,Georgius Prenar,2
-38,Georgius Pyzacz -processus ultra Kwppam,4
-39,Georgius Semoczy,2
-40,Georgius Vytesych,1
-41,Georgius de Bonthwsowcz,1
-42,Georgius de Chapalowcz,1
-43,Georgius de Chapolowcz,1
-44,Georgius de Chapolowcz-dio kotara,1
-45,Johannes Belovarczy,4
-46,Johannes Belowarczy,4
-47,Johannes Blagonnya,4
-48,Johannes Bothysarych (Boltizarić),4
-49,Johannes Fodroczy,2
-50,Johannes Gerdak,1
-51,Johannes Gerdak-bona egregii Johannes Alapi,1
-52,Johannes Gerdak-bona non soluta in eodem processu,1
-53,Johannes Gerdak-combusta i eodem processu,1
-54,Johannes Gerdak-in eodem processu Regia Maiestatis relaxavit,1
-55,Johannes Gregoroczy,2
-56,Johannes Gwbassoczy,2
-57,Johannes Kasnary,4
-58,Johannes Kwskoczy,1
-59,Johannes Kwskowczy,2
-60,Johannes Pariis,4
-61,Johannes Pariis-non saluta in eodem processu,4
-62,Johannes Pariis-relaxata in eodem processu,4
-63,Johannes Paris,4
-64,Johannes Pataky,1
-65,Johannes Pathaky,1
-66,Johannes Pwhakoczy,2
-67,Johannes Pwhakowczy-processus,2
-68,Johannes Pwhakowczy-relaxata in eodem,2
-69,Johannes Sampwk,4
-70,Johannes Sampwk-relaxata,4
-71,Johannes Saronych -relaxata,4
-72,Johannes Saronych-non saluta in eodem procesu,4
-73,Johannes Saronych-processus,4
-74,Johannes Skropylowych,4
-75,Johannes Zaboky,2
-76,Johannes de Fodrocz,2
-77,Johannes de Schytharyo-inter Kwppam et Zawum,4
-78,Ladislaus Andreus,4
-79,"Ladislaus Saffarych, loco Palffy",4
-80,Ladislaus Zabok,2
-81,Lucas Chernkoczy loco Laczkouych,4
-82,Martinus Plemenithy,1
-83,Martinus Plemenyty,1
-84,Mathias Horwath (prije Philipus Horwath),4
-85,Mathias Pyzachych-Litteratus,1
-86,Mathias Raskay,4
-87,Mathias Zalathnoky (Litteratus),4
-88,Michael Forgach,1
-89,Michael Garazda,1
-90,Michael Thomadoczy,1
-91,Michael Thomadoczy-processus,1
-92,Michael Zent Iwan-bona non saluta in eodem processu,1
-93,Michael Zent Iwan-relaxati in eodem processu,1
-94,Michael Zent Iwany,1
-95,Nicolai Feyer,4
-96,Nicolaus Bely,4
-97,Nicolaus Czyganych,4
-98,Nicolaus Drobitel,1
-99,Nicolaus Drobitel-provincia Chasmensis,1
-100,Nicolaus Drobitel-provincia Dombrensis,1
-101,Nicolaus Feier-inter Zawm et Kwppam,4
-102,Nicolaus Fodoroczy-processus,2
-103,Nicolaus Fodoroczy-relaxata in eodem,2
-104,Nicolaus Madaraz,2
-105,Nicolaus Marygolth,2
-106,Nicolaus Pezery,4
-107,Nicolaus Punek,1
-108,Nobilium lwkaweczensium Campi Zagrebiensis,4
-109,Petrus Fynthych,1
-110,Petrus Fynthych-Dominorum Capituli Chasmensis,1
-111,Petrus Fynthych-Episcopatus Zagrabiensis-Provincia Iwanych,1
-112,Petrus Fynthych-Provincia Chasmensis,1
-113,Petrus Fynthych-Provincia Dombrensis,1
-114,Petrus Fynthych-provincia Dombrensis,1
-115,Petrus Hymprich (Imprych),4
-116,Petrus Imprych,4
-117,Petrus Laczoych de Bothyncz,1
-118,Petrus Semoczy,2
-119,Petrus Semowczy,2
-120,Petrus Semozcy,2
-121,Petrus Sewmoczy-processus,2
-122,Philipus Horwath,4
-123,Philipus Horwath-ultra Zawm,4
-124,Processus 3,4
-125,Simon Zabok,2
-126,Stephannus Hwm,4
-127,"Stephanus Appallienich, loco Johannes Mykulich",4
-128,Stephanus Berdoczy,1
-129,Stephanus Dragas,2
-130,Stephanus Drenoczy,2
-131,Stephanus Homzky,4
-132,Stephanus Humzky,4
-133,Stephanus Hwmzky (reambulacija),4
-134,Stephanus Lestak,2
-135,Stephanus Lesthak,2
-136,Stephanus Litteratus (prije Michael Bedekowych),2
-137,"Stephanus Nagh de Lad, Johannes Litteratus de Oresya",3
-138,Thomas Laczkowych,4
-139,Thomas Mikwlich,4
-140,Thomas Mykwlych,4
-141,Valentinus Zebenya,1
+21,Christophorus Bekoych,2
+22,Christophorus Palffy,2
+23,Christophorus Palffy de Kapolna,2
+24,Cosma Korenzky,1
+25,Cosma Korenzky (alias Martinus Plemenyty),1
+26,Demetrius,1
+27,Drwskoczy-processus,2
+28,Franciscus Ztholnykowych,4
+29,Franciscus Ztolnykowyth,4
+30,Franciscus-notarius*,3
+31,Gaspar Kasnar,4
+32,Gasparus Kasnar (prije Georgius Dobychak),4
+33,Georgius Drobycchak,4
+34,Georgius Herkffy,2
+35,Georgius Madaraz,2
+36,Georgius Mykwlassych,1
+37,Georgius Prascheych,1
+38,Georgius Prenar,2
+39,Georgius Pyzacz -processus ultra Kwppam,4
+40,Georgius Semoczy,2
+41,Georgius Vytesych,1
+42,Georgius de Bonthwsowcz,1
+43,Georgius de Chapalowcz,1
+44,Georgius de Chapolowcz,1
+45,Georgius de Chapolowcz-dio kotara,1
+46,Johannes Belovarczy,4
+47,Johannes Belowarczy,4
+48,Johannes Blagonnya,4
+49,Johannes Bothysarych (Boltizarić),4
+50,Johannes Fodroczy,2
+51,Johannes Gerdak,1
+52,Johannes Gerdak-bona egregii Johannes Alapi,1
+53,Johannes Gerdak-bona non soluta in eodem processu,1
+54,Johannes Gerdak-combusta i eodem processu,1
+55,Johannes Gerdak-in eodem processu Regia Maiestatis relaxavit,1
+56,Johannes Gregoroczy,2
+57,Johannes Gwbassoczy,2
+58,Johannes Kasnary,4
+59,Johannes Kwskoczy,1
+60,Johannes Kwskowczy,2
+61,Johannes Myrkowczy,2
+62,Johannes Pariis,4
+63,Johannes Pariis-non saluta in eodem processu,4
+64,Johannes Pariis-relaxata in eodem processu,4
+65,Johannes Paris,4
+66,Johannes Pataky,1
+67,Johannes Pathaky,1
+68,Johannes Pwhakoczy,2
+69,Johannes Pwhakowczy-processus,2
+70,Johannes Pwhakowczy-relaxata in eodem,2
+71,Johannes Sampwk,4
+72,Johannes Sampwk-relaxata,4
+73,Johannes Saronych -relaxata,4
+74,Johannes Saronych-non saluta in eodem procesu,4
+75,Johannes Saronych-processus,4
+76,Johannes Skropylowych,4
+77,Johannes Zaboky,2
+78,Johannes de Fodrocz,2
+79,Johannes de Schytharyo-inter Kwppam et Zawum,4
+80,Ladislaus Andreus,4
+81,"Ladislaus Saffarych, loco Palffy",4
+82,Ladislaus Zabok,2
+83,Lucas Chernkoczy loco Laczkouych,4
+84,Martinus Plemenithy,1
+85,Martinus Plemenyty,1
+86,Mathias Horwath (prije Philipus Horwath),4
+87,Mathias Pyzachych-Litteratus,1
+88,Mathias Raskay,4
+89,Mathias Zalathnoky (Litteratus),4
+90,Michael Forgach,1
+91,Michael Garazda,1
+92,Michael Thomadoczy,1
+93,Michael Thomadoczy-processus,1
+94,Michael Zent Iwan-bona non saluta in eodem processu,1
+95,Michael Zent Iwan-relaxati in eodem processu,1
+96,Michael Zent Iwany,1
+97,Michael de Thomadas,1
+98,Nicolai Feyer,4
+99,Nicolaus Bely,4
+100,Nicolaus Czyganych,4
+101,Nicolaus Drobitel,1
+102,Nicolaus Drobitel-provincia Chasmensis,1
+103,Nicolaus Drobitel-provincia Dombrensis,1
+104,Nicolaus Feier-inter Zawm et Kwppam,4
+105,Nicolaus Fodoroczy-processus,2
+106,Nicolaus Fodoroczy-relaxata in eodem,2
+107,Nicolaus Madaraz,2
+108,Nicolaus Marygolth,2
+109,Nicolaus Pezery,4
+110,Nicolaus Punek,1
+111,Nobilium lwkaweczensium Campi Zagrebiensis,4
+112,Petrus Fynthych,1
+113,Petrus Fynthych-Dominorum Capituli Chasmensis,1
+114,Petrus Fynthych-Episcopatus Zagrabiensis-Provincia Iwanych,1
+115,Petrus Fynthych-Provincia Chasmensis,1
+116,Petrus Fynthych-Provincia Dombrensis,1
+117,Petrus Fynthych-provincia Dombrensis,1
+118,Petrus Hymprich (Imprych),4
+119,Petrus Imprych,4
+120,Petrus Laczoych de Bothyncz,1
+121,Petrus Semoczy,2
+122,Petrus Semowczy,2
+123,Petrus Semozcy,2
+124,Petrus Sewmoczy-processus,2
+125,Petrus litteratus,2
+126,Philipus Horwath,4
+127,Philipus Horwath-ultra Zawm,4
+128,Processus 3,4
+129,Simon Zabok,2
+130,Stephannus Hwm,4
+131,"Stephanus Appallienich, loco Johannes Mykulich",4
+132,Stephanus Berdoczy,1
+133,Stephanus Dragas,2
+134,Stephanus Drenoczy,2
+135,Stephanus Homzky,4
+136,Stephanus Humzky,4
+137,Stephanus Hwmzky (reambulacija),4
+138,Stephanus Lestak,2
+139,Stephanus Lesthak,2
+140,Stephanus Leztak,2
+141,Stephanus Litteratus (prije Michael Bedekowych),2
+142,"Stephanus Nagh de Lad, Johannes Litteratus de Oresya",3
+143,Stephanus Praschoczy,1
+144,Thomas Laczkowych,4
+145,Thomas Mikwlich,4
+146,Thomas Mykwlych,4
+147,Valentinus Zebenya,1

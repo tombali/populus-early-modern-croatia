@@ -55,12 +55,13 @@ def main():
     # --- places (toponym within a county; modern name consolidated) ---------
     modern_by_place = defaultdict(Counter)
     uncertain_by_place = defaultdict(bool)
-    place_keys, sheet_keys = set(), set()
+    place_keys, sheet_keys, first_row = set(), set(), {}
     for r in rows:
         if not r["place_historical"]:
             continue
         k = (r["place_historical"], r["county_name_hr"], r["comitatus_latin"])
         place_keys.add(k)
+        first_row.setdefault(k, int(r["source_row"]))
         if int(r["source_row"]) < SUPPLEMENT_FIRST_ROW:
             sheet_keys.add(k)
         if r["modern_place"]:
@@ -70,7 +71,8 @@ def main():
             uncertain_by_place[k] = True
     # Places created by data/manual/place_splits.csv are numbered after all
     # others, in file order, and places named only in the Popisi supplement
-    # after those, so neither ever shifts an existing place_id
+    # after those, in order of first appearance (the supplement only grows at
+    # the end), so neither ever shifts an existing place_id
     # (place_overrides.csv is keyed on place_id).
     split_order = list(dict.fromkeys(load_place_splits().values()))
     rank = {n: i for i, n in enumerate(split_order)}
@@ -80,7 +82,7 @@ def main():
                          if k[0] not in rank and k not in supp_only) +
                   sorted((k for k in place_keys if k[0] in rank),
                          key=lambda k: (rank[k[0]], k)) +
-                  sorted(supp_only))
+                  sorted(supp_only, key=lambda k: (first_row[k], k)))
     place_id = {k: i + 1 for i, k in enumerate(place_keys)}
     place_rows = []
     for k in place_keys:

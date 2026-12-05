@@ -691,7 +691,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 690,Dersze,3,362,manual,0
 691,Derze,3,362,manual,0
 692,Desnycze,1,363,manual,0
-693,Desowcz,1,364,singleton,0
+693,Desowcz,1,364,orthographic-fuzzy,1
 694,Deykowcz-de Waska,1,365,manual,1
 695,Dezsnych- judicatus (Jazthrebarzka-castrum),4,366,modern,0
 696,Dimikowcz,1,367,manual,0
@@ -3516,7 +3516,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3515,Zenkowcz,4,1416,manual,0
 3516,Zent Dyenes,1,1682,manual,0
 3517,Zent Ilona,4,1683,manual,0
-3518,Zent Jacab,2,1684,orthographic-exact,0
+3518,Zent Jacab,2,1684,modern,0
 3519,Zent Lewryncz,1,1685,modern,0
 3520,Zent Marthon,4,1686,manual,0
 3521,Zent Nedelye,4,1687,orthographic-fuzzy,1
@@ -3556,10 +3556,10 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3555,Zenth Iwan,4,969,modern,0
 3556,"Zenth Iwan, Krysnychya",1,1701,manual,0
 3557,Zenth Jacab,1,1702,manual,0
-3558,Zenth Jacab,2,1684,orthographic-exact,0
+3558,Zenth Jacab,2,1684,modern,0
 3559,Zenth Jacab cum pertinentiis,1,1702,manual,0
 3560,Zenth Jakab,1,1703,manual,1
-3561,Zenth Kelemen,2,1704,singleton,0
+3561,Zenth Kelemen,2,1704,modern,0
 3562,Zenth Kerest,1,1705,manual,0
 3563,Zenth Kerest / Sanctus Crux,1,1706,manual,0
 3564,Zenth Kerezth,1,1707,manual,1
@@ -3935,16 +3935,219 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3934,Willyo (okolica Pištana),1,1587,manual,1
 3935,Zenthgergh (okolica Bačevac),1,1871,manual,1
 3936,Myndzenth (okolica Duhovi),1,1872,manual,1
-3937,Bwdaweolgh,2,1873,singleton,0
-3938,Ceperlyncz,2,1874,singleton,0
-3939,Gwbassocz,2,1875,singleton,0
-3940,"Jarnocz, Berethyncz",2,1876,singleton,0
-3941,Naghthabor,2,1055,modern,0
+3937,Naghthabor,2,1055,modern,0
+3938,"Zabok, Gubassewo",2,1629,modern,0
+3939,Gwbassocz,2,1873,singleton,0
+3940,Bwdaweolgh,2,1874,singleton,0
+3941,Zlayna,2,1875,singleton,0
 3942,"Rathkowcz, Geremcher",2,1316,modern,0
-3943,Scherbyncz,2,1877,singleton,0
-3944,Thharnowcz,2,1460,modern,0
-3945,Thrakostian,2,1507,modern,0
-3946,"Zabok, Gubassewo",2,1629,modern,0
+3943,Scherbyncz,2,1876,singleton,0
+3944,Thrakostian,2,1507,modern,0
+3945,"Jarnocz, Berethyncz",2,1877,singleton,0
+3946,Ceperlyncz,2,1878,singleton,0
 3947,Zenthberthalam,2,261,modern,0
-3948,Zlayna,2,1878,singleton,0
+3948,Thharnowcz,2,1460,modern,0
 3949,Zrepycher,2,1879,singleton,0
+3950,Iwanich,1,645,modern,0
+3951,Lwpoglawa-ad Iwanych,1,932,modern,0
+3952,Draschya-ad Gemlech,1,1880,singleton,0
+3953,Omnium Sanctorum,1,1881,singleton,0
+3954,"Myhalyowcz, Lypowcz",1,1882,singleton,0
+3955,Chemernycza,1,1883,singleton,0
+3956,Gywrgekowcz,1,1884,orthographic-fuzzy,1
+3957,Wyfalw-ad Gemlech,1,1885,singleton,0
+3958,Gerdakowcz-ad Gemlech,1,1886,singleton,0
+3959,Trwbetharyewcz,1,1525,orthographic-fuzzy,1
+3960,Zawa Melleke-ad Monozlo,1,1887,singleton,0
+3961,Werthlyn,1,1888,singleton,0
+3962,Sancti Stephani,1,1889,singleton,0
+3963,Fabyanchowcz,1,1890,singleton,0
+3964,Bywrsyncz,1,1891,singleton,0
+3965,Gergyanowcz,1,1892,singleton,0
+3966,Zysthan,1,1893,singleton,0
+3967,Gradchyna-ad Gharych,1,1894,singleton,0
+3968,Zloboda-ad Chasmam,1,1895,singleton,0
+3969,Enderkowcz-ad Gharych,1,1896,singleton,0
+3970,"Globochycza, Rethkowcz",1,1897,singleton,0
+3971,Myslenyncz,1,1898,singleton,0
+3972,"Wgrynowcz, Markowcz",1,1899,singleton,0
+3973,Czyglena,1,1900,singleton,0
+3974,Kolaryowcz,1,1901,singleton,0
+3975,Inoskowcz,1,1902,singleton,0
+3976,Chernchan-ad Gemlech,1,1903,singleton,0
+3977,"Parwsowcz, Kwrowcz",1,1904,singleton,0
+3978,Gywrkowcz,1,1884,orthographic-fuzzy,1
+3979,Fynthycz,1,1905,singleton,0
+3980,Korythno,1,1906,singleton,0
+3981,"Dombro, Zenth Myhal",1,1907,singleton,0
+3982,"Graberyancz, Wynnychno",1,1908,singleton,0
+3983,Prezechnaffew,1,1257,modern,0
+3984,"Reka, Malchewcz",1,1909,singleton,0
+3985,Kalecz-ad Galgoncza,1,710,modern,0
+3986,"Fynchowcz, Breztoycza",1,1910,singleton,0
+3987,"Sybryanowcz, Zelyancz",1,1911,singleton,0
+3988,Wgrynowcz,1,1912,singleton,0
+3989,"Kwscherowcz, Bekethyncz, Prezechna",1,1913,singleton,0
+3990,Kamechnycha,1,717,modern,0
+3991,Lwbensthycza,1,1914,singleton,0
+3992,"Radesych, Gywrynowcz",1,1915,singleton,0
+3993,Czeraberdya,1,1916,singleton,0
+3994,Dersowcz,1,364,orthographic-fuzzy,1
+3995,Gragyena,1,1917,singleton,0
+3996,Byczkelethyncz,1,1918,singleton,0
+3997,Hraschyan,1,1919,singleton,0
+3998,Brezthowycza,1,181,modern,0
+3999,Blyzafew,1,1920,singleton,0
+4000,Mynthzent,1,1921,singleton,0
+4001,"Sabnycza, Hwzarcz",1,1922,singleton,0
+4002,"Pwnekowcz, Myklowsowcz",1,1923,orthographic-fuzzy,1
+4003,"Pwnekowcz, Myklosowcz",1,1923,orthographic-fuzzy,1
+4004,"Bwsthyncz, Hrwssowcz",1,1924,singleton,0
+4005,"Praschowcz, Sabnycza, Pwnekowcz",1,1925,singleton,0
+4006,Crisiensis-civitas,1,1926,singleton,0
+4007,Crisiensis,1,1927,singleton,0
+4008,Crisiensium,1,1928,singleton,0
+4009,Jemchowcz,1,1929,singleton,0
+4010,Bessenowcz,1,1930,singleton,0
+4011,Royche-wayvodatus,1,1931,singleton,0
+4012,Belywdowcz-villicatus ad Zenthgyerghwara,1,1932,singleton,0
+4013,Mathwssowcz,1,1933,singleton,0
+4014,Prybynowcz,1,1934,singleton,0
+4015,Kryssowlyan,1,1935,singleton,0
+4016,Krysnychya-ad Galgoncza,1,1936,singleton,0
+4017,Lywdbreg-provincia superior,1,910,modern,0
+4018,Lywdbreg-provincia inferior,1,910,modern,0
+4019,"Kapolna, Kelyanowcz",1,719,modern,0
+4020,Gerwassowcz,1,1937,singleton,0
+4021,Mogowyna,1,1938,singleton,0
+4022,Czerowycza Zenth Iwan-ad Zenthgyerghwara,1,1939,singleton,0
+4023,"Jalsowcz, Czerowycza Zenth Iwan",1,1940,singleton,0
+4024,Jalsowcz superior,1,1941,singleton,0
+4025,"Gregsyncz, Cerowycza-Zenthiwan",1,1942,singleton,0
+4026,Mwchno,1,1943,singleton,0
+4027,Kaznethyna,1,1944,singleton,0
+4028,"Zdenchecz, Kaproncha",1,1945,singleton,0
+4029,Bresancz,1,1946,singleton,0
+4030,Zenthpeter,1,1947,singleton,0
+4031,Kaproncha-vayvodatus,1,723,modern,0
+4032,"Themerye, Athak",1,1948,singleton,0
+4033,Blaccha,1,1949,singleton,0
+4034,"Themerye, Prybyzlawcz, Mathewssowcz",1,1950,singleton,0
+4035,"Themerye, Czezarowcz",1,1951,singleton,0
+4036,Prykray-ad Zenthgyerghwar,1,1952,singleton,0
+4037,Ztrwga,1,1953,orthographic-exact,0
+4038,Swpancz,1,1954,singleton,0
+4039,Molwa,1,1955,singleton,0
+4040,Zwsycza,1,1956,singleton,0
+4041,Zthrwga,1,1953,orthographic-exact,0
+4042,Zenthclara,1,1957,singleton,0
+4043,"Athak, Themerye, Kamarcha",1,37,modern,0
+4044,Gedwwcz,1,1958,singleton,0
+4045,Zdenchan,1,1959,singleton,0
+4046,"Kamarcha, Kalebyncz",1,1960,singleton,0
+4047,"Olywercz, Kothnyak",1,1961,singleton,0
+4048,Olywercz,1,1962,singleton,0
+4049,Zthreza,1,1963,singleton,0
+4050,"Monchowcz, Morawcz",1,1964,singleton,0
+4051,Fwrmegewcz,1,1965,singleton,0
+4052,Gregoryowcz,1,552,modern,0
+4053,Othnya Zenthpal,1,1966,singleton,0
+4054,Felsew Chezmycze,1,1967,singleton,0
+4055,Malykowcz,1,952,modern,0
+4056,"Mylethyncz, Themerye",1,1968,singleton,0
+4057,Klokochewcz,1,1969,singleton,0
+4058,Gwdowcz-cum pertinentiis,1,1970,singleton,0
+4059,"Mylethyncz, Kamarcha",1,1971,singleton,0
+4060,"Zdelya, Kamarcha",1,1972,singleton,0
+4061,"Brezthowcz, Deklynya",1,1973,singleton,0
+4062,"Kamarcha, Twlowa",1,1974,singleton,0
+4063,"Zerdahel, Meghyrethye",1,1975,singleton,0
+4064,"Mathewssowcz, Mylethyncz",1,1976,singleton,0
+4065,Plawnycza Zenth Marthon,1,1977,singleton,0
+4066,Bochyncz,1,1978,singleton,0
+4067,Leztakowcz,2,1979,singleton,0
+4068,Thernowtz,2,1980,singleton,0
+4069,Zenth Bartholon,2,1981,orthographic-fuzzy,1
+4070,Zendt Bartholon,2,1981,orthographic-fuzzy,1
+4071,"Stephancz, Ozeka, Zwynywssa",2,1982,orthographic-fuzzy,1
+4072,Semowtz,2,1983,singleton,0
+4073,"Egywdowtz, Polyana, Chargowtz",2,1984,singleton,0
+4074,Verbanovcz,2,1985,singleton,0
+4075,Zentkelemen,2,1704,modern,0
+4076,Emrihowcz,2,1986,singleton,0
+4077,"Zbelyo, Goricza, Dolyantz",2,1987,orthographic-fuzzy,1
+4078,"Zbelyo, Goricza, Dolyancz",2,1987,orthographic-fuzzy,1
+4079,Zent Jacob,2,1684,modern,0
+4080,Toplica,2,1988,orthographic-exact,0
+4081,Toplicza,2,1988,orthographic-exact,0
+4082,"Biskopowcz, Chernecz, Thomassowcz",2,1989,orthographic-fuzzy,1
+4083,Velkocz,2,1990,orthographic-exact,0
+4084,"Beletincz, Ozthrice",2,1991,orthographic-exact,0
+4085,Chrezneyo,2,1992,singleton,0
+4086,"Zamlacha, Obres",2,1993,singleton,0
+4087,Zent Vidt,2,1994,singleton,0
+4088,"Zent Vidt, Zayezda",2,1995,singleton,0
+4089,"Zent Kerest, Marosowcz",2,1996,orthographic-fuzzy,1
+4090,Marosowcz,2,1997,singleton,0
+4091,Chalincz,2,248,modern,0
+4092,Marchana,2,963,modern,0
+4093,Kozkowcz,2,1998,singleton,0
+4094,Druzkowcz,2,1999,singleton,0
+4095,Zent Marcus,2,2000,orthographic-exact,0
+4096,"Trakonstan, Kamynycza",2,2001,orthographic-fuzzy,1
+4097,Zenth Maria,2,2002,orthographic-fuzzy,1
+4098,Lepoglawa,2,81,modern,0
+4099,Rardowcz,2,2003,orthographic-fuzzy,1
+4100,"Zotezka, Machin",2,2004,orthographic-fuzzy,1
+4101,Bwdindol,2,2005,singleton,0
+4102,"Prepostowcz, Lypowcz",2,2006,orthographic-exact,0
+4103,Ostricz,2,2007,singleton,0
+4104,Zenth Gywrgh,2,2008,orthographic-fuzzy,1
+4105,Rathkowcz,2,2009,singleton,0
+4106,Zawersya,2,2010,orthographic-exact,0
+4107,"Werbowcz, Zwrmancz, Vesenye",2,2011,singleton,0
+4108,Koztel,2,321,modern,0
+4109,Chazarwar,2,252,modern,0
+4110,Gregoriancz,2,2012,singleton,0
+4111,Gwbazewo,2,2013,singleton,0
+4112,Kryssancz,2,840,modern,0
+4113,Marthynczy,2,972,modern,0
+4114,Ferkolevechky,2,2014,singleton,0
+4115,Marthin Dol,2,2015,singleton,0
+4116,Thremowcz,2,2016,singleton,0
+4117,Szent Bertalam,2,2017,singleton,0
+4118,Zenth Barthalam,2,261,modern,0
+4119,"Sthepancz, Ozeka, Zwynywssa",2,1982,orthographic-fuzzy,1
+4120,Salmowcz,2,2018,singleton,0
+4121,"Egywdowcz, Polyana, Chargowcz",2,2019,singleton,0
+4122,Wrebowcz,2,2020,singleton,0
+4123,"Zbelyo, Gorycza, Dolyancz",2,1987,orthographic-fuzzy,1
+4124,Zenth Jakab,2,2021,singleton,0
+4125,Thoplycha,2,1988,orthographic-exact,0
+4126,Thoplicza,2,1988,orthographic-exact,0
+4127,Poclychan,2,2022,singleton,0
+4128,"Byskwpowcz, Chernecz, Thomassowcz",2,1989,orthographic-fuzzy,1
+4129,Welkocz,2,1990,orthographic-exact,0
+4130,Threnowcz,2,2023,singleton,0
+4131,"Belethyncz, Ozthrycze",2,1991,orthographic-exact,0
+4132,Chresnyo,2,2024,singleton,0
+4133,"Zamlache, Zenthilia",2,2025,singleton,0
+4134,Gyewrkethyncz,2,2026,singleton,0
+4135,"Zenth Kerezth, Maryassowcz",2,1996,orthographic-fuzzy,1
+4136,Koskocz,2,809,modern,0
+4137,Zenth Marcus,2,2000,orthographic-exact,0
+4138,"Thrakostyan, Kamenycza",2,2001,orthographic-fuzzy,1
+4139,Zenthmaria,2,2002,orthographic-fuzzy,1
+4140,Rardocz,2,2003,orthographic-fuzzy,1
+4141,"Zothezka, Mache",2,2004,orthographic-fuzzy,1
+4142,"Preposthowcz, Lypowcz",2,2006,orthographic-exact,0
+4143,Zenthmarthon,2,2027,singleton,0
+4144,Zenthgyewrgh,2,2008,orthographic-fuzzy,1
+4145,Borkocz,2,154,modern,0
+4146,"Rathkowcz, Chrenychan",2,2028,singleton,0
+4147,Zaversya,2,2010,orthographic-exact,0
+4148,"Wrebowcz, Swswrancz, Jezenyew",2,2029,singleton,0
+4149,Gregoryewcz,2,2030,singleton,0
+4150,Chabwssowcz,2,2031,singleton,0
+4151,Orehowcza,2,1118,modern,0
+4152,Zwdrocz,2,2032,singleton,0

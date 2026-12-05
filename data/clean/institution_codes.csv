@@ -15,6 +15,7 @@ Abbatia bellensis,,Abbatia bellensis,0
 Abbatia bellensis*,,Abbatia bellensis,0
 Abbatia thoplicensis,,Abbatia thoplicensis,0
 Abbatia zagrabiensis,,Abbatia zagrabiensis,0
+Altare Corporis Christi,,Altare Corporis Christi,0
 Aurifaber (zlatar),,Aurifaber (zlatar),0
 Banus,ban (viceroy),Banus,0
 Beate Marie Virginis,,Beate Marie Virginis,0
@@ -34,8 +35,10 @@ Biskup zagrebački (Episcopus Zagrabiensis)*,,Biskup zagrebački (Episcopus Zagr
 "Biskup zagrebački (Episcopus Zagrabiensis), nadbiskup (archiepiscopus), banus",,"Biskup zagrebački (Episcopus Zagrabiensis), Archiepiscopus",1
 Cantor,,Cantor,0
 Cantor-St. Crux,,Cantor-St. Crux,0
+Cantoratus Sancte Crucis,,Cantoratus Sancte Crucis,0
 Capitulum Albense,,Capitulum Albensis,1
 Capitulum Albensis,,Capitulum Albensis,1
+Cardinalis,,Cardinalis,0
 Causarum regalium directoris,,Causarum regalium directoris,0
 Citarista,,Citarista,0
 Claustrum Crisiense,,Claustrum Crisiense,0
@@ -111,6 +114,7 @@ Hospitium domini bani et domini thesaurarii,,Hospitium domini bani et domini the
 Inquilin,,Inquilini,1
 Inquilini,,Inquilini,1
 Insistor,,Insistor,0
+Institor,,Institor,0
 Ispan*,,Ispan*,0
 Judex Capituli Zagrabiensis,,Judex Capituli Zagrabiensis,0
 Judex nobilium,noble magistrate (judge of nobles),Judex nobilium,0
@@ -165,6 +169,7 @@ Magister prothonotarius,,Magister protonotharius,0
 Magister protonotharius,,Magister protonotharius,0
 Monozlo*,,Monozlo*,0
 Nadbiskup (Archiepiscopus ad Monozlo),,Nadbiskup (Archiepiscopus ad Monozlo),0
+Nadbiskup (archiepiscopus),,Nadbiskup (archiepiscopus),0
 Nadbiskup ostrogonski (Archiepiscopus Strigoninesis),,Nadbiskup ostrogonski (Archiepiscopus strigoniensis),1
 Nadbiskup ostrogonski (Archiepiscopus Strigoninesis)*,,Nadbiskup ostrogonski (Archiepiscopus strigoniensis),1
 Nadbiskup ostrogonski (Archiepiscopus strigoniensis),,Nadbiskup ostrogonski (Archiepiscopus strigoniensis),1
@@ -262,6 +267,7 @@ Prepošt (prepositus)-Glagoncza,,Prepošt (praepositus)-Galgoncza,1
 Prepošt-Prepositus Beate Virginis Marie in Area Capitulari,,Prepošt-Prepositus Beate Virginis Marie in Area Capitulari,1
 Prezbiter (presbiterus prebendae),,Prezbiter (presbiterus prebendae),0
 Prezbiter (presbiterus),,Prezbiter (presbiterus),0
+Prioratus,,Prioratus,0
 Prothonotarius,,Prothonotarius,0
 "Prothonotarius, Vicejudex nobilium",,"Prothonotarius, Vicejudex nobilium",0
 "Prothonotarius, magister",,"Prothonotarius, magister",0
@@ -276,6 +282,7 @@ Sacellus-St. Michael,,Sacellus-St. Michael,0
 Sartor,,Sartor,0
 Scriptor in dicatione,,Scriptor in dicatione,0
 Secretarius Suae Maiestatis,,Secretarius Suae Maiestatis,0
+Spanus,,Spanus,0
 St. Nicolaus,,St. Nicolaus,0
 Subvicecomes,,Subvicecomes,0
 Supanatus Rewche,,Supanatus Rewche,0
@@ -294,6 +301,7 @@ Vicebanus,,Vicebanus,0
 Vicebanus*,,Vicebanus,0
 "Vicebanus, dicator",,"Vicebanus, dicator",0
 Vicecomes,vice-count (deputy count),Vicecomes,0
+Vicecomes Zagrabiensis,,Vicecomes Zagrabiensis,0
 "Vicecomes, dicator",,"Vicecomes, dicator",0
 "Vicecomes, juratus",,"Vicecomes, juratus",0
 Vicejudex,,Vicejudex,0
