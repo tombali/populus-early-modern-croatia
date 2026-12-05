@@ -3,7 +3,9 @@
 Source: Ivan Kampuš & Josip Adamček, *Popisi i obračuni poreza u Hrvatskoj u
 XV. i XVI. stoljeću* (tax censuses and accounts in Croatia, 15th–16th c.). The
 Excel transcription is `excel/tax-lists-kampuš-adamček.xls` (one sheet, 11,814
-rows including the header; 11,792 data rows after blank rows are dropped).
+rows including the header; 11,792 data rows after blank rows are dropped). Lists the spreadsheet left out
+are added from the edition in `data/manual/popisi_supplement.csv` (1,007 rows,
+`source_row` 100001+), giving 12,799 entries in all.
 
 Each source row is **one taxpayer's holding in one place in one census
 campaign**, with the number of taxable and abandoned *selišta* (serf-plots /

@@ -60,6 +60,13 @@ day, and what is open next.
 - Database: 12,799 tax entries, of which 1,007 come from the supplement.
 - Map: 1,049 green, 721 yellow, 113 red places. Validation passes.
 
+- **Figures updated:** the Browse page (`web/explorer.html`, last built
+  1 Dec) was rebuilt with all 12,799 entries. Stale counts were fixed in
+  `README.md`, `web/index.html`, `web/README.md` and
+  `docs/data_dictionary.md`: 11,792 → 12,799 entries, 34 campaigns,
+  4,152 places (1,896 merged), 4,445 persons, 98% mappable.
+  `build_explorer.py` is now part of the rebuild steps.
+
 ### Open / next
 - 21 places from the 1517 lists are still red: no convincing
   Engel/Heller match.
@@ -121,9 +128,10 @@ day, and what is open next.
   done
   python pipeline/validate.py
   python web/build_web.py
+  python web/build_explorer.py
   ```
   After only an override or geocode-cache change, running 06, 05,
-  validate and build_web is enough.
+  validate, build_web and build_explorer is enough.
 - **Step 01 (`01_extract.py`) needs `xlrd`**, which is not installed on
   this laptop. It is not needed unless the Excel source changes.
 - **Not in git** (see `.gitignore`), so copy these by hand if the other

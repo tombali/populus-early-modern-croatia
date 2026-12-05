@@ -10,7 +10,7 @@ clean, analysis-ready dataset:
 - **Live web visualization** - browse the data at
   **[tombali.github.io/populus-early-modern-croatia](https://tombali.github.io/populus-early-modern-croatia/)**, including
   an interactive map of taxable *selišta* by place and year, and a sortable,
-  filterable, exportable browser over all 11,792 entries.
+  filterable, exportable browser over all 12,799 entries.
 - **Ready-to-use SQLite database** - the fully built,
   queryable database is committed at **[`db/tax_lists.sqlite`](db/tax_lists.sqlite)**.
   Open it and start querying immediately - no build step required.
@@ -67,11 +67,13 @@ geographic hierarchy repeats on every row, and there are no stable identifiers.
 
 **Coverage:**
 
-- ~29 census campaigns, **1495-1596**
-- **11,792 entries**
+- 34 census campaigns, **1495-1596**
+- **12,799 entries**: 11,792 from the spreadsheet, plus 1,007 transcribed
+  from the Popisi edition for lists the spreadsheet left out (1517 Križevci
+  and Varaždin, 1566 Varaždin; see `data/manual/README.md`)
 - 4 counties
-- ~3,900 raw places (≈1,800 after variant merging)
-- ~4,250 taxpayers
+- 4,152 raw places (1,896 after variant merging)
+- 4,445 taxpayers
 - tax types *dica* (land tax) and *dimnica* (hearth tax)
 
 Each entry records a holder's parcel/estate in a place in one campaign, with
@@ -343,7 +345,7 @@ views:
   for context. Un-geocoded places are scattered around their county town.
   Shows the county tax base collapsing across the century (Križevci ~18,000
   in 1507 to under 100 by 1596).
-- **Browse** (`explorer.html`) - filter, sort and export all 11,792 entries.
+- **Browse** (`explorer.html`) - filter, sort and export all 12,799 entries.
 
 Rebuild the database-driven pages with `python web/build_web.py` and
 `python web/build_explorer.py`; deploy via the GitHub Pages workflow
@@ -519,14 +521,15 @@ cached in `data/manual/geocode_cache.csv`.
   `modern_place` via OSM Nominatim (`08_geocode.py`). Matches are accepted only
   inside the counties the lists cover (so a same-name place elsewhere in Croatia
   is rejected, not mis-mapped), and several query variants are tried per name.
-  517 of 605 authorities with a modern name are located, making **7,136 of
-  11,792 entries (60%) mappable** via `v_entries_authority`; all coordinates lie
-  within the covered region. The remaining gaps are authorities with no modern
-  identification (~1,200) or names Nominatim missed (~46, listed in
-  `data/manual/geocode_cache.csv` with an empty `lat` for hand-filling; a few
-  are pinned by hand with `source=manual`, e.g. Dolac = hist. Opatovina abbey).
+  After the manual identification passes (Heller, Engel, Buturac and others),
+  1,778 of 1,896 authorities are located, making **12,539 of 12,799 entries
+  (98%) mappable** via `v_entries_authority`; all coordinates lie within the
+  covered region. The remaining 118 authorities have no convincing
+  identification; names Nominatim missed are listed in
+  `data/manual/geocode_cache.csv` with an empty `lat` for hand-filling, and a few
+  are pinned by hand with `source=manual` (e.g. Dolac = hist. Opatovina abbey).
 - **Person authority** - done: `persons.normalized_name` merges spelling
-  variants of a name (4,252 persons -> 3,565 normalized; 532 names had
+  variants of a name (4,445 persons -> 3,700 normalized; 574 names had
   variants), exposed as `person_normalized` in `v_entries_full`. This normalises
   the *name*; disambiguating widows/heirs (compilers' notes 7-8) still needs
   archival research and can't be automated.

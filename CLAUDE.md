@@ -47,6 +47,10 @@ The user works on two laptops, each with its own Claude Code.
   done
   python pipeline/validate.py
   python web/build_web.py
+  python web/build_explorer.py
   ```
 - After only an override or cache change: run 06, 05, `validate`, then
-  `build_web`.
+  `build_web` and `build_explorer`.
+- After a data change, update the figures quoted in `README.md`,
+  `web/index.html`, `web/README.md` and `docs/data_dictionary.md`
+  (entry, place and person counts).

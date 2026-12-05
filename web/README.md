@@ -5,7 +5,7 @@ Interactive views of the tax-list data:
 - **Home** (`index.html`) — static landing page: what the project is, links to
   the two views below. Hand-maintained, no build step.
 - **Map** (`map.html`) — year-by-year map of taxable *selišta* and county trends
-- **Browse** (`explorer.html`) — filter and export all 11,792 entries from `v_entries_full`
+- **Browse** (`explorer.html`) — filter and export all 12,799 entries from `v_entries_full`
 
 Static HTML with CSS/JS in `css/` and `js/`. Census data is inlined at rebuild
 time; no external tiles, fonts or network calls.
