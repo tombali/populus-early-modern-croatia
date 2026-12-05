@@ -5,12 +5,20 @@
 
 .hero{position:relative;margin-bottom:34px;padding:40px 34px 34px;
   border-top:2px solid var(--accent);
-  background-image:url("../img/hero-agram-light.jpg");
+  /* Hirschvogel 1573, cropped from the NSK scan so Agram (Zagreb) sits below
+     the gap between "tax" and "lists"; the veil keeps the text readable. */
+  --hero-veil:linear-gradient(to right,
+    color-mix(in srgb,var(--plane) 80%,transparent) 0%,
+    color-mix(in srgb,var(--plane) 45%,transparent) 50%,
+    transparent 75%);
+  --hero-shade:linear-gradient(transparent,transparent);
+  background-image:var(--hero-veil),var(--hero-shade),url("../img/hero-agram.jpg");
   background-size:cover;background-position:center}
-:root[data-theme="dark"] .hero{background-image:url("../img/hero-agram-dark.jpg")}
+:root[data-theme="dark"] .hero{
+  --hero-shade:linear-gradient(rgb(0 0 0/.38),rgb(0 0 0/.38))}
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]) .hero{
-    background-image:url("../img/hero-agram-dark.jpg")}
+    --hero-shade:linear-gradient(rgb(0 0 0/.38),rgb(0 0 0/.38))}
 }
 .eyebrow{margin:0 0 14px;font-size:11.5px;font-weight:600;letter-spacing:.09em;
   text-transform:uppercase;color:var(--accent)}

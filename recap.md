@@ -66,6 +66,12 @@ day, and what is open next.
   `docs/data_dictionary.md`: 11,792 → 12,799 entries, 34 campaigns,
   4,152 places (1,896 merged), 4,445 persons, 98% mappable.
   `build_explorer.py` is now part of the rebuild steps.
+- **Header image:** re-cropped from the full NSK scan of the
+  Hirschvogel 1573 map (IIIF, 5000×3684), at the original scale but
+  shifted east, so Agram sits below the gap between "tax" and "lists".
+  It is one file, `web/img/hero-agram.jpg`; the left fade and the dark-theme
+  shading are now done in `web/css/home.css`. The full scan is not in
+  git, so keep a copy in `sources/` if a re-crop is needed.
 
 ### Open / next
 - 21 places from the 1517 lists are still red: no convincing
