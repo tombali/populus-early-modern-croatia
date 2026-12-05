@@ -198,8 +198,22 @@ def main():
     for p in places:
         group_of[p["place_id"]] = "AUTO:" + uf.find(p["place_id"])
     for gk, pids in forced.items():
+        if gk.startswith("="):
+            continue                          # joins, resolved below
         for pid in pids:
             group_of[pid] = "OV:" + gk
+    # A group_key "=<place_id>" joins that place's group, whatever it is
+    # (automatic or overridden): the way to attach a new spelling to an
+    # existing place without listing every member of its group.
+    for gk, pids in forced.items():
+        if not gk.startswith("="):
+            continue
+        target = gk[1:]
+        if target not in group_of or pid_group.get(target, "").startswith("="):
+            raise SystemExit(f"place_overrides.csv: {gk} must name a place_id "
+                             f"that is not itself a join")
+        for pid in pids:
+            group_of[pid] = group_of[target]
 
     # -- assemble authorities ------------------------------------------------
     members_by_group = defaultdict(list)
@@ -278,7 +292,8 @@ def main():
         hide_from_map = 1 if (name_l.startswith("bona-")
                               or name_l.startswith("nobiles ")
                               or "wayvodatus" in name_l
-                              or "waywodatus" in name_l) else 0
+                              or "waywodatus" in name_l
+                              or "vayvodatus" in name_l) else 0
 
         auth_rows.append([aid, canonical_name, modern, cid, len(members),
                           sum(m["n_entries"] for m in members), method,

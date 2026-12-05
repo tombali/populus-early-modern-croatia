@@ -21,6 +21,12 @@ Overrides the automatic place-name authority grouping
 placed in the group you name — so this both *merges* places the algorithm kept
 apart and *splits* places it wrongly merged.
 
+**`group_key = =<place_id>`** joins the place to whatever group that other
+place ends up in, whether automatic or overridden. Use it to attach a new
+spelling to an existing place without listing every member of its group. The
+build stops if the target is missing or is itself a join. The joined row's
+other columns are ignored; the target group's settings apply.
+
 **`modern_place = UNKNOWN`** is a reserved sentinel meaning "researched and
 genuinely unidentified" — it blanks the modern name and forces the place red
 (no coordinate), and unlike simply leaving `modern_place` empty, it also
