@@ -6,7 +6,6 @@ venv/
 
 #custom
 pdf/
-CLAUDE.md
 sources/
 estates-map/
 tools/tessdata/
