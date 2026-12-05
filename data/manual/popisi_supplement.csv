@@ -1,0 +1,161 @@
+source_row,year_raw,tax_raw,county_raw,district_raw,place_raw,modern_place_raw,first_name_raw,surname_raw,family_status_raw,institution_raw,other_holders_raw,taxable_raw,abandoned_raw,title_raw,popisi_doc,popisi_page,paid_fl,note
+100001,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Chazarwara-castrum,,Petrus,Erdewdi,,Banus,,240,,Dominus,63,193,240,domini Petri Erdewdi regnorum Croatiae et Sclavoniae bani
+100002,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Naghthabor-castrum,,,Ratthkay,,,,60,,Dominus,63,193,60,
+100003,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Kozthel-castrum,,Matheus (Mathias),Keglewych,,,Petrus,38,,Domini,63,193,0,Iste dicit taxam bonorum suorum per officiales domini Luce Zekel Krapienenses a quodam vilico suo violenter esse ablatam et ideo nult solvere.
+100004,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Kozthel-castrum,,Simon,Keglewych,,,,23,,Dominus,63,193,0,Ibidem portio domini Simonis Keglewych. Dicit quod paratus est solvere taxam presentem domino et frater suus solvat et ideo non solvit.
+100005,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Krapyna-castrum,,Michael,Zekel,,,,80,,,63,193,80,cum suis pertinentiis
+100006,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Prygorya,,,,,Eremiti (Fratres heremitae),,22,,,63,193,0,Extant literae obligatoriae vicarii et vult solvere in brevi.
+100007,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Ferkwlyowcz-possessio,,Christophorus,,,,,1,,,63,193,1,
+100008,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Orehowycza,,Johannes,Forchych,,Vicebanus,,2,,,63,193,0,Vicebanus regni est et dicit quod vicebani numquam solverunt taxam regiam et ipse nult solvere.
+100009,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Graberye,,Johannes,Forchych,,,,0,deserta 0.5,,63,193,0,eiusdem; fn.: deserta
+100010,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Orehowycza,,Petrus,Patachych,,,,2.5,,,63,193,2.5,
+100011,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Graberye,,Petrus,Patachych,,,,0,deserta 0.5,,63,193,0,eiusdem; fn.: deserta
+100012,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Orehowycza,,Wolffgangus,Dwdych,,,,2,,,63,193,2,
+100013,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Orehowycza,,Matheus (Mathias),Nagh,,,Goychych,2,,,63,193,,Ibidem portio Mathiae Nagh cum Goychych. No payment footnote; the page's exacti total implies 2 fl paid.
+100014,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Martindol-possessio,,Ladislaus,Grexych,,,cum fratribus,1.5,,,63,193,1.5,
+100015,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Martindol,,Georgius,Ladomer,,,cum filio,0.5,,,63,193,0.5,portio
+100016,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Martindol,,Petrus,Orehoczy,,,,1.5,,,63,193,1.5,
+100017,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Komor-possessio,,Petrus,Bedekowych,,,,1,,,63,193,1,
+100018,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Komor,,Christophorus,Bedekowych,,Judex nobilium,,0.5,,,63,193,0,Judex nobilium est ideo non vult solvere quia judices nobilium regni Sclavoniae a taxa regia semper liberi fuerunt.
+100019,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Zadrowcz-possessio,,Gregorius,Myndzenthy,,,,2,,,63,194,2,
+100020,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Nassenya-possessio,,Christophorus,Bedekowych,,,,4,,,63,194,4,
+100021,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Nassenya,,Gasparus,Oskowczy,,,,0,deserta propter pestem,,63,194,0,no hearth count printed; fn.: deserta propter pestem
+100022,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Krysancz-possessio,,Georgius,Baxay,,,,2,,,63,194,2,
+100023,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Krysancz,,Felicianus,Spychko,,,cum sororibus,4,,,63,194,4,portio
+100024,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Myrkowcz, Brezowa",,Michael,Syska,,,,1.5,,,63,194,1.5,
+100025,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Myrkowcz, Brezowa",,Mathias,Myrkoczy,,,,0.5,,,63,194,0.5,
+100026,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Myrkowcz, Brezowa",,Simon,,,,,1,,,63,194,1,portio
+100027,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Myrkowcz, Brezowa",,Marcus,,Relicta,,,0.5,,,63,194,0.5,
+100028,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Pwhakowcz, Czyglenycza",,Franciscus,Pwhakowczy,,,,0,deserta 0.5,,63,194,0,Depredata per dominos Keglewych omnino et nunc deserta manet.
+100029,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Pwhakowcz, Czyglenycza",,Paulus,Pwhakowczy,,,,0,deserta 0.5,,63,194,0,Depredata per dominos Keglewych omnino et nunc deserta manet.
+100030,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Pwhakowcz, Czyglenycza",,Johannes,Pwhakowczy,,Judex nobilium,,1,,,63,194,0,"Judex nobilium, tamen et fuit depredatus, et alioquin liber de taxa Regia."
+100031,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Zabok-possessio,,Gasparus,Zabok,,,,1.5,,,63,194,1.5,portio
+100032,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Zabok,,Balthasar,Zaboky,Relicta,,,1,,,63,194,1,relictae quondam Balthasaris Zaboky
+100033,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Zabok, Gubassewo",,Petrus,,,,,2.5,,,63,194,2.5,
+100034,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Zabok, Gubassewo",,Johannes,Zaboky,,,cum fratre juniore,4,,,63,194,4,
+100035,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Zabok, Gubassewo",,Vincentius,Lepeych,,,,0.5,,,63,194,0.5,portio
+100036,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Zabok, Gubassewo",,Gasparus,,Relicta,,,1,,,63,194,1,portio relicte Casparis
+100037,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Gwbassocz-possessio,,Georgius,,,,cum fratre,1,,,63,194,1,
+100038,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Gwbassocz,,Andreas,Gwbassoczy,,,Michael litteratus,1,,,63,194,1,
+100039,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Gwbassocz,,Stephanus,Drenowczy,,,,0.5,,,63,194,0.5,
+100040,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Gwbassocz,,Franciscus,Mathkowych,,,,1,,,63,194,1,portio
+100041,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Wychazela-possessio,,Ludovicus,Schytaroczy,,,,1,,,63,194,1,
+100042,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Wynno-possessio,,Petrus,Gerdak,,,,1,,,63,194,1,
+100043,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Gregwrowcz-possessio,,Franciscus,,,,Johannes,4,,,63,194,4,
+100044,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,"Rathkowcz, Myrkowcz-possessio",,Georgius,Skarycza,,,,1,,,63,194,1,
+100045,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Oskowcz,,Gasparus,,,,cum fratribus,0,,,63,194,0,no hearth count printed. Ista bona fratres inter se diviserunt et sunt facti saltem nobiles unius sessionis quia nullum colonum habent.
+100046,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Johannes Pwhakoczy,Bwsyn,,Johannes,Forchych,,Vicebanus,,1.5,,,63,194,0,vicebanus est et nult solvere quia praedecessores sui vicebani Regni Sclavoniae nunquam solverunt taxam regiam.
+100047,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Lypowcz-possessio,,Gasparus,Prenar,,,,2,,,63,194,2,
+100048,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zelnycze-castellum,,Michael,Konzky,,,,22,,,63,194,22,
+100049,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Bwdaweolgh-possessio,,Petrus,,,,,2,,,63,194,2,
+100050,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Bwdaweolgh,,Franciscus,Wythez,,,,1,,,63,194,1,
+100051,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda-possessio,,Vitus,Bwdor,,,,1,,,63,194,1,
+100052,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Johannes,Herkffy,,,,1,,,63,195,1,
+100053,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Adamus,Herkffy,,,,1,,,63,195,1,
+100054,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Gregorius,Myndzenthy,,,,1,,,63,195,1,portio
+100055,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Petrus,Pathachych,,,,1,,,63,195,1,portio
+100056,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Wolffgangus,Dwdych,,,cum sororibus,2,,,63,195,2,portio
+100057,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Franciscus,Dragach,,,,1,,,63,195,1,portio
+100058,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Christophorus,Hatasych,,,,1,,,63,195,1,portio
+100059,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Franciscus,Perhatth,,,,1,,,63,195,1,portio
+100060,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,Christophorus,Palffy,,Judex nobilium,,1,,,63,195,0,portio. Judex nobilium est et ideo nult solvere taxam Regiae Maiestatis quia dicit quod semper in officio isto liber sit.
+100061,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zayezda,,,,,Župnik (plebanus),,1,,,63,195,1,
+100062,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Gotthalowcz,,Adamus,Gotthal,,,,3,,,63,195,3,
+100063,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zawersye-possessio,,Georgius,Kozlych,,,,0.5,,,63,195,0.5,
+100064,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Marygolthowcz-possessio,,Michael,Hrwssoczy,,,,0.5,,,63,195,0.5,
+100065,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Pomperowcz-possessio,,Gregorius,Bosak,,,,0.5,,,63,195,0.5,
+100066,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Belecz-castrum,,Bernardus,Turoczy,,,,9,,,63,195,9,ad portionem Bernardi Turoczy
+100067,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Belecz,,Gabriel,Thwroczy,,,,4,,,63,195,4,portio
+100068,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Belecz,,,,,Župnik (plebanus),,1,,,63,195,1,
+100069,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Pethrwssocz-possessio,,Petrus,Arras,,,,0.5,,,63,195,0.5,
+100070,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Pethrwssocz,,Fabianus,Mokrwschyak,,,,0.5,,,63,195,0.5,
+100071,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Kordwssowcz-possessio,,Nicolaus,Hozzwhegi,,Subvicecomes,,0.5,,,63,195,0,Subvicecomes est et nimium pauper. Habuit magnas fatigas in administratione taxe et ideo non solvit.
+100072,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zlayna-possessio,,Ladislaus,,,,,1,,,63,195,1,
+100073,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Ladyzlawcz-possessio,,Nicolaus,Kys,,,,0.5,,,63,195,0.5,
+100074,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,"Rathkowcz, Geremcher-possessio",,Wolffgangus,Bwssanych,,,,2,,,63,195,,No payment footnote; the page's exacti total implies 2 fl paid.
+100075,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Scherbyncz-possessio,,Gasparus,Boynychych,,,,1,,,63,195,1,
+100076,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Osthercz-castrum,,Stephanus,Bradach,,,Petrus,20,,,63,195,20,ad portionem Stephani et Petri Bradach
+100077,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Osthercz,,Johannes,Berze,,,,10,,,63,195,10,portio
+100078,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Osthercz,,Petrus,Kastellanffy,,,,10,,,63,195,10,portio
+100079,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zotezka,,Johannes,Forchych,,Vicebanus,,2,,,63,195,0,vicebanus semper liber fuit a taxa regia.
+100080,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zotezka,,Ambrosius,,,Litteratus,,1,,,63,195,1,portio
+100081,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zotezka,,Wolffgangus,Botthka,,,,0.5,,,63,195,0.5,portio
+100082,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zotezka,,Georgius,Homzky,,,,3,,,63,195,3,portio
+100083,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zotezka,,Georgius,Myhanowych,,,,1,,,63,195,1,portio
+100084,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zotezka,,Moises,Homzky,,,,3,,,63,195,3,portio
+100085,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Zlatar-possessio,,Blasius,Aranyassy,,,,7,,,63,195,7,
+100086,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Lobor-castrum,,Simon,Keglewych,,,,10,,,63,195,10,ad portionem Simonis Keglewych
+100087,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Lobor,,Matheus (Mathias),Keglewych,,,Petrus,20,,Domini,63,195,20,portio dominorum Matthei et Petri Keglewych
+100088,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Borkowcz-possessio,,Melchior,Fodroczy,,,,1,,,63,195,1,
+100089,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Borkowcz,,Veronica,,,,,1,,Domina,63,195,1,
+100090,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Lepaglawa,,,,,Eremiti (Fratres heremitae),,24,,,63,195,0,Cenobium fratrum heremitarum. Extant literae obligatoriae vicarii et vult solvere in brevi.
+100091,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Benkowcz,,Gasparus,Drwskoczy,,Notarius sedis comitatus Varasdiensis,cum fratribus,1,,,63,196,0,Notarius sedis comitatus Varasdiensis et nult solvere
+100092,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Thrakostian-castrum,,Johannes,Gywlay,,,,90,,Dominus,63,196,90,
+100093,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Thrakostian,,,,,Župnik (plebanus),,1,,,63,196,1,
+100094,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Bela-castrum,,Benedictus,Pethew,,Vicecomes,,25,,,63,196,0,cum suis pertinentiis ad portionem Benedicti Pethew. Vicecomes est et ideo nult solvere quoniam vicecomites huius comitatus numquam solverunt taxam regiam.
+100095,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Bedekowych,Bela,,Ladislaus,Pethew,,,,27,,,63,196,27,portio
+100096,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wynnycze-castrum,,Johannes,Gywlay,,,,130,,Dominus,63,196,130,
+100097,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Chalyncz-possessio,,Ladislaus,Pezery,,,,1,,,63,196,1,
+100098,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Czargowcz-possessio,,Thomas,Bosnych,,,,1.5,,,63,196,1.5,
+100099,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Czargowcz,,Georgius,Madaraz,,Judex nobilium,,1,,,63,196,0,Iudex nobilium est et liber a taxa regia et ideo nult solvere
+100100,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Babyncz-possessio,,Gasparus,Olah,,,,1,,,63,196,1,
+100101,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wolyncz-possessio,,Felicianus,Spychko,,,,0.5,,,63,196,0.5,
+100102,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wolyncz,,Paulus,Horwath,,,,0.5,,,63,196,0.5,portio
+100103,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Krysowlyan-possessio,,Christophorus,Wragowych,,,,2,,,63,196,2,
+100104,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Krysowlyan,,Ladislaus,Wragowych,,,Petrus,2,,,63,196,2,portio
+100105,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Krysowlyan,,Gasparus,Wragowych,,,,2.5,,,63,196,2.5,portio
+100106,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Krysowlyan,,Johannes,Pethrychewych,,"Vicemagister prothonotarii regni, exactor",,2,,,63,196,0,portio. Vicemagister prothonotarii regni et exactor praesentis taxae et alioquin liber a taxa Regia.
+100107,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Marchan-possessio,,Georgius,Spyranecz,,,,1,,,63,196,1,
+100108,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Korenyak,,Michael,Thakaro,,,,0.5,,,63,196,0.5,
+100109,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Maryassowcz-castellum,,Ladislaus,Wragowych,,,Petrus,2,,,63,196,2,
+100110,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Maryassowcz,,Gasparus,Wragowych,,,,2.5,,,63,196,2.5,portio
+100111,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Maryassowcz,,Johannes,Pethrychewych,,"Vicemagister prothonotarii regni, exactor",,2,,,63,196,0,portio. Exactor et vicemagister prothonotarii regni Sclavoniae et alioquin liber a taxa.
+100112,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Drwskowcz,,Gasparus,Drwskoczy,,Notarius sedis comitatus Varasdiensis,,2,,,63,196,0,"Notarius sedis est comitatus Warasdiensis, dicit se non obligari taxa regia."
+100113,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Drwskowcz,,Andreas,Drwskoczy,,,Gabriel,1.5,,,63,196,1.5,portio
+100114,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Jwrkethyncz-castellum,,Petrus,Rathkay,,,,7,,,63,196,7,
+100115,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Bwdyzlawcz,,Franciscus,Perhath,,,,0.5,,,63,196,0.5,
+100116,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz-possessio,,Johannes,Herkffy,,,,2,,,63,196,2,
+100117,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Vitus,Bwdor,,,,1,,,63,196,1,portio
+100118,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Adamus,Herkffy,,,,1,,,63,196,1,portio
+100119,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Gregorius,Myndzenthy,,,,0.5,,,63,196,0.5,portio
+100120,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Petrus,Patachych,,,,1,,,63,196,1,portio
+100121,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Wolffgangus,Dwdych,,,,1,,,63,196,1,portio
+100122,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Christophorus,Hatasych,,,,1,,,63,196,1,portio
+100123,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Franciscus,Dragach,,,,1,,,63,197,1,portio
+100124,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Christophorus,Palffy,,Judex nobilium,,0.5,,,63,197,0,"portio. Judex nobilium est et dicit, quod judices nobilium Regni Sclavoniae nunquam solvunt taxam."
+100125,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Ladislaus,Gereczy,,,,1.5,,,63,197,1.5,
+100126,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,Conradus,Eisenpartth,,,,1,,,63,197,1,
+100127,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Wydowcz,,,,,Župnik (plebanus),,0.5,,,63,197,0.5,
+100128,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Zamlacha-possessio,,,Batthyany,,,,12,,Dominus,63,197,12,
+100129,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,"Nedelyancz, Gayancz-possessio",,Sigismundus,Palffy,,,,5,,,63,197,5,
+100130,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Welkowcz-possessio,,,Herkffy,,,,4,,Nobiles,63,197,4,nobilium Herkffy
+100131,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Belethyncz-possessio,,,Bathyany,,,,1,,Dominus,63,197,1,
+100132,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,Obres,,,Batthyany,,,,2,,Dominus,63,197,2,eiusdem domini Batthyany
+100133,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,"Jarnocz, Berethyncz-possessio",,Georgius,Bekowych,,,Franciscus,2,,,63,197,2,
+100134,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,"Jarnocz, Berethyncz",,Gasparus,Drwskoczy,,Notarius sedis comitatus Varasdiensis,,0.5,,,63,197,0,portio. Notarius sedis et semper liber a taxa regia fuit.
+100135,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,"Jarnocz, Berethyncz",,Johannes,Forchych,,Vicebanus,,1,,,63,197,0,Vicebanus est et nult solvere quia vicebani regni numquam solvere taxam regiam.
+100136,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Christophorus Palffy,"Jarnocz, Berethyncz",,Georgius,Homzky,,,,1,,,63,197,1,portio
+100137,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Marthynyancz,,Emericus,Hasady,,,,6,,,63,197,6,insula
+100138,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Insula,,Georgius,Madaraz,,Judex nobilium,,2,,,63,197,0,Judex nobilium est non vult solvere quia judices nobilium Regni Sclavoniae semper liberi fuerunt a taxa Regia.
+100139,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Insula,,Nicolaus,Madaraz,,,,1,,,63,197,1,portio
+100140,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Insula,,Johannes,More de Zwhodol,,,,1,,,63,197,1,
+100141,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Insula,,Stephanus,Drenowczy,,,,0.5,,,63,197,0.5,portio
+100142,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Insula,,Michael,Samoczy,,,,5,,,63,197,5,
+100143,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Insula,,Georgius,Samoczy,,,,1,,,63,197,1,portio
+100144,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Steffancz,,Bernardus,Thwroczy,,,Gabriel,6,,,63,197,6,insula
+100145,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Ceperlyncz,,,,,Kaptol zagrebački (Capitulum Zagrabiense),,1,,,63,197,0,fn.: exempta pro hoc anno
+100146,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zenthberthalam,,,,,Varasd-civitas,,8,,,63,197,8,insula
+100147,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Thharnowcz,,,,,Varasd-arx,,7,,,63,197,7,
+100148,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Kochan-possessio,,,,,Varasd-arx,,6,,,63,197,6,eiusdem arcis
+100149,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zbelyo-possessio,,Thomas,Byssey,,,,0.5,,,63,197,0.5,
+100150,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zbelyo,,Christophorus,Palffy,,Judex nobilium,,1.5,,,63,197,0,portio. Judex nobilium est et ideo non vult solvere quia non tenetur.
+100151,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zbelyo,,Georgius,Swppanych,,,,1,,,63,197,,portio. No payment footnote; the page's exacti total implies 1 fl paid.
+100152,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zbelyo,,Conradus,Eisenpartth,,,,0.5,,,63,197,0.5,portio
+100153,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Knegyncz-possessio,,,,,Varasd-civitas,,6,,,63,198,6,
+100154,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Thoplycza,,,,,Kaptol zagrebački (Capitulum Zagrabiense),,20,,,63,198,0,Thoplycza therme. fn.: exempta pro hoc anno
+100155,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Sabacz-possessio,,Sigismundus,Palffy,,,,4,,,63,198,4,villa noviter erecta
+100156,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zrachyncz-possessio,,,,,Varasd-civitas,,3,,,63,198,3,noviter erecta
+100157,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Byskwpcz,,,,,Biskup zagrebački (Episcopus Zagrabiensis),,6,,,63,198,6,
+100158,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Zrepycher,,,,,Varasd-civitas,,2,,,63,198,2,insula; villa noviter erecta
+100159,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Varasdiensis-civitas,,,,,,,800,,,63,198,200,Civitas Warasdiensis fumi 800. Promisit et reliquos in brevi administrare. fn.: solvit fl. 200. The editors note that the town's hearths are left out of the page and county totals.
+100160,1566,Dica-1 forinta,Varaždinska županija (Comitatus Varasdiensis),Georgius Madaraz,Varasdiensis-civitas,,,,,Plebanus et prebendarius,,1.5,,,63,198,1.5,Ibidem plebani cum prebendario

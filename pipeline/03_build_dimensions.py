@@ -8,7 +8,8 @@ import csv
 import os
 from collections import Counter, defaultdict
 
-from common import CLEAN_DIR, CLEAN_ROWS_CSV, ensure_dirs, load_place_splits
+from common import (CLEAN_DIR, CLEAN_ROWS_CSV, SUPPLEMENT_FIRST_ROW,
+                    ensure_dirs, load_place_splits)
 from glosses import (INSTITUTION_GLOSS, SETTLEMENT_TYPE_GLOSS, STATUS_GLOSS,
                      TITLE_GLOSS)
 
@@ -54,25 +55,32 @@ def main():
     # --- places (toponym within a county; modern name consolidated) ---------
     modern_by_place = defaultdict(Counter)
     uncertain_by_place = defaultdict(bool)
-    place_keys = set()
+    place_keys, sheet_keys = set(), set()
     for r in rows:
         if not r["place_historical"]:
             continue
         k = (r["place_historical"], r["county_name_hr"], r["comitatus_latin"])
         place_keys.add(k)
+        if int(r["source_row"]) < SUPPLEMENT_FIRST_ROW:
+            sheet_keys.add(k)
         if r["modern_place"]:
             modern_by_place[k][r["modern_place"]] += 1
         if r["modern_uncertain"] == "1" or (r["modern_place"] == "" and
                                             r["modern_uncertain"] == "1"):
             uncertain_by_place[k] = True
     # Places created by data/manual/place_splits.csv are numbered after all
-    # others, in file order, so a split never shifts an existing place_id
+    # others, in file order, and places named only in the Popisi supplement
+    # after those, so neither ever shifts an existing place_id
     # (place_overrides.csv is keyed on place_id).
     split_order = list(dict.fromkeys(load_place_splits().values()))
     rank = {n: i for i, n in enumerate(split_order)}
-    place_keys = (sorted(k for k in place_keys if k[0] not in rank) +
+    supp_only = {k for k in place_keys
+                 if k not in sheet_keys and k[0] not in rank}
+    place_keys = (sorted(k for k in place_keys
+                         if k[0] not in rank and k not in supp_only) +
                   sorted((k for k in place_keys if k[0] in rank),
-                         key=lambda k: (rank[k[0]], k)))
+                         key=lambda k: (rank[k[0]], k)) +
+                  sorted(supp_only))
     place_id = {k: i + 1 for i, k in enumerate(place_keys)}
     place_rows = []
     for k in place_keys:

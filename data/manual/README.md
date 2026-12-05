@@ -138,3 +138,58 @@ Curator notes shown in the map popup (`web/build_web.py`). Columns:
 `source_row` (the entry the note belongs to) and `note` (plain text). The note
 is attached to that entry's place in that entry's census year; the build stops
 if a `source_row` has no entry.
+
+## `popisi_supplement.csv`
+
+Tax lists that the spreadsheet leaves out (its `NEDOSTAJE` rows), transcribed
+from the Popisi edition (Adamček & Kampuš). `pipeline/common.py:load_raw_rows`
+adds them after the spreadsheet rows, so steps 02 to 05 and `validate.py` treat
+them like any other source row.
+
+- The first 15 columns are the same as `data/raw/tax_lists_raw.csv`, filled in
+  the compilers' style:
+  - the holder's name is in the nominative;
+  - "Castrum X" becomes `X-castrum`;
+  - a deserted hearth has `taxable_raw` 0 and `abandoned_raw` `deserta N`;
+  - a town's flat tax goes in a `(taxa N fl)` name.
+- `source_row` starts at 100001 and runs in page order. It never collides with
+  a spreadsheet row.
+- `modern_place_raw` is left empty. A spelling the spreadsheet already has in
+  the same county joins that place. A new spelling is numbered after every
+  other place (see `03_build_dimensions.py`), so existing `place_id`s do not
+  move, and it stays red until it is placed with `place_overrides.csv`.
+- Extra columns are kept for checking but not loaded:
+  - `popisi_doc` and `popisi_page` (printed page);
+  - `paid_fl`, the "solvit fl." footnote, left empty where the edition prints
+    none;
+  - `note`, the list's own Latin remark, verbatim, or a transcriber's remark.
+
+Done so far: doc 63, the 1566 Varaždin county list (pp. 193–198), 160 rows.
+Its hearths add up to the printed sums of all four processus (518½, 321,
+203½ and 90½). The paid amounts add up to the county total of 956½ fl. The
+town of Varaždin's 800 hearths are listed but kept out of the printed totals,
+as the edition notes. Still to do: 1517, docs 32 and 33 (Križevci,
+pp. 89–97) and doc 36 (Varaždin, pp. 105–112).
+
+## `value_corrections.csv`
+
+Fixes typing slips in the spreadsheet, checked against the printed Popisi
+edition. The raw CSV stays an exact copy of the spreadsheet.
+`pipeline/common.py:load_raw_rows` applies the fixes before cleaning.
+
+Columns:
+
+| Column | Holds |
+|---|---|
+| `source_row` | The spreadsheet row being fixed |
+| `field` | A column name of `tax_lists_raw.csv` |
+| `raw_value` | The value the spreadsheet has |
+| `corrected` | The value printed in the book |
+| `evidence` | The Popisi page that shows it |
+
+The build stops if a row or field does not exist. It also stops if the raw
+value no longer equals `raw_value`, so that a stale fix is never applied
+silently.
+
+First batch: 12 hearth counts entered as "1.2" where the book prints 1½ (the
+1567 and 1568 lists, pp. 200–216).

@@ -10,8 +10,8 @@ import csv
 import re
 import sys
 
-from common import (CLEAN_ROWS_CSV, PARSE_ISSUES_CSV, RAW_CSV, ensure_dirs,
-                    load_place_splits, norm_ws)
+from common import (CLEAN_ROWS_CSV, PARSE_ISSUES_CSV, ensure_dirs,
+                    load_place_splits, load_raw_rows, norm_ws)
 
 # --- county aliases: repair malformed source values (name -> name, latin) ---
 # The source has one row reading only "Zagrebčka" (truncated, no Latin gloss),
@@ -170,8 +170,7 @@ def parse_abandoned(raw, source_row):
 
 def main():
     ensure_dirs()
-    with open(RAW_CSV, encoding="utf-8") as fh:
-        rows = list(csv.DictReader(fh))
+    rows = load_raw_rows()  # spreadsheet rows + Popisi supplement
     splits = load_place_splits()
     kept, moved_from = set(), {}  # place keys (as 03 numbers them)
 

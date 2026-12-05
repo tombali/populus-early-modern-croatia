@@ -3935,3 +3935,16 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3934,Willyo (okolica Pištana),1,1587,manual,1
 3935,Zenthgergh (okolica Bačevac),1,1871,manual,1
 3936,Myndzenth (okolica Duhovi),1,1872,manual,1
+3937,Bwdaweolgh,2,1873,singleton,0
+3938,Ceperlyncz,2,1874,singleton,0
+3939,Gwbassocz,2,1875,singleton,0
+3940,"Jarnocz, Berethyncz",2,1876,singleton,0
+3941,Naghthabor,2,1055,modern,0
+3942,"Rathkowcz, Geremcher",2,1316,modern,0
+3943,Scherbyncz,2,1877,singleton,0
+3944,Thharnowcz,2,1460,modern,0
+3945,Thrakostian,2,1507,modern,0
+3946,"Zabok, Gubassewo",2,1629,modern,0
+3947,Zenthberthalam,2,261,modern,0
+3948,Zlayna,2,1878,singleton,0
+3949,Zrepycher,2,1879,singleton,0

@@ -23,6 +23,12 @@ RAW_CSV = os.path.join(RAW_DIR, "tax_lists_raw.csv")
 CLEAN_ROWS_CSV = os.path.join(INTERIM_DIR, "clean_rows.csv")
 PARSE_ISSUES_CSV = os.path.join(INTERIM_DIR, "parse_issues.csv")
 PLACE_SPLITS_CSV = os.path.join(ROOT, "data", "manual", "place_splits.csv")
+# Lists the spreadsheet leaves out, transcribed from the Popisi edition itself.
+SUPPLEMENT_CSV = os.path.join(ROOT, "data", "manual", "popisi_supplement.csv")
+SUPPLEMENT_FIRST_ROW = 100001   # supplement source_rows start here
+# Spreadsheet values corrected against the Popisi edition (typing slips).
+VALUE_CORRECTIONS_CSV = os.path.join(ROOT, "data", "manual",
+                                     "value_corrections.csv")
 
 # Column order of the raw dump (source col 14 is empty and dropped).
 RAW_HEADERS = [
@@ -42,6 +48,44 @@ RAW_HEADERS = [
     "abandoned_raw",       # col 12
     "title_raw",           # col 13
 ]
+
+
+def load_raw_rows():
+    """-> the spreadsheet rows, then data/manual/popisi_supplement.csv, with
+    data/manual/value_corrections.csv applied.
+
+    The supplement holds lists the spreadsheet skips (its NEDOSTAJE rows),
+    transcribed from the Popisi edition. Its source_rows start at
+    SUPPLEMENT_FIRST_ROW, so they never collide with spreadsheet rows; its
+    extra columns (popisi_doc, popisi_page, paid_fl, note) are dropped here.
+    """
+    import csv
+    with open(RAW_CSV, encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    if os.path.exists(SUPPLEMENT_CSV):
+        with open(SUPPLEMENT_CSV, encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if int(r["source_row"]) < SUPPLEMENT_FIRST_ROW:
+                    raise SystemExit(f"popisi_supplement.csv: source_row "
+                                     f"{r['source_row']} < {SUPPLEMENT_FIRST_ROW}")
+                rows.append({k: r[k] for k in RAW_HEADERS})
+    if os.path.exists(VALUE_CORRECTIONS_CSV):
+        by_row = {r["source_row"]: r for r in rows}
+        with open(VALUE_CORRECTIONS_CSV, encoding="utf-8") as fh:
+            for c in csv.DictReader(fh):
+                r = by_row.get(c["source_row"])
+                if r is None or c["field"] not in RAW_HEADERS[1:]:
+                    raise SystemExit(f"value_corrections.csv: no source_row "
+                                     f"{c['source_row']} / field {c['field']}")
+                # The raw value must still be what the file says it fixes, so a
+                # changed spreadsheet never gets a stale correction silently.
+                if r[c["field"]].strip() != c["raw_value"].strip():
+                    raise SystemExit(
+                        f"value_corrections.csv: source_row {c['source_row']} "
+                        f"{c['field']} is {r[c['field']]!r}, expected "
+                        f"{c['raw_value']!r}")
+                r[c["field"]] = c["corrected"]
+    return rows
 
 
 def load_place_splits():

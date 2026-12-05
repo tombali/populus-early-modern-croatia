@@ -9,7 +9,7 @@ import os
 import sqlite3
 import sys
 
-from common import CLEAN_ROWS_CSV, DB_DIR, RAW_CSV
+from common import CLEAN_ROWS_CSV, DB_DIR, RAW_CSV, load_raw_rows
 
 DB_PATH = os.path.join(DB_DIR, "tax_lists.sqlite")
 
@@ -42,8 +42,7 @@ def main():
         print(f"  [{status}] {label}{('  — ' + detail) if detail else ''}")
 
     # --- row reconciliation -------------------------------------------------
-    with open(RAW_CSV, encoding="utf-8") as fh:
-        raw_rows = list(csv.DictReader(fh))
+    raw_rows = load_raw_rows()  # spreadsheet rows + Popisi supplement
     n_raw = len(raw_rows)
     n_fact = cur.execute("SELECT COUNT(*) FROM tax_entries").fetchone()[0]
     check("fact rows == raw rows", n_fact == n_raw, f"{n_fact} vs {n_raw}")
