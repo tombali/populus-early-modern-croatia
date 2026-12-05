@@ -176,22 +176,41 @@
   document.body.appendChild(pop);
   function closePopup(){pop.hidden=true;}
   const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  // A marker may stand for several places pinned at exactly the same
+  // coordinates (e.g. a parish priest's holding listed apart from the estate,
+  // upper/lower parts of a village, or old villages now one place): they are
+  // drawn as ONE marker sized by their sum, and the popup lists each of them.
+  const multi=r=>r.members&&r.members.length>1;
+  function titleOf(r){
+    if(!multi(r))return r.p.name;
+    const n=r.members.map(m=>m.p.name);
+    return n.length<=3?n.join(" · "):`${n[0]} and ${n.length-1} more`;
+  }
+  const sharedModern=r=>!multi(r)?r.p.modern
+    :(new Set(r.members.map(m=>m.p.modern)).size===1?r.p.modern:"");
   function popupHtml(r,tier,year){
-    const p=r.p;
-    const note=((DATA.notes||{})[year]||{})[p.id];
+    const p=r.p, notes=(DATA.notes||{})[year]||{};
+    const mods=sharedModern(r);
     const loc=p.tier===2
       ? `<div class="pc">No coordinates — placed near the county town</div>`
       : `<div class="pc">Coordinates ${(+p.lat).toFixed(4)}, ${(+p.lon).toFixed(4)}</div>`;
+    const mem=multi(r)?r.members:[r];
+    const noteHtml=mem.filter(m=>notes[m.p.id]).map(m=>`<div class="pn">`
+      +(multi(r)?`<b>${esc(m.p.name)}:</b> `:"")+`${esc(notes[m.p.id])}</div>`).join("");
+    const list=!multi(r)?"":`<div class="ps"><div class="ps-h">${r.members.length} entries at this spot</div>`
+      +r.members.map(m=>`<div class="ps-r"><span>${esc(m.p.name)}`
+        +(!mods&&m.p.modern?` <span class="ps-m">= ${esc(m.p.modern)}</span>`:"")
+        +`</span><b>${fmt(m.tax)}</b></div>`).join("")+`</div>`;
     return `<button class="popup-x" type="button" aria-label="Close">×</button>`
-      +`<div class="pt">${p.name}</div>`
-      +(p.modern?`<div class="pm">= ${p.modern}</div>`:"")
+      +`<div class="pt">${esc(titleOf(r))}</div>`
+      +(mods?`<div class="pm">= ${mods}</div>`:"")
       +`<div class="pr">${DATA.counties[p.cty].name} county · ${year}</div>`
       +`<div class="pr">Taxable <b>${fmt(r.tax)}</b> selišta`
         +(r.ab>0?` · abandoned <b>${fmt(r.ab)}</b>`:"")+`</div>`
-      +loc
+      +list+loc
       +`<div class="pc"><span class="dot" style="background:var(--${TIER[tier].k})">`
       +`</span>${TIER[tier].label}</div>`
-      +(note?`<div class="pn">${esc(note)}</div>`:"");
+      +noteHtml;
   }
   function showPopup(r,tier,year,ev){
     pop.innerHTML=popupHtml(r,tier,year);
@@ -239,7 +258,8 @@
     return off?{x:bx+off.dx,y:by+off.dy}:{x:bx,y:by};
   }
   function tipHtml(r,tier,year){
-    return `<b>${r.p.name}</b>`+(r.p.modern?` <span class="m">= ${r.p.modern}</span>`:"")
+    const mods=sharedModern(r);
+    return `<b>${esc(titleOf(r))}</b>`+(mods?` <span class="m">= ${mods}</span>`:"")
       +`<br>${DATA.counties[r.p.cty].name} county · ${year}`
       +`<br>taxable <b>${fmt(r.tax)}</b> selišta`
       +(r.ab>0?` · abandoned ${fmt(r.ab)}`:"")
@@ -285,8 +305,17 @@
     const sc=vb.w/MW;   // 1 at zoom-out, shrinks with zoom to hold screen size
     // fallback (red) cloud behind, then yellow, then confident green on top;
     // within a tier largest first so small ones stay clickable.
-    const all=(DATA.burden[curYear]||[]).map(e=>({p:byId[e[0]],tax:e[1],ab:e[2]}))
+    const raw=(DATA.burden[curYear]||[]).map(e=>({p:byId[e[0]],tax:e[1],ab:e[2]}))
       .filter(r=>r.p&&!hiddenCounties.has(r.p.cty));
+    // merge places of one tier pinned at exactly the same coordinates
+    const groups=new Map(), all=[];
+    raw.forEach(r=>{
+      if(r.p.tier===2){all.push(r);return;}
+      const k=coordKey(r.p)+"|"+r.p.tier;
+      let g=groups.get(k);
+      if(!g){g={p:r.p,tax:0,ab:0,members:[]};groups.set(k,g);all.push(g);}
+      g.members.push(r); g.tax+=r.tax; g.ab+=r.ab;});
+    groups.forEach(g=>{g.members.sort((a,b)=>b.tax-a.tax);g.p=g.members[0].p;});
     const layout=buildClusterLayout(all);
     const opac=[.82,.82,.5];
     [2,1,0].forEach(tier=>{
@@ -304,7 +333,7 @@
           const t=el("text",{x:v.x,y:v.y-rOf(r.tax)*sc-3*sc,
             class:"place-label","text-anchor":"middle",
             "font-size":(LABEL_SIZE*sc).toFixed(2)});
-          t.textContent=r.p.name;
+          t.textContent=titleOf(r);
           markersG.appendChild(t);
         }});});
   }

@@ -72,6 +72,15 @@ day, and what is open next.
   It is one file, `web/img/hero-agram.jpg`; the left fade and the dark-theme
   shading are now done in `web/css/home.css`. The full scan is not in
   git, so keep a copy in `sources/` if a re-crop is needed.
+- **Map: one dot per spot.** Places of the same colour (tier) pinned at
+  exactly the same coordinates are now drawn as one marker, sized by their
+  summed selišta. The popup lists every entry, and each note is prefixed
+  with its place name. This is display only; the data is unchanged.
+  It found 83 stacked spots among identified places. Many are a parish
+  priest's holding entered apart from the estate; others are
+  upper/lower parts of a village, or old villages now one place.
+  Example: Hlebine 1507, where Ztrwga (estate) 90 + Ztruga (plebanus) 4
+  = 94. Its two notes are in `data/manual/map_notes.csv`.
 
 ### Open / next
 - 21 places from the 1517 lists are still red: no convincing
