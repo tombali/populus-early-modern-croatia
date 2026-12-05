@@ -12,7 +12,7 @@
     color-mix(in srgb,var(--plane) 45%,transparent) 50%,
     transparent 75%);
   --hero-shade:linear-gradient(transparent,transparent);
-  background-image:var(--hero-veil),var(--hero-shade),url("../img/hero-agram.jpg");
+  background-image:var(--hero-veil),var(--hero-shade),url("../img/hero-agram.jpg?v=2");
   background-size:cover;background-position:center}
 :root[data-theme="dark"] .hero{
   --hero-shade:linear-gradient(rgb(0 0 0/.38),rgb(0 0 0/.38))}
