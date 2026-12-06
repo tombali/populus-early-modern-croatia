@@ -145,6 +145,13 @@ Curator notes shown in the map popup (`web/build_web.py`). Columns:
 is attached to that entry's place in that entry's census year; the build stops
 if a `source_row` has no entry.
 
+## `year_notes.csv`
+
+`year,note`: a notice shown above the map when that year is selected. Use it
+for things that affect a whole year, such as missing or duplicated lists, a
+mix of tax types, or comparison lists rather than a census. `web/build_web.py`
+stops if the year is not on the map. Cite the Popisi document and page.
+
 ## `popisi_supplement.csv`
 
 Tax lists that the spreadsheet leaves out (its `NEDOSTAJE` rows), transcribed

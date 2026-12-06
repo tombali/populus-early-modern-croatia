@@ -19,10 +19,21 @@ TEMPLATE = os.path.join(ROOT, "web", "template.html")
 OUT = os.path.join(ROOT, "web", "map.html")
 
 SKIP_YEARS = (1578, 1675)          # single-row transcription typos
-# A list whose year note carries this word is a second record of a census
-# already on the map (e.g. Popisi doc 37 = doc 36, 1517 Varaždin): it stays in
-# the database but is left out of the map, so nothing is counted twice.
-DUPLICATE_MARK = "duplikat"
+# Lists kept in the database but left off the map (markers, popups and
+# trends), each with why: an SQL condition on census_campaigns AS c. The
+# year notices in data/manual/year_notes.csv tell the map's readers.
+MAP_EXCLUDE = [
+    # a second record of a census already on the map (Popisi doc 37 = doc 36,
+    # 1517 Varaždin), so nothing is counted twice
+    "c.year_note LIKE '%duplikat%'",
+    # 1567 Zagreb: hearths listed in 1566 that could not be found in 1567
+    # (Popisi doc 67) — not part of the 1567 tax base
+    "c.year_note LIKE '1567 nedostaju%'",
+    # 1553 Zagreb: the dimnica (hearth tax) list, parallel to the dica list of
+    # the same places; the map shows the dica, as in every other year
+    "(c.year = 1553 AND c.tax_type = 'dimnica')",
+]
+EXCLUDED = "(" + " OR ".join(MAP_EXCLUDE) + ")"
 
 # county_id -> short label, modern capital [lat, lon], and categorical colors
 # (reference palette slots 1-4; color follows the entity, not its rank).
@@ -139,8 +150,8 @@ def build():
           AND entry_id NOT IN (
               SELECT e.entry_id FROM tax_entries e
               JOIN census_campaigns c ON c.campaign_id = e.campaign_id
-              WHERE c.year_note LIKE '%' || :dup || '%')
-        GROUP BY year, authority_id""", {"dup": DUPLICATE_MARK}):
+              WHERE """ + EXCLUDED + """)
+        GROUP BY year, authority_id"""):
         if r["year"] in SKIP_YEARS:
             continue
         burden.setdefault(str(r["year"]), []).append(
@@ -169,8 +180,8 @@ def build():
         JOIN tax_entries e ON e.entry_id = a.entry_id
         JOIN census_campaigns c ON c.campaign_id = e.campaign_id
         WHERE a.year IS NOT NULL AND a.authority_id IS NOT NULL
-          AND COALESCE(c.year_note, '') NOT LIKE '%' || :dup || '%'
-        ORDER BY a.source_row""", {"dup": DUPLICATE_MARK}):
+          AND NOT COALESCE(""" + EXCLUDED + """, 0)
+        ORDER BY a.source_row"""):
         if r["year"] in SKIP_YEARS:
             continue
         key = (str(r["year"]), str(r["id"]))
@@ -206,8 +217,8 @@ def build():
         FROM tax_entries e
         JOIN census_campaigns c ON c.campaign_id = e.campaign_id
         WHERE c.year IS NOT NULL AND e.county_id IS NOT NULL
-          AND COALESCE(c.year_note, '') NOT LIKE '%' || :dup || '%'
-        GROUP BY c.year, e.county_id""", {"dup": DUPLICATE_MARK}):
+          AND NOT COALESCE(""" + EXCLUDED + """, 0)
+        GROUP BY c.year, e.county_id"""):
         if r["year"] in SKIP_YEARS:
             continue
         trends.setdefault(str(r["cty"]), []).append(
@@ -227,6 +238,17 @@ def build():
                     raise SystemExit(f"map_notes.csv: source_row "
                                      f"{n['source_row']} has no entry")
                 notes.setdefault(str(r["year"]), {})[str(r["authority_id"])] = n["note"]
+
+    # --- notices for a whole year (data/manual/year_notes.csv) -------------
+    year_notes = {}
+    yn_path = os.path.join(ROOT, "data", "manual", "year_notes.csv")
+    if os.path.exists(yn_path):
+        import csv
+        with open(yn_path, encoding="utf-8") as fh:
+            for n in csv.DictReader(fh):
+                if n["year"] not in burden:
+                    raise SystemExit(f"year_notes.csv: no map year {n['year']}")
+                year_notes[n["year"]] = n["note"]
 
     years = sorted({int(y) for y in burden})
     con.close()
@@ -248,6 +270,7 @@ def build():
         "tierCounts": tier_counts,
         "notes": notes,
         "detail": detail,
+        "yearNotes": year_notes,
         "geo": geo,
     }
 

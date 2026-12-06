@@ -19,11 +19,21 @@ day, and what is open next.
   deaths, by the Turks, plague …) and the abandoned count.
 - Both are built in `web/build_web.py` (`DATA.detail`). map.html grew from
   238 to 299 KB. The data itself is unchanged.
+- **Year notices:** new `data/manual/year_notes.csv`, shown as a banner
+  above the map for 1500, 1517, 1553, 1566, 1567, 1568 and 1570.
+  The 1567 and 1568 wording was checked against Popisi pp. 205–209 and
+  216–217.
+- **Lists left off the map** (`MAP_EXCLUDE` in `web/build_web.py`; still in
+  the database):
+  - doc 37 (duplicate 1517 Varaždin count), as before;
+  - 1567 Zagreb doc 67: hearths of 1566 not found in 1567. 1567 Zagreb now
+    shows only doc 68 (466, the new hearths; the county total was 2,318);
+  - 1553 Zagreb dimnica list: it was added on top of the dica list for the
+    same places. 1553 Zagreb is now 2,745 (dica only).
 
 ### Open / next
 - Other popup ideas, not done yet:
-  - year notices for 1517 Varaždin (doc 37 left off the map), 1566/1567
-    gaps, 1570 "dodatno prema 1567" and the 1553 dica/dimnica mix;
+  - trace the source of the 1570 "dodatno prema 1567" entries in Popisi;
   - flags for inferred (*) values, the 1.2 → 1.5 corrections and the
     Popisi-transcribed rows;
   - the reasons behind approximate (FUZZY) pins and manual splits.

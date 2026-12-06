@@ -301,6 +301,8 @@
     // markers go in their own <g> so a zoom can resize them (keeping their
     // on-screen size constant) without rebuilding the static borders/rivers.
     curYear=year;
+    const yn=$("year-note"), ynt=(DATA.yearNotes||{})[year];
+    yn.hidden=!ynt; yn.innerHTML=ynt?`<b>${year}:</b> ${esc(ynt)}`:"";
     markersG=el("g",{}); svg.appendChild(markersG);
     drawMarkers();
   }
