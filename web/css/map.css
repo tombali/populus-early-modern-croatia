@@ -85,6 +85,8 @@ svg{width:100%;height:auto;display:block;touch-action:none}
 .popup .ps-r{display:flex;justify-content:space-between;gap:10px;line-height:1.45}
 .popup .ps-r b{font-weight:600;font-variant-numeric:tabular-nums}
 .popup .ps-m{color:var(--ink2)}
+.popup .ps-h2{display:block;color:var(--ink2);font-size:11.5px}
+.popup .pa{margin-top:6px}
 .popup-x{position:absolute;top:6px;right:6px;width:22px;height:22px;padding:0;
   border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;
   cursor:pointer;border-radius:4px}

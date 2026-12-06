@@ -190,6 +190,7 @@
     :(new Set(r.members.map(m=>m.p.modern)).size===1?r.p.modern:"");
   function popupHtml(r,tier,year){
     const p=r.p, notes=(DATA.notes||{})[year]||{};
+    const det=(DATA.detail||{})[year]||{};
     const mods=sharedModern(r);
     const loc=p.tier===2
       ? `<div class="pc">No coordinates — placed near the county town</div>`
@@ -198,16 +199,25 @@
     const noteHtml=mem.filter(m=>notes[m.p.id]).map(m=>`<div class="pn">`
       +(multi(r)?`<b>${esc(m.p.name)}:</b> `:"")+`${esc(notes[m.p.id])}</div>`).join("");
     const list=!multi(r)?"":`<div class="ps"><div class="ps-h">${r.members.length} entries at this spot</div>`
-      +r.members.map(m=>`<div class="ps-r"><span>${esc(m.p.name)}`
+      +r.members.map(m=>{const h=(det[m.p.id]||{}).h;
+        return `<div class="ps-r"><span>${esc(m.p.name)}`
         +(!mods&&m.p.modern?` <span class="ps-m">= ${esc(m.p.modern)}</span>`:"")
-        +`</span><b>${fmt(m.tax)}</b></div>`).join("")+`</div>`;
+        +(h?`<span class="ps-h2">${esc(h)}</span>`:"")
+        +`</span><b>${fmt(m.tax)}</b></div>`;}).join("")+`</div>`;
+    // why selišta were abandoned: the list's own (Latin) words + a gloss
+    const st=mem.flatMap(m=>((det[m.p.id]||{}).s||[]).map(x=>[m,...x]));
+    const stHtml=!st.length?"":`<div class="pa"><div class="ps-h">Abandoned, as the list records it</div>`
+      +st.map(([m,t,g,n])=>`<div class="ps-r"><span>`
+        +(multi(r)?`${esc(m.p.name)}: `:"")+`<i>${esc(t)}</i>`
+        +(g?`<span class="ps-h2">${esc(g)}</span>`:"")
+        +`</span><b>${n?fmt(n):""}</b></div>`).join("")+`</div>`;
     return `<button class="popup-x" type="button" aria-label="Close">×</button>`
       +`<div class="pt">${esc(titleOf(r))}</div>`
       +(mods?`<div class="pm">= ${mods}</div>`:"")
       +`<div class="pr">${DATA.counties[p.cty].name} county · ${year}</div>`
       +`<div class="pr">Taxable <b>${fmt(r.tax)}</b> selišta`
         +(r.ab>0?` · abandoned <b>${fmt(r.ab)}</b>`:"")+`</div>`
-      +list+loc
+      +list+stHtml+loc
       +`<div class="pc"><span class="dot" style="background:var(--${TIER[tier].k})">`
       +`</span>${TIER[tier].label}</div>`
       +noteHtml;

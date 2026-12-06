@@ -7,6 +7,29 @@ day, and what is open next.
 
 ---
 
+## 2026-12-06 (Sun): map popup details
+
+### Done
+- **Holders at merged spots:** each entry in "N entries at this spot" shows
+  who holds it: an institution by its Latin name (e.g. *plebanus*), else
+  the person, with the two largest and "+N more". It appears only when
+  places at that spot have entries in the same year.
+- **Why selišta were abandoned:** popups list the list's own status words
+  (e.g. *combusti fumi*), with a keyword gloss (burned, deserted, through
+  deaths, by the Turks, plague …) and the abandoned count.
+- Both are built in `web/build_web.py` (`DATA.detail`). map.html grew from
+  238 to 299 KB. The data itself is unchanged.
+
+### Open / next
+- Other popup ideas, not done yet:
+  - year notices for 1517 Varaždin (doc 37 left off the map), 1566/1567
+    gaps, 1570 "dodatno prema 1567" and the 1553 dica/dimnica mix;
+  - flags for inferred (*) values, the 1.2 → 1.5 corrections and the
+    Popisi-transcribed rows;
+  - the reasons behind approximate (FUZZY) pins and manual splits.
+
+---
+
 ## 2026-12-05 (Sat): the missing Popisi lists
 
 ### Done

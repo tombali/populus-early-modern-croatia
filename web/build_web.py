@@ -10,6 +10,7 @@ import csv  # noqa: F401  (kept for parity; not required)
 import json
 import math
 import os
+import re
 import sqlite3
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,6 +38,47 @@ COUNTIES = {
 }
 
 GOLDEN = math.pi * (3 - math.sqrt(5))   # phyllotaxis angle for fallback spread
+
+# English glosses for the Latin (and a few Croatian) words the lists use for
+# why selišta were abandoned. A status gets every gloss whose stem it contains;
+# the Latin text itself is always shown too.
+STATUS_GLOSSES = [
+    (("combust", "cumbust", "spaljen"), "burned"),
+    (("desert", "desolat", "deolat"), "deserted"),
+    (("mort",), "through deaths"),
+    (("pauper",), "impoverished"),
+    (("thurc", "turc"), "by the Turks"),
+    (("walach",), "by the Vlachs"),
+    (("hostes",), "by the enemy"),
+    (("gentes", "homines", "marchion"), "by a lord's men"),
+    (("pest",), "plague"),
+    (("famem",), "famine"),
+    (("aque",), "flood"),
+    (("depredation",), "plundered"),
+    (("libert",), "freed"),
+    (("novi",), "new settlers"),
+    (("servitor", "curiis"), "given to nobles' servants or manors"),
+    (("migration",), "moved to the nobility"),
+    (("relaxat",), "relieved of the tax"),
+]
+
+
+def gloss_status(text):
+    t = text.lower()
+    out = [g for stems, g in STATUS_GLOSSES if any(x in t for x in stems)]
+    return ", ".join(dict.fromkeys(out))
+
+
+def holder_label(inst, status, first, surname):
+    """Short label for who holds an entry: an institution's Latin name if it
+    has one in brackets (Župnik (plebanus) -> plebanus), else the person."""
+    if inst:
+        m = re.search(r"\(([^)]*)\)", inst)
+        return m.group(1) if m else re.sub(r"\s*-.*$", "", inst)
+    name = " ".join(x for x in (first, surname) if x)
+    if status and name:
+        return f"{status} {name}"
+    return name or status or ""
 
 
 def build():
@@ -104,6 +146,56 @@ def build():
         burden.setdefault(str(r["year"]), []).append(
             [r["id"], r["taxable"] or 0, r["abandoned"] or 0])
 
+    # --- per-entry detail shown in the popup --------------------------------
+    # s: why selišta were abandoned (Latin status, English gloss, count) for
+    #    every place-year that records a status;
+    # h: who holds the entries, only for places that share their exact
+    #    coordinates and tier with another place (the map draws those as one
+    #    marker, and the holder tells the entries apart, e.g. estate vs
+    #    parish priest).
+    spot = {}
+    for p in places:
+        if p[6] != 2:
+            spot.setdefault((p[4], p[5], p[6]), []).append(p[0])
+    shared = {i for ids in spot.values() if len(ids) > 1 for i in ids}
+    holders, statuses = {}, {}
+    for r in cur.execute("""
+        SELECT a.year, a.authority_id AS id, f.taxable_selista AS tax,
+               f.abandoned_selista AS ab, f.abandoned_status AS st,
+               f.institution_canonical AS inst,
+               f.family_status_canonical AS fam, f.first_name, f.surname
+        FROM v_entries_authority a
+        JOIN v_entries_full f ON f.entry_id = a.entry_id
+        JOIN tax_entries e ON e.entry_id = a.entry_id
+        JOIN census_campaigns c ON c.campaign_id = e.campaign_id
+        WHERE a.year IS NOT NULL AND a.authority_id IS NOT NULL
+          AND COALESCE(c.year_note, '') NOT LIKE '%' || :dup || '%'
+        ORDER BY a.source_row""", {"dup": DUPLICATE_MARK}):
+        if r["year"] in SKIP_YEARS:
+            continue
+        key = (str(r["year"]), str(r["id"]))
+        if r["id"] in shared:
+            lab = holder_label(r["inst"], r["fam"], r["first_name"], r["surname"])
+            if lab:
+                h = holders.setdefault(key, {})
+                h[lab] = h.get(lab, 0) + (r["tax"] or 0)
+        if (r["st"] or "").strip() and r["st"].strip().lower() != "sve":
+            st = statuses.setdefault(key, {})
+            st[r["st"]] = st.get(r["st"], 0) + (r["ab"] or 0)
+    detail = {}
+    spot_of = {i: k for k, ids in spot.items() for i in ids}
+    present = {(y, str(e[0])) for y, rows in burden.items() for e in rows}
+    for (y, i), h in holders.items():
+        # only where another place at the same spot also has entries this year
+        if not any((y, str(j)) in present for j in spot[spot_of[int(i)]] if str(j) != i):
+            continue
+        labs = sorted(h, key=lambda k: -h[k])
+        txt = ", ".join(labs[:2]) + (f" +{len(labs) - 2} more" if len(labs) > 2 else "")
+        detail.setdefault(y, {}).setdefault(i, {})["h"] = txt
+    for (y, i), st in statuses.items():
+        detail.setdefault(y, {}).setdefault(i, {})["s"] = [
+            [t, gloss_status(t), round(n, 1)] for t, n in st.items()]
+
     # --- county trends over time -----------------------------------------
     trends = {}
     for r in cur.execute("""
@@ -155,6 +247,7 @@ def build():
         "trends": trends,
         "tierCounts": tier_counts,
         "notes": notes,
+        "detail": detail,
         "geo": geo,
     }
 
