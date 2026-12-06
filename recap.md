@@ -327,6 +327,8 @@ day, and what is open next.
 - Commits: `ea93020`, `a3b7248`, `b0d44d4` (all pushed).
 - Tabs sit on the title row; legend counts removed in the Abandoned view;
   1566 year note (Varaždin doc 63) removed from `year_notes.csv`.
+- Legend counts are back on both tabs, now for the active year only
+  (tiers on Taxable selišta, causes on Abandoned selišta).
 
 ### State at end of day
 - Database: 12,799 tax entries, of which 1,007 come from the supplement.

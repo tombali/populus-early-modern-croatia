@@ -396,6 +396,7 @@
     // markers go in their own <g> so a zoom can resize them (keeping their
     // on-screen size constant) without rebuilding the static borders/rivers.
     curYear=year;
+    mapLegend();
     updateCountyToggles(year);
     const yn=$("year-note"), ynt=(DATA.yearNotes||{})[year];
     yn.hidden=!ynt; yn.innerHTML=ynt?`<b>${year}:</b> ${esc(ynt)}`:"";
@@ -451,7 +452,10 @@
         }});});
   }
   function mapLegend(){
-    const tc=DATA.tierCounts;
+    // counts are for the active year only
+    const rows=curYear==null?[]:rowsOf(curYear).filter(r=>r.p);
+    const tc=[0,1,2].map(t=>rows.filter(r=>r.p.tier===t).length);
+    const sc={};CATS.forEach(c=>sc[c]=rows.filter(r=>r.cats&&r.cats.includes(c)).length);
     const shapes=[4,1,2,3].map(c=>
       `<span style="color:var(--ink2)">${SHAPEGLYPH[c]}</span>&nbsp;${DATA.counties[c].name}`)
       .join("&nbsp;&nbsp;");
@@ -459,7 +463,8 @@
     // otherwise every marker is a circle, so the county key is dropped.
     if(view==="status"){
       $("map-legend").innerHTML=CATS.map(c=>
-        `<span class="item glyph-key">${glyphSvg(c)}${CAT_LABEL[c]}</span>`).join("")
+        `<span class="item glyph-key">${glyphSvg(c)}${CAT_LABEL[c]} `
+        +`<span class="m">(${sc[c]})</span></span>`).join("")
         +TIER.map(t=>`<span class="item"><span class="dot" style="background:var(--${t.k})"></span>`
         +`<span class="m">${t.label}</span></span>`).join("")
         +`<span class="item"><span class="m">size = abandoned selišta</span></span>`;
