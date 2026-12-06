@@ -39,6 +39,11 @@
   mapSvg.setAttribute("viewBox",`0 0 ${MW} ${MH}`);
   const px=lon=>((lon-lonMin)*kx)/geoW*MW;
   const py=lat=>(latMax-lat)/geoH*MH;
+  // The whole area the map can ever show (W, S, E, N). The terrain image, the
+  // modern borders and the rivers all cover it (web/fetch_terrain.py EXTENT,
+  // web/fetch_geo.py WORLD); the view never leaves it.
+  const WORLD=[13.0,44.2,20.4,47.5];
+  const WB={x0:px(WORLD[0]),x1:px(WORLD[2]),y0:py(WORLD[3]),y1:py(WORLD[1])};
 
   // ---- scale bar ---------------------------------------------------------
   // geoW/MW is "kx-adjusted" degrees per viewBox unit; that adjustment (kx =
@@ -71,12 +76,37 @@
   addEventListener("resize",updateScale);
 
   // ---- pan / zoom (viewBox) --------------------------------------------
-  const vb0={x:0,y:0,w:MW,h:MH};
+  // vb0 = the most zoomed-out view: the counties' frame, widened (or heightened)
+  // to the map box's shape, and shrunk if that would reach past WORLD. The
+  // viewBox always has the box's shape, and panning stays inside vb0, so no
+  // empty space beyond the terrain and borders can ever come into view.
+  function computeVB0(){
+    const r=mapSvg.getBoundingClientRect();
+    const ar=(r.height||MH)/(r.width||MW);
+    let w=MW,h=MH;
+    if(h/w<ar)h=w*ar;else w=h/ar;
+    const f=Math.min(1,(WB.x1-WB.x0)/w,(WB.y1-WB.y0)/h); w*=f; h*=f;
+    const x=Math.min(Math.max(MW/2-w/2,WB.x0),WB.x1-w);
+    const y=Math.min(Math.max(MH/2-h/2,WB.y0),WB.y1-h);
+    return {x,y,w,h};
+  }
+  let vb0=computeVB0();
   let vb={...vb0};
   const MIN_Z=1, MAX_Z=32;
+  function clampVB(){
+    vb.x=Math.min(Math.max(vb.x,vb0.x),vb0.x+vb0.w-vb.w);
+    vb.y=Math.min(Math.max(vb.y,vb0.y),vb0.y+vb0.h-vb.h);}
   function applyVB(){
+    clampVB();
     mapSvg.setAttribute("viewBox",`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
     updateScale();}
+  addEventListener("resize",()=>{
+    // keep the centre and zoom level, in the box's new shape
+    const cx=vb.x+vb.w/2, cy=vb.y+vb.h/2, z=vb0.w/vb.w;
+    vb0=computeVB0();
+    vb.w=vb0.w/z; vb.h=vb0.h/z; vb.x=cx-vb.w/2; vb.y=cy-vb.h/2;
+    applyVB();
+    if(typeof drawMarkers==="function")drawMarkers();});
   function zoomAt(factor,cx,cy){
     const nx=vb.x+cx*vb.w, ny=vb.y+cy*vb.h;
     const nw=Math.min(Math.max(vb.w/factor,vb0.w/MAX_Z),vb0.w/MIN_Z);
@@ -135,7 +165,11 @@
   // place-name labels above markers: off by default, toggled by #labels-toggle.
   // Font size is *sc (like marker radii) so labels stay a constant screen size
   // at every zoom instead of growing with the viewBox magnification.
+  // The marker-size slider scales them too, by sqrt(msizeMult): gentler.
   let showLabels=false;
+  // shaded relief layer (web/img/terrain.png, covering WORLD); off by
+  // default, toggled by #terrain-toggle
+  let showTerrain=false;
   const LABEL_SIZE=11;
 
   const SVGNS="http://www.w3.org/2000/svg";
@@ -284,8 +318,23 @@
   function drawMap(year){
     if(typeof closePopup==="function")closePopup();
     const svg=mapSvg; svg.textContent="";
-    // county borders (context), then rivers, then everything else on top
-    (DATA.geo.counties||[]).forEach(c=>
+    // shaded relief (web/fetch_terrain.py) at the bottom, then county borders
+    // (context), then rivers, then everything else on top. The image is a
+    // plain lon/lat grid, so its corners alone place it in this projection.
+    if(showTerrain){const T=WORLD;
+      svg.appendChild(el("image",{href:"img/terrain.png?v=2",class:"terrain",
+        x:px(T[0]),y:py(T[3]),width:px(T[2])-px(T[0]),height:py(T[1])-py(T[3]),
+        preserveAspectRatio:"none"}));}
+    // modern county and country borders (context), then rivers
+    const B=DATA.geo.borders;
+    (DATA.geo.coast||[]).forEach(l=>
+      svg.appendChild(el("path",{d:linePath(l),class:"coast"})));
+    if(B){
+      B.counties.forEach(c=>c.lines.forEach(l=>
+        svg.appendChild(el("path",{d:linePath(l),class:"border"}))));
+      B.countries.forEach(c=>c.lines.forEach(l=>
+        svg.appendChild(el("path",{d:linePath(l),class:"country"}))));
+    }else(DATA.geo.counties||[]).forEach(c=>
       c.rings.forEach(r=>svg.appendChild(el("path",{d:ringPath(r),class:"border"}))));
     (DATA.geo.rivers||[]).forEach(rv=>rv.lines.forEach(l=>
       svg.appendChild(el("path",{d:linePath(l),class:"river"}))));
@@ -301,6 +350,7 @@
     // markers go in their own <g> so a zoom can resize them (keeping their
     // on-screen size constant) without rebuilding the static borders/rivers.
     curYear=year;
+    updateCountyToggles(year);
     const yn=$("year-note"), ynt=(DATA.yearNotes||{})[year];
     yn.hidden=!ynt; yn.innerHTML=ynt?`<b>${year}:</b> ${esc(ynt)}`:"";
     markersG=el("g",{}); svg.appendChild(markersG);
@@ -308,13 +358,13 @@
   }
   // Markers keep a CONSTANT on-screen size at every zoom: the map (borders,
   // rivers, spacing) grows as you zoom, but a marker's radius is scaled by
-  // vb.w/MW (= 1/zoom), which cancels the SVG's viewBox magnification, so each
+  // vb.w/vb0.w (= 1/zoom), which cancels the SVG's viewBox magnification, so each
   // marker stays exactly the pixel size it has when fully zoomed out.
   let curYear=null, markersG=null;
   function drawMarkers(){
     if(!markersG||curYear==null)return;
     markersG.textContent="";
-    const sc=vb.w/MW;   // 1 at zoom-out, shrinks with zoom to hold screen size
+    const sc=vb.w/vb0.w;   // 1 at zoom-out, shrinks with zoom to hold screen size
     // fallback (red) cloud behind, then yellow, then confident green on top;
     // within a tier largest first so small ones stay clickable.
     const raw=(DATA.burden[curYear]||[]).map(e=>({p:byId[e[0]],tax:e[1],ab:e[2]}))
@@ -344,7 +394,7 @@
         if(showLabels){
           const t=el("text",{x:v.x,y:v.y-rOf(r.tax)*sc-3*sc,
             class:"place-label","text-anchor":"middle",
-            "font-size":(LABEL_SIZE*sc).toFixed(2)});
+            "font-size":(LABEL_SIZE*Math.sqrt(msizeMult)*sc).toFixed(2)});
           t.textContent=titleOf(r);
           markersG.appendChild(t);
         }});});
@@ -380,6 +430,11 @@
     if(typeof drawMarkers==="function")drawMarkers();   // radius reads msizeMult live
   };
 
+  // ---- terrain toggle (off by default; the image loads on first use) -------
+  const terrainToggle=$("terrain-toggle");
+  if(terrainToggle)terrainToggle.onchange=()=>{
+    showTerrain=terrainToggle.checked; sync();};
+
   // ---- place-label toggle -------------------------------------------------
   const labelsToggle=$("labels-toggle");
   if(labelsToggle)labelsToggle.onchange=()=>{
@@ -400,6 +455,18 @@
       if(b.checked)hiddenCounties.delete(id);else hiddenCounties.add(id);
       sync();
     }));
+
+  // a county with no entries in the selected year: its toggle is greyed out
+  // and disabled (its checked state is kept for the years that do have data)
+  function updateCountyToggles(year){
+    const has=new Set((DATA.burden[year]||[]).map(e=>byId[e[0]]&&byId[e[0]].cty));
+    layerPanel.querySelectorAll("input[data-id]").forEach(b=>{
+      const off=!has.has(+b.dataset.id);
+      b.disabled=off;
+      b.parentElement.classList.toggle("off",off);
+      b.parentElement.title=off?`No list for this county in ${year}`:"";
+    });
+  }
 
   // slider + play
   const sl=$("slider"); sl.max=DATA.years.length-1;

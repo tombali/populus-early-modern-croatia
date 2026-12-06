@@ -30,6 +30,28 @@ day, and what is open next.
     shows only doc 68 (466, the new hearths; the county total was 2,318);
   - 1553 Zagreb dimnica list: it was added on top of the dica list for the
     same places. 1553 Zagreb is now 2,745 (dica only).
+- **Map subtitle:** "Taxable *selišta* in Zagreb, Križevci, Varaždin and
+  Virovitica counties by year". Year notices sit below the legend.
+- **County toggles:** a county with no data in the selected year is greyed
+  out and its checkbox disabled.
+- **Terrain layer (off by default):** a "Terrain" checkbox shows shaded
+  relief, `web/img/terrain.png` (325 KB), made by the new
+  `web/fetch_terrain.py` from the public AWS terrain tiles (z9, cached in
+  `sources/terrain_tiles/`, not in git).
+- **Modern borders and map extent:** `web/fetch_geo.py --borders` adds
+  all 21 Croatian counties and the borders of HR, SI, HU, BA, RS, AT and IT
+  to `web/geo.json`, clipped to a fixed extent (13.0–20.4 E,
+  44.2–47.5 N, `WORLD` in `js/map.js`). Rivers are fetched over the same
+  extent. At max zoom-out the view fills the box's shape inside that extent,
+  so terrain and borders reach the edges; panning is clamped to it.
+  Marker sizes are relative to the zoomed-out view (`vb.w/vb0.w`).
+- **Coastline:** the country borders run out into territorial waters, so
+  the sea coast was invisible. `web/fetch_geo.py --coast` adds the OSM
+  coastline (`natural=coastline`, islets under ~1 km dropped) as
+  `geo.coast`, drawn in the river colour. map.html is now 429 KB.
+- **Place labels follow the marker-size slider,** by the square root of
+  its value (1× → 11, 2× → 15.6, 5× → 24.6 units), so they grow more gently
+  than the markers.
 
 ### Open / next
 - Other popup ideas, not done yet:
