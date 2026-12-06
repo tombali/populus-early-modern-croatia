@@ -98,7 +98,7 @@ svg{width:100%;height:auto;display:block;touch-action:none}
   stroke-linecap:round;stroke-linejoin:round}
 
 /* notice about the selected year (data/manual/year_notes.csv) */
-.year-note{margin:10px 0 0;padding:8px 12px;border-left:3px solid var(--accent);
+.year-note{margin:10px 0 0;padding:8px 12px;
   background:var(--surface);color:var(--ink2);font-size:13px;line-height:1.5;border-radius:4px}
 .year-note[hidden]{display:none}
 .year-note b{color:var(--ink);font-weight:600}
