@@ -10,6 +10,16 @@ day, and what is open next.
 ## 2026-12-06 (Sun): map popup details
 
 ### Done
+- **Status tab on the map:** map.html now has two tabs beside the title,
+  "Taxable selišta" (as before) and "Abandoned selišta" (`#status` in the URL). Status shows
+  why selišta were abandoned, one glyph per cause: flame (burned), crossed
+  sabres (Turks/enemy), cross (deaths), broken house (deserted), X (abandoned,
+  no cause given). Glyph size = abandoned selišta; ring colour = confidence
+  tier. The slider switches to the 17 years that have status data.
+  Classifier `status_cats` in `web/build_web.py`; data in `DATA.status`,
+  `statusYears`, `statusCounts`. 571 place-years (b 23, t 8, d 45, s 156,
+  x 387). Logic in `web/js/map.js` (`view`, `rowsOf`, `glyphMarker`,
+  `buildSlider`, `setView`).
 - **Holders at merged spots:** each entry in "N entries at this spot" shows
   who holds it: an institution by its Latin name (e.g. *plebanus*), else
   the person, with the two largest and "+N more". It appears only when
@@ -315,6 +325,8 @@ day, and what is open next.
   - Rows spelled "vayvodatus" are now hidden from the map, like
     "wayvodatus".
 - Commits: `ea93020`, `a3b7248`, `b0d44d4` (all pushed).
+- Tabs sit on the title row; legend counts removed in the Abandoned view;
+  1566 year note (Varaždin doc 63) removed from `year_notes.csv`.
 
 ### State at end of day
 - Database: 12,799 tax entries, of which 1,007 come from the supplement.

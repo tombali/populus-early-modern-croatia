@@ -150,6 +150,34 @@
 
   const hiddenCounties=new Set();
 
+  // ---- views: "selista" (taxable selišta, circles) or "status" (why selišta
+  // were abandoned, one glyph per cause) -------------------------------------
+  let view=location.hash==="#status"?"status":"selista";
+  const CATS=["b","t","d","s","x"];
+  const CAT_LABEL={b:"Burned",t:"Turks / enemy",d:"Deaths",s:"Deserted",
+    x:"Abandoned, no cause given"};
+  const catColor=c=>({b:"#e8590c",t:"#a35bd1",d:cssv("--ink"),s:"#b08a4a",
+    x:cssv("--muted")})[c];
+  function glyphMarkup(c){
+    const C=catColor(c);
+    return {
+      b:`<path fill="${C}" d="M0,-1 C.25,-.55 .85,-.2 .75,.4 C.65,.9 .25,1 0,1 C-.35,1 -.85,.8 -.75,.25 C-.7,-.1 -.35,-.2 -.3,-.65 C-.1,-.5 0,-.75 0,-1Z"/>`,
+      t:`<g fill="none" stroke="${C}" stroke-width=".26" stroke-linecap="round"><path d="M-.85,.85 Q-.1,-.1 .85,-.85"/><path d="M.85,.85 Q.1,-.1 -.85,-.85"/><path d="M-.9,.4 L-.4,.9"/><path d="M.9,.4 L.4,.9"/></g>`,
+      d:`<path fill="${C}" d="M-.2,-1 h.4 v.6 h.6 v.4 h-.6 v1 h-.4 v-1 h-.6 v-.4 h.6z"/>`,
+      s:`<g fill="none" stroke="${C}" stroke-width=".24" stroke-linejoin="round"><path d="M-.9,-.05 L0,-.9 L.9,-.05"/><path d="M-.65,.1 V.9 H-.15 M.15,.9 H.65 V.1"/></g>`,
+      x:`<path fill="none" stroke="${C}" stroke-width=".28" stroke-linecap="round" d="M-.7,-.7 L.7,.7 M.7,-.7 L-.7,.7"/>`
+    }[c];
+  }
+  const glyphSvg=c=>`<svg viewBox="-1.1 -1.1 2.2 2.2" aria-hidden="true">${glyphMarkup(c)}</svg>`;
+  // rows for the current view: {p, tax, ab, cats?}
+  const rowsOf=year=>{
+    if(view==="selista")
+      return (DATA.burden[year]||[]).map(e=>({p:byId[e[0]],tax:e[1],ab:e[2]}));
+    const tax={}; (DATA.burden[year]||[]).forEach(e=>tax[e[0]]=e[1]);
+    return (DATA.status[year]||[]).map(e=>({p:byId[e[0]],tax:tax[e[0]]||0,
+      ab:e[1]||0,cats:e[2]}));
+  };
+
   // ---- map size scale --------------------------------------------------
   let maxTax=1;
   Object.values(DATA.burden).forEach(a=>a.forEach(e=>maxTax=Math.max(maxTax,e[1])));
@@ -162,6 +190,10 @@
   let msizeMult=1;
   const rBase=t=>1.8+16*Math.sqrt(Math.max(t,SIZE_FLOOR))/Math.sqrt(maxTax);
   const rOf=t=>rBase(t)*msizeMult;
+  // status glyphs are sized by the number of abandoned selišta
+  const sBase=n=>5+1.5*Math.sqrt(Math.min(n,80));
+  const radBase=r=>view==="status"?sBase(r.ab):rBase(r.tax);
+  const rad=r=>radBase(r)*msizeMult;
   // place-name labels above markers: off by default, toggled by #labels-toggle.
   // Font size is *sc (like marker radii) so labels stay a constant screen size
   // at every zoom instead of growing with the viewBox magnification.
@@ -199,6 +231,22 @@
       return el("polygon",Object.assign({points:
         `${x},${y-R} ${x+R*.866},${y+R*.5} ${x-R*.866},${y+R*.5}`},a));}
     return el("circle",Object.assign({cx:x,cy:y,r},a));
+  }
+  // status glyph: a disc ringed in the confidence-tier colour, the main cause
+  // inside, and a small badge for a second cause
+  function glyphMarker(cats,x,y,r,tierCol,op){
+    const g=el("g",{class:"marker glyph",opacity:op});
+    g.appendChild(el("circle",{cx:x,cy:y,r,fill:cssv("--surface"),stroke:tierCol,
+      "stroke-width":2,"vector-effect":"non-scaling-stroke"}));
+    const put=(c,cx,cy,k)=>{const q=el("g",{transform:
+      `translate(${cx} ${cy}) scale(${k})`});q.innerHTML=glyphMarkup(c);g.appendChild(q);};
+    put(cats[0],x,y,r*.66);
+    if(cats[1]){
+      g.appendChild(el("circle",{cx:x+r*.72,cy:y+r*.72,r:r*.42,
+        fill:cssv("--surface"),stroke:tierCol,"stroke-width":1,
+        "vector-effect":"non-scaling-stroke"}));
+      put(cats[1],x+r*.72,y+r*.72,r*.28);}
+    return g;
   }
   function showTip(html,ev){tip.innerHTML=html;tip.style.opacity=1;
     const x=ev.clientX,y=ev.clientY,w=tip.offsetWidth,h=tip.offsetHeight;
@@ -248,13 +296,15 @@
         +(multi(r)?`${esc(m.p.name)}: `:"")+`<i>${esc(t)}</i>`
         +(g?`<span class="ps-h2">${esc(g)}</span>`:"")
         +`</span><b>${n?fmt(n):""}</b></div>`).join("")+`</div>`;
+    const cz=!r.cats?"":`<div class="pr">`+r.cats.map(c=>
+      `<span class="glyph-key">${glyphSvg(c)}${CAT_LABEL[c]}</span>`).join(" ")+`</div>`;
     return `<button class="popup-x" type="button" aria-label="Close">×</button>`
       +`<div class="pt">${esc(titleOf(r))}</div>`
       +(mods?`<div class="pm">= ${mods}</div>`:"")
       +`<div class="pr">${DATA.counties[p.cty].name} county · ${year}</div>`
       +`<div class="pr">Taxable <b>${fmt(r.tax)}</b> selišta`
         +(r.ab>0?` · abandoned <b>${fmt(r.ab)}</b>`:"")+`</div>`
-      +list+stHtml+loc
+      +cz+list+stHtml+loc
       +`<div class="pc"><span class="dot" style="background:var(--${TIER[tier].k})">`
       +`</span>${TIER[tier].label}</div>`
       +noteHtml;
@@ -289,7 +339,7 @@
       // rBase (NOT rOf) on purpose: cluster-spread positions must stay fixed
       // regardless of the marker-size slider, so it only changes size, never
       // where a marker sits.
-      const maxR=Math.max(...members.map(m=>rBase(m.tax)));
+      const maxR=Math.max(...members.map(radBase));
       const baseSep=maxR*.55, step=maxR*.35, n=members.length;
       const raw=members.map((_,i)=>{
         const rad=baseSep+step*Math.sqrt(i), ang=i*GOLDEN;
@@ -310,6 +360,7 @@
       +`<br>${DATA.counties[r.p.cty].name} county · ${year}`
       +`<br>taxable <b>${fmt(r.tax)}</b> selišta`
       +(r.ab>0?` · abandoned ${fmt(r.ab)}`:"")
+      +(r.cats?`<br>`+r.cats.map(c=>CAT_LABEL[c]).join(", "):"")
       +`<br><span class="m">${TIER[tier].label}</span>`;
   }
 
@@ -362,24 +413,29 @@
     const sc=vb.w/vb0.w;   // 1 at zoom-out, shrinks with zoom to hold screen size
     // fallback (red) cloud behind, then yellow, then confident green on top;
     // within a tier largest first so small ones stay clickable.
-    const raw=(DATA.burden[curYear]||[]).map(e=>({p:byId[e[0]],tax:e[1],ab:e[2]}))
-      .filter(r=>r.p&&!hiddenCounties.has(r.p.cty));
+    const raw=rowsOf(curYear).filter(r=>r.p&&!hiddenCounties.has(r.p.cty));
     // merge places of one tier pinned at exactly the same coordinates
     const groups=new Map(), all=[];
     raw.forEach(r=>{
       if(r.p.tier===2){all.push(r);return;}
       const k=coordKey(r.p)+"|"+r.p.tier;
       let g=groups.get(k);
-      if(!g){g={p:r.p,tax:0,ab:0,members:[]};groups.set(k,g);all.push(g);}
-      g.members.push(r); g.tax+=r.tax; g.ab+=r.ab;});
-    groups.forEach(g=>{g.members.sort((a,b)=>b.tax-a.tax);g.p=g.members[0].p;});
+      if(!g){g={p:r.p,tax:0,ab:0,members:[],cats:r.cats?[]:undefined};
+        groups.set(k,g);all.push(g);}
+      g.members.push(r); g.tax+=r.tax; g.ab+=r.ab;
+      if(r.cats)r.cats.forEach(c=>{if(!g.cats.includes(c))g.cats.push(c);});});
+    groups.forEach(g=>{g.members.sort((a,b)=>b.tax-a.tax);g.p=g.members[0].p;
+      if(g.cats)g.cats.sort((a,b)=>CATS.indexOf(a)-CATS.indexOf(b));});
+    all.forEach(r=>{if(r.cats&&r.p.tier===2)r.cats=r.cats.slice();});
     const layout=buildClusterLayout(all);
     const opac=[.82,.82,.5];
     [2,1,0].forEach(tier=>{
-      all.filter(r=>r.p.tier===tier).sort((a,b)=>b.tax-a.tax).forEach(r=>{
+      all.filter(r=>r.p.tier===tier).sort((a,b)=>radBase(b)-radBase(a)).forEach(r=>{
         const v=visPos(r,layout);
-        const c=marker(r.p.cty,v.x,v.y,rOf(r.tax)*sc,
-          cssv("--"+TIER[tier].k),opac[tier]);
+        const c=view==="status"
+          ? glyphMarker(r.cats,v.x,v.y,rad(r)*sc,cssv("--"+TIER[tier].k),tier===2?.6:1)
+          : marker(r.p.cty,v.x,v.y,rOf(r.tax)*sc,
+              cssv("--"+TIER[tier].k),opac[tier]);
         c.addEventListener("pointerenter",ev=>showTip(tipHtml(r,tier,curYear),ev));
         c.addEventListener("pointermove",ev=>showTip(tip.innerHTML,ev));
         c.addEventListener("pointerleave",hideTip);
@@ -387,7 +443,7 @@
           showPopup(r,tier,curYear,ev);});
         markersG.appendChild(c);
         if(showLabels){
-          const t=el("text",{x:v.x,y:v.y-rOf(r.tax)*sc-3*sc,
+          const t=el("text",{x:v.x,y:v.y-rad(r)*sc-3*sc,
             class:"place-label","text-anchor":"middle",
             "font-size":(LABEL_SIZE*Math.sqrt(msizeMult)*sc).toFixed(2)});
           t.textContent=titleOf(r);
@@ -401,6 +457,13 @@
       .join("&nbsp;&nbsp;");
     // shape glyphs are only accurate when DEBUG draws per-county shapes;
     // otherwise every marker is a circle, so the county key is dropped.
+    if(view==="status"){
+      $("map-legend").innerHTML=CATS.map(c=>
+        `<span class="item glyph-key">${glyphSvg(c)}${CAT_LABEL[c]}</span>`).join("")
+        +TIER.map(t=>`<span class="item"><span class="dot" style="background:var(--${t.k})"></span>`
+        +`<span class="m">${t.label}</span></span>`).join("")
+        +`<span class="item"><span class="m">size = abandoned selišta</span></span>`;
+      return;}
     $("map-legend").innerHTML=
       (DEBUG?`<span class="item"><span class="m">County:</span> ${shapes}</span>`:"")
       +TIER.map((t,i)=>
@@ -413,7 +476,8 @@
 
   // ---- controls --------------------------------------------------------
   function sync(){drawMap(cur());}
-  const cur=()=>DATA.years[+$("slider").value];
+  let yearsList=DATA.years;
+  const cur=()=>yearsList[+$("slider").value];
   $("theme").onclick=()=>{const d=!isDark();
     document.documentElement.setAttribute("data-theme",d?"dark":"light");
     $("theme").textContent=d?"Light":"Dark";sync();};
@@ -459,7 +523,7 @@
   // a county with no entries in the selected year: its toggle is greyed out
   // and disabled (its checked state is kept for the years that do have data)
   function updateCountyToggles(year){
-    const has=new Set((DATA.burden[year]||[]).map(e=>byId[e[0]]&&byId[e[0]].cty));
+    const has=new Set(rowsOf(year).map(r=>r.p&&r.p.cty));
     layerPanel.querySelectorAll("input[data-id]").forEach(b=>{
       const off=!has.has(+b.dataset.id);
       b.disabled=off;
@@ -468,21 +532,27 @@
     });
   }
 
-  // slider + play
-  const sl=$("slider"); sl.max=DATA.years.length-1;
-  sl.value=DATA.years.indexOf(1507)>=0?DATA.years.indexOf(1507):0;
-  // Year ticks under the track (clickable). Thumb inset ~7px each side.
+  // slider + play. Rebuilt when the tab changes: each view has its own years.
+  const sl=$("slider");
   const yearMarks=[];
   const yearsBox=$("slider-years");
-  const nYears=DATA.years.length;
-  DATA.years.forEach((y,i)=>{
-    const b=document.createElement("button");
-    b.type="button"; b.textContent=y; b.title=String(y);
-    b.style.left=nYears<=1?"50%":
-      `calc(${i/(nYears-1)} * (100% - 14px) + 7px)`;
-    b.onclick=()=>{sl.value=i;drawMap(cur());markYear();};
-    yearsBox.appendChild(b); yearMarks.push(b);
-  });
+  function buildSlider(target){
+    yearsList=view==="status"?DATA.statusYears:DATA.years;
+    const n=yearsList.length;
+    sl.max=n-1;
+    let best=0;
+    yearsList.forEach((y,i)=>{if(Math.abs(y-target)<Math.abs(yearsList[best]-target))best=i;});
+    sl.value=best;
+    yearsBox.textContent=""; yearMarks.length=0;
+    // Year ticks under the track (clickable). Thumb inset ~7px each side.
+    yearsList.forEach((y,i)=>{
+      const b=document.createElement("button");
+      b.type="button"; b.textContent=y; b.title=String(y);
+      b.style.left=n<=1?"50%":`calc(${i/(n-1)} * (100% - 14px) + 7px)`;
+      b.onclick=()=>{sl.value=i;drawMap(cur());markYear();};
+      yearsBox.appendChild(b); yearMarks.push(b);
+    });
+  }
   function markYear(){
     const i=+$("slider").value;
     yearMarks.forEach((b,j)=>b.setAttribute("aria-current",j===i?"true":"false"));
@@ -494,11 +564,25 @@
     if(timer){clearInterval(timer);timer=null;$("play").textContent="▶";return;}
     $("play").textContent="⏸";sync();
     timer=setInterval(()=>{
-      sl.value=(+sl.value+1)%DATA.years.length;onSlide();
-      if(+sl.value===DATA.years.length-1){clearInterval(timer);timer=null;
+      sl.value=(+sl.value+1)%yearsList.length;onSlide();
+      if(+sl.value===yearsList.length-1){clearInterval(timer);timer=null;
         $("play").textContent="▶";}},900);};
-  markYear();
 
-  mapLegend(); sync();
+  // ---- tabs -----------------------------------------------------------------
+  const SUB={selista:`Taxable <i>selišta</i> in Zagreb, Križevci, Varaždin and Virovitica counties by year`,
+    status:`Why <i>selišta</i> were abandoned (burned, deserted, deaths, Turks) in the same four counties, by year`};
+  function setView(v,first){
+    view=v;
+    $("tab-selista").setAttribute("aria-selected",v==="selista");
+    $("tab-status").setAttribute("aria-selected",v==="status");
+    $("sub").innerHTML=SUB[v];
+    closePopup();
+    buildSlider(first?1507:curYear||1507);
+    mapLegend(); sync(); markYear();
+    if(!first)history.replaceState(null,"",v==="status"?"#status":location.pathname+location.search);
+  }
+  $("tab-selista").onclick=()=>setView("selista");
+  $("tab-status").onclick=()=>setView("status");
+  setView(view,true);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change",sync);
 })();

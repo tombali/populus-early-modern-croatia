@@ -80,6 +80,28 @@ def gloss_status(text):
     return ", ".join(dict.fromkeys(out))
 
 
+# Status view: one category code per cause, in draw-priority order.
+# b burned, t Turks / enemy, d deaths, s deserted, x abandoned (no stated cause)
+STATUS_CATS = [
+    ("b", ("combust", "cumbust", "igne", "spaljen")),
+    ("t", ("thurc", "turc", "hostes")),
+    ("d", ("mort",)),
+    ("s", ("desert", "desolat", "deolat")),
+]
+NOT_ABANDONED = ("libert", "novi", "pauper")   # freed / new settlers / poor
+
+
+def status_cats(text, count):
+    """Cause codes for one entry, or [] if it is not an abandonment."""
+    t = (text or "").lower()
+    cats = [c for c, stems in STATUS_CATS if any(x in t for x in stems)]
+    if cats:
+        return cats
+    if t.strip() and t.strip() != "sve" and any(x in t for x in NOT_ABANDONED)             and not count:
+        return []
+    return ["x"] if (t.strip() and t.strip() != "sve") or count else []
+
+
 def holder_label(inst, status, first, surname):
     """Short label for who holds an entry: an institution's Latin name if it
     has one in brackets (Župnik (plebanus) -> plebanus), else the person."""
@@ -170,6 +192,7 @@ def build():
             spot.setdefault((p[4], p[5], p[6]), []).append(p[0])
     shared = {i for ids in spot.values() if len(ids) > 1 for i in ids}
     holders, statuses = {}, {}
+    status_rows = {}     # (year, authority) -> [count, set of cats]
     for r in cur.execute("""
         SELECT a.year, a.authority_id AS id, f.taxable_selista AS tax,
                f.abandoned_selista AS ab, f.abandoned_status AS st,
@@ -190,6 +213,11 @@ def build():
             if lab:
                 h = holders.setdefault(key, {})
                 h[lab] = h.get(lab, 0) + (r["tax"] or 0)
+        cats = status_cats(r["st"], r["ab"])
+        if cats:
+            sr = status_rows.setdefault(key, [0, set()])
+            sr[0] += r["ab"] or 0
+            sr[1].update(cats)
         if (r["st"] or "").strip() and r["st"].strip().lower() != "sve":
             st = statuses.setdefault(key, {})
             st[r["st"]] = st.get(r["st"], 0) + (r["ab"] or 0)
@@ -206,6 +234,23 @@ def build():
     for (y, i), st in statuses.items():
         detail.setdefault(y, {}).setdefault(i, {})["s"] = [
             [t, gloss_status(t), round(n, 1)] for t, n in st.items()]
+
+    # --- status view: causes of abandonment per place-year --------------------
+    order = [c for c, _ in STATUS_CATS] + ["x"]
+    status, status_counts = {}, {c: 0 for c in order}
+    for (y, i), (n, cs) in sorted(status_rows.items()):
+        cs = sorted(cs, key=order.index)
+        if len(cs) > 1 and "x" in cs:
+            cs.remove("x")        # a stated cause beats "no cause given"
+        status.setdefault(y, []).append([int(i), round(n, 1) or None, cs])
+        for c in cs:
+            status_counts[c] += 1
+    status_years = sorted(int(y) for y in status)
+    for y in status_years:
+        have = {str(e[0]) for e in burden.get(str(y), [])}
+        for e in status[str(y)]:   # detail so the popup lists the cause words
+            detail.setdefault(str(y), {}).setdefault(str(e[0]), {})
+        assert all(str(e[0]) in have for e in status[str(y)]), y
 
     # --- county trends over time -----------------------------------------
     trends = {}
@@ -265,6 +310,9 @@ def build():
         "counties": {str(k): v for k, v in COUNTIES.items()},
         "places": places,
         "years": years,
+        "status": status,
+        "statusYears": status_years,
+        "statusCounts": status_counts,
         "burden": burden,
         "trends": trends,
         "tierCounts": tier_counts,
@@ -284,6 +332,8 @@ def build():
     print(f"  places: {len(places)} "
           f"(green {tier_counts[0]}, yellow {tier_counts[1]}, "
           f"red {tier_counts[2]})")
+    print(f"  status: {sum(len(v) for v in status.values())} place-years in "
+          f"{len(status_years)} years; {status_counts}")
     print(f"  years: {len(years)} ({years[0]}-{years[-1]})")
     print(f"  wrote {OUT} ({os.path.getsize(OUT) // 1024} KB)")
 

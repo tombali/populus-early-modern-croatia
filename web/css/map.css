@@ -111,3 +111,12 @@ svg{width:100%;height:auto;display:block;touch-action:none}
 .terrain{opacity:.75;pointer-events:none}
 :root[data-theme="dark"] .terrain{opacity:.5}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .terrain{opacity:.5}}
+
+.tabs{display:flex;gap:4px;margin:6px 0 4px}
+.tab{padding:4px 14px;border-radius:999px;font-size:13px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--surface);
+  border-color:var(--ink)}
+.glyph-key{display:inline-flex;align-items:center;gap:5px}
+.glyph-key svg{width:18px;height:18px;overflow:visible}
+.title-row{display:flex;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.title-row .tabs{margin:0;padding-top:1px}
