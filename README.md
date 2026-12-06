@@ -9,8 +9,9 @@ clean, analysis-ready dataset:
 
 - **Live web visualization** - browse the data at
   **[tombali.github.io/populus-early-modern-croatia](https://tombali.github.io/populus-early-modern-croatia/)**, including
-  an interactive map of taxable *selišta* by place and year, and a sortable,
-  filterable, exportable browser over all 12,799 entries.
+  year-by-year maps (taxable and abandoned *selišta*, change, holders, density,
+  coverage), charts, and a sortable, filterable, exportable browser over all
+  12,799 entries.
 - **Ready-to-use SQLite database** - the fully built,
   queryable database is committed at **[`db/tax_lists.sqlite`](db/tax_lists.sqlite)**.
   Open it and start querying immediately - no build step required.
@@ -339,18 +340,33 @@ WHERE m.toponym LIKE '%Thewkowcz%';
 `index.html` is the landing page, linking to three interactive, database-built
 views:
 
-- **Maps** (`map.html`) - taxable *selišta* per place across the 23
-  campaigns; marker area = tax base, shape = county, colour = how confident
-  the location is; today's county borders and the Sava/Drava rivers are drawn
-  for context. Un-geocoded places are scattered around their county town.
-  Shows the county tax base collapsing across the century (Križevci ~18,000
-  in 1507 to under 100 by 1596). The map has six tabs: *Taxable selišta*,
-  *Abandoned selišta* (a glyph per cause: burned, Turks, deaths, deserted),
-  *Change* between two lists, *Holders* (church, crown, officials, towns,
-  lords; optional settlement-type badges), kernel *Density* and source
-  *Coverage*.
-- **Charts** (`charts.html`) - county trends and abandoned share, causes of
-  abandonment, holders and widows/heirs, and a data-quality view.
+- **Maps** (`map.html`) - six tabs, all driven by the year slider (or play
+  button) over the 23 campaigns, with today's county borders and the
+  Sava/Drava/Mura/Kupa rivers for context. Marker area = tax base; ring or fill
+  colour = how confident the location is (green / yellow / red; the **Show
+  certainty** checkbox turns this off and draws everything green).
+  Un-geocoded places are scattered around their county town.
+  - *Taxable selišta* - the taxable *selišta* of each place (the county tax
+    base collapses across the century: Križevci ~18,000 in 1507, under 100 by
+    1596).
+  - *Abandoned selišta* - places recorded as burned, Turk-ravaged, deserted
+    or depopulated by death, one glyph per cause.
+  - *Change* - gain or loss of taxable *selišta* between the slider year and a
+    year chosen in the options card (top right of the map).
+  - *Holders* - who held the *selišta*: one icon per holder group (parish
+    clergy, bishops, chapters, monastic orders, crown, officials, towns,
+    nobles); optional settlement-type badges (castle, market town, ...).
+  - *Density* - a smoothed 12 km kernel of taxable or abandoned *selišta*,
+    one scale for all years.
+  - *Coverage* - places listed in the chosen year, coloured by how many of
+    their county's lists they appear in.
+  Legends show counts for the active year; clicking a marker gives the
+  place's entries.
+- **Charts** (`charts.html`) - four tabs: *County trends* (taxable and
+  abandoned share by county), *Abandonment causes* (by year), *Holders &
+  widows* (holder groups, plus widow/heir/orphan households) and *Data
+  quality* (located places by confidence tier, and which county has a list in
+  which campaign).
 - **Browse** (`explorer.html`) - filter, sort and export all 12,799 entries.
 
 Rebuild the database-driven pages with `python web/build_web.py` and

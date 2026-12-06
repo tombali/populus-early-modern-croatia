@@ -3,8 +3,12 @@
 Interactive views of the tax-list data:
 
 - **Home** (`index.html`) — static landing page: what the project is, links to
-  the three views below. Hand-maintained, no build step.
-- **Maps** (`map.html`) — year-by-year maps with six tabs (taxable and abandoned selišta, change, holders, density, coverage) and a "Charts" group (`js/charts.js`) and a "Charts" group (`js/charts.js`); abandoned selišta are drawn as a glyph per cause
+  the three views below (Maps, Charts, Browse). Hand-maintained, no build step.
+- **Maps** (`map.html`) — year-by-year maps with six tabs: taxable selišta,
+  abandoned selišta (a glyph per cause), change between two lists, holders (an
+  icon per holder group), density and coverage.
+- **Charts** (`charts.html`) — four tabs of hand-rolled SVG charts (`js/charts.js`):
+  county trends, abandonment causes, holders & widows, data quality.
 - **Browse** (`explorer.html`) — filter and export all 12,799 entries from `v_entries_full`
 
 Static HTML with CSS/JS in `css/` and `js/`. Census data is inlined at rebuild
@@ -87,3 +91,15 @@ Deploy the whole `web/` folder (`index.html`, `map.html`, `charts.html`, `explor
   tiles).
 - Use the **year slider** (or ▶) to step through the 23 census campaigns; the
   theme button toggles light/dark.
+- **Tabs** (next to the title) switch the map; the slider's years follow the
+  tab (e.g. Abandoned selišta has only the 17 years with a status). Legends
+  show counts for the active year.
+- **Tab options** (Change: year to compare with; Holders: settlement-type
+  badges; Density: metric) sit in a card at the map's top right, left of the
+  zoom buttons.
+- **Holders** shows the largest holder group per place as an icon (cross =
+  parish clergy, mitre = bishops, columns = chapters, hooded figure = monastic
+  orders, crown, document = officials, tower = towns, shield = nobles; a small
+  grey dot = unnamed individuals). The legend checkboxes hide groups.
+- **Charts page** tabs are linked by hash (`charts.html#c-trends`, `#c-causes`,
+  `#c-holders`, `#c-places`).
