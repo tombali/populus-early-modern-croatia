@@ -59,14 +59,205 @@ day, and what is open next.
 - **Coastline colour:** now the text colour (near-black, white in the dark
   theme), so it no longer looks like a river.
 
+### Done (second session, same day)
+- Pulled 39 commits from `origin/main` (fast-forward; the laptop was behind
+  since `474fdc8`). Discarded uncommitted local changes to
+  `place_authority.csv`, `place_crosswalk.csv`, `geocode_cache.csv`,
+  `place_overrides.csv`, `tax_lists.sqlite` and `map.html` first (stale,
+  superseded by the pull).
+- **Retried the river fetch** (`python web/fetch_geo.py --borders
+  --rivers-only`): got further than on 6 Dec morning, Drava (54 segments),
+  Mura (97), Sava (64), Kupa (7) and Danube (36) all came through, then it
+  died on Tisza after exhausting retries. `geo.json` was not written (the
+  run aborts before the final `json.dump` on any river failure), so no
+  changes landed.
+- **Checked for alternative Overpass mirrors:** tried
+  `overpass.kumi.systems` (200 but backend DB missing),
+  `overpass.osm.ch` (200 on a trivial query, but a real `out geom` query
+  hit a dispatcher error), `lz4.overpass-api.de` (406),
+  `overpass.monicz.dev` (redirect loop), `overpass.openstreetmap.ru`
+  (timeout). This looks like a broader outage across the Overpass mirror
+  ecosystem on 6 Dec, not just the three servers already in the script.
+  Decided not to add a Natural Earth fallback; just retry the existing
+  script later.
+- Received `engel.csv` (Desktop, 24,218 rows): Pál Engel's medieval Hungary
+  settlement gazetteer, the second green-tier identification source named
+  in this file alongside Heller. **Encoding is cp1250.** Coverage of our
+  counties is thin: Korös m. 1,098 rows, Zágráb m. 1,332, Varasd m. 315,
+  **Veroce m. only 33**. `PONT` is not a confidence flag (it reads "pont"
+  for 23,868 of 24,218 rows).
+
+### Done (third session, same day): the "Gegend" tier audit
+- **Audited `Prasnycza` = Zdenčac** (pid 1245) at the user's request. Heller,
+  *Comitatus Crisiensis* p.191, ends the entry `- Gegend Zdenčac.`
+  **"Gegend" means vicinity**, which is this file's yellow rule, not its
+  green rule. Engel has no Prasnycza at all (zero exact fold matches
+  file-wide), so the green tier rested on Heller read more strongly than
+  he wrote it. The *coordinates* look right and were left alone: Heller's
+  Zdenčac entry cites the same two charters (St. XXXIX; LK. X, 107) as
+  Prasnycza's 1406/1410 lines, and "in confinibus et desolata" (1570) plus
+  the 1543 *fortalitium novum* both suit the Ilova/Garešnica frontier.
+- **Demoted it to yellow**, append-only: added
+  `2574,prasnica,Prasnycza,Zdenčac,1` to `place_overrides.csv`
+  (`group_meta` in `06` takes the last row per group key, so no existing
+  line was touched; verified byte-for-byte). Ran 06 → 05 → validate →
+  build_web → build_explorer. **Validate: ALL CHECKS PASSED.** Place IDs
+  did not shift (4,152 pids, 0 pid→name mismatches vs HEAD). Map is now
+  **green 1048 / yellow 722 / red 113**.
+- **OCR trap worth remembering:** `heller_comitatus_crisiensis.txt` garbles
+  this entry's ending into "Gegend Zdenčac / Praščevac", bleeding the
+  neighbouring entry's modern-name column in. The `.bak` file is the
+  cleaner OCR of this page and reads "Gegend Zdenčac." alone. **Check the
+  `.bak` before trusting any "Gegend X / Y" reading.**
+- **Swept all 628 Heller "Gegend" notes** (280 Crisiensis `.bak`, 245
+  Crisiensis, 53 + 50 Zagrabiensis) against the 973 green authorities in
+  counties 1 and 4. Script and results, in git-ignored `sources/`:
+  `gegend_sweep.py`, `gegend_green_candidates.csv`.
+  - **55 green pins (301 entries) rest on a "Gegend" note only.**
+    14 of them (96 entries) are cases where Heller names **two or more**
+    candidate villages and we pin one of them green: e.g. `Kyskemlek` →
+    Kalnik (39 entries, "Gegend Kalnik / Gregurovec"), `Belosowcz` →
+    Čepelovac (14, "/ Miholjanec"), `Leskowcz` → Bolč (11, "/ Gradec").
+  - Biggest single-vicinity cases: `Jalsowcz` → Čvrstec (32 entries),
+    `Myholya` → Letovanić (29), `Lazthesyn` → Severin (16),
+    `Benedikowcz` → Bršljanica (12).
+  - Three were hand-verified against the text. `Jalsowcz` and `Myholya`
+    are genuine. `Pezeryo` → Psarjevo (93 entries) was a **false
+    positive** and is correctly green: the "Gegend Psarjevo" note belongs
+    to *Bozenyancz*, and our spelling only appeared because Heller cites
+    the census district qualifier, "Bozenyancz **in Pezerio** (Popisi
+    430)"; Pezeryo has its own direct entry in the m_z volume.
+  - False-positive modes filtered out by the script: direct name match
+    (18, e.g. Zamobor/Samobor, Kaproncza/Koprivnica), Heller gives an
+    exact surviving modern name via `19xx X (Im.)` (4), and the
+    `in <district>` citation above (2).
+  - Two known limits: the two-candidate count is a *floor*, because OCR
+    line breaks hide some "oder" clauses (`Jalsowcz` is really "Gegend
+    Čvrstec, **oder** Haganj"), and residual false positives remain where
+    a Hungarian and Croatian name are the same place but orthographically
+    distant.
+- **Demoted 13 of the 14 two-candidate pins to yellow**, after checking
+  each one against both the Heller text and Engel. Appended 13 rows to
+  `place_overrides.csv` (one per group key, `needs_review=1`, canonical
+  name and modern place copied from the group's current metadata so only
+  the flag changes). Ran 06 → 05 → validate → build_web →
+  build_explorer. **Validate: ALL CHECKS PASSED.** 4,152 pids, **0
+  place_id→authority_id changes, 0 name changes**, 31 needs_review flips
+  (4 prasnica + 27 across the 13 groups). Authorities stayed 1,896 and
+  merged variant rows stayed 2,256. Map is now
+  **green 1035 / yellow 735 / red 113**.
+  - Demoted: `Belosowcz`→Čepelovac, `Leskowcz`→Bolč,
+    `Draschya`→Graberje Ivaničko, `Pryztawcz`→Raven, `Cnesancz`→Maglenca,
+    `Knesancz`→Maglenca, `Lwchan`→Komuševac, `Lochan`→Komuševac,
+    `Wratisincz`→Hercegovac, `Haznarcz`→Sudovec, `Werh`→Celine,
+    `Dimitrowcz`→Gradec, `Hromkowcz`→Stare Plavnice.
+  - **`Kyskemlek` → Kalnik (39 entries) was NOT demoted: it is green
+    correctly.** Heller's Kemlék entry ends `1973 Kalnik (Im.)`, an exact
+    identification; the nearby "Gegend Čeline" belongs to another entry
+    and the sweep mis-attributed it. **But it has a different problem:**
+    the authority merges 12 place_ids spanning *both* `Kys Kemlek` and
+    `Nagh Kemlek`, which Engel treats as two distinct places
+    (`1KÖ32 Kiskemlék` = "Deklešanec területén", `1KÖ30 Nagykemlék` =
+    "Kalnik területén"). Worth a split, not a demotion.
+  - Engel added real evidence on two: it identifies `1KÖ17 Belosovc` as
+    **Kloštar Podravski**, a third candidate alongside Heller's Čepelovac
+    and Miholjanec; and `5KÖ169 Knezsanc` as "**Ravneš?**" (Engel's own
+    question mark), which does not support our Maglenca pin. Both argue
+    for yellow, and the modern place on each may itself be wrong.
+  - Attribution is shaky on 6 of the 13 (`Leskowcz`, `Pryztawcz`,
+    `Cnesancz`, `Knesancz`, `Wratisincz`, `Hromkowcz`): the 4-column OCR
+    window crosses entry boundaries, so the "Gegend" note the sweep
+    attributed is not provably theirs. They were still demoted, because
+    no exact identification could be verified for any of them either, and
+    yellow is the honest tier for "not established". `Leskowcz` may
+    additionally span two different Heller entries (`Leskowcz` and
+    `Lesthakowcz`/`Lestacowez prov Dombrensis`), so it may need a split.
+- **Identified `Sancte Crucis Insula`** (pid 2845, aid 1388, Varaždin
+  county, 1507, 1 selište, previously red/unlocated). The user supplied
+  Martina Borovčak, "Zabok u srednjem vijeku", *Pro Tempore* 10/11 (2016),
+  211-235 (`Desktop/PT_10-11_23_BOROVCAK (2016), 211-235.pdf`): p.225
+  quotes a 1415 Zagreb Chapter document naming this exact parish
+  "**sancte Crucis de Insula**" ("Sveti Križ od Otoka"), with the
+  article's own footnote 123 reading "Riječ je o crkvi Svetog Križa u
+  Začretju." This also explains the puzzling "Insula" (otok = island).
+  Corroborated independently in our own data: the holder is the
+  *plebanus* and every neighbour in the 1507 list (Zabok, Mirkovec,
+  Križanec, Krapina) sits in judge Ladislaus Zabok's district, right next
+  to Začretje; and authority 1708 `Zenth Kerezth` (Hungarian
+  Szentkereszt = Holy Cross) is already pinned to the same village,
+  Engel-sourced. Pinned to the same coordinates as that twin
+  (46.082862, 15.9070994), `needs_review=1` to match it. Added
+  `2845,sancte_crucis_zacretje_c2,Sancte Crucis Insula,Sveti Križ
+  Začretje,1` to `place_overrides.csv`, and a citation note on
+  `source_row=2044` in `map_notes.csv` (first use of that file this
+  project). Ran 06 → 05 → validate → build_web → build_explorer.
+  **Validate: ALL CHECKS PASSED**, 4,152 pids, 0 mismatches vs HEAD.
+  Map: **red 113→112, yellow 735→736**.
+  - **User asked to widen the rule and promote.** `CLAUDE.md`'s green
+    definition now also covers "a primary-source document (a charter,
+    register, etc., quoted directly or via a secondary source) that names
+    our entry's exact historical form at that place", not just Engel or
+    Heller. Promoted both `Sancte Crucis Insula` (aid 1388) and its twin
+    `Zenth Kerezth` (aid 1708) to green: appended
+    `needs_review=0` rows to their existing `place_overrides.csv` groups
+    (each group had exactly one prior row, so this was append-only safe).
+    `needs_review=0` also sets `confirmed=1` in `06` (a curator checked it
+    against the sources), so the compilers' own "?" on these spellings no
+    longer forces yellow. Ran 06 → 05 → validate → build_web →
+    build_explorer. **Validate: ALL CHECKS PASSED**, 4,152 pids, 0
+    mismatches. Map: **green 1035→1037, yellow 736→734**.
+
+- **Removed the four county-town orientation marks** from the map: the
+  cross glyph and the name label drawn at the modern capitals of Zagreb,
+  Križevci, Varaždin and Virovitica. Deleted the "county towns" block in
+  `web/js/map.js` and the now-dead `.cap` / `.capdot` rules in
+  `web/css/map.css`. The `cap` coordinates stay in `COUNTIES`
+  (`build_web.py`) because the red phyllotaxis fallback still spirals
+  un-geocoded places around them. Bumped `map.css?v=22→23` and
+  `map.js?v=55→56` in `template.html` and rebuilt, so the cache busters
+  in the published page point at the new assets. Verified in the live
+  DOM: 0 `.capdot`, 0 `text.cap`, rule gone, and the map still draws
+  (588 markers, 37 borders, 222 rivers, no console errors).
+
+- **Near-miss worth remembering:** the first attempt at the append picked
+  each group's `place_id` from the group's last *metadata* row, and for
+  `dimitrovc` that was pid 826. But pid 826 had been deliberately split
+  off later in the file into `far_826` ("Dymitrowcz (okolica Stari
+  Gradec)"), and because **`pid_group` is also last-row-wins**, repeating
+  `826,dimitrovc` at the end of the file silently undid that split and
+  merged two authorities (1896 → 1895). Caught it in the authority count,
+  reverted, and re-appended using a `place_id` whose *final* group is
+  already the target. **When appending to `place_overrides.csv`, only
+  repeat a place_id whose final group is the one you are editing.**
+
 ### Open / next
-- **More rivers (not fetched yet):** `web/fetch_geo.py` now lists 30
-  rivers (`RIVERS`: Danube, Tisza, Una, Vrbas, Bosna, Drina, Rába, plus
-  minor ones such as Korana, Krapina, Lonja, Česma, Glogovnica, Ilova,
-  drawn thinner) and falls back to Overpass mirrors. All servers were
-  failing on 6 Dec; run `python web/fetch_geo.py --borders --rivers-only`
-  later, then `python web/build_web.py`. The map still shows the four old
-  rivers.
+- **More rivers (still not fetched):** same as the morning's note below,
+  now also tried 5 extra public mirrors with no luck (see above). The
+  backend being flaky rather than fully dead (5 of 28 rivers did succeed)
+  means a plain retry later is still the most likely fix; re-run
+  `python web/fetch_geo.py --borders --rivers-only` then
+  `python web/build_web.py`. The map still shows the four old rivers.
+- **Engel gazetteer not yet applied:** use `Desktop/engel.csv` to recheck
+  red/yellow map pins, the way Heller already resolved some Virovitica
+  cases (see the Heller Veroecensis / Google Books note below). Remember
+  cp1250 and the thin county coverage above.
+- **Decide the remaining 41 single-vicinity "Gegend" green pins** in
+  `sources/gegend_green_candidates.csv` (205 entries). The 14
+  two-candidate ones are done (13 demoted, `Kyskemlek` kept). Biggest
+  still green: `Jalsowcz`→Čvrstec (32, and really "Čvrstec oder Haganj"),
+  `Myholya`→Letovanić (29), `Lazthesyn`→Severin (16),
+  `Benedikowcz`→Bršljanica (12). Verify each against the `.bak` OCR and
+  Engel before demoting: the sweep mis-attributes entries (it got
+  `Pezeryo` and `Kyskemlek` wrong).
+- **Possible splits, not demotions:** `Kyskemlek` (Kis- vs Nagy-Kemlék,
+  12 pids, 39 entries) and maybe `Leskowcz` (may span two Heller
+  entries). Both currently conflate what the sources treat as two places.
+- **Two modern places to re-check**, where Engel disagrees with our pin:
+  `Belosowcz` (Engel: Kloštar Podravski, not Čepelovac/Miholjanec) and
+  `Knesancz` (Engel: "Ravneš?", not Maglenca).
+- **Counties 2 and 3 are unaudited** for this: the Varaždin and Virovitica
+  Heller volumes are not in `sources/corpus/`, so the sweep only covered
+  counties 1 and 4.
 
 - Other popup ideas, not done yet:
   - trace the source of the 1570 "dodatno prema 1567" entries in Popisi;

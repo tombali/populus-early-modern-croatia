@@ -26,7 +26,9 @@ The user works on two laptops, each with its own Claude Code.
 - Commit and push only when the user asks.
 - Map colours:
   - **Green:** a place Engel or Heller identifies as our exact entry,
-    backed by neighbour or estate evidence.
+    backed by neighbour or estate evidence; or a primary-source document
+    (a charter, register, etc., quoted directly or via a secondary source)
+    that names our entry's exact historical form at that place.
   - **Yellow:** an identification only to the area; give these
     approximate (FUZZY) pins.
   - **Red:** not located.

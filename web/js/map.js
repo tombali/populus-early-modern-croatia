@@ -342,15 +342,6 @@
       c.rings.forEach(r=>svg.appendChild(el("path",{d:ringPath(r),class:"border"}))));
     (DATA.geo.rivers||[]).forEach(rv=>rv.lines.forEach(l=>
       svg.appendChild(el("path",{d:linePath(l),class:rv.minor?"river minor":"river"}))));
-    // county towns
-    for(const id in DATA.counties){
-      if(hiddenCounties.has(+id))continue;
-      const c=DATA.counties[id];
-      const x=px(c.cap[1]),y=py(c.cap[0]);
-      svg.appendChild(el("path",{class:"capdot",
-        d:`M${x-4} ${y}H${x+4}M${x} ${y-4}V${y+4}`}));
-      const t=el("text",{x:x+6,y:y-6,class:"cap"});t.textContent=c.name;
-      svg.appendChild(t);}
     // markers go in their own <g> so a zoom can resize them (keeping their
     // on-screen size constant) without rebuilding the static borders/rivers.
     curYear=year;

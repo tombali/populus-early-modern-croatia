@@ -157,16 +157,16 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 156,Belcz cum pertinentiis,2,87,modern,0
 157,Belecz,2,87,modern,0
 158,Belecz-castrum cum pertinentiis,2,87,modern,0
-159,Belesowcz,1,88,manual,0
+159,Belesowcz,1,88,manual,1
 160,Belethyncz,2,89,modern,0
 161,Belethyncz ad Gereben,2,89,modern,0
 162,Beletyncz,2,89,modern,0
 163,Belezlowcz,4,90,modern,0
 164,Belkolcz,2,91,manual,1
 165,Belkowcz,1,92,manual,0
-166,Bellessowcz,1,88,manual,0
+166,Bellessowcz,1,88,manual,1
 167,Bellyanowcz,1,93,manual,1
-168,Belosowcz,1,88,manual,0
+168,Belosowcz,1,88,manual,1
 169,Belowarch,1,83,manual,0
 170,Belowarcz,1,83,manual,0
 171,Belowarcz*,1,83,manual,0
@@ -177,7 +177,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 176,Belwdoch-villicatus ad Zenth Georghwara,1,94,manual,1
 177,Belwdowcz ad Zenth Gergwara,1,94,manual,1
 178,Belwdowyna,1,95,manual,0
-179,Belwsowcz,1,88,manual,0
+179,Belwsowcz,1,88,manual,1
 180,Belyancz,1,93,manual,1
 181,Belyowcz,1,96,manual,1
 182,Belywdowcz,1,97,manual,0
@@ -557,7 +557,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 556,Cheztylowcz,1,282,manual,1
 557,Chezwecz,1,244,manual,0
 558,Chialyncz,2,248,modern,0
-559,Chnesancz,1,285,manual,0
+559,Chnesancz,1,285,manual,1
 560,Chorgowcz,2,286,manual,1
 561,Chowcowyna,1,287,manual,1
 562,Chowkowyna,1,287,manual,1
@@ -597,7 +597,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 596,"Clobwk, Jalsewcz, Zenth Iwan",1,306,manual,1
 597,Clokochewcz,1,307,manual,0
 598,Clwch,1,308,manual,0
-599,Cnesancz,1,285,manual,0
+599,Cnesancz,1,285,manual,1
 600,Conthowcz,1,309,manual,0
 601,Copathowcz,1,310,manual,0
 602,Copozowcz,1,311,manual,0
@@ -695,7 +695,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 694,Deykowcz-de Waska,1,365,manual,1
 695,Dezsnych- judicatus (Jazthrebarzka-castrum),4,366,modern,0
 696,Dimikowcz,1,367,manual,0
-697,Dimitrowcz,1,368,manual,0
+697,Dimitrowcz,1,368,manual,1
 698,Dimytroucz,2,208,manual,0
 699,Districtus Capituli Zagrabiensis,4,369,modern,0
 700,Districtus dominorum Capituli ecclesiae Zagrabiensis,4,369,modern,0
@@ -758,10 +758,10 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 757,Dragwnych-judicatus ad Okych,4,398,modern,0
 758,Dragyanych,4,398,modern,0
 759,Drakcha,1,403,manual,0
-760,Drascha,1,404,manual,0
+760,Drascha,1,404,manual,1
 761,Drascha ad Gemenecz,1,405,manual,1
 762,Drascha ad Gemlech,1,406,manual,1
-763,Draschya,1,404,manual,0
+763,Draschya,1,404,manual,1
 764,Draschyna ad Gemlecz,1,407,manual,1
 765,Drascowcz,1,408,manual,0
 766,Drasewcz,1,409,manual,0
@@ -1126,7 +1126,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1125,Hathko,1,580,manual,0
 1126,Hathkozenth Mihal,1,581,manual,0
 1127,Hatko,1,580,manual,0
-1128,Haznarcz,1,582,manual,0
+1128,Haznarcz,1,582,manual,1
 1129,"Haznarcz, Turkoucz",1,583,manual,0
 1130,Hedrihowcz,1,584,manual,1
 1131,Hedryhowcz,1,585,manual,1
@@ -1193,7 +1193,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1192,Hrelychy,4,616,modern,0
 1193,Hromchovcz,1,617,manual,1
 1194,Hromchowcz,1,617,manual,1
-1195,Hromkowcz,1,618,manual,0
+1195,Hromkowcz,1,618,manual,1
 1196,Hrusocz,1,619,manual,1
 1197,Hrusowcz,1,620,manual,0
 1198,Hrustopecowyna,1,621,manual,1
@@ -1474,10 +1474,10 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1473,"Klywka, Kowachowcz",4,747,manual,1
 1474,Kneghyncz,2,748,singleton,0
 1475,Knegyncz,2,749,manual,1
-1476,Knesancz,1,750,manual,0
+1476,Knesancz,1,750,manual,1
 1477,Knesech,1,751,manual,1
 1478,Knesecz,1,751,manual,1
-1479,Knessancz,1,750,manual,0
+1479,Knessancz,1,750,manual,1
 1480,Knesty,1,752,manual,1
 1481,Knesyncz,2,749,manual,1
 1482,Knezecz,1,753,manual,1
@@ -1744,7 +1744,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1743,Lazyna,4,885,modern,0
 1744,Lazyna ad Selyn,4,885,modern,0
 1745,"Lebenyck, Thernowecz",4,886,modern,0
-1746,Leczkowcz,1,887,manual,0
+1746,Leczkowcz,1,887,manual,1
 1747,Lekanucz ad Lwkawcz,4,888,manual,1
 1748,"Lekenek, Thernowcz",4,886,modern,0
 1749,Lekenik,4,889,modern,0
@@ -1765,9 +1765,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1764,Lepenyak,2,892,singleton,0
 1765,Lepsincz,1,893,manual,0
 1766,Lepsyncz,1,893,manual,0
-1767,Leschakowcz,1,887,manual,0
+1767,Leschakowcz,1,887,manual,1
 1768,Leschan,1,894,manual,1
-1769,Leskowcz,1,887,manual,0
+1769,Leskowcz,1,887,manual,1
 1770,Lesnekheg,1,895,manual,0
 1771,Lestacowcz,1,896,manual,1
 1772,Lestakowcz,1,897,manual,1
@@ -1775,12 +1775,12 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1774,"Lestakowcz, Zwhodoll",2,899,manual,1
 1775,"Lestchancz, Palynowcz ad Belam",1,900,manual,1
 1776,Lesthak,2,901,manual,0
-1777,Lesthakowcz,1,887,manual,0
+1777,Lesthakowcz,1,887,manual,1
 1778,Lesthakowcz,2,902,manual,0
 1779,"Lesthakowcz, Berethyncz, Tharnowcz",2,901,manual,0
 1780,"Lesthakowcz, Zwhodol",2,903,manual,1
 1781,Lesthyan,1,904,manual,0
-1782,Leszthakowcz,1,887,manual,0
+1782,Leszthakowcz,1,887,manual,1
 1783,Lethowanych,4,905,modern,0
 1784,Lethowanych uterque,4,905,modern,0
 1785,Lethowanychi,4,905,modern,0
@@ -1790,14 +1790,14 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1789,Letowanycz,4,905,modern,0
 1790,Letowanycz utraque,4,905,modern,0
 1791,Lezkov,3,906,singleton,0
-1792,Lezkovcz,1,887,manual,0
+1792,Lezkovcz,1,887,manual,1
 1793,Libewsthycza,1,907,manual,0
 1794,Lipowcz,2,908,orthographic-exact,0
 1795,Lippa,3,909,manual,1
 1796,Liudbregh,1,910,modern,0
 1797,Lobor,2,911,modern,0
 1798,Lobor-castrum cum pertinentiis,2,911,modern,0
-1799,Lochan,1,912,manual,0
+1799,Lochan,1,912,manual,1
 1800,Lochylnycza,4,913,singleton,0
 1801,"Lochylnycza, Chehy, Jegywdowcz, Mlaka, Nowaky, Bwzyn",4,914,modern,0
 1802,"Lochylnycza, Jegywdowcz, Mlaka, Nowaky, Bwzyn",4,914,modern,0
@@ -1835,7 +1835,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1834,Lwbewschycza,1,934,manual,0
 1835,Lwbynowcz,1,933,manual,1
 1836,Lwca ad Belam,1,917,modern,0
-1837,Lwchan,1,935,manual,0
+1837,Lwchan,1,935,manual,1
 1838,Lwdbreg,1,910,modern,0
 1839,Lwdbreg-provincia inferior,1,910,modern,0
 1840,Lwdbreg-provincia superior,1,910,modern,0
@@ -2572,11 +2572,11 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2571,Pozrednye Zelo,1,1243,singleton,0
 2572,Prachowcz,1,1244,modern,0
 2573,Praschowcz,1,1244,modern,0
-2574,Prasnicza,1,1245,manual,0
-2575,Prasnycha,1,1245,manual,0
-2576,Prasnycza,1,1245,manual,0
+2574,Prasnicza,1,1245,manual,1
+2575,Prasnycha,1,1245,manual,1
+2576,Prasnycza,1,1245,manual,1
 2577,Prasnycza-fortalitium novum,1,1246,manual,1
-2578,Prassnycza,1,1245,manual,0
+2578,Prassnycza,1,1245,manual,1
 2579,Prasthowcz,1,1247,manual,0
 2580,Prasthyowcz*,1,1247,manual,0
 2581,Prastowcz,1,1247,manual,0
@@ -2630,8 +2630,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2629,Prykray ad Zenth Gergwara,1,1262,manual,0
 2630,Prykraye,4,1275,manual,0
 2631,Prystawcz,1,1263,manual,0
-2632,Pryztawcz,1,1276,manual,0
-2633,Pryzthawcz,1,1276,manual,0
+2632,Pryztawcz,1,1276,manual,1
+2633,Pryzthawcz,1,1276,manual,1
 2634,Pwhakowcz,2,1277,manual,0
 2635,"Pwhakowcz, Czyglena",2,1278,modern,0
 2636,"Pwhakowcz, Czyglenycza",2,1278,modern,0
@@ -2843,7 +2843,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2842,Sancta Maria-plebanatus,4,1385,singleton,0
 2843,Sancte Anna,1,1386,manual,0
 2844,Sancte Crucis,1,1387,singleton,0
-2845,Sancte Crucis Insula,2,1388,singleton,0
+2845,Sancte Crucis Insula,2,1388,manual,0
 2846,Sancti Cosme,1,1389,manual,0
 2847,Sancti Cosme-ad Achynam,1,1390,manual,0
 2848,Sancti Georgius-in Hemowcz,1,1391,manual,0
@@ -3226,7 +3226,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3225,Werewcze,3,1575,manual,0
 3226,Werewcze-oppidum,3,1575,manual,0
 3227,Werewcze-provincia opidi,3,1575,manual,0
-3228,Werh,1,1576,manual,0
+3228,Werh,1,1576,manual,1
 3229,"Werh, Zerdahel",1,1577,manual,1
 3230,Werhancz,1,1578,singleton,0
 3231,Werhoucz,1,1579,manual,1
@@ -3335,9 +3335,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3334,Wratcza ad Topozka,4,1605,modern,0
 3335,Wrathcza,4,1605,modern,0
 3336,Wrathkowcz,2,1609,manual,0
-3337,Wrathysincz,1,1610,manual,0
-3338,Wrathyssyncz,1,1610,manual,0
-3339,Wratisincz,1,1610,manual,0
+3337,Wrathysincz,1,1610,manual,1
+3338,Wrathyssyncz,1,1610,manual,1
+3339,Wratisincz,1,1610,manual,1
 3340,Wratza,4,1611,manual,1
 3341,Wrazylaz,4,1549,manual,0
 3342,Wrazylaz-districtus ac provincia,4,1549,manual,0
@@ -3563,7 +3563,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3562,Zenth Kerest,1,1705,manual,0
 3563,Zenth Kerest / Sanctus Crux,1,1706,manual,0
 3564,Zenth Kerezth,1,1707,manual,1
-3565,Zenth Kerezth,2,1708,manual,1
+3565,Zenth Kerezth,2,1708,manual,0
 3566,Zenth Kerezth-de Achyna,1,1709,manual,1
 3567,Zenth Kyral,1,1710,manual,0
 3568,Zenth Laczlo,1,1711,manual,1
