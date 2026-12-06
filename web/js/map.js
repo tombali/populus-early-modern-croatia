@@ -170,6 +170,9 @@
   // shaded relief layer (web/img/terrain.png, covering WORLD); off by
   // default, toggled by #terrain-toggle
   let showTerrain=false;
+  // modern country and county borders; on by default, toggled by
+  // #borders-toggle (the coastline and rivers always show)
+  let showBorders=true;
   const LABEL_SIZE=11;
 
   const SVGNS="http://www.w3.org/2000/svg";
@@ -329,7 +332,8 @@
     const B=DATA.geo.borders;
     (DATA.geo.coast||[]).forEach(l=>
       svg.appendChild(el("path",{d:linePath(l),class:"coast"})));
-    if(B){
+    if(!showBorders){}
+    else if(B){
       B.counties.forEach(c=>c.lines.forEach(l=>
         svg.appendChild(el("path",{d:linePath(l),class:"border"}))));
       B.countries.forEach(c=>c.lines.forEach(l=>
@@ -337,7 +341,7 @@
     }else(DATA.geo.counties||[]).forEach(c=>
       c.rings.forEach(r=>svg.appendChild(el("path",{d:ringPath(r),class:"border"}))));
     (DATA.geo.rivers||[]).forEach(rv=>rv.lines.forEach(l=>
-      svg.appendChild(el("path",{d:linePath(l),class:"river"}))));
+      svg.appendChild(el("path",{d:linePath(l),class:rv.minor?"river minor":"river"}))));
     // county towns
     for(const id in DATA.counties){
       if(hiddenCounties.has(+id))continue;
@@ -429,6 +433,11 @@
     msizeMult=+msizeSlider.value;
     if(typeof drawMarkers==="function")drawMarkers();   // radius reads msizeMult live
   };
+
+  // ---- borders toggle (on by default) ----------------------------------------
+  const bordersToggle=$("borders-toggle");
+  if(bordersToggle)bordersToggle.onchange=()=>{
+    showBorders=bordersToggle.checked; sync();};
 
   // ---- terrain toggle (off by default; the image loads on first use) -------
   const terrainToggle=$("terrain-toggle");

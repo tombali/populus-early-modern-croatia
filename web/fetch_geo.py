@@ -8,6 +8,7 @@ rarely; skips work if web/geo.json already exists (use --force to refetch).
 Stdlib only. Polite: 1 req/s, descriptive User-Agent.
 """
 import json
+import re
 import os
 import sys
 import time
@@ -60,21 +61,25 @@ def get(url, data=None, timeout=90):
         return json.load(r)
 
 
+OVERPASS = ("https://overpass-api.de/api/interpreter",
+            "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter")
+
+
 def overpass(ql, timeout=180):
-    """Run an Overpass query, retrying on gateway timeout / rate limit."""
+    """Run an Overpass query, moving to the next server on gateway timeout /
+    rate limit, and round again after a pause."""
     data = urllib.parse.urlencode({"data": ql}).encode()
-    url = "https://overpass-api.de/api/interpreter"
-    for attempt in range(4):
-        try:
-            return get(url, data=data, timeout=timeout)
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 502, 503, 504) and attempt < 3:
-                wait = 8 * (attempt + 1)
-                print(f"  overpass {e.code}, retrying in {wait}s…",
+    for attempt in range(3):
+        for url in OVERPASS:
+            try:
+                return get(url, data=data, timeout=timeout)
+            except (urllib.error.HTTPError, urllib.error.URLError,
+                    TimeoutError, ValueError) as e:
+                print(f"  {url.split('/')[2]}: {getattr(e, 'code', e)}",
                       file=sys.stderr)
-                time.sleep(wait)
-                continue
-            raise
+        time.sleep(10 * (attempt + 1))
+    raise SystemExit("all Overpass servers failed")
 
 
 def _perp(p, a, b):
@@ -184,54 +189,78 @@ def fetch_counties():
     return counties
 
 
-def _river_kind(name):
-    """Classify an OSM river name, or None to skip."""
-    n = (name or "").strip().lower()
-    if not n or n.startswith("stara drava"):
-        return None
-    if n.startswith("sava"):
-        return "Sava"
-    # Drava / Dráva (and bilingual "Drava / Dráva") on different ways
-    if (n.startswith("drava") or n.startswith("dráva")
-            or " drava" in n or " dráva" in n):
-        return "Drava"
-    # Mura / Mur (de)
-    if n.startswith("mura") or n == "mur" or n.startswith("mur "):
-        return "Mura"
-    # Kupa (hr) / Kolpa (sl)
-    if n.startswith("kupa") or n.startswith("kolpa"):
-        return "Kupa"
-    return None
-
-
-# Overpass name regex → canonical label. Each result is re-checked by _river_kind.
-RIVER_QUERIES = (
-    ("Sava", "^Sava"),
-    ("Drava", "Drava|Dráva"),
-    ("Mura", "^Mura|^Mur$|^Mur "),
-    ("Kupa", "Kupa|Kolpa"),
+# Rivers drawn on the map: label, regex on the OSM name (case ignored,
+# matched at the start), and whether it is a minor river (drawn thinner).
+RIVERS = (
+    ("Drava", r"(drava|dráva)\b|.* (drava|dráva)\b", False),
+    ("Mura", r"(mura|mur)\b", False),
+    ("Sava", r"sava\b", False),
+    ("Kupa", r"(kupa|kolpa)\b", False),
+    ("Danube", r"(dunav|duna|donau|dunaj)\b", False),
+    ("Tisza", r"(tisza|tisa|тиса)\b", False),
+    ("Una", r"una\b", False),
+    ("Vrbas", r"(vrbas|врбас)\b", False),
+    ("Bosna", r"(bosna|босна)\b", False),
+    ("Drina", r"(drina|дрина)\b", False),
+    ("Rába", r"(rába|raab)\b", False),
+    ("Korana", r"korana\b", True),
+    ("Mrežnica", r"mrežnica\b", True),
+    ("Dobra", r"dobra\b", True),
+    ("Glina", r"glina\b", True),
+    ("Krapina", r"krapina\b", True),
+    ("Sutla", r"(sutla|sotla)\b", True),
+    ("Bednja", r"bednja\b", True),
+    ("Lonja", r"lonja\b", True),
+    ("Česma", r"česma\b", True),
+    ("Glogovnica", r"glogovnica\b", True),
+    ("Ilova", r"ilova\b", True),
+    ("Pakra", r"pakra\b", True),
+    ("Orljava", r"orljava\b", True),
+    ("Vuka", r"vuka\b", True),
+    ("Bosut", r"(bosut|босут)\b", True),
+    ("Savinja", r"savinja\b", True),
+    ("Krka", r"krka\b", True),
+    ("Ljubljanica", r"ljubljanica\b", True),
+    ("Zala", r"zala\b", True),
 )
 
 
+def _river_kind(name):
+    """The RIVERS label an OSM river name belongs to, or None to skip."""
+    n = (name or "").strip().lower()
+    if not n or n.startswith("stara "):
+        return None
+    for label, pattern, _ in RIVERS:
+        if re.match(pattern, n):
+            return label
+    return None
+
+
 def fetch_rivers():
+    """One Overpass query per river (lighter than one big query)."""
     s, w, n, e = WORLD
-    rivers = {label: [] for label, _ in RIVER_QUERIES}
-    for label, pattern in RIVER_QUERIES:
-        ql = (f'[out:json][timeout:120];'
-              f'way["waterway"="river"]["name"~"{pattern}",i]'
+    out = []
+    for label, pattern, minor in RIVERS:
+        ql = (f'[out:json][timeout:180];'
+              f'way["waterway"="river"]["name"~"^({pattern.replace(chr(92) + "b", "")})",i]'
               f'({s},{w},{n},{e});out geom;')
         d = overpass(ql)
+        lines = []
         for elem in d.get("elements", []):
-            nm = elem.get("tags", {}).get("name", "")
-            kind = _river_kind(nm)
+            if _river_kind(elem.get("tags", {}).get("name", "")) != label:
+                continue
             g = elem.get("geometry")
-            if kind and g:
-                line = [[round(p["lon"], 5), round(p["lat"], 5)] for p in g]
-                rivers[kind].extend(clip_lines([line]))
-        print(f"  river {label}: {len(rivers[label])} segments")
+            if g:
+                lines.extend(clip_lines([[[round(p["lon"], 5), round(p["lat"], 5)]
+                                          for p in g]]))
+        print(f"  river {label}: {len(lines)} segments")
+        if lines:
+            out.append({"name": label, "lines": lines,
+                        **({"minor": 1} if minor else {})})
         time.sleep(1.5)
-    order = ["Drava", "Mura", "Sava", "Kupa"]
-    return [{"name": k, "lines": rivers[k]} for k in order if rivers.get(k)]
+    if len(out) < len(RIVERS) // 2:
+        raise SystemExit("too few rivers found; geo.json left as it was")
+    return out
 
 
 def fetch_coast():

@@ -52,8 +52,22 @@ day, and what is open next.
 - **Place labels follow the marker-size slider,** by the square root of
   its value (1× → 11, 2× → 15.6, 5× → 24.6 units), so they grow more gently
   than the markers.
+- Commit `1434b09` (pushed): the terrain, borders, coastline, pan limits,
+  county greying and label sizing above.
+- **"Modern borders" toggle** (on by default) hides the modern country and
+  county borders; the coastline and rivers always show.
+- **Coastline colour:** now the text colour (near-black, white in the dark
+  theme), so it no longer looks like a river.
 
 ### Open / next
+- **More rivers (not fetched yet):** `web/fetch_geo.py` now lists 30
+  rivers (`RIVERS`: Danube, Tisza, Una, Vrbas, Bosna, Drina, Rába, plus
+  minor ones such as Korana, Krapina, Lonja, Česma, Glogovnica, Ilova,
+  drawn thinner) and falls back to Overpass mirrors. All servers were
+  failing on 6 Dec; run `python web/fetch_geo.py --borders --rivers-only`
+  later, then `python web/build_web.py`. The map still shows the four old
+  rivers.
+
 - Other popup ideas, not done yet:
   - trace the source of the 1570 "dodatno prema 1567" entries in Popisi;
   - flags for inferred (*) values, the 1.2 → 1.5 corrections and the
