@@ -336,17 +336,21 @@ WHERE m.toponym LIKE '%Thewkowcz%';
 ## Visualizations
 
 `web/` is a self-contained, web-deployable static site (see `web/README.md`):
-`index.html` is the landing page, linking to two interactive, database-built
+`index.html` is the landing page, linking to three interactive, database-built
 views:
 
-- **Map by year** (`map.html`) - taxable *selišta* per place across the 23
+- **Maps** (`map.html`) - taxable *selišta* per place across the 23
   campaigns; marker area = tax base, shape = county, colour = how confident
   the location is; today's county borders and the Sava/Drava rivers are drawn
   for context. Un-geocoded places are scattered around their county town.
   Shows the county tax base collapsing across the century (Križevci ~18,000
-  in 1507 to under 100 by 1596). A second tab, **Abandoned selišta**, shows
-  why selišta were abandoned (burned, Turks, deaths, deserted) with a glyph
-  per cause, for the 17 years that record it.
+  in 1507 to under 100 by 1596). The map has six tabs: *Taxable selišta*,
+  *Abandoned selišta* (a glyph per cause: burned, Turks, deaths, deserted),
+  *Change* between two lists, *Holders* (church, crown, officials, towns,
+  lords; optional settlement-type badges), kernel *Density* and source
+  *Coverage*.
+- **Charts** (`charts.html`) - county trends and abandoned share, causes of
+  abandonment, holders and widows/heirs, and a data-quality view.
 - **Browse** (`explorer.html`) - filter, sort and export all 12,799 entries.
 
 Rebuild the database-driven pages with `python web/build_web.py` and

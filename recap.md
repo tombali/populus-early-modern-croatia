@@ -10,6 +10,19 @@ day, and what is open next.
 ## 2026-12-06 (Sun): map popup details
 
 ### Done
+- **Per-map options on the map:** the Change baseline select, the Holders settlement-type toggle and the Density metric select now sit in a card in the map's top-right corner, left of the zoom buttons.
+- **"Show certainty" toggle** (bottom-left panel, on by default) on all map tabs: off shows every place in the "good" green (`--good`) and hides the location key.
+- **Home page:** Maps, Charts and Browse are now stacked rows (`css/home.css`), not a 2-column grid.
+- **Six map tabs and a separate Charts page (not committed yet):** `web/map.html`
+  now has *Taxable selišta, Abandoned selišta, Change* (baseline-year
+  select), *Holders* (9 groups + settlement-type badges), *Density* (12 km
+  kernel, one scale for all years) and *Coverage*. Districts, Estates and
+  Tax type & rate maps were built, then removed at the user's request. Charts live on their own page `web/charts.html` (built by `build_web.py` from `charts_template.html`, with a trimmed `DATA`; no map geometry):
+  county trends, causes, holders & widows, data quality (the ranked top-places and inferred-entries charts were built, then removed).
+  `map.js` now has a view registry (`VIEWS`); charts are in the new
+  `js/charts.js`. New `DATA` keys from `web/build_web.py`: `holders`,
+  `holderGroups`, `holderTotals`, `settle`, `family`. Holder groups cover
+  2982 of 3052 institution entries. map.html is now 594 KB.
 - **Status tab on the map:** map.html now has two tabs beside the title,
   "Taxable selišta" (as before) and "Abandoned selišta" (`#status` in the URL). Status shows
   why selišta were abandoned, one glyph per cause: flame (burned), crossed

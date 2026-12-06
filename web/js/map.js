@@ -150,9 +150,13 @@
 
   const hiddenCounties=new Set();
 
-  // ---- views: "selista" (taxable selišta, circles) or "status" (why selišta
-  // were abandoned, one glyph per cause) -------------------------------------
-  let view=location.hash==="#status"?"status":"selista";
+
+  // ---- views -------------------------------------------------------------------
+  // Each tab is a view (see VIEWS below): which years it has, the rows it
+  // draws, how a marker looks, its legend, and optional underlay / controls.
+  let view="selista";
+  const V=()=>VIEWS[view];
+  const rowsOf=year=>V().rows(year);
   const CATS=["b","t","d","s","x"];
   const CAT_LABEL={b:"Burned",t:"Turks / enemy",d:"Deaths",s:"Deserted",
     x:"Abandoned, no cause given"};
@@ -169,14 +173,6 @@
     }[c];
   }
   const glyphSvg=c=>`<svg viewBox="-1.1 -1.1 2.2 2.2" aria-hidden="true">${glyphMarkup(c)}</svg>`;
-  // rows for the current view: {p, tax, ab, cats?}
-  const rowsOf=year=>{
-    if(view==="selista")
-      return (DATA.burden[year]||[]).map(e=>({p:byId[e[0]],tax:e[1],ab:e[2]}));
-    const tax={}; (DATA.burden[year]||[]).forEach(e=>tax[e[0]]=e[1]);
-    return (DATA.status[year]||[]).map(e=>({p:byId[e[0]],tax:tax[e[0]]||0,
-      ab:e[1]||0,cats:e[2]}));
-  };
 
   // ---- map size scale --------------------------------------------------
   let maxTax=1;
@@ -184,15 +180,13 @@
   // Marker radius by tax. Tax is clamped to a floor of 5 for sizing, so every
   // place with ≤5 selišta gets the same (5-selišta) size — the tiny 1–2 selišta
   // places are then as visible as a 5. Above 5 the size scales with √tax.
-  // msizeMult is the user-controlled 1x–2x slider; rOf (used everywhere,
+  // msizeMult is the user-controlled marker-size slider; rad (used everywhere,
   // including cluster-spread math) always reflects the current setting.
   const SIZE_FLOOR=5;
   let msizeMult=1;
   const rBase=t=>1.8+16*Math.sqrt(Math.max(t,SIZE_FLOOR))/Math.sqrt(maxTax);
   const rOf=t=>rBase(t)*msizeMult;
-  // status glyphs are sized by the number of abandoned selišta
-  const sBase=n=>5+1.5*Math.sqrt(Math.min(n,80));
-  const radBase=r=>view==="status"?sBase(r.ab):rBase(r.tax);
+  const radBase=r=>V().rad(r);       // each view decides what size means
   const rad=r=>radBase(r)*msizeMult;
   // place-name labels above markers: off by default, toggled by #labels-toggle.
   // Font size is *sc (like marker radii) so labels stay a constant screen size
@@ -205,6 +199,9 @@
   // modern country and county borders; on by default, toggled by
   // #borders-toggle (the coastline and rivers always show)
   let showBorders=true;
+  // location certainty: green / yellow / red by tier when on, the "good" green
+  // for every place when off
+  let showCert=true;
   const LABEL_SIZE=11;
 
   const SVGNS="http://www.w3.org/2000/svg";
@@ -231,6 +228,17 @@
       return el("polygon",Object.assign({points:
         `${x},${y-R} ${x+R*.866},${y+R*.5} ${x-R*.866},${y+R*.5}`},a));}
     return el("circle",Object.assign({cx:x,cy:y,r},a));
+  }
+  // value-coloured marker for the data views: fill = the value, ring = the
+  // location-confidence tier (green / yellow / red), as on the status view
+  function dot(x,y,r,fill,tierCol,op){
+    return el("circle",{class:"marker",cx:x,cy:y,r,fill,"fill-opacity":op,
+      stroke:tierCol,"stroke-width":1.1,"vector-effect":"non-scaling-stroke"});
+  }
+  function dashRing(x,y,r,col){
+    return el("circle",{cx:x,cy:y,r,fill:"none",stroke:col,"stroke-width":1.4,
+      "stroke-dasharray":"3 2","vector-effect":"non-scaling-stroke",
+      "pointer-events":"none"});
   }
   // status glyph: a disc ringed in the confidence-tier colour, the main cause
   // inside, and a small badge for a second cause
@@ -298,13 +306,14 @@
         +`</span><b>${n?fmt(n):""}</b></div>`).join("")+`</div>`;
     const cz=!r.cats?"":`<div class="pr">`+r.cats.map(c=>
       `<span class="glyph-key">${glyphSvg(c)}${CAT_LABEL[c]}</span>`).join(" ")+`</div>`;
+    const extra=V().popupExtra?V().popupExtra(r,year):"";
     return `<button class="popup-x" type="button" aria-label="Close">×</button>`
       +`<div class="pt">${esc(titleOf(r))}</div>`
       +(mods?`<div class="pm">= ${mods}</div>`:"")
       +`<div class="pr">${DATA.counties[p.cty].name} county · ${year}</div>`
       +`<div class="pr">Taxable <b>${fmt(r.tax)}</b> selišta`
         +(r.ab>0?` · abandoned <b>${fmt(r.ab)}</b>`:"")+`</div>`
-      +cz+list+stHtml+loc
+      +cz+extra+list+stHtml+loc
       +`<div class="pc"><span class="dot" style="background:var(--${TIER[tier].k})">`
       +`</span>${TIER[tier].label}</div>`
       +noteHtml;
@@ -336,7 +345,7 @@
     groups.forEach(members=>{
       if(members.length<=1)return;
       members.sort((a,b)=>a.p.id-b.p.id);
-      // rBase (NOT rOf) on purpose: cluster-spread positions must stay fixed
+      // radBase (NOT rad) on purpose: cluster-spread positions must stay fixed
       // regardless of the marker-size slider, so it only changes size, never
       // where a marker sits.
       const maxR=Math.max(...members.map(radBase));
@@ -361,8 +370,308 @@
       +`<br>taxable <b>${fmt(r.tax)}</b> selišta`
       +(r.ab>0?` · abandoned ${fmt(r.ab)}`:"")
       +(r.cats?`<br>`+r.cats.map(c=>CAT_LABEL[c]).join(", "):"")
+      +(V().tipExtra?V().tipExtra(r):"")
       +`<br><span class="m">${TIER[tier].label}</span>`;
   }
+
+  // ---- shared helpers for the views ------------------------------------------
+  const burdenMap=year=>{const m={};(DATA.burden[year]||[]).forEach(e=>m[e[0]]=e);return m;};
+  const plainRows=year=>(DATA.burden[year]||[]).map(e=>({p:byId[e[0]],tax:e[1],ab:e[2]}));
+  const mixC=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t));
+  const ramp=(stops,t)=>{t=Math.max(0,Math.min(1,t));
+    const k=t*(stops.length-1),i=Math.min(stops.length-2,Math.floor(k));
+    return mixC(stops[i],stops[i+1],k-i);};
+  const rgb=c=>`rgb(${c[0]},${c[1]},${c[2]})`;
+  const SEQ=[[253,232,150],[237,161,0],[168,60,20]];   // pale → amber → brown
+  const TEAL=[[200,230,232],[64,160,160],[14,66,88]];  // pale → teal → deep
+  // the location-confidence key sits on its own row under the rest of a legend
+  const tierRow=inner=>showCert?`<div class="tier-key">${inner}</div>`:"";
+  const tierKey=()=>tierRow(`<span class="item"><span class="m">Ring colour = location:</span></span>`
+    +TIER.map(t=>`<span class="item"><span class="dot" style="background:var(--${t.k})"></span>`
+    +`<span class="m">${t.label}</span></span>`).join(""));
+  const item=(col,label,n)=>`<span class="item"><span class="dot" style="background:${col}"></span>`
+    +`${label}${n==null?"":` <span class="m">(${n})</span>`}</span>`;
+  const countiesIn=rows=>new Set(rows.map(r=>r.p&&r.p.cty));
+  const ctyName=c=>DATA.counties[c].name;
+  const sumBy=(rows,f)=>rows.reduce((s,r)=>s+f(r),0);
+
+  // which years each place / county has a list in (coverage view, charts)
+  const placeYears={}, countyYears={};
+  Object.keys(DATA.burden).forEach(y=>DATA.burden[y].forEach(e=>{
+    (placeYears[e[0]]=placeYears[e[0]]||[]).push(+y);
+    const p=byId[e[0]]; if(!p)return;
+    (countyYears[p.cty]=countyYears[p.cty]||new Set()).add(+y);}));
+
+  // ---- the views ---------------------------------------------------------------
+  const SUBS={
+    selista:`Taxable <i>selišta</i> in Zagreb, Križevci, Varaždin and Virovitica counties by year`,
+    status:`Why <i>selišta</i> were abandoned (burned, deserted, deaths, Turks) in the same four counties, by year`,
+    change:`How the taxable <i>selišta</i> of each place changed between two lists. Choose the year to compare with (top right of the map) and the year on the slider.`,
+    holders:`Who held the <i>selišta</i>: church, crown, officials, towns and lords`,
+    density:`Where the taxable <i>selišta</i> were densest, smoothed over the land`,
+    coverage:`Which places each list covers, and where the sources have gaps`
+  };
+  const VIEWS={};
+
+  // 1. Taxable selišta (the original map)
+  VIEWS.selista={group:"map",sub:SUBS.selista,
+    years:()=>DATA.years,
+    rows:plainRows,
+    rad:r=>rBase(r.tax),
+    mk:(r,x,y,rr,tcol,tier)=>marker(r.p.cty,x,y,rr,tcol,[.82,.82,.5][tier]),
+    legend:rows=>{
+      const tc=[0,1,2].map(t=>rows.filter(r=>r.p.tier===t).length);
+      const shapes=[4,1,2,3].map(c=>
+        `<span style="color:var(--ink2)">${SHAPEGLYPH[c]}</span>&nbsp;${DATA.counties[c].name}`)
+        .join("&nbsp;&nbsp;");
+      // shape glyphs are only accurate when DEBUG draws per-county shapes;
+      // otherwise every marker is a circle, so the county key is dropped.
+      return (DEBUG?`<span class="item"><span class="m">County:</span> ${shapes}</span>`:"")
+        +`<span class="item"><span class="dot" style="width:8px;height:8px"></span>`
+        +`<span class="dot" style="width:18px;height:18px"></span>`
+        +`<span class="m">smaller → larger tax base</span></span>`
+        +tierRow(TIER.map((t,i)=>item(`var(--${t.k})`,t.label,tc[i])).join(""));}};
+
+  // 2. Abandoned selišta (a glyph per cause)
+  VIEWS.status={group:"map",sub:SUBS.status,
+    years:()=>DATA.statusYears,
+    rows:year=>{const tax={};(DATA.burden[year]||[]).forEach(e=>tax[e[0]]=e[1]);
+      return (DATA.status[year]||[]).map(e=>({p:byId[e[0]],tax:tax[e[0]]||0,
+        ab:e[1]||0,cats:e[2]}));},
+    rad:r=>5+1.5*Math.sqrt(Math.min(r.ab,80)),
+    mk:(r,x,y,rr,tcol,tier)=>glyphMarker(r.cats,x,y,rr,tcol,tier===2?.6:1),
+    legend:rows=>{
+      const sc={};CATS.forEach(c=>sc[c]=rows.filter(r=>r.cats&&r.cats.includes(c)).length);
+      return CATS.map(c=>`<span class="item glyph-key">${glyphSvg(c)}${CAT_LABEL[c]} `
+        +`<span class="m">(${sc[c]})</span></span>`).join("")
+        +tierKey()+`<span class="item"><span class="m">size = abandoned selišta</span></span>`;},
+    merge:g=>{g.cats=[];g.members.forEach(m=>m.cats.forEach(c=>{
+        if(!g.cats.includes(c))g.cats.push(c);}));
+      g.cats.sort((a,b)=>CATS.indexOf(a)-CATS.indexOf(b));}};
+
+  // 3. Change between two lists
+  let chgBase=1507, chgMax=1;
+  const LOSS="#d95926", GAIN="#2a78d6";
+  VIEWS.change={group:"map",sub:SUBS.change,
+    years:()=>DATA.years,
+    ctl:()=>`<label>Compare with <select id="chg-base" aria-label="Baseline year">`
+      +DATA.years.map(y=>`<option${y===chgBase?" selected":""}>${y}</option>`).join("")
+      +`</select></label>`,
+    bind:()=>{$("chg-base").onchange=e=>{chgBase=+e.target.value;sync();};},
+    rows:year=>{
+      const A=burdenMap(chgBase),B=burdenMap(year);
+      const ca=countiesIn(Object.values(A).map(e=>({p:byId[e[0]]})));
+      const cb=countiesIn(Object.values(B).map(e=>({p:byId[e[0]]})));
+      const rows=[];chgMax=1;
+      new Set([...Object.keys(A),...Object.keys(B)]).forEach(k=>{
+        const p=byId[k];
+        if(!p||!ca.has(p.cty)||!cb.has(p.cty))return;   // a county listed in only one year
+        const a=A[k],b=B[k],t0=a?a[1]:0,t1=b?b[1]:0;
+        chgMax=Math.max(chgMax,Math.abs(t1-t0));
+        rows.push({p,tax:t1,ab:b?b[2]:0,base:t0,delta:t1-t0,state:!a?"new":!b?"gone":"both"});});
+      return rows;},
+    rad:r=>rBase(Math.abs(r.delta)),
+    mk:(r,x,y,rr,tcol,tier,sc)=>{
+      const col=r.delta<0?LOSS:r.delta>0?GAIN:cssv("--muted");
+      return dot(x,y,rr,col,tcol,r.delta===0?.45:.4+.55*Math.min(1,Math.abs(r.delta)/chgMax));},
+    merge:g=>{g.delta=sumBy(g.members,m=>m.delta);g.base=sumBy(g.members,m=>m.base);
+      const st=new Set(g.members.map(m=>m.state));g.state=st.size===1?[...st][0]:"both";},
+    tipExtra:r=>`<br>${fmt(r.base)} → ${fmt(r.tax)} (<b>${r.delta>0?"+":""}${fmt(r.delta)}</b>)`
+      +(r.state==="new"?` · not listed in ${chgBase}`:r.state==="gone"?" · not listed this year":""),
+    popupExtra:r=>`<div class="pr">Compared with ${chgBase}: ${fmt(r.base)} → ${fmt(r.tax)} `
+      +`(<b>${r.delta>0?"+":""}${fmt(r.delta)}</b>)`
+      +(r.state==="new"?` — not listed in ${chgBase}`:r.state==="gone"?" — not listed this year":"")+`</div>`,
+    notice:(year,rows)=>{
+      const A=countiesIn(plainRows(chgBase)),B=countiesIn(plainRows(year));
+      const out=Object.keys(DATA.counties).filter(c=>!(A.has(+c)&&B.has(+c))).map(c=>ctyName(c));
+      return `Change in taxable selišta, ${chgBase} → ${year}.`
+        +(out.length?` Left out because they have no list in both years: ${out.join(", ")}.`:"")
+        +` Places listed in only one of the two years count as new (more) or gone (fewer).`;},
+    legend:rows=>{
+      const n=f=>rows.filter(f).length, d=sumBy(rows,r=>r.delta);
+      return item(LOSS,"fewer selišta",n(r=>r.delta<0))
+        +item(GAIN,"more selišta",n(r=>r.delta>0))
+        +item(cssv("--muted"),"unchanged",n(r=>r.delta===0))
+        +`<span class="item"><span class="m">of which listed in only one year: new ${n(r=>r.state==="new")} · gone ${n(r=>r.state==="gone")}</span></span>`
+        +`<span class="item"><span class="m">net change in these places: ${d>0?"+":""}${fmt(d)}</span></span>`
+        +tierKey();}};
+
+  // 4. Holders (+ optional settlement-type badges)
+  const HG=DATA.holderGroups||[], hgLab={};
+  HG.forEach(g=>{hgLab[g[0]]=g[1];});
+  // one plain monochrome icon per holder group (the colour is left to the
+  // location-confidence ring); "other / unspecified" is a small plain dot
+  const HICON={
+    p:`<path d="M-.15,-1 h.3 v.45 h.45 v.3 h-.45 v1.2 h-.3 v-1.2 h-.45 v-.3 h.45z"/>`,
+    b:`<path d="M0,-.95 C.5,-.5 .75,0 .65,.55 L-.65,.55 C-.75,0 -.5,-.5 0,-.95Z M-.8,.7 h1.6 v.25 h-1.6z"/>`,
+    c:`<path d="M-.9,-.1 L0,-.85 L.9,-.1Z M-.7,.02 h.28 v.8 h-.28z M-.14,.02 h.28 v.8 h-.28z M.42,.02 h.28 v.8 h-.28z M-.9,.88 h1.8 v.18 h-1.8z"/>`,
+    m:`<path d="M0,-.95 C.45,-.95 .6,-.45 .55,0 L.9,.95 L-.9,.95 L-.55,0 C-.6,-.45 -.45,-.95 0,-.95Z"/>`,
+    k:`<path d="M-.9,.6 L-.9,-.55 L-.45,-.05 L0,-.75 L.45,-.05 L.9,-.55 L.9,.6Z M-.9,.75 h1.8 v.22 h-1.8z"/>`,
+    o:`<path fill-rule="evenodd" d="M-.65,-.95 h.9 l.4,.4 v1.5 h-1.3z M-.4,-.3 h.8 v.16 h-.8z M-.4,.1 h.8 v.16 h-.8z M-.4,.5 h.5 v.16 h-.5z"/>`,
+    t:`<path d="M-.75,.95 V-.65 H-.45 V-.3 H-.15 V-.65 H.15 V-.3 H.45 V-.65 H.75 V.95Z"/>`,
+    n:`<path d="M-.7,-.85 H.7 V0 C.7,.5 .3,.8 0,.98 C-.3,.8 -.7,.5 -.7,0Z"/>`};
+  const hIconSvg=(g,size)=>g==="u"
+    ?`<svg viewBox="-1.1 -1.1 2.2 2.2" width="${size||16}" height="${size||16}" aria-hidden="true"><circle r=".35" fill="currentColor" opacity=".6"/></svg>`
+    :`<svg viewBox="-1.1 -1.1 2.2 2.2" width="${size||16}" height="${size||16}" aria-hidden="true"><g fill="currentColor">${HICON[g]}</g></svg>`;
+  const hiddenGroups=new Set();
+  let showSettle=false;
+  const holdCache={};
+  function holdersOf(year){
+    if(!holdCache[year]){const m={};
+      (DATA.holders[year]||[]).forEach(e=>{const d={};
+        e[1].split(",").forEach(s=>{const k=s.split(":");d[k[0]]=+k[1];});m[e[0]]=d;});
+      holdCache[year]=m;}
+    return holdCache[year];}
+  const domOf=d=>{let b=-1,k=null;for(const g in d)if(d[g]>b||k===null){b=d[g];k=g;}return k;};
+  function holdRows(year,filtered){
+    const H=holdersOf(year),S=(DATA.settle||{})[year]||{},out=[];
+    (DATA.burden[year]||[]).forEach(e=>{
+      const p=byId[e[0]];if(!p)return;
+      let d=H[e[0]];
+      if(!d)d={u:e[1]};
+      else{const s=sumBy(Object.values(d),v=>v);
+        if(e[1]-s>.05)d=Object.assign({},d,{u:(d.u||0)+e[1]-s});}
+      if(filtered&&hiddenGroups.size){
+        const v={};let any=false;
+        for(const g in d)if(!hiddenGroups.has(g)){v[g]=d[g];any=true;}
+        if(!any)return; d=v;}
+      out.push({p,tax:sumBy(Object.values(d),v=>v),ab:e[2],groups:d,dom:domOf(d),settle:S[e[0]]||""});});
+    return out;}
+  const settleFam=t=>/castr|castell|fortal|arx/.test(t)?"f":/oppid/.test(t)?"m"
+    :/cantor|capitul|abbat/.test(t)?"c":"d";
+  const FAMS={f:"castle / fortress",m:"market town",c:"church / chapter benefice",d:"district / estate"};
+  function badge(fam,x,y,s,col){
+    const a={fill:col,stroke:cssv("--surface"),"stroke-width":.8,
+      "vector-effect":"non-scaling-stroke","pointer-events":"none"};
+    if(fam==="f")return el("rect",Object.assign({x:x-s,y:y-s,width:2*s,height:2*s},a));
+    if(fam==="m")return el("rect",Object.assign({x:x-s,y:y-s,width:2*s,height:2*s,
+      transform:`rotate(45 ${x} ${y})`},a));
+    if(fam==="c")return el("path",Object.assign({d:`M${x-s*.35},${y-s}h${s*.7}v${s*.65}h${s*.65}v${s*.7}h${-s*.65}v${s*.65}h${-s*.7}v${-s*.65}h${-s*.65}v${-s*.7}h${s*.65}z`},a));
+    return el("polygon",Object.assign({points:`${x},${y-s} ${x+s},${y+s*.8} ${x-s},${y+s*.8}`},a));}
+  VIEWS.holders={group:"map",sub:SUBS.holders,
+    years:()=>DATA.years,
+    ctl:()=>`<label><input type="checkbox" id="hold-settle"${showSettle?" checked":""}> `
+      +`Show settlement types (castle, market town …)</label>`,
+    bind:()=>{$("hold-settle").onchange=e=>{showSettle=e.target.checked;sync();};},
+    rows:year=>holdRows(year,true),
+    rad:r=>r.dom==="u"?3:Math.max(6.5,rBase(r.tax)),
+    mk:(r,x,y,rr,tcol,tier,sc)=>{
+      let c;
+      if(r.dom==="u")c=dot(x,y,rr,cssv("--muted"),tcol,[.8,.8,.5][tier]);
+      else{
+        c=el("g",{class:"marker glyph",opacity:tier===2?.6:1});
+        c.appendChild(el("circle",{cx:x,cy:y,r:rr,fill:cssv("--surface"),stroke:tcol,
+          "stroke-width":1.5,"vector-effect":"non-scaling-stroke"}));
+        const q=el("g",{transform:`translate(${x} ${y}) scale(${rr*.68})`,fill:cssv("--ink")});
+        q.innerHTML=HICON[r.dom];c.appendChild(q);}
+      if(!showSettle||!r.settle)return c;
+      const g=el("g",{class:"marker"});g.appendChild(c);
+      g.appendChild(badge(settleFam(r.settle),x+rr*.8,y-rr*.8,Math.max(rr*.5,2.8*sc),cssv("--ink")));
+      return g;},
+    merge:g=>{g.groups={};g.members.forEach(m=>{for(const k in m.groups)
+        g.groups[k]=(g.groups[k]||0)+m.groups[k];});
+      g.dom=domOf(g.groups);const s=g.members.find(m=>m.settle);g.settle=s?s.settle:"";},
+    tipExtra:r=>`<br><span class="m">mostly ${esc(hgLab[r.dom]||"")}</span>`
+      +(showSettle&&r.settle?`<br>seat type: ${esc(r.settle)}`:""),
+    popupExtra:r=>{
+      const gs=Object.keys(r.groups).sort((a,b)=>r.groups[b]-r.groups[a]);
+      return `<div class="ps"><div class="ps-h">Held by</div>`+gs.map(g=>
+        `<div class="ps-r"><span><span class="hicon">${hIconSvg(g,14)}</span> `
+        +`${esc(hgLab[g]||g)}</span><b>${fmt(r.groups[g])}</b></div>`).join("")+`</div>`
+        +(r.settle?`<div class="pr">Seat type in the list: <i>${esc(r.settle)}</i></div>`:"");},
+    notice:year=>`Icon = the largest holder group at each place (more than one may hold land there; the popup shows all); a small grey dot means unnamed individuals. `
+      +`Holders are grouped from the lists' institution and title fields; unnamed individuals fall under “Other”.`
+      +(showSettle?` Settlement types are recorded for only about 5–10% of entries, so most places have no badge.`:""),
+    legend:()=>{
+      const all=holdRows(curYear,false),cnt={};
+      all.forEach(r=>cnt[r.dom]=(cnt[r.dom]||0)+1);
+      let h=HG.map(g=>`<label class="item"><input type="checkbox" data-g="${g[0]}"`
+        +`${hiddenGroups.has(g[0])?"":" checked"}><span class="hicon">${hIconSvg(g[0],16)}</span>`
+        +`${g[1]} <span class="m">(${cnt[g[0]]||0})</span></label>`).join("");
+      if(showSettle)h+=`<div class="tier-key"><span class="item"><span class="m">Settlement type badge:</span></span>`
+        +Object.keys(FAMS).map(f=>`<span class="item"><svg width="14" height="14" viewBox="-6 -6 12 12">`
+        +badge(f,0,0,4.5,"currentColor").outerHTML+`</svg><span class="m">${FAMS[f]}</span></span>`).join("")+`</div>`;
+      return h+tierKey();},
+    legendBind:()=>{$("map-legend").querySelectorAll("input[data-g]").forEach(b=>
+      b.onchange=()=>{if(b.checked)hiddenGroups.delete(b.dataset.g);else hiddenGroups.add(b.dataset.g);sync();});}};
+
+  // 5. Density (kernel-smoothed selišta)
+  const DK={W:260,gmax:{}};
+  let densMetric="tax";
+  function densKernel(){
+    if(DK.k)return DK.k;
+    const sig=12/kmPerUnit*DK.W/MW,R=Math.ceil(2.5*sig),n=2*R+1,k=new Float32Array(n*n);
+    for(let j=-R;j<=R;j++)for(let i=-R;i<=R;i++)k[(j+R)*n+i+R]=Math.exp(-(i*i+j*j)/(2*sig*sig));
+    DK.k={k,R,n};return DK.k;}
+  function densGrid(year,metric,hidden){
+    const W=DK.W,H=Math.round(W*MH/MW),g=new Float32Array(W*H),f=W/MW,K=densKernel();
+    (DATA.burden[year]||[]).forEach(e=>{
+      const p=byId[e[0]];if(!p||p.tier===2||(hidden&&hidden.has(p.cty)))return;
+      const w=metric==="ab"?e[2]:e[1];if(!(w>0))return;
+      const cx=Math.round(px(p.lon)*f),cy=Math.round(py(p.lat)*f);
+      for(let j=-K.R;j<=K.R;j++){const yy=cy+j;if(yy<0||yy>=H)continue;
+        for(let i=-K.R;i<=K.R;i++){const xx=cx+i;if(xx<0||xx>=W)continue;
+          g[yy*W+xx]+=w*K.k[(j+K.R)*K.n+i+K.R];}}});
+    return g;}
+  function densMax(metric){   // one scale for every year, so years compare
+    if(!DK.gmax[metric]){let m=0;
+      DATA.years.forEach(y=>{const g=densGrid(y,metric,null);for(let i=0;i<g.length;i++)if(g[i]>m)m=g[i];});
+      DK.gmax[metric]=m||1;}
+    return DK.gmax[metric];}
+  VIEWS.density={group:"map",sub:SUBS.density,
+    years:()=>DATA.years,
+    ctl:()=>`<label>Show <select id="dens-metric" aria-label="Density metric">`
+      +`<option value="tax"${densMetric==="tax"?" selected":""}>taxable selišta</option>`
+      +`<option value="ab"${densMetric==="ab"?" selected":""}>abandoned selišta</option></select></label>`,
+    bind:()=>{$("dens-metric").onchange=e=>{densMetric=e.target.value;sync();};},
+    rows:plainRows,
+    rad:()=>2.2,
+    mk:(r,x,y,rr,tcol)=>dot(x,y,rr,cssv("--ink2"),tcol,.5),
+    under:(g,year)=>{
+      const W=DK.W,H=Math.round(W*MH/MW),gm=densMax(densMetric);
+      const grid=densGrid(year,densMetric,hiddenCounties);
+      const cv=document.createElement("canvas");cv.width=W;cv.height=H;
+      const cx=cv.getContext("2d"),img=cx.createImageData(W,H);
+      for(let i=0;i<grid.length;i++){
+        const t=Math.sqrt(Math.min(1,grid[i]/gm)),c=ramp(SEQ,t);
+        img.data[i*4]=c[0];img.data[i*4+1]=c[1];img.data[i*4+2]=c[2];
+        img.data[i*4+3]=Math.round(255*Math.min(.9,Math.max(0,t-.12)*2));}
+      cx.putImageData(img,0,0);
+      g.appendChild(el("image",{href:cv.toDataURL(),x:0,y:0,width:MW,height:MH,
+        preserveAspectRatio:"none",class:"density","pointer-events":"none"}));},
+    notice:()=>`Each place's selišta are smoothed over about 12 km and added up; the colour scale is the same in every year, `
+      +`so years can be compared. Places with no coordinates are left out. Counties without a list that year show no density.`,
+    legend:()=>`<span class="item"><span class="m">fewer</span>`
+      +[0,.25,.5,.75,1].map(t=>`<span class="dot" style="background:${rgb(ramp(SEQ,t))};width:16px;height:10px;border-radius:2px"></span>`).join("")
+      +`<span class="m">more ${densMetric==="ab"?"abandoned":"taxable"} selišta around</span></span>`+tierKey()};
+
+  // 6. Coverage
+  // buckets of "in how many lists does the place appear"
+  const COVB=[[1,1,"1 list"],[2,4,"2–4 lists"],[5,9,"5–9 lists"],[10,99,"10 or more lists"]];
+  const covCol=n=>{const k=COVB.findIndex(b=>n>=b[0]&&n<=b[1]);return rgb(ramp(TEAL,k/(COVB.length-1)));};
+  VIEWS.coverage={group:"map",sub:SUBS.coverage,
+    years:()=>DATA.years,
+    rows:year=>{
+      const out=[];
+      (DATA.burden[year]||[]).forEach(e=>{
+        const p=byId[e[0]],ys=placeYears[e[0]];if(!p||!ys)return;
+        out.push({p,tax:e[1],ab:e[2],n:ys.length,elig:countyYears[p.cty].size});});
+      return out;},
+    rad:r=>4.2,
+    mk:(r,x,y,rr,tcol,tier)=>dot(x,y,rr,covCol(r.n),tcol,.92),
+    merge:g=>{g.n=Math.max(...g.members.map(q=>q.n));g.elig=g.members[0].elig;},
+    tipExtra:r=>`<br>listed in ${r.n} of the ${r.elig} lists of its county`,
+    popupExtra:r=>`<div class="pr">Appears in <b>${r.n}</b> of the ${r.elig} lists its county has.</div>`,
+    notice:()=>`Each place listed this year, coloured by how many of its county's lists it appears in (darker = more). `
+      +`Most places appear in only a few lists, so a place missing from a list is normal and not by itself a gap in the source.`,
+    legend:rows=>{
+      const cnt=COVB.map(b=>rows.filter(r=>r.n>=b[0]&&r.n<=b[1]).length);
+      return COVB.map((b,k)=>item(rgb(ramp(TEAL,k/(COVB.length-1))),`appears in ${b[2]}`,cnt[k])).join("")
+        +tierKey();}};
+
+  const MAP_TABS=[["selista","Taxable selišta"],["status","Abandoned selišta"],["change","Change"],
+    ["holders","Holders"],
+    ["density","Density"],["coverage","Coverage"]];
 
   // ---- MAP -------------------------------------------------------------
   const ringPath=r=>r.map((q,i)=>(i?"L":"M")+px(q[0]).toFixed(1)+" "
@@ -393,13 +702,17 @@
       c.rings.forEach(r=>svg.appendChild(el("path",{d:ringPath(r),class:"border"}))));
     (DATA.geo.rivers||[]).forEach(rv=>rv.lines.forEach(l=>
       svg.appendChild(el("path",{d:linePath(l),class:rv.minor?"river minor":"river"}))));
-    // markers go in their own <g> so a zoom can resize them (keeping their
-    // on-screen size constant) without rebuilding the static borders/rivers.
     curYear=year;
+    // the view's own layer under the markers (district shapes, density, estates)
+    if(V().under){const ug=el("g",{});svg.appendChild(ug);V().under(ug,year);}
     mapLegend();
     updateCountyToggles(year);
     const yn=$("year-note"), ynt=(DATA.yearNotes||{})[year];
     yn.hidden=!ynt; yn.innerHTML=ynt?`<b>${year}:</b> ${esc(ynt)}`:"";
+    const vn=$("view-notice"), vnt=V().notice?V().notice(year):"";
+    vn.hidden=!vnt; vn.innerHTML=vnt;
+    // markers go in their own <g> so a zoom can resize them (keeping their
+    // on-screen size constant) without rebuilding the static borders/rivers.
     markersG=el("g",{}); svg.appendChild(markersG);
     drawMarkers();
   }
@@ -412,6 +725,7 @@
     if(!markersG||curYear==null)return;
     markersG.textContent="";
     const sc=vb.w/vb0.w;   // 1 at zoom-out, shrinks with zoom to hold screen size
+    const VW=V();
     // fallback (red) cloud behind, then yellow, then confident green on top;
     // within a tier largest first so small ones stay clickable.
     const raw=rowsOf(curYear).filter(r=>r.p&&!hiddenCounties.has(r.p.cty));
@@ -421,22 +735,16 @@
       if(r.p.tier===2){all.push(r);return;}
       const k=coordKey(r.p)+"|"+r.p.tier;
       let g=groups.get(k);
-      if(!g){g={p:r.p,tax:0,ab:0,members:[],cats:r.cats?[]:undefined};
-        groups.set(k,g);all.push(g);}
-      g.members.push(r); g.tax+=r.tax; g.ab+=r.ab;
-      if(r.cats)r.cats.forEach(c=>{if(!g.cats.includes(c))g.cats.push(c);});});
+      if(!g){g={p:r.p,tax:0,ab:0,members:[]};groups.set(k,g);all.push(g);}
+      g.members.push(r); g.tax+=r.tax; g.ab+=r.ab;});
     groups.forEach(g=>{g.members.sort((a,b)=>b.tax-a.tax);g.p=g.members[0].p;
-      if(g.cats)g.cats.sort((a,b)=>CATS.indexOf(a)-CATS.indexOf(b));});
-    all.forEach(r=>{if(r.cats&&r.p.tier===2)r.cats=r.cats.slice();});
+      if(VW.merge)VW.merge(g);});
     const layout=buildClusterLayout(all);
-    const opac=[.82,.82,.5];
     [2,1,0].forEach(tier=>{
       all.filter(r=>r.p.tier===tier).sort((a,b)=>radBase(b)-radBase(a)).forEach(r=>{
         const v=visPos(r,layout);
-        const c=view==="status"
-          ? glyphMarker(r.cats,v.x,v.y,rad(r)*sc,cssv("--"+TIER[tier].k),tier===2?.6:1)
-          : marker(r.p.cty,v.x,v.y,rOf(r.tax)*sc,
-              cssv("--"+TIER[tier].k),opac[tier]);
+        const c=showCert?VW.mk(r,v.x,v.y,rad(r)*sc,cssv("--"+TIER[tier].k),tier,sc)
+          :VW.mk(r,v.x,v.y,rad(r)*sc,cssv("--good"),0,sc);
         c.addEventListener("pointerenter",ev=>showTip(tipHtml(r,tier,curYear),ev));
         c.addEventListener("pointermove",ev=>showTip(tip.innerHTML,ev));
         c.addEventListener("pointerleave",hideTip);
@@ -454,29 +762,8 @@
   function mapLegend(){
     // counts are for the active year only
     const rows=curYear==null?[]:rowsOf(curYear).filter(r=>r.p);
-    const tc=[0,1,2].map(t=>rows.filter(r=>r.p.tier===t).length);
-    const sc={};CATS.forEach(c=>sc[c]=rows.filter(r=>r.cats&&r.cats.includes(c)).length);
-    const shapes=[4,1,2,3].map(c=>
-      `<span style="color:var(--ink2)">${SHAPEGLYPH[c]}</span>&nbsp;${DATA.counties[c].name}`)
-      .join("&nbsp;&nbsp;");
-    // shape glyphs are only accurate when DEBUG draws per-county shapes;
-    // otherwise every marker is a circle, so the county key is dropped.
-    if(view==="status"){
-      $("map-legend").innerHTML=CATS.map(c=>
-        `<span class="item glyph-key">${glyphSvg(c)}${CAT_LABEL[c]} `
-        +`<span class="m">(${sc[c]})</span></span>`).join("")
-        +TIER.map(t=>`<span class="item"><span class="dot" style="background:var(--${t.k})"></span>`
-        +`<span class="m">${t.label}</span></span>`).join("")
-        +`<span class="item"><span class="m">size = abandoned selišta</span></span>`;
-      return;}
-    $("map-legend").innerHTML=
-      (DEBUG?`<span class="item"><span class="m">County:</span> ${shapes}</span>`:"")
-      +TIER.map((t,i)=>
-        `<span class="item"><span class="dot" style="background:var(--${t.k})"></span>`
-        +`${t.label} <span class="m">(${tc[i]})</span></span>`).join("")
-      +`<span class="item"><span class="dot" style="width:8px;height:8px"></span>`
-      +`<span class="dot" style="width:18px;height:18px"></span>`
-      +`<span class="m">smaller → larger tax base</span></span>`;
+    $("map-legend").innerHTML=V().legend(rows,curYear);
+    if(V().legendBind)V().legendBind();
   }
 
   // ---- controls --------------------------------------------------------
@@ -487,7 +774,7 @@
     document.documentElement.setAttribute("data-theme",d?"dark":"light");
     $("theme").textContent=d?"Light":"Dark";sync();};
 
-  // ---- marker size slider (1x–2x) -----------------------------------------
+  // ---- marker size slider ----------------------------------------------------
   const msizeSlider=$("msize");
   if(msizeSlider)msizeSlider.oninput=()=>{
     msizeMult=+msizeSlider.value;
@@ -503,6 +790,10 @@
   const terrainToggle=$("terrain-toggle");
   if(terrainToggle)terrainToggle.onchange=()=>{
     showTerrain=terrainToggle.checked; sync();};
+
+  // ---- location-certainty toggle (on by default) -----------------------------
+  const certToggle=$("cert-toggle");
+  if(certToggle)certToggle.onchange=()=>{showCert=certToggle.checked;sync();};
 
   // ---- place-label toggle -------------------------------------------------
   const labelsToggle=$("labels-toggle");
@@ -542,7 +833,7 @@
   const yearMarks=[];
   const yearsBox=$("slider-years");
   function buildSlider(target){
-    yearsList=view==="status"?DATA.statusYears:DATA.years;
+    yearsList=V().years();
     const n=yearsList.length;
     sl.max=n-1;
     let best=0;
@@ -565,29 +856,37 @@
   const onSlide=()=>{drawMap(cur());markYear();};
   sl.oninput=onSlide;
   let timer=null;
+  function stopPlay(){if(timer){clearInterval(timer);timer=null;}$("play").textContent="▶";}
   $("play").onclick=()=>{
-    if(timer){clearInterval(timer);timer=null;$("play").textContent="▶";return;}
+    if(timer){stopPlay();return;}
     $("play").textContent="⏸";sync();
     timer=setInterval(()=>{
       sl.value=(+sl.value+1)%yearsList.length;onSlide();
-      if(+sl.value===yearsList.length-1){clearInterval(timer);timer=null;
-        $("play").textContent="▶";}},900);};
+      if(+sl.value===yearsList.length-1)stopPlay();},900);};
 
   // ---- tabs -----------------------------------------------------------------
-  const SUB={selista:`Taxable <i>selišta</i> in Zagreb, Križevci, Varaždin and Virovitica counties by year`,
-    status:`Why <i>selišta</i> were abandoned (burned, deserted, deaths, Turks) in the same four counties, by year`};
+  function makeTabs(host,list){
+    host.innerHTML=list.map(t=>`<button class="tab" role="tab" type="button" `
+      +`data-view="${t[0]}" aria-selected="false">${t[1]}</button>`).join("");
+    host.querySelectorAll(".tab").forEach(b=>b.onclick=()=>setView(b.dataset.view));}
+  makeTabs($("tabs-maps"),MAP_TABS);
+  function setCtl(){
+    const c=$("view-ctl"),v=V();
+    if(v.ctl){c.innerHTML=v.ctl();c.hidden=false;if(v.bind)v.bind();}
+    else{c.innerHTML="";c.hidden=true;}}
   function setView(v,first){
+    if(!VIEWS[v])v="selista";
+    stopPlay();
     view=v;
-    $("tab-selista").setAttribute("aria-selected",v==="selista");
-    $("tab-status").setAttribute("aria-selected",v==="status");
-    $("sub").innerHTML=SUB[v];
+    document.querySelectorAll(".tab").forEach(b=>
+      b.setAttribute("aria-selected",b.dataset.view===v));
+    $("sub").innerHTML=V().sub;
     closePopup();
+    setCtl();
     buildSlider(first?1507:curYear||1507);
-    mapLegend(); sync(); markYear();
-    if(!first)history.replaceState(null,"",v==="status"?"#status":location.pathname+location.search);
+    sync(); markYear();
+    if(!first)history.replaceState(null,"",v==="selista"?location.pathname+location.search:"#"+v);
   }
-  $("tab-selista").onclick=()=>setView("selista");
-  $("tab-status").onclick=()=>setView("status");
-  setView(view,true);
+  setView(location.hash.slice(1)||"selista",true);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change",sync);
 })();

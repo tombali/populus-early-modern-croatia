@@ -3,8 +3,8 @@
 Interactive views of the tax-list data:
 
 - **Home** (`index.html`) — static landing page: what the project is, links to
-  the two views below. Hand-maintained, no build step.
-- **Map** (`map.html`) — year-by-year map of taxable *selišta* and county trends; a second tab, Abandoned selišta, shows why selišta were abandoned (glyph per cause)
+  the three views below. Hand-maintained, no build step.
+- **Maps** (`map.html`) — year-by-year maps with six tabs (taxable and abandoned selišta, change, holders, density, coverage) and a "Charts" group (`js/charts.js`) and a "Charts" group (`js/charts.js`); abandoned selišta are drawn as a glyph per cause
 - **Browse** (`explorer.html`) — filter and export all 12,799 entries from `v_entries_full`
 
 Static HTML with CSS/JS in `css/` and `js/`. Census data is inlined at rebuild
@@ -17,7 +17,9 @@ time; no external tiles, fonts or network calls.
 | `index.html` | Home page — hand-edited directly, not generated |
 | `css/home.css` | Home page styles |
 | `template.html` | Map shell → `build_web.py` → `map.html` |
-| `js/map.js` / `css/map.css` | Map UI logic / page styles |
+| `js/map.js` / `css/map.css` | Map UI logic (a registry of views) / page styles |
+| `charts_template.html` | Charts shell → `build_web.py` → `charts.html` (no map geometry inlined) |
+| `js/charts.js` / `css/charts.css` | The four chart tabs (hand-rolled SVG) / chart styles |
 | `explorer_template.html` | Browse shell → `build_explorer.py` → `explorer.html` |
 | `js/explorer.js` / `css/explorer.css` | Browse UI logic / page styles |
 | `css/common.css` | Shared theme, header, chrome |
@@ -28,7 +30,7 @@ time; no external tiles, fonts or network calls.
 After pipeline or database changes:
 
 ```bash
-python web/build_web.py         # map → map.html
+python web/build_web.py         # maps → map.html, charts → charts.html
 python web/build_explorer.py    # browse → explorer.html
 ```
 
@@ -59,7 +61,7 @@ python -m http.server 8137 --directory web
 
 ## Deploy to the web
 
-Deploy the whole `web/` folder (`index.html`, `map.html`, `explorer.html`,
+Deploy the whole `web/` folder (`index.html`, `map.html`, `charts.html`, `explorer.html`,
 `js/`, `css/`, `geo.json`):
 
 - **GitHub Pages**: the workflow in `.github/workflows/pages.yml` rebuilds and
@@ -78,6 +80,8 @@ Deploy the whole `web/` folder (`index.html`, `map.html`, `explorer.html`,
 - **Marker colour = how confident the location is** — 🟢 exact geocode ·
   🟡 geocoded but the modern identification is uncertain/fuzzy · 🔴 no
   coordinates, so the place is scattered around its **county town**.
+  The **Show certainty** checkbox (on by default) switches this off: every place
+  is then drawn in the same green.
 - Today's **county borders** and the **Sava / Drava / Mura / Kupa** rivers are
   drawn for geographic context (from OpenStreetMap, embedded — no live map
   tiles).

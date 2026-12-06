@@ -17,6 +17,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "db", "tax_lists.sqlite")
 TEMPLATE = os.path.join(ROOT, "web", "template.html")
 OUT = os.path.join(ROOT, "web", "map.html")
+CHARTS_TEMPLATE = os.path.join(ROOT, "web", "charts_template.html")
+CHARTS_OUT = os.path.join(ROOT, "web", "charts.html")
+# the keys js/charts.js reads; the charts page leaves out the map geometry
+CHART_KEYS = ("counties", "places", "years", "burden", "trends", "status",
+              "statusYears", "holderGroups", "holderTotals", "family",
+              "yearNotes")
 
 SKIP_YEARS = (1578, 1675)          # single-row transcription typos
 # Lists kept in the database but left off the map (markers, popups and
@@ -100,6 +106,43 @@ def status_cats(text, count):
     if t.strip() and t.strip() != "sve" and any(x in t for x in NOT_ABANDONED)             and not count:
         return []
     return ["x"] if (t.strip() and t.strip() != "sve") or count else []
+
+
+# ---- holders view: who holds the land ----------------------------------------
+HOLDER_GROUPS = [
+    ("p", "Parish clergy",           "#4e79a7"),
+    ("b", "Bishops & archbishops",   "#9c6ade"),
+    ("c", "Chapters & provosts",     "#b07aa1"),
+    ("m", "Monastic orders",         "#8c6d31"),
+    ("k", "Crown",                   "#c0392b"),
+    ("o", "Ban & county officials",  "#e0a030"),
+    ("t", "Towns",                   "#2a9d8f"),
+    ("n", "Titled lords & nobles",   "#6b8e23"),
+    ("u", "Other / unspecified",     "#8a8a85"),
+]
+_HOLDER_RULES = [
+    ("b", r"biskup|episcop|archiep|kardinal|sufragan"),
+    ("c", r"kaptol|capitul|prepo[sš]t|propos"),
+    ("m", r"eremit|priorat|abbat|opat|predijal|samostan|pavlin|fratres|ordo|abbas|claustrum"),
+    ("p", r"plebanus|[zž]upnik|litterat|prebend|cantor|kantor|kapelan|capell|presbit|prezbit|organist|lector|altare|hospital"),
+    ("k", r"kralj|\brex\b|dicator|regin"),
+    ("o", r"banus|\bban\b|vicecomes|judex|iudex|[zž]upan|magister|castellan|ka[sš]telan|prothonot|notarius|juratus|locumtenens|directoris|thezaur|custos"),
+    ("t", r"civitas|gradec|oppid|cives|arx"),
+    ("n", r"dux|vojvoda|ducissa|palatin|despot|nobiles|nobilis|familiaris|comes|dominus"),
+]
+_TITLE_NOBLE = r"dominus|domini|domina|dux|magnific|nobil|egregius|comes|reverend|generos|spectabil"
+
+
+def holder_group(inst, title):
+    t = (inst or "").lower()
+    if t:
+        for code, rx in _HOLDER_RULES:
+            if re.search(rx, t):
+                return code
+        return "u"
+    if re.search(_TITLE_NOBLE, (title or "").lower()):
+        return "n"
+    return "u"
 
 
 def holder_label(inst, status, first, surname):
@@ -252,6 +295,63 @@ def build():
             detail.setdefault(str(y), {}).setdefault(str(e[0]), {})
         assert all(str(e[0]) in have for e in status[str(y)]), y
 
+    # --- extra views: holders, family status ---------
+    base_from = """
+        FROM v_entries_authority a
+        JOIN v_entries_full f ON f.entry_id = a.entry_id
+        JOIN tax_entries e ON e.entry_id = a.entry_id
+        JOIN census_campaigns c ON c.campaign_id = e.campaign_id
+        WHERE a.year IS NOT NULL AND a.authority_id IS NOT NULL """
+    ok_years = set(burden)
+    hold, htot, settle = {}, {}, {}
+    n_inst = n_inst_mapped = 0
+    for r in cur.execute("""SELECT a.year, a.authority_id AS id,
+               COALESCE(f.taxable_selista, 0) AS tax,
+               f.institution_canonical AS inst, f.title_canonical AS title,
+               a.settlement_type AS st """ + base_from
+               + " AND NOT COALESCE(" + EXCLUDED + ", 0)"):
+        y = str(r["year"])
+        if y not in ok_years:
+            continue
+        g = holder_group(r["inst"], r["title"])
+        if r["inst"]:
+            n_inst += 1
+            n_inst_mapped += g != "u"
+        d = hold.setdefault((y, r["id"]), {})
+        d[g] = d.get(g, 0) + r["tax"]
+        t = htot.setdefault(y, {})
+        t[g] = t.get(g, 0) + r["tax"]
+        if r["st"]:
+            settle.setdefault(y, {}).setdefault(str(r["id"]), r["st"])
+    holders = {}
+    for (y, i), d in sorted(hold.items()):
+        if set(d) == {"u"}:
+            continue          # all "other": the map infers it from the burden
+        holders.setdefault(y, []).append(
+            [i, ",".join(f"{k}:{round(v, 1):g}" for k, v in d.items())])
+    holder_totals = {y: {k: round(v, 1) for k, v in t.items()}
+                     for y, t in htot.items()}
+
+    # family status, per year
+    family = {}
+    for r in cur.execute("""SELECT a.year, f.family_status_canonical AS fs,
+               e.inferred AS inf """ + base_from
+               + " AND NOT COALESCE(" + EXCLUDED + ", 0)"):
+        y = str(r["year"])
+        if y not in ok_years:
+            continue
+        fam = family.setdefault(y, [0, 0, 0, 0, 0])
+        fam[0] += 1
+        fs = (r["fs"] or "").lower()
+        if fs.startswith("relict"):
+            fam[1] += 1
+        elif fs.startswith("heredes"):
+            fam[2] += 1
+        elif fs.startswith("orphani"):
+            fam[3] += 1
+        elif fs:
+            fam[4] += 1
+
     # --- county trends over time -----------------------------------------
     trends = {}
     for r in cur.execute("""
@@ -313,6 +413,11 @@ def build():
         "status": status,
         "statusYears": status_years,
         "statusCounts": status_counts,
+        "holderGroups": [list(g) for g in HOLDER_GROUPS],
+        "holders": holders,
+        "holderTotals": holder_totals,
+        "settle": settle,
+        "family": family,
         "burden": burden,
         "trends": trends,
         "tierCounts": tier_counts,
@@ -329,13 +434,23 @@ def build():
     with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(html)
 
+    with open(CHARTS_TEMPLATE, encoding="utf-8") as fh:
+        chtml = fh.read()
+    cpayload = json.dumps({k: data[k] for k in CHART_KEYS},
+                          ensure_ascii=False, separators=(",", ":"))
+    with open(CHARTS_OUT, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(chtml.replace("/*__DATA__*/null", cpayload))
+
     print(f"  places: {len(places)} "
           f"(green {tier_counts[0]}, yellow {tier_counts[1]}, "
           f"red {tier_counts[2]})")
     print(f"  status: {sum(len(v) for v in status.values())} place-years in "
           f"{len(status_years)} years; {status_counts}")
+    print(f"  holders: {n_inst_mapped}/{n_inst} institution entries grouped; "
+          f"{sum(len(v) for v in holders.values())} non-default place-years")
     print(f"  years: {len(years)} ({years[0]}-{years[-1]})")
     print(f"  wrote {OUT} ({os.path.getsize(OUT) // 1024} KB)")
+    print(f"  wrote {CHARTS_OUT} ({os.path.getsize(CHARTS_OUT) // 1024} KB)")
 
 
 if __name__ == "__main__":
