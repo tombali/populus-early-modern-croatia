@@ -329,6 +329,8 @@ day, and what is open next.
   1566 year note (Varaždin doc 63) removed from `year_notes.csv`.
 - Legend counts are back on both tabs, now for the active year only
   (tiers on Taxable selišta, causes on Abandoned selišta).
+- README figures refreshed (1,779 of 1,896 located, 12,540 mappable entries,
+  117 unlocated); both READMEs mention the Abandoned selišta tab.
 
 ### State at end of day
 - Database: 12,799 tax entries, of which 1,007 come from the supplement.

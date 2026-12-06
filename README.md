@@ -344,7 +344,9 @@ views:
   the location is; today's county borders and the Sava/Drava rivers are drawn
   for context. Un-geocoded places are scattered around their county town.
   Shows the county tax base collapsing across the century (Križevci ~18,000
-  in 1507 to under 100 by 1596).
+  in 1507 to under 100 by 1596). A second tab, **Abandoned selišta**, shows
+  why selišta were abandoned (burned, Turks, deaths, deserted) with a glyph
+  per cause, for the 17 years that record it.
 - **Browse** (`explorer.html`) - filter, sort and export all 12,799 entries.
 
 Rebuild the database-driven pages with `python web/build_web.py` and
@@ -522,9 +524,9 @@ cached in `data/manual/geocode_cache.csv`.
   inside the counties the lists cover (so a same-name place elsewhere in Croatia
   is rejected, not mis-mapped), and several query variants are tried per name.
   After the manual identification passes (Heller, Engel, Buturac and others),
-  1,778 of 1,896 authorities are located, making **12,539 of 12,799 entries
+  1,779 of 1,896 authorities are located, making **12,540 of 12,799 entries
   (98%) mappable** via `v_entries_authority`; all coordinates lie within the
-  covered region. The remaining 118 authorities have no convincing
+  covered region. The remaining 117 authorities have no convincing
   identification; names Nominatim missed are listed in
   `data/manual/geocode_cache.csv` with an empty `lat` for hand-filling, and a few
   are pinned by hand with `source=manual` (e.g. Dolac = hist. Opatovina abbey).
