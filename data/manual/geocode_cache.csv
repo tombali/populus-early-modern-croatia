@@ -1577,3 +1577,8 @@ county,query,lat,lon,display_name,source
 1,Petrowcz (okolica Raven),45.9888598,16.4849942,FUZZY - area only: listed among the villages around Raven in 1495 and 1543,manual
 1,Zenth Myklos (okolica Korenovo),45.8529588,16.8114639,FUZZY - area only: Heller cites this 1495 entry in the history of Zlobochyna; listed among the villages around Miletinec,manual
 4,Othok (kod Kosnice),45.7506038,16.0853697,FUZZY - area only: the 1517 entries stand with Zagreb and Kosnica; the Popisi index puts an Othok by Kosnica,manual
+1,Koprivnički Ivanec,46.2100000,16.8193000,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate; Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica",manual
+4,Kupeč Dol,45.7246000,15.6193000,"Heller (Zagrabiensis) cites the 1567-1570 forms Kupchanoz, Kwpchancz and Kepchancz under Kupeč Dol, which fits the neighbouring entries; Heller also lists the 1567 form under Kupinec",manual
+1,Wehowlan (okolica Zvekovac),45.8194598,16.5009602,"FUZZY - area only: the Vrhovljan of the bishop of Zagreb's Dubrava district, distinct from the one by Čvrstec (Pavleš, Cris 10/1); listed with Paruževac and Zvekovac",manual
+1,Wehowlan (okolica Čvrstec),46.0044639,16.6638832,FUZZY - area only: Pavleš (Cris 10/1) places this vanished Vrhovljan north-west or west of Čvrstec; listed among the villages there,manual
+1,Belywdowcz (okolica Rovišće),45.9492731,16.7277986,"FUZZY - area only: Pavleš (Podravina monograph) places Beludovec between the Konjska and Velika streams, near Rovišće; Engel 3KÖ142 says Mosti, Heller the area of Đurđevac",manual

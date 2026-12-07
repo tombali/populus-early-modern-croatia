@@ -27,6 +27,7 @@ place_id,reason,sources,note_hash
 131,"Engel's Bednja estate group (KÖ125) holds Petar Ludbreški (Bednyaszentpéter, the Bedna of the lists), Kapela Podravska, Dubovica and Veliki and Mali Bukovec. Placed at Veliki Bukovec.",,c414f074ae
 164,"Heller (Varaždin county volume) gives Belkolcz as Jalkovec, with a question mark.",,c9728e8056
 167,"Pavleš (pp. 81–82): a vanished village of the Rasinja estate, south-west of Rasinja.",pavles_podravina,966df8c4d7
+176,"Only the area is known: Pavleš places Beludovec between the Konjska and Velika streams, near Rovišće; Engel 3KÖ142 gives Mosti, and Heller the area of Đurđevac.",pavles_podravina;engel;heller_cris,19556cdd92
 178,Buturac: Zent Gerg ad Belam is the parish church of St George in Čaglić.,,5a47f10e11
 191,Buturac: Zent Gerg ad Belam is the parish church of St George in Čaglić.,,5a47f10e11
 198,"Heller (Zagr.) under Brkiševina cites 1507 Berkwssewyna (Popisi 20), 1509 (46) and 1576 (281). The 1520 'Berkwssewyna, Pokwpya ad Thopozka' is the Topusko abbey's estate on the Kupa.",,33525b85a3
@@ -75,9 +76,11 @@ place_id,reason,sources,note_hash
 510,Engel 1VD25 Stefanec = Štefanec.,engel,a6085b28b5
 518,Heller (Varaždin county volume) gives the place as Vidovec.,,b8ad431be7
 540,"Heller (Zagr. A–L), under Cherwylno: 1570 Cherwylno (Popisi 231), 1573 Chernylno (254) and 1588 (345), in the area of Strezojevo. The neighbours of the 1573 entry are Roženica and Hruševac. The village is lost; placed approximately at Strezojevo (Pokupsko).",,ad89b63293
+541,"Pavleš places the Cerovo brdo estate at today's Osijek Vojakovački; Engel 6KÖ9 gives Carevdar, nearby.",pavles_cetiri;engel,71cd50c480
+542,"Pavleš places the Cerovo brdo estate at today's Osijek Vojakovački; Engel 6KÖ9 gives Carevdar, nearby.",pavles_cetiri;engel,71cd50c480
 551,Pavleš (p. 109): a vanished village north-west of Koprivnica.,pavles_podravina,7264853d75
 552,Buturac: Chethertekhel is a medieval name of the settlement at today's Daruvar.,buturac,0778efa974
-554,,,86a5794cce
+554,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate. Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica.",engel;pavles_podravina;petric;buturac,4a19dceae5
 560,Heller (Varaždin county volume) suggests Cargovec for Chorgowcz but marks the identification as uncertain.,,eb8fc80005
 561,"Engel 2KÖ113 Csokovina gives no modern name but places it between Dianfölde and Csernaréka (1507) and between Dianfölde and Szentiván (1517). Dianfölde (1KÖ113) is Kajgana, where it is placed.",,6850f07f53
 567,"Buturac: the parish of St Elijah (Obrež) lies between Toplice and Maruševec, in Varaždin county; it is not Obrež Kalnički.",,db1eb61c4b
@@ -93,6 +96,9 @@ place_id,reason,sources,note_hash
 619,Engel 1ZB88 and Heller identify it with Kravarsko.,engel;heller_zagr,3c896288f7
 632,"Heller (Cris., p. 39), under Gornji Križ: 1500 Crisnycha (Popisi 17) and 1515 the parish priest of the Holy Cross (Popisi 59). It is not the Krysnychycza ad Galgoncza near Ludbreg.",,93af04d19b
 651,Heller (Varaždin county volume) gives Czebowcz-Kos as Cebovac and Kos.,,12eb650ba8
+657,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate. Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica.",engel;pavles_podravina;petric;buturac,4a19dceae5
+658,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate. Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica.",engel;pavles_podravina;petric;buturac,4a19dceae5
+660,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate. Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica.",engel;pavles_podravina;petric;buturac,4a19dceae5
 674,"Darnowcz is Slatinski Drenovac: the Drenovac estate and castle lay between Mikleuš and Voćin in the Papuk foothills, a conclusion that cites this tax list ('Darnowcz cum pertinentiis Kis Horwath', 1507).",,d443279946
 675,"Darnowcz is Slatinski Drenovac: the Drenovac estate and castle lay between Mikleuš and Voćin in the Papuk foothills, a conclusion that cites this tax list ('Darnowcz cum pertinentiis Kis Horwath', 1507).",,d443279946
 680,"Engel 1KÖ144 Doroszlóbakva = Turnašica (Heller Ver. 191), held by the Rumi family in 1507–1517; the 1513 holder is Emericus Rwny (Rumy). It is always listed with its pair Felsew Bakwa (Engel 1KÖ138 Vukosavljevica, the next village).",,541740fa50
@@ -120,6 +126,7 @@ place_id,reason,sources,note_hash
 870,"Buturac: Also and Felsew Chesmyche, the lower and upper pair, near Bjelovar.",,67c7a1d128
 874,"The 1520 'Felsew Pozawye / Zablathye' is listed with Schytharyewo (Ščitarjevo), Selin, Kwchye (Kuće), Peschenycza and Lekenik, on the Sava below Zagreb and not at Susedgrad. Engel 1ZB82 Zablatje = Zablatje Posavsko (Heller Zagr. II 178: north of Bukevje). The entry joins the upper Posavje district with Zablatje, so the position is approximate.",,5af07c939f
 875,"Medieval Soploncza (Szaplonca): Engel 1KÖ76 gives Veliki Baštaji, Pálffy the ruin of Stupčanica near Veliki Bastaji, and the Popisi index Stupčanica.",engel;palffy;popisi,67166ac045
+898,"Engel 12VD7 Ferkuljevec = Frkuljevec Mihovljanski, the neighbouring village of the same name.",engel,e763e76247
 906,"The castle of Fejérkő is Bijela Stijena near Okučani; placed there approximately, for its district.",,e57052f356
 920,"The castle of Fejérkő is Bijela Stijena near Okučani; placed there approximately, for its district.",,e57052f356
 937,"Heller (p. 42) cites the 1495 entries Garazda / Garazdinez (Popisi 7, 10) and places them south or south-west of Grđevac.",,4cb29ee570
@@ -192,9 +199,14 @@ place_id,reason,sources,note_hash
 1721,"Engel 1ZB31 Ladomerc = Ladomer north of Laktec (Heller Zagr. I. 189), held by the Bradács family in 1507–1520; the holder is Bradach in 1507 and 1509 and Emericus Bradach in 1520. It is always listed with Adamowcz, Omylya (Omilje), Bosyako (Božjakovina) and Jazenowcz. Placed at Laktec.",,e457b2b6d5
 1730,"Pavleš: a vanished church holding of the bishop near Borovljani, east of Koprivnica.",pavles_podravina,27cce1ea62
 1731,"Engel 6KÖ169 Lasztesin lies beside Palicsna (perhaps Lasovac), and Heller suggests the area of Severin.",engel;heller_cris,9021ed7bd2
+1747,"Heller cites this 1509 entry under Lekenik, and Engel 1ZB181 has Lekenik in the Lukavec estate that year.",heller_zagr;engel,e3b1d98f58
 1765,Heller mentions it together with Bosiljevo Čazmansko.,,38ed012422
 1771,"Heller (p. 69): 1507 Lestacowez in the Dubrava province (Popisi 25), in the area of Bolč and Gradec; not the Leštakovec near Ludbreg. Approximate.",,0938666f6e
+1773,Engel 7VD25 Lestakovec = Leštakovec.,engel,5605f1fb1d
+1774,Listed jointly with Zwhodol; the pin is at Leštakovec (Engel 7VD25).,engel,5605f1fb1d
 1775,Buturac: Zent Gerg ad Belam is the parish church of St George in Čaglić.,,5a47f10e11
+1778,Engel 7VD25 Lestakovec = Leštakovec.,engel,5605f1fb1d
+1780,Listed jointly with Zwhodol; the pin is at Leštakovec (Engel 7VD25).,engel,5605f1fb1d
 1793,"Ljubešćica, a dependency of Veliki Kalnik held by Egerváry (Blagec 2017). Engel 10KÖ30 Lyubescsica = Ljubešćica (Heller Var. 97), Nagykemlék estate 1495–1520.",,68deec91f0
 1818,"Heller records Lose across the Sava in 1462, in the area of Lomnica and Odra; the lists give it to the nobles of the Zagreb Field.",,a5095813e9
 1819,"Heller's Lowkowcz entry cites these entries (Popisi 24, 55, 125). The 1520 'Lowchowcz' is listed next to Fabyanowcz (Narta); the position is approximate.",,4bad891953
@@ -323,7 +335,7 @@ place_id,reason,sources,note_hash
 3110,"Heller 'Thremecz 2' = Strmec Ravenski, citing the 1507 and 1517 entries (Popisi 26, 95); Engel 28KÖ130 Sztermec (Tremec). Today Strmec in Preseka.",,bf6c1a4bd2
 3121,"Heller (Zagr. M–Z, p. 74) cites these entries, 1495 (Popisi 9), 1507 (29) and 1517 (97), and places them in the area of Bedenica, bordering Topolovac. No exact modern name is given.",,e99b590331
 3133,Engel 73KÖ166 Vecseszlavc = Većeslavec.,engel,1cf85a5f43
-3138,"Heller (Comitatus Crisiensis, p. 124): 1512 Wehowlan (Popisi 52) is today's Vrhovac Sokolovački, distinct from Vrhovec Rakovečki nearby.",,46cb53869d
+3138,Only the area is known: Pavleš distinguishes the Vrhovljan of the bishop of Zagreb's Dubrava district from the one by Čvrstec; these entries are listed with Paruževac and Zvekovac.,pavles_cvrstec,7be662d9eb
 3149,"Heller (p. 124): 1495 Vokachinez (Popisi 15), in the area of Repinec and Žabno. Approximate.",,85aa46cccc
 3151,"Heller's Vukšin Šipak (1598 Wokssyn Sipek, Popisi 421) fits the 1596 Vokssyncz in name and date, but its neighbours in the list (Donja Stubica, Merenje, Susedgrad) are more than 40 km away, so this is doubtful.",,6b0c5d56fc
 3154,Heller (Varaždin county volume) places Wolyncz / Volyncz approximately at Brlekovo.,,a71ce980f3
@@ -333,6 +345,7 @@ place_id,reason,sources,note_hash
 3184,"Adamček names two town settlements on the Moslavina estate: the market town Monozlo and Varalia, the settlement below the castle.",adamcek,90c904d84e
 3191,Engel 1KÖ61 Vasmegyericse = Međurić.,engel,8a0e9346c2
 3192,Engel 1KÖ61 Vasmegyericse = Međurić.,engel,8a0e9346c2
+3200,"Only the area is known: Pavleš places this vanished Vrhovljan north-west or west of Čvrstec, and the entries are listed among the villages there.",pavles_cvrstec,321f2880d7
 3222,"Virovitica itself (Wereucze / Werewcze, Engel's Verőce), the town of the Virovitica estate. In 1517 'Oppidum / Wreucze' is listed with Dobownyk and Werewcze.",,061928d716
 3293,"Heller (Comitatus Veroecensis, p. 205) places Wolowlya in Virovitica county, in the area of Lozan and Špišić Bukovica, and marks the modern equivalent as uncertain.",,c21613d7f0
 3312,"Oliverec, a vanished village of the Đurđevac estate near Virje and Novigrad Podravski (Pavleš, pp. 156–157).",pavles_podravina,7bf4c039a7

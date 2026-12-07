@@ -174,13 +174,13 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 173,Belozlawcz,4,90,modern,0
 174,Belozlowcz,4,90,modern,0
 175,Beludowyna,1,94,manual,1
-176,Belwdoch-villicatus ad Zenth Georghwara,1,94,manual,1
-177,Belwdowcz ad Zenth Gergwara,1,94,manual,1
-178,Belwdowyna,1,95,manual,0
+176,Belwdoch-villicatus ad Zenth Georghwara,1,95,manual,1
+177,Belwdowcz ad Zenth Gergwara,1,95,manual,1
+178,Belwdowyna,1,96,manual,0
 179,Belwsowcz,1,88,manual,1
 180,Belyancz,1,93,manual,1
-181,Belyowcz,1,96,manual,1
-182,Belywdowcz,1,97,manual,0
+181,Belyowcz,1,97,manual,1
+182,Belywdowcz,1,95,manual,1
 183,Benchethyncz,1,98,manual,1
 184,Benedicoucz,1,99,manual,1
 185,Benedicowcz,1,99,manual,1
@@ -552,7 +552,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 551,Chesthylowcz,1,281,manual,1
 552,Chethertekhel,1,282,manual,0
 553,Chethwecz,1,244,manual,0
-554,Chezmycza Zenth Iwan,1,283,manual,1
+554,Chezmycza Zenth Iwan,1,283,manual,0
 555,Chezthylowcz,1,281,manual,1
 556,Cheztylowcz,1,281,manual,1
 557,Chezwecz,1,244,manual,0
@@ -656,9 +656,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 655,Czereborda,1,243,manual,1
 656,Czerowaberda,1,243,manual,1
 657,Czerowycza Zenth Iwan,1,340,manual,0
-658,Czerowycza Zenth Iwan- ad Zenth Gergerwara,1,341,manual,1
+658,Czerowycza Zenth Iwan- ad Zenth Gergerwara,1,341,manual,0
 659,Czerowycza Zentiwan,1,340,manual,0
-660,Czerowycza-ad Zenth Gerghwara,1,342,manual,1
+660,Czerowycza-ad Zenth Gerghwara,1,342,manual,0
 661,Czerye,4,343,singleton,0
 662,Czerzthwecz,1,244,manual,0
 663,Czome,1,344,singleton,0
@@ -1745,7 +1745,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1744,Lazyna ad Selyn,4,880,modern,0
 1745,"Lebenyck, Thernowecz",4,881,modern,0
 1746,Leczkowcz,1,882,manual,1
-1747,Lekanucz ad Lwkawcz,4,883,manual,1
+1747,Lekanucz ad Lwkawcz,4,883,manual,0
 1748,"Lekenek, Thernowcz",4,881,modern,0
 1749,Lekenik,4,884,modern,0
 1750,Lekennyk,4,884,modern,0
@@ -3927,7 +3927,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3926,Dwbrawa (okolica Opatija),4,418,manual,1
 3927,Jaztrebarzka (okolica Bistrica),4,1846,manual,1
 3928,Parwsowcz ad Belam (okolica Pakrac),1,1141,manual,1
-3929,Belyowcz (okolica Hercegovac),1,96,manual,1
+3929,Belyowcz (okolica Hercegovac),1,97,manual,1
 3930,Iwanusowcz (okolica Pištana),1,1847,manual,1
 3931,Pesthenye (okolica Crešnjevica),1,1848,manual,1
 3932,Farkadyn (okolica Jugovac),1,1849,manual,1
@@ -4010,7 +4010,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 4009,Jemchowcz,1,1857,singleton,0
 4010,Bessenowcz,1,118,manual,1
 4011,Royche-wayvodatus,1,1325,manual,0
-4012,Belywdowcz-villicatus ad Zenthgyerghwara,1,94,manual,1
+4012,Belywdowcz-villicatus ad Zenthgyerghwara,1,95,manual,1
 4013,Mathwssowcz,1,976,manual,1
 4014,Prybynowcz,1,1236,manual,1
 4015,Kryssowlyan,1,333,manual,0
@@ -4020,7 +4020,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 4019,"Kapolna, Kelyanowcz",1,714,modern,0
 4020,Gerwassowcz,1,502,manual,0
 4021,Mogowyna,1,1016,manual,0
-4022,Czerowycza Zenth Iwan-ad Zenthgyerghwara,1,341,manual,1
+4022,Czerowycza Zenth Iwan-ad Zenthgyerghwara,1,341,manual,0
 4023,"Jalsowcz, Czerowycza Zenth Iwan",1,668,manual,0
 4024,Jalsowcz superior,1,668,manual,0
 4025,"Gregsyncz, Cerowycza-Zenthiwan",1,340,manual,0
@@ -4160,3 +4160,4 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 4159,Drasowch (Korenovo),1,405,manual,0
 4160,Othok (Pokupsko),4,1123,manual,1
 4161,Othok (Kosnica),4,1865,manual,1
+4162,Werhowlyan (Čvrstec),1,1553,manual,1

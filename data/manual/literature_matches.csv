@@ -29,8 +29,6 @@ place_id,source_key,locator,attested_form,modern,level
 162,engel,Engel 1VD21,Beletinec,Beletinec,supports
 163,engel,Engel 1ZB45,Beleszlovc,Beloslavec,supports
 174,heller_zagr,Popisi 18,Belozlowcz,Beloslavec,confirms
-177,heller_cris,Popisi 28,Belwdowcz,in the area of Đurđevac,supports
-182,heller_cris,Popisi 28,Belwdowcz,in the area of Đurđevac,supports
 186,heller_cris,Popisi 23,Benedicouch,in the area of Bršljanica,supports
 304,engel,Engel 6ZB42,Boryzlowcz,Berislavec,confirms
 197,heller_zagr,Popisi 48,Berizlowcz,Berislavec,confirms
@@ -146,8 +144,6 @@ place_id,source_key,locator,attested_form,modern,level
 616,engel,Engel 25ZB62,Krascsics,Krašić,supports
 616,heller_zagr,Popisi 22,Craschych,Krašić,confirms
 4007,heller_cris,Popisi 17,Crisiensis,Križevci,supports
-4025,heller_cris,Popisi 60,Czerowicza,in the area of Đurđevac,supports
-658,heller_cris,Popisi 94,Zenthgyerghwara,in the area of Đurđevac,supports
 661,engel,Engel 10ZB23,Cerje,Cerje,supports
 661,heller_cris,Popisi 461,Czerye,Cerje,supports
 661,heller_zagr,Popisi 81,Czerye,Cerje,confirms

@@ -7,6 +7,31 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), eighth session: the disputed pins
+
+### Done
+- Checked the eight disputed pins in `docs/hand_check.md` and applied the
+  results (user approved, including the user's Kupinec pin):
+  - `Czerowycza`/`Chezmycza Zenth Iwan` to Koprivnički Ivanec;
+    `Lekanucz` to Lekenik; `Lestakowcz` (Varaždin county) to Leštakovec;
+    `Kwpchancz`/`Kepchancz` to Kupeč Dol.
+  - Split the two Vrhovljans (new place ID 4162; yellow by Čvrstec and by
+    Zvekovac); the Đurđevac village district Beludovec to the Rovišće area.
+  - Kept `Chero berdo` and `Ferkwlowcz`, with sources.
+
+### State at end of day
+- Map places 1,852: green 1045 / yellow 773 / red 34. 4,162 raw places;
+  1,826 of 1,865 authorities located. Validation passes. No existing place ID
+  changed.
+
+### Open / next
+- The 1533 `Beludowyna` (row 5447, still at Đurđevac) seems to belong with the
+  other `Belwdowyna`.
+- `Jalsowcz` entries pinned at Čvrstec may belong near Koprivnički Ivanec.
+- The "neighbours only" and "nothing decisive" places in `docs/hand_check.md`.
+
+---
+
 ## 2026-12-07 (Mon), seventh session: literature check of hand-placed places
 
 ### Done

@@ -92,10 +92,10 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 91,Belkolcz,Jalkovec (?),2,1,1,manual,1,46.2780556,16.3188889,0,0,Belkolcz - Heller Comitatus Varasdiensis: Jalkovec(?); koordinate od korisnika (46 16 41N 16 19 08E),manual
 92,Belkowcz,Grabrić,1,1,1,manual,0,45.9008124,16.5057456,0,0,"Grabrić, Općina Gradec, Zagrebačka županija, Hrvatska",nominatim
 93,Bellyanowcz,Belanovo selo,1,2,2,manual,1,46.2200000,16.6000000,0,0,"Belanovo selo (Pavles: nestalo selo rasinjskog vlastelinstva, JZ od Rasinje) p.81-82",manual
-94,Belwdowyna,Đurđevac,1,4,4,manual,1,46.0410468,17.0678562,0,0,"Đurđevac (dj->đ fix, county-1)",manual
-95,Belwdowyna,Čaglić,1,1,6,manual,0,45.3866531,17.1570441,0,1,Donji Čaglić (Buturac: Zent Gerg ad Belam corresponds to the parish church of St. George in Čaglić),manual
-96,Belyowcz (okolica Hercegovac),Belyowcz (okolica Hercegovac),1,2,3,manual,1,45.6553617,17.0090772,0,0,FUZZY - map outlier split off Belanovo selo (rows 305): listed with Ruševac; Bolč; Dimičkovina; Tomašica; Hercegovac. No source identification; pinned at the list area (~Hercegovac),manual
-97,Belywdowcz,Đurđevac,1,1,1,manual,0,46.0410468,17.0678562,0,0,"Đurđevac (dj->đ fix, county-1)",manual
+94,Beludowyna,Đurđevac,1,1,1,manual,1,46.0410468,17.0678562,0,0,"Đurđevac (dj->đ fix, county-1)",manual
+95,Belywdowcz,Belywdowcz (okolica Rovišće),1,4,4,manual,1,45.9492731,16.7277986,0,0,"FUZZY - area only: Pavleš (Podravina monograph) places Beludovec between the Konjska and Velika streams, near Rovišće; Engel 3KÖ142 says Mosti, Heller the area of Đurđevac",manual
+96,Belwdowyna,Čaglić,1,1,6,manual,0,45.3866531,17.1570441,0,1,Donji Čaglić (Buturac: Zent Gerg ad Belam corresponds to the parish church of St. George in Čaglić),manual
+97,Belyowcz (okolica Hercegovac),Belyowcz (okolica Hercegovac),1,2,3,manual,1,45.6553617,17.0090772,0,0,FUZZY - map outlier split off Belanovo selo (rows 305): listed with Ruševac; Bolč; Dimičkovina; Tomašica; Hercegovac. No source identification; pinned at the list area (~Hercegovac),manual
 98,Benchethyncz,Benchethyncz,1,1,1,manual,1,,,0,0,,
 99,Benedicowcz,Beketinec,1,2,6,manual,1,46.0139151,16.4367650,0,0,"Beketinec, Grad Križevci, Koprivničko-križevačka županija, 48265, Hrvatska",nominatim
 100,Benedikowcz,Bršljanica,1,3,12,manual,0,45.5827915,16.8519325,0,0,"Velika Bršljanica, Grad Garešnica, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
@@ -281,7 +281,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 280,Cherztwecz Zenth Pether,Sveti Petar Čvrstec,1,1,5,manual,0,46.0044639,16.6638832,0,0,"Sveti Petar Čvrstec, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, Hrvatska",nominatim
 281,Cheztylowcz,Čestilovec,1,3,4,manual,1,46.1780000,16.7600000,0,0,Cestilovec - nestalo selo sjeverozapadno od Koprivnice (Pavles 109),manual
 282,Chethertekhel,Četvrtkovac,1,1,1,manual,0,45.5833333,17.2333333,0,0,Četvrtkovac (user-pinned),manual
-283,Chezmycza Zenth Iwan,Čazma,1,1,1,manual,1,45.7483719,16.6132008,0,0,"Čazma, Grad Čazma, Bjelovarsko-bilogorska županija (was the Česma river point ~13 km NE)",manual
+283,Chezmycza Zenth Iwan,Koprivnički Ivanec,1,1,1,manual,0,46.2100000,16.8193000,0,1,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate; Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica",manual
 284,Cnesancz,Maglenca,1,2,3,manual,1,45.9211719,16.9320077,0,0,"Maglenča, Ledince, Maglenča, Općina Veliko Trojstvo, Bjelovarsko-bilogorska županija, 43226, Hrvatska",nominatim
 285,Chorgowcz,Cargovec (?),2,1,4,manual,1,46.2850000,16.2680556,0,0,"Chorgowcz - Heller Comitatus Varasdiensis: Cargovec(?), identifikacija neizvjesna i u izvoru; koordinate od korisnika (46 17 06N 16 16 05E)",manual
 286,Chowkowyna,Chowkowyna (kod Kajgane),1,2,2,manual,1,45.5884962,16.9730241,0,0,"FUZZY - Engel (Engel2021) 2KÖ113 Csokovina: '(Dianfölde és Csernaréka között 1507, Dianfölde és Szentiván között 1517)', no modern name; Dianfölde (1KÖ113) = Kajgana. Pinned at Kajgana",manual
@@ -338,9 +338,9 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 337,Cryznychycha-ad Zenthywan dicata,Cryznychycha-ad Zenthywan dicata (okolica Vojakovac),1,1,1,manual,1,46.0668813,16.5936927,0,0,"FUZZY - map outlier: all rows (2937) listed with Ivanec Križevački; Vojakovac; Powasahegh; Bradna, far from Dišnik. No source identification; pinned at the list area (~Vojakovac)",manual
 338,Cwlpowcz,Kulpovec (okolica Narta),1,1,1,manual,1,45.8332696,16.7884696,0,0,"FUZZY - list position: 1512 Stephanus Brodarych between Narth and Zelna, where 1513 and 1517 list Stephanus Bradach at Lwkowcz",manual
 339,Czebowcz-Kos,Cebovac (Kos),2,1,1,manual,1,46.1530556,16.0250000,0,0,"Czebowcz-Kos - Heller Comitatus Varasdiensis: Cebovac, Kos; koordinate od korisnika (46 09 11N 16 01 30E)",manual
-340,Czerowycza Zentiwan,Đurđevac,1,3,3,manual,0,46.0410468,17.0678562,0,0,"Đurđevac (dj->đ fix, county-1)",manual
-341,Czerowycza Zenth Iwan ad Zenth Gergerwara,Đurđevac,1,2,2,manual,1,46.0410468,17.0678562,0,0,"Đurđevac (dj->đ fix, county-1)",manual
-342,Czerowycza ad Zenth Gerghwara,Đurđevac,1,1,1,manual,1,46.0410468,17.0678562,0,0,"Đurđevac (dj->đ fix, county-1)",manual
+340,Czerowycza Zentiwan,Koprivnički Ivanec,1,3,3,manual,0,46.2100000,16.8193000,0,1,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate; Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica",manual
+341,Czerowycza Zenth Iwan ad Zenth Gergerwara,Koprivnički Ivanec,1,2,2,manual,0,46.2100000,16.8193000,0,1,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate; Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica",manual
+342,Czerowycza ad Zenth Gerghwara,Koprivnički Ivanec,1,1,1,manual,0,46.2100000,16.8193000,0,1,"Engel 1KÖ128 Cerovicaszentiván = Koprivnički Ivanec, of the Đurđevac (St George) estate; Pavleš and Petrić agree, and Buturac records the parish of St John of Cerovica",manual
 343,Czerye,Cerje,4,1,7,singleton,0,45.8296604,16.1914690,0,0,"Cerje, Grad Zagreb, Hrvatska",nominatim
 344,Czome,,1,1,1,singleton,0,,,0,0,,
 345,Czwethkowych,Cvetković,4,4,4,modern,0,45.6507558,15.6470067,0,0,"Cvetković, Grad Jastrebarsko, Zagrebačka županija, Hrvatska",nominatim
@@ -725,7 +725,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 724,Kelemynoch,Čvrstec,1,1,1,manual,1,46.0044639,16.6638832,0,0,"Sveti Petar Čvrstec, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, Hrvatska",nominatim
 725,Kenchelowcz,Kenđelovec,1,1,1,manual,0,45.945945,16.673362,0,0,"Kenđelovec, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, Hrvatska",pavles
 726,Kengelowcz,Kenđelovec,1,3,13,manual,0,45.945945,16.673362,0,0,"Kenđelovec, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, Hrvatska",pavles
-727,Kepchancz,Kupinec,4,1,1,manual,0,45.7319444,15.7200000,0,0,Kupinec (user-pinned),manual
+727,Kepchancz,Kupeč Dol,4,1,1,manual,0,45.7246000,15.6193000,0,1,"Heller (Zagrabiensis) cites the 1567-1570 forms Kupchanoz, Kwpchancz and Kepchancz under Kupeč Dol, which fits the neighbouring entries; Heller also lists the 1567 form under Kupinec",manual
 728,Kerhennyna,Kerhevina kod Bijele Stijene,1,2,5,manual,1,45.3600000,17.2200000,0,0,"Kerhevina (Palosfalvi: posjed obitelji Kerhen in the region of Fejerko""=Bijela Stijena; census holders Kerhen); nestalo"," priblizno"""
 729,Kerhennyna-waywodatus superior,Kerhennyna-waywodatus superior (okolica Pakrac),1,1,1,manual,1,45.4341899,17.1999511,1,0,"FUZZY - map outlier: all rows (221) listed with Velike Sesvete; Brezovac Subocki (Zombathel); Bukovčani (Powsincz); Paklenica; Pakrac, far from Prugovac. No source identification; pinned at the list area (~Pakrac)",manual
 730,Kerztowcz,Krtovec,3,3,6,manual,1,45.65,17.2,0,0,"FUZZY - listed in the Kontovec block with Kontovec, Ilova, Chernecz and Rastovac (Peteryancz) near Grubišno Polje. Was at Petrovac south of Virovitica (Adamček via Čimin), 20-25 km north.",manual
@@ -845,7 +845,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 844,Kwchye,Kuće,4,2,3,modern,0,45.6761398,16.1423026,0,0,"Kuče, Grad Velika Gorica, Zagrebačka županija, 10419, Hrvatska",nominatim
 845,"Kwchye, Lownycza",Kuće,4,1,1,manual,0,45.6761398,16.1423026,0,0,"Kuče, Grad Velika Gorica, Zagrebačka županija, 10419, Hrvatska",nominatim
 846,Kwkchowcz,Kwkchowcz (okolica Križevci),1,1,2,manual,1,46.0247,16.5458,0,0,"FUZZY - area only: list neighbours cluster there (Križevci, Gunjak, Mikovec); no source names the place",manual
-847,Kwpchancz,Kupinec,4,1,2,manual,0,45.7319444,15.7200000,0,0,Kupinec (user-pinned),manual
+847,Kwpchancz,Kupeč Dol,4,1,2,manual,0,45.7246000,15.6193000,0,1,"Heller (Zagrabiensis) cites the 1567-1570 forms Kupchanoz, Kwpchancz and Kepchancz under Kupeč Dol, which fits the neighbouring entries; Heller also lists the 1567 form under Kupinec",manual
 848,Kwpchanoz,Kupinec,4,1,1,manual,0,45.7319444,15.7200000,0,0,Kupinec (user-pinned),manual
 849,"Kwsherowcz, Bekethyncz","Gušćerovec, Beketinec",1,3,4,modern,0,46.0539835,16.4846780,0,0,"Guščerovec, Općina Sveti Petar Orehovec, Koprivničko-križevačka županija, Hrvatska",nominatim
 850,Kwskoucz,Kwskoucz (okolica Ivanska),1,1,1,manual,1,45.7794,16.7073,0,0,"FUZZY - area only: list neighbours cluster there (Ivanska, Suhaja, Komuševac); no source names the place",manual
@@ -881,7 +881,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 880,Lazyna,Lazina,4,2,10,modern,0,45.8787204,16.0745122,0,0,"Lazina, Trupeljaki, Mjesni odbor Branovec - Jalševec, Gradska četvrt Gornja Dubrava, Zagreb, Grad Zagreb, 20040, Hrvatska",nominatim
 881,"Lekenyk, Thernowcz",Lekenik,4,3,9,modern,0,45.5842704,16.2106191,0,0,"Općina Lekenik, Sisačko-moslavačka županija, Hrvatska",nominatim
 882,Leskowcz,Bolč,1,6,11,manual,1,45.8908489,16.6763101,0,0,"Bolč, Općina Farkaševac, Zagrebačka županija, 10344, Hrvatska",nominatim
-883,Lekanucz ad Lwkawcz,Lekanec kod Lukavca,4,1,17,manual,1,45.6850000,16.0700000,0,0,Lekanec kod Lukavca (county-4 sweep),manual
+883,Lekanucz ad Lwkawcz,Lekenik,4,1,17,manual,0,45.5842704,16.2106191,0,1,"Općina Lekenik, Sisačko-moslavačka županija, Hrvatska",nominatim
 884,Lekenyk,Lekenik,4,5,13,modern,0,45.5842704,16.2106191,0,0,"Općina Lekenik, Sisačko-moslavačka županija, Hrvatska",nominatim
 885,"Lekenyk, Lwkawecz",Lekenik. Lukavec,4,1,2,singleton,0,45.5842704,16.2106191,0,0,"[via 'LEKENIK'] Općina Lekenik, Sisačko-moslavačka županija, Hrvatska",nominatim
 886,Lepawez,Lepa Ves,4,7,14,modern,0,46.0101068,15.9920646,0,0,"Lepa Ves, Grad Donja Stubica, Krapinsko-zagorska županija, Hrvatska",nominatim
@@ -891,12 +891,12 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 890,Lesnekheg,Lještani,1,1,2,manual,0,45.3531291,17.2042266,0,0,"Lesthyan (1517) - Engel (Engel2021) 3KÖ120 Lestany (var. Lescsanc) = Lještani, bélai apát (egyházi nemesek) 1495-1517; our entry is in the Bijela abbey list with Apporowcz (Engel 6KÖ108 Oporovc, bélai apát), Pokorenowecz, Jakwpowcz, Bagenowcz. Was unlocated",nominatim
 891,Lestacowcz,Lestakovec (kod Gradeca-Bolča),1,1,1,manual,1,45.94,16.5,0,0,"Lestacowcz - Heller Crisiensis p.69: 1507 Lestacowez prov Dombrensis (Popisi 25), Gegend Bolc/Gradec; razlicito od c2 Lestakovca kod Ludbrega; priblizno kod Gradeca",manual
 892,Lestakowcz,Lestakowcz (okolica Dobra Kuća),1,1,1,manual,1,45.6103079,17.2943775,0,0,"FUZZY - map outlier: all rows (1534) listed with Bijela; Dobra Kuća; Dimičkovina; Međurača, far from Bolč. No source identification; pinned at the list area (~Dobra Kuća)",manual
-893,Lestakowcz,Šemovec,2,2,4,manual,0,46.3008848,16.4777174,0,1,Šemovec (diacritic-key fix; same village as SEMOVEC cache entry),manual
-894,Lestakowcz - Zwhodoll,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0,0,Šemovec (diacritic-key fix; same village as SEMOVEC cache entry),manual
+893,Lestakowcz,Leštakovec,2,2,4,manual,0,46.2545678,16.4467694,0,1,"Lesthak - Engel (Engel2021) 7VD25 Lestakovec = Leštakovec (Jalžabet), Heller Var. 96, Lesták 1507-1517; group VD25 holds Poljana, Martijanec, Šemovec - our 1513 neighbour Polyana. Was a centroid 'kod Ludbrega'",manual
+894,Lestakowcz - Zwhodoll,Leštakovec,2,1,1,manual,1,46.2545678,16.4467694,0,0,"Lesthak - Engel (Engel2021) 7VD25 Lestakovec = Leštakovec (Jalžabet), Heller Var. 96, Lesták 1507-1517; group VD25 holds Poljana, Martijanec, Šemovec - our 1513 neighbour Polyana. Was a centroid 'kod Ludbrega'",manual
 895,Lestchancz - Palynowcz ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0,0,Donji Čaglić (Buturac: Zent Gerg ad Belam corresponds to the parish church of St. George in Čaglić),manual
 896,Lesthak,Leštakovec,2,2,2,manual,0,46.2545678,16.4467694,0,1,"Lesthak - Engel (Engel2021) 7VD25 Lestakovec = Leštakovec (Jalžabet), Heller Var. 96, Lesták 1507-1517; group VD25 holds Poljana, Martijanec, Šemovec - our 1513 neighbour Polyana. Was a centroid 'kod Ludbrega'",manual
-897,Lestakowcz,Šemovec,2,1,4,manual,0,46.3008848,16.4777174,0,1,Šemovec (diacritic-key fix; same village as SEMOVEC cache entry),manual
-898,Lesthakowcz - Zwhodol,Šemovec,2,1,1,manual,1,46.3008848,16.4777174,0,0,Šemovec (diacritic-key fix; same village as SEMOVEC cache entry),manual
+897,Lestakowcz,Leštakovec,2,1,4,manual,0,46.2545678,16.4467694,0,1,"Lesthak - Engel (Engel2021) 7VD25 Lestakovec = Leštakovec (Jalžabet), Heller Var. 96, Lesták 1507-1517; group VD25 holds Poljana, Martijanec, Šemovec - our 1513 neighbour Polyana. Was a centroid 'kod Ludbrega'",manual
+898,Lesthakowcz - Zwhodol,Leštakovec,2,1,1,manual,1,46.2545678,16.4467694,0,0,"Lesthak - Engel (Engel2021) 7VD25 Lestakovec = Leštakovec (Jalžabet), Heller Var. 96, Lesták 1507-1517; group VD25 holds Poljana, Martijanec, Šemovec - our 1513 neighbour Polyana. Was a centroid 'kod Ludbrega'",manual
 899,Lesthyan,Lještani,1,1,1,manual,0,45.3531291,17.2042266,0,1,"Lesthyan (1517) - Engel (Engel2021) 3KÖ120 Lestany (var. Lescsanc) = Lještani, bélai apát (egyházi nemesek) 1495-1517; our entry is in the Bijela abbey list with Apporowcz (Engel 6KÖ108 Oporovc, bélai apát), Pokorenowecz, Jakwpowcz, Bagenowcz. Was unlocated",nominatim
 900,Lethowanych,Letovanić,4,11,19,modern,0,45.5078202,16.1989220,0,0,"Letovanić, Općina Lekenik, Sisačko-moslavačka županija, Hrvatska",nominatim
 901,Lezkov,Lezkov (okolica Lozan),3,1,1,manual,1,45.8878542,17.2894938,0,0,"FUZZY - list position: 1507 Mathias, 1 selište, between Mendzenth and Woloulya; 1520 has Mathias Nagh, 1 selište, at Wolowlya in that slot",manual
@@ -1518,7 +1518,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1517,Welyka,Velika,1,8,26,modern,0,45.9545093,16.7024843,0,0,"Velika, Općina Rovišće, Općina Sveti Ivan Žabno, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 1518,Velykagora,Velika Gora,4,1,1,manual,0,45.9591124,16.1943780,0,0,"Velika Gora, Grad Sveti Ivan Zelina, Zagrebačka županija, Hrvatska",nominatim
 1519,Werbowa,Vrbovo,4,4,16,modern,0,45.6737244,16.2359189,0,0,"Vrbovo Posavsko, Općina Orle, Zagrebačka županija, Hrvatska",nominatim
-1520,Wehowlan,Vrhovac Sokolovacki,1,4,9,manual,1,46.1496409,16.6868923,0,0,"Wehowlan = Vrhovac Sokolovacki, Opcina Sokolovac (Heller, Comitatus Crisiensis p.124: 1512 Wehowlan [Popisi 52] -> 1973 Vrhovac Sokolovacki; matches the entry's own 1512 campaign year. Distinct from the nearby, separately-attested Vrhovec Rakovecki). Replaces a wrong 'Marinkovec' guess 68km away.",manual
+1520,Werhowlyan,Wehowlan (okolica Zvekovac),1,4,5,manual,1,45.8194598,16.5009602,0,0,"FUZZY - area only: the Vrhovljan of the bishop of Zagreb's Dubrava district, distinct from the one by Čvrstec (Pavleš, Cris 10/1); listed with Paruževac and Zvekovac",manual
 1521,Werzynowcz,Budakovac,1,2,2,manual,0,45.8524637,17.6212682,0,1,"Engel (Engel2021) 2KÖ105 Budakovac (var. Verzinovc), Berzőce estate 1517 = our Werzynowcz / Versynowcz in Berzewcze (1513). Previously pinned at Berzewcze (Brezovica Gradina)",nominatim
 1522,Vicus Latinorum,Laška ulica (Zagreb),4,1,4,manual,0,45.8364382,16.0426652,0,0,"Laška ulica, Mjesni odbor Gornja Dubrava, Gradska četvrt Gornja Dubrava, Zagreb, Grad Zagreb, 10128, Hrvatska",nominatim
 1523,Vidincz,Čemernica Lonjska,1,2,4,manual,0,45.7658591,16.4168812,0,1,"Čemernica Lonjska, Općina Kloštar Ivanić, Zagrebačka županija, Hrvatska",nominatim
@@ -1551,7 +1551,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1550,Wasmegywrechye,Međurić,1,1,3,manual,0,45.4569000,16.9381000,0,0,Međurić=Wasmegywrechye,manual
 1551,Wasmegywrechye predium,Međurić,1,1,1,manual,1,45.4569000,16.9381000,0,0,Međurić=Wasmegywrechye,manual
 1552,Waswarowcz,Waswarowcz (Suha Katalena?),1,4,4,manual,1,45.9462852,17.088325,0,0,"FUZZY - Engel (Engel2021) 1KÖ146 Vasvarjovc: 'Suha Katalena? (Podbrežje és Mindszent között 1495, Belosovc és Budrovac között 1507, Budrovac és Tremište között 1513)'; the neighbour notes are from these same tax lists, the identification is Engel's own guess",manual
-1553,Wehowlan,Vrhovec Rakovečki,1,1,2,manual,1,45.9,16.3,0,0,"Vrhovec Rakovečki (manual pin, user-supplied 45°54'N 16°18'E)",manual
+1553,Wehowlan,Wehowlan (okolica Čvrstec),1,2,6,manual,1,46.0044639,16.6638832,0,0,FUZZY - area only: Pavleš (Cris 10/1) places this vanished Vrhovljan north-west or west of Čvrstec; listed among the villages there,manual
 1554,Wehthocz,,1,1,1,singleton,0,,,0,0,,
 1555,Welessewcz,Veleševec,4,5,10,manual,0,45.6531899,16.2623047,0,1,"Veleševec - Engel (Engel2021) 15ZB83 Velesevc = Veleševec (Orle), Heller Zagr. II 160, zselini (Želin) urad. 1500-1520; our entries are 'Welesewch ad Selin', always with Selin cum pertinentiis, Lazyna, Peschenycza, Chychye",manual
 1556,Welkowcz,Jalkovec,2,4,22,manual,0,46.2780556,16.3188889,0,0,Jalkovec (user 46°16′41″N 16°19′08″E),manual

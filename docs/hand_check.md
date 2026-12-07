@@ -44,18 +44,25 @@ the middle of the entry's neighbours in the lists.
   1517 entries near Kosnica and Zagreb, and only the 1509 one fits Samobor.
 - The 1495 `Zenth Myklos` is now at Zlobochyna's pin (Heller cites it there).
 
-## Disputed: a source names another place, less decisive
+## Disputed pins, checked and applied 2026-12-07
 
-| Entry | Pinned at | Source says |
-|---|---|---|
-| `Lekanucz ad Lwkawcz` | Lekanec near Lukavec | Lekenik (Heller, Popisi index), though its 1509 neighbours are by Lukavec |
-| `Kwpchancz`, `Kepchancz` | Kupinec | Kupeč Dol (Heller) |
-| `Czerowycza Zenth Iwan` | Đurđevac | Koprivnički Ivanec (Engel 1KÖ128) |
-| `Belwdowyna`, `Belywdowcz` | Đurđevac | Mosti (Engel 3KÖ142) |
-| `Wehowlan` (second pin) | Vrhovec Rakovečki | Vrhovac Sokolovački, where the other `Wehowlan` is (Heller) |
-| `Lestakowcz` | Šemovec | Leštakovec, 3 km away (Engel 7VD25) |
-| `Chero berdo` | Cerovo brdo | Carevdar (Engel 6KÖ9); Pavleš 2006 equates it with Osijek |
-| `Ferkwlowcz` | Frkuljevec Peršaveski | Frkuljevec Mihovljanski (Engel 12VD7) |
+| Entry | Was at | Finding | Done |
+|---|---|---|---|
+| `Czerowycza Zenth Iwan` (1513–1576) and `Chezmycza Zenth Iwan` (1574) | Đurđevac, Čazma | Koprivnički Ivanec: Engel 1KÖ128, Pavleš (*Podravina*), Petrić; Buturac records the parish of St John of Cerovica. "ad Zenth Gergwara" names the estate it belonged to. The 1574 entry stands where `Czerowycza` stands in 1573 and 1576 | Moved to Koprivnički Ivanec, green |
+| `Lekanucz ad Lwkawcz` (1509) | Lekanec near Lukavec | Lekenik: Heller cites this very entry; Engel 1ZB181 has Lekenik in the Lukavec estate in 1509. "ad Lwkawcz" names the estate, so the neighbours do not count against it | Moved to Lekenik, green |
+| `Lestakowcz`, Varaždin county (1517–1596) | Šemovec | Leštakovec, 6 km away: Engel 7VD25 | Moved to Leštakovec, green; the joint `Lestakowcz, Zwhodol` entries stay yellow |
+| `Wehowlan`, `Werhowlyan` (1507–1520), both pins | Vrhovac Sokolovački, Vrhovec Rakovečki | Two villages (Pavleš, "Čvrstec", *Cris* 10/1): one by Čvrstec, one in the bishop of Zagreb's Dubrava district. Our rows divide the same way; both pins are 16–39 km off | Split (new place ID 4162). Čvrstec rows (1512, 2576–2577; 4778, 100459, 100475, 100499) yellow by Čvrstec; Dubrava rows (1066, 2434, 2839, 5058, 100344) yellow by Zvekovac |
+| `Belwdowyna`, `Belywdowcz`, village district of Đurđevac (1507–1520) | Đurđevac | Pavleš: Beludovec lay between the Konjska and Velika streams, near Rovišće; the 1517 and 1520 entries stand among Rovišće villages. Engel 3KÖ142 says Mosti, Heller the area of Đurđevac | Moved near Rovišće, yellow |
+| `Kwpchancz`, `Kepchancz` (1568–1570) | Kupinec (your pin) | Heller cites these entries under Kupeč Dol, which is nearer the neighbours (4 km, not 9). Heller also cites the 1567 form under Kupinec | Moved to Kupeč Dol, green |
+| `Chero berdo`, `Cherowoberdo` (1512) | Cerovo brdo (your pin) | Pavleš puts the Cerovo brdo estate at today's Osijek Vojakovački, where the pin is. Engel 6KÖ9 says Carevdar | Kept, sources recorded |
+| `Ferkwlowcz` (1507–1582) | Frkuljevec Peršaveski (your pin) | Engel 12VD7 says Frkuljevec Mihovljanski, 2 km away; the neighbours fit both | Kept, sources recorded |
+
+Found on the way:
+
+- The 1533 `Beludowyna` (row 5447) is grouped with the village district, but the
+  Popisi index puts it with the other `Belwdowyna` (pp. 30, 98, 133).
+- `Jalsowcz` entries pinned at Čvrstec stand beside `Czerowycza` and may belong
+  near Koprivnički Ivanec.
 
 ## No source, but the neighbours point elsewhere
 
