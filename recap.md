@@ -13,7 +13,7 @@ day, and what is open next.
 - Stricter screen: 47 green groups flagged; moved the clear namesake cases
   (table in `docs/name_match_recheck.md`). New place IDs 4203-4208.
 - Pitfall: a comma in a new modern name overwrites the cache entry of the part
-  before it. Caught by comparing pins with HEAD, and fixed. Not committed.
+  before it. Caught by comparing pins with HEAD, and fixed. Commit `48ba8e4`.
 
 ### State at end of day
 - Map places 1,881: green 1040 / yellow 807 / red 34. 4,208 raw places; 1,855 of
