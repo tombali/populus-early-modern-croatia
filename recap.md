@@ -7,6 +7,23 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), nineteenth session: namesake villages
+
+### Done
+- Stricter screen: 47 green groups flagged; moved the clear namesake cases
+  (table in `docs/name_match_recheck.md`). New place IDs 4203-4208.
+- Pitfall: a comma in a new modern name overwrites the cache entry of the part
+  before it. Caught by comparing pins with HEAD, and fixed. Not committed.
+
+### State at end of day
+- Map places 1,881: green 1040 / yellow 807 / red 34. 4,208 raw places; 1,855 of
+  1,894 authorities located. Validation passes; no existing place ID changed.
+
+### Open / next
+- 35 flagged groups not yet read.
+- Decide on Crysancz, Brestowcz, Fychowcz, Leschan.
+- Consider fixing the line endings in `tools/resolve.py`.
+
 ## 2026-12-07 (Mon), eighteenth session: Prezeka and Hrwsowcz
 
 ### Done

@@ -161,8 +161,6 @@ place_id,source_key,locator,attested_form,modern,level
 739,heller_cris,Popisi 519,Dombro,Dubrava,supports
 740,engel,Engel 39KÖ43,Dombró,Dubrava,confirms
 740,heller_cris,Popisi 519,Dombro,Dubrava,supports
-748,engel,Engel 1ZB102,Draganici,Draganići,confirms
-758,heller_zagr,Popisi 21,Dragyanych,Draganići,confirms
 751,engel,Engel 3ZB75,Dragonožec,Dragonožec,supports
 752,heller_zagr,Popisi 157,Dragonosczy,Dragonožec,confirms
 766,heller_cris,Popisi 61,Drasewcz,in the area of Korenovo,supports
@@ -190,7 +188,7 @@ place_id,source_key,locator,attested_form,modern,level
 815,engel,Engel 1ZB161,Dužica,Dužica,supports
 813,heller_zagr,Popisi 155,Dwsycha,Dužica,confirms
 2223,engel,Engel 9KÖ30,Obreš,Obrež,confirms
-2223,heller_zagr,Popisi 21,Obrees,Obrež,confirms
+2223,heller_zagr,Popisi 119,Obres,Obrež,confirms
 834,engel,Engel 1ZB56,Egyudovc,Ježdovec,confirms
 834,heller_zagr,Popisi 86,Eghywdowcz,Ježdovec,confirms
 835,engel,Engel 5VD25,Poljana,Poljana,supports
@@ -402,8 +400,6 @@ place_id,source_key,locator,attested_form,modern,level
 1724,engel,Engel 10VD8,Ladiszlavec,Ladislavec,supports
 1728,engel,Engel 10VD8,Ladiszlavec,Ladislavec,supports
 1729,engel,Engel 10VD8,Ladiszlavec,Ladislavec,supports
-1743,engel,Engel 7ZB102,Lazina,Lazina,confirms
-1743,heller_zagr,Popisi 155,Lazyna,Lazina,confirms
 1755,engel,Engel 2ZB180,Lekenik,Lekenik,confirms
 1748,heller_zagr,Popisi 209,Lekenek,Lekenik,confirms
 1751,engel,Engel 2ZB180,Lekenik,Lekenik,confirms
@@ -572,7 +568,7 @@ place_id,source_key,locator,attested_form,modern,level
 2520,heller_cris,Popisi 49,Zenthdienes,Dianeš,supports
 2536,engel,Engel 4ZB105,Pokupje,Pokupsko,supports
 2540,engel,Engel 9KÖ43,Poljana,Poljana,supports
-2541,heller_cris,Popisi 15,Polanya,Poljana,confirms
+2545,heller_cris,Popisi 26,Polyana,Poljana,confirms
 2545,heller_zagr,Popisi 23,Polyana,Poljana,confirms
 2544,engel,Engel 1KÖ54,Polozsitica,Stara Plošćica,supports
 2544,heller_cris,Popisi 31,Polosythyeza,Stara Plošćica,supports
@@ -703,7 +699,6 @@ place_id,source_key,locator,attested_form,modern,level
 3093,heller_zagr,Popisi 208,Thwrkowschyna,Turkovčina,confirms
 3257,engel,Engel 1ZB23,Ugrinovc,Vugrovec,confirms
 3255,heller_zagr,Popisi 81,Samsonowcz,in the area of Vugrovec,supports
-3213,engel,Engel 26KÖ130,Velike,Velika,confirms
 3136,engel,Engel 9ZB30,Velika Gora,Velika Gora,confirms
 3218,engel,Engel 8ZB46,Verbovna,Vrbovo,supports
 3220,heller_zagr,Popisi 155,Werbowo,Vrbovo,confirms
@@ -748,7 +743,6 @@ place_id,source_key,locator,attested_form,modern,level
 3453,engel,Engel 1VD11,Zajezda,Zajezda,supports
 3459,engel,Engel 9VD25,Zbeljo,Zbelava,supports
 3466,engel,Engel 9KÖ165,Zdencsec,Zdenčec,confirms
-3480,heller_zagr,Popisi 286,Ozterwna,Ostrna,confirms
 3498,engel,Engel 1ZB38,Zelina,Zelina,confirms
 3487,heller_zagr,Popisi 149,Zelyna,Zelina,confirms
 3490,heller_zagr,Popisi 149,Zelyna,Zelina,supports

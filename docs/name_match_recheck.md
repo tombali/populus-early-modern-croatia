@@ -209,3 +209,30 @@ villages further east; there is no source to move it.
 | by Čvrstec (parish, priory, Thahy) and with Bušić | Ruševac, unchanged (74KÖ166, Cris. 209) | green |
 | Laurentius dux, 1507-1517 | Ruškovac (Heller cites Popisi 32, 64) | green |
 | Repych family and neighbours, 1495, 1517 | area of Kreštelovac | yellow |
+
+## Namesake villages, first batch (2026-12-07)
+
+A stricter screen (neighbours on both sides agreeing, several entries from more
+than one year) flagged 47 green groups. Applied:
+
+| Entries | Moved to | Colour |
+|---|---|---|
+| Krysowlyan (Vragović family) | Križovljan Radovečki (Engel 4VD17) | green |
+| Myrkowcz, with Borychewcz | Mirkovec by Začretje (3VD7), off Mirkovec Breznički | green |
+| Lazyna | Lazina Čička (5ZB83) | green |
+| Draganychy | Draganić (1ZB102) | green |
+| Welyka by Rakovec / the market town | Donja Velika (26KÖ130) / Kraljeva Velika (1KÖ62) | green |
+| Welyka, 1507 parish priest | area of Veliki Poganac | yellow |
+| Polyana by Žabno and Križevci | Poljana Križevačka (82KÖ166) | green |
+| Athak by Rasinja / by Dubrava | Veliki Otok (1KÖ141) / Bađinec (86KÖ43) | green |
+| Ebres by Rasinja / by Ivanić | area of Rasinja / Gornja Obreška | yellow / green |
+| Pobresye of Gregorijanec | Podbrežje by Ozalj (Heller) | green |
+| Zela with Božjakovina; Zela, Ozterwna | area of Božjakovina | yellow |
+| Zthrelchazela | area of Cerje Pokupsko | yellow |
+
+35 flagged groups are not yet read. Many are probably harmless: estates and
+castles listed away from where they stand.
+
+Pitfall: the geocode cache ignores text after a comma, so a new name like
+"Sela, Ostrna (...)" overwrites the coordinate of "Sela". Use no comma, and
+compare all pins with HEAD after a rebuild.

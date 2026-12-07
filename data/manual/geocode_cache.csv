@@ -1656,3 +1656,19 @@ county,query,lat,lon,display_name,source
 1,Orehowcz (okolica Gračenice),45.5149669,16.6540389,FUZZY - area only: Heller gives the area of Gracenica / Marino Selo,manual
 1,Garazdyncz (okolica Grđevca),45.7000000,17.0200000,FUZZY - area only: Heller gives the area south and south-west of Grdjevac,manual
 1,Beludowyna (okolica Grđevca),45.7000000,17.0200000,FUZZY - area only: listed with Garazdyncz; no source names the place,manual
+2,Križovljan Radovečki,46.3674000,16.1262000,"Engel 4VD17, held by Vragovics 1517",manual
+2,Mirkovec (kod Začretja),46.0540800,15.9325900,"Engel 3VD7 Mirkovec, held by Mirkoci 1507-1598",manual
+4,Lazina Čička,45.7220000,16.1225100,"Engel 5ZB83, Zelin estate 1500-1553",manual
+4,Draganić,45.5867100,15.5958500,"Engel 1ZB102 Draganici, Okic estate",manual
+1,Donja Velika,45.9770600,16.4264300,"Engel 26KÖ130 Velike, Rakovec estate",manual
+1,Kraljeva Velika,45.3896900,16.8133300,Engel 1KÖ62 Velike = Velika Kraljeva,manual
+1,Poljana Križevačka,45.9690300,16.5399500,"Engel 82KÖ166, nobles 1495-1520",manual
+1,Veliki Otok,46.2855300,16.8093900,Engel 1KÖ141 Atak = Veliki Otok,manual
+1,Bađinec,45.8121900,16.5617500,"Engel 86KÖ43 Atak, north-east of Badjinec",manual
+1,Gornja Obreška,45.7803900,16.4683200,Engel 28KÖ43; Heller Cris. 167,manual
+4,Podbrežje (kod Ozlja),45.6313200,15.5005500,Heller Zagr.: Pobresye 1574 in the Ozalj district,manual
+1,Welyka (okolica Velikog Poganca),46.1000000,16.7500000,FUZZY - area only: listed with Veliki Poganac and Jakopovac,manual
+4,Zela (okolica Božjakovine),45.8300000,16.2300000,FUZZY - area only: listed with the Bozjakovina villages,manual
+4,Sela Ostrna (okolica Božjakovine),45.8300000,16.2300000,FUZZY - area only: listed with the Bozjakovina villages,manual
+4,Strelča Sela (okolica Cerja Pokupskog),45.5300000,16.0200000,FUZZY - area only: listed with Cerje Pokupsko and Augustanovec,manual
+1,Ebres (okolica Rasinje),46.1900000,16.7200000,FUZZY - area only: listed with Rasinja and its neighbours,manual

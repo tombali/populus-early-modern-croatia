@@ -46,7 +46,6 @@ place_id,reason,sources,note_hash
 241,Heller cites the 1513 entry Blasovwez (Popisi 56) and places it in the area of Haganj and Žabno.,,d356051994
 242,"Listed among the dependencies of Achyna, which is Voćin (Engel 1KÖ78). The village itself is not located.",engel,c11d414126
 243,"Listed among the dependencies of Achyna, which is Voćin (Engel 1KÖ78). The village itself is not located.",engel,c11d414126
-301,Heller (Varaždin county volume) mentions Nassenyna / Naseuyna together with Mirkovec.,,6df6e256e0
 327,"Buturac places the parish of Bwthkafeld by Patkovac near Trojstvo; Engel (2KÖ169) instead gives Orovac, close by.",buturac;engel,42a0de40c2
 328,"Pavleš (2018, footnote 97) places a church of St Nicholas 'de Bothowcz' in the wider Kontovec and Grubišno Polje area, on the border of Virovitica and Križevci counties. Placed at Grubišno Polje; the exact village site is unknown.",,9e65fa8fb3
 335,"Bezje (Nogbozyo and Kysbozyo): part of the Đurđevac estate near Novigrad Podravski (Pavleš, pp. 161–162).",pavles_podravina,c76632fa3f
@@ -203,7 +202,6 @@ place_id,reason,sources,note_hash
 1573,Buturac: the church of the Holy Trinity of Radboa is today's parish of Radoboj.,,7b26474968
 1589,"Documents of 1535 and later give Kozolocz as another name for Gathaloucz (Heller, Crisiensis), so this is Gatalovec.",heller_cris,27c918af38
 1634,"The Veliki Grđevac monograph (p. 53) records that Fanchy forfeited the manor Kraljevec in Virovitica county in 1557; the holders in the lists are Johannes and Petrus Fanchy. Placed at Petrovac, its neighbour in the 1507 list.",,b757cb0b44
-1644,A church of the Holy Cross ('de Krisoliani') is recorded near Ludbreg.,,1c70f6ee71
 1650,"Pavleš: Kopino / Kwpinno, with the Hasady family, can be placed roughly around today's Žabno and Cirkvena; its size matches the tax lists. Approximate.",heller_cris;buturac;pavles_cirkvena,731d79e1d8
 1700,"Adamček, as cited by Čimin, counts it among the small estates of the Petrovac / Svi Sveti (Mendzenth) area south of Virovitica. No surviving settlement is known, so it is placed at Petrovac; the position is approximate.",,6b5decd742
 1701,Placed in the Kraljevec area near Virovitica; the position is approximate.,,d447d8f2c1
@@ -246,7 +244,6 @@ place_id,reason,sources,note_hash
 2061,"Engel 1KÖ46 Monoszló = Moslavina; Heller cites the market town Monozlo of these lists (Popisi 24, 55, 124).",engel;heller_cris,90c904d84e
 2111,"Heller places Mylethyncz in the area of Gudovac and Klokočevac; Engel 48KÖ6 puts it between the two, around Prgomelje.",engel;heller_cris,0085aca7f5
 2114,Pavleš: somewhere around today's Žabno. Approximate.,pavles_cirkvena,668de67742
-2130,Heller (Varaždin county volume) mentions Nassenyna / Naseuyna together with Mirkovec.,,6df6e256e0
 2148,"Heller (p. 239): 1481 Thapalowcz in Virovitica county, 1517 (The)polyancz (Popisi 99), later Topolovica. The 1520 Nagh Thopalocz is in the Virovitica county list with Virovitica, Orešac and Lozan.",,6038ff7241
 2156,"Heller (Cris., pp. 12–13): the market town Brezovica under Great Kalnik (1495 Brezoycza, 1512 Prezovicha, 1517 Brezoycza) was later absorbed into the village of Kalnik. Engel 2KÖ30 Brezovica = Kalnik. The 1513 neighbours are the other villages of the Great Kalnik estate.",,93dc58ae91
 2164,Heller (Varaždin county volume) mentions Nassenyna / Naseuyna together with Mirkovec.,,6df6e256e0
@@ -548,3 +545,20 @@ place_id,reason,sources,note_hash
 641,Crysthalowcz is Kreštelovac (Engel 1KÖ59); its neighbours in the list lie near it.,engel,
 4200,"Heller cites the entries of 1507 and 1513 (Popisi 32, 64) under Ruškovac; the same holder, Laurentius dux, has them to 1517.",heller_cris,
 4201,Only the area is known. The Repych family's Hrwsowcz entries are listed with the villages around Kreštelovac.,,
+1644,"Engel (4VD17) gives Križovljan Radovečki to the Vragović family, who hold these entries.",engel,
+301,"Engel (3VD7) has a Mirkovec held by the Mirkóci family; the entries are listed with Zabok and Gubaševo, not with Mirkovec Breznički.",engel,
+2130,"These entries are listed with Zabok and Sveti Križ, by the Zagorje Mirkovec (Engel 3VD7), not Mirkovec Breznički.",engel,
+1743,Engel (5ZB83) gives Lazina Čička to the Želin estate; the entries are listed with Želin and Čiče.,engel,
+749,Engel (1ZB102) gives Draganić to the Okić estate; the entries are listed with Jastrebarsko and Cvetković.,engel,
+3134,Engel (26KÖ130) gives this Velika to the Rakovec estate; the entries are listed with Rakovec and Preseka.,engel,
+3215,Engel (1KÖ62) identifies the market town Velike as Kraljeva Velika; it is listed with the Moslavina villages.,engel,
+4203,Only the area is known. The entries are listed with Veliki Poganac and Jakopovac.,,
+2541,"Engel (82KÖ166) gives Poljana Križevačka to nobles; these entries are listed with Sveti Ivan Žabno, Križevci and Čvrstec.",engel,
+73,Engel (1KÖ141) identifies Atak as Veliki Otok; these entries are listed with Rasinja and Koprivnica.,engel,
+4205,Engel (86KÖ43) puts this Atak north-east of Bađinec; the entries are listed with the Dubrava villages.,engel,
+829,Only the area is known. The entries are listed with Rasinja and its neighbours.,,
+4206,"Heller cites these entries under Obreška, and Engel (28KÖ43) gives it to the bishop's nobles.",heller_cris;engel,
+4207,Heller cites the 1574 entry (Popisi 268) under Podbrežje in the Ozalj district.,heller_zagr,
+4208,Only the area is known. The entries are listed with the Božjakovina villages.,,
+3480,Only the area is known. The entries are listed with the Božjakovina villages.,,
+3798,Only the area is known. The entries are listed with Cerje Pokupsko and Augustanovec.,,
