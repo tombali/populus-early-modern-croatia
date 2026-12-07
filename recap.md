@@ -13,7 +13,7 @@ day, and what is open next.
 - Split Megwrechye, Hraschyna, Petrowyna, Podgorya and Orehowcz, moved the
   Vyllo entries to Viljevo, and fixed the three "near Velike Sesvete" pins.
   Table in `docs/name_match_recheck.md`.
-- New place IDs 4193-4199. Not committed.
+- New place IDs 4193-4199. Commit `6452567`.
 
 ### State at end of day
 - Map places 1,870: green 1033 / yellow 803 / red 34. 4,199 raw places; 1,844 of
