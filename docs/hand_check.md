@@ -57,12 +57,24 @@ the middle of the entry's neighbours in the lists.
 | `Chero berdo`, `Cherowoberdo` (1512) | Cerovo brdo (your pin) | Pavleš puts the Cerovo brdo estate at today's Osijek Vojakovački, where the pin is. Engel 6KÖ9 says Carevdar | Kept, sources recorded |
 | `Ferkwlowcz` (1507–1582) | Frkuljevec Peršaveski (your pin) | Engel 12VD7 says Frkuljevec Mihovljanski, 2 km away; the neighbours fit both | Kept, sources recorded |
 
-Found on the way:
+Found on the way, checked and applied the same day (new place ID 4163):
 
-- The 1533 `Beludowyna` (row 5447) is grouped with the village district, but the
-  Popisi index puts it with the other `Belwdowyna` (pp. 30, 98, 133).
-- `Jalsowcz` entries pinned at Čvrstec stand beside `Czerowycza` and may belong
-  near Koprivnički Ivanec.
+- **1533 `Beludowyna`** (row 5447, 1 selište, at Đurđevac). Not the Đurđevac
+  village district: another holder, and it stands between `Garazdyncz`,
+  `Thopolcha Zenthgergh`, `Wragowcz` and `Myndzenth`. Not the Čaglić
+  `Belwdowyna` either, despite the Popisi index grouping them: that one stands
+  by Bujovac and Subocka. Moved: area near Velike Sesvete, with the 1533
+  `Garazdyncz`, yellow (weak: the neighbours are themselves only approximate).
+- **`Jalsowcz` at Čvrstec** (36 rows, two different sets).
+  - Rows 435, 438, 1294, 1295, 3095, 3116, 5173, 5176, 100622, 100624: Klobuk
+    and Gregšić holdings, listed with St John of Cerovica, and the Glogovnica
+    share. Pavleš (*Podravina*, p. 108 ff.) puts Jalšovec near Koprivnički
+    Ivanec, probably along the stream from Botinovec to the Vratnec. Moved
+    near Botinovec, yellow.
+  - The other 26 rows (small nobles: Ozel, Teršek, Erwenczey and others) stand
+    with Koruška, Glogovnica, Repinec and Križevci. No source found. Moved to
+    the area near Koruška, yellow.
+  - Nothing found supports Čvrstec for either set.
 
 ## No source, but the neighbours point elsewhere
 

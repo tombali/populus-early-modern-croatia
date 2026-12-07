@@ -1582,3 +1582,6 @@ county,query,lat,lon,display_name,source
 1,Wehowlan (okolica Zvekovac),45.8194598,16.5009602,"FUZZY - area only: the Vrhovljan of the bishop of Zagreb's Dubrava district, distinct from the one by Čvrstec (Pavleš, Cris 10/1); listed with Paruževac and Zvekovac",manual
 1,Wehowlan (okolica Čvrstec),46.0044639,16.6638832,FUZZY - area only: Pavleš (Cris 10/1) places this vanished Vrhovljan north-west or west of Čvrstec; listed among the villages there,manual
 1,Belywdowcz (okolica Rovišće),45.9492731,16.7277986,"FUZZY - area only: Pavleš (Podravina monograph) places Beludovec between the Konjska and Velika streams, near Rovišće; Engel 3KÖ142 says Mosti, Heller the area of Đurđevac",manual
+1,Jalsowcz (okolica Botinovec),46.2063162,16.7707449,"FUZZY - area only: Pavleš (Podravina monograph) places Jalšovec near Koprivnički Ivanec, probably along the stream from Botinovec to the Vratnec",manual
+1,Jalsowcz (okolica Koruška),46.0197899,16.5309211,"FUZZY - area only: the small nobles' Jalsowcz, listed with Koruška, Glogovnica, Repinec and Križevci; no source identifies it",manual
+1,Beludowyna (okolica Velike Sesvete),46.0524417,16.6726777,"FUZZY - area only: 1533, listed with Garazdyncz, Wragowcz and Myndzenth; neither the Đurđevac village district nor the Belwdowyna by Čaglić",manual

@@ -7,6 +7,24 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), ninth session: `Beludowyna` and `Jalsowcz`
+
+### Done
+- Applied (user approved): the 1533 `Beludowyna` to the Velike Sesvete area;
+  the 36 `Jalsowcz` rows off Čvrstec into two yellow places, 10 near Botinovec
+  (Pavleš) and 26 near Koruška (list neighbours only). Split row 3095 (new
+  place ID 4163). Details in `docs/hand_check.md`.
+
+### State at end of day
+- Map places 1,849: green 1044 / yellow 771 / red 34. 4,163 raw places;
+  1,823 of 1,862 authorities located. Validation passes. No existing place ID
+  changed.
+
+### Open / next
+- The "neighbours only" and "nothing decisive" places in `docs/hand_check.md`.
+
+---
+
 ## 2026-12-07 (Mon), eighth session: the disputed pins
 
 ### Done
