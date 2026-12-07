@@ -7,13 +7,73 @@ day, and what is open next.
 
 ---
 
-## 2026-12-06 (Sun): map popup details
+## 2026-12-07 (Mon): all reds against the literature
 
 ### Done
+- **New text added to `sources/corpus/`** (git-ignored; index rebuilt, 104
+  files): Heller *Varasdinensis* photos (`Desktop/varasdin/`, letters M, P,
+  R-S only), ~124 photographed pages of Pavleš *Podravina u srednjem vijeku*,
+  and 24 Desktop PDFs not indexed before (Krčelić, Szabó, Dobronić, Dujmović,
+  Petrić, Štefanec and others).
+- **All 112 red places** were matched (spelling-tolerant) against Engel and
+  the corpus. **25 are now located** (append-only: `place_overrides.csv`,
+  `geocode_cache.csv`).
+  - Green: Bochyncz = Botinac, Plawnycza Zenth Marthon = Martinac Trojstveni,
+    Mwchno = Mučna, Sanctus/Sancti Stephan- = Štefanje (all Heller Cris.);
+    Scherbyncz = Šćerbinec (Heller Var. 146); Zenth Gywrgh = Juranščina
+    (Engel 8VD10); Bresancz (Petrić), Bwsthyncz-Hrwssowcz and
+    Sybryanowcz-Zelyancz (variants of green places).
+  - Yellow joins: Gedwwcz, Zanyenowcz, Janowcz, Symonwelge, Chyzta Hrazthya,
+    Malchewcz, Dombro-Zenth Myhal, Malkowch, Zawercza.
+  - Yellow FUZZY pins: Pozrednye Zelo, Zersyncz, Krayowcz, Mekchenycze,
+    Kobyle, Praschowcz-Sabnycza-Pwnekowcz.
+
+### State at end of day
+- Map: **green 1039 / yellow 740 / red 87**. 1,879 authorities, 1,787 located,
+  12,577 of 12,799 entries mappable. Validation passes; 4,152 pids unchanged.
+- Committed and pushed with this entry.
+
+### Open / next
+- **`place_splits.csv` can no longer take a new split** without shifting IDs:
+  step 03 numbers split places before the supplement-only ones, so a new
+  split moves every supplement-only pid (216 of them). Fix step 03 first.
+- Because of that, **Omnium Sanctorum** (pid 3953) stays red: row 100203 is
+  Marča (Heller), row 100243 is listed with Moslavina.
+- **Check the existing pin `Omnii Sancti` = Mala Pisanica:** Heller's Marča
+  entry cites 1507 Omnium Sanctorum (Popisi 23).
+- **Check `Zenth Marthon` (c2) = Breznički Hum:** Engel 2VD9 has Szentmárton
+  of the Oštrc estate at Martinščina.
+- Suggested, not applied: Rardocz = Radovec (Vinica estate; needs emending).
+- Left alone: Simonoucz and Petrosancz (set unresolved on purpose).
+- Heller *Varasdinensis* letters other than M, P, R-S are not photographed.
+
+---
+
+## 2026-12-06 (Sun): map popup details, six map tabs, Charts page
+
+### Done
+- **Web session summary (commits `5293b77`, `536830c`, pushed; live site checked):**
+  six map tabs, a separate Charts page, home page stacked, "Show certainty",
+  READMEs updated. Details in the bullets below; later changes of the day:
+  - **Holders map uses icons**, not coloured dots: one monochrome icon per
+    group (cross, mitre, columns, hooded figure, crown, document, tower,
+    shield; small grey dot = unnamed individuals); colour is left to the
+    location ring. Legend checkboxes carry the icons; the settlement-type
+    badge key sits on its own row.
+  - **Location key on its own legend row** on every map (`tierRow`, `.tier-key`).
+  - **Coverage map reworked:** the old "missing though county listed" count
+    was misleading (most places appear in only a few lists). Now only places
+    listed that year, coloured by how many of their county's lists they
+    appear in (1, 2–4, 5–9, 10+), with counts; the county-by-year grid and
+    dashed rings are gone.
+  - **Tax type & rate map removed** (and its `rates`/`taxrate`/`rateClasses`
+    data); map.html is 499 KB.
+  - Charts tab "Causes" renamed "Abandonment causes"; Change subtitle tells
+    the user to pick the comparison year; Show-certainty off now draws green.
 - **Per-map options on the map:** the Change baseline select, the Holders settlement-type toggle and the Density metric select now sit in a card in the map's top-right corner, left of the zoom buttons.
 - **"Show certainty" toggle** (bottom-left panel, on by default) on all map tabs: off shows every place in the "good" green (`--good`) and hides the location key.
 - **Home page:** Maps, Charts and Browse are now stacked rows (`css/home.css`), not a 2-column grid.
-- **Six map tabs and a separate Charts page (not committed yet):** `web/map.html`
+- **Six map tabs and a separate Charts page:** `web/map.html`
   now has *Taxable selišta, Abandoned selišta, Change* (baseline-year
   select), *Holders* (9 groups + settlement-type badges), *Density* (12 km
   kernel, one scale for all years) and *Coverage*. Districts, Estates and
@@ -254,6 +314,10 @@ day, and what is open next.
   repeat a place_id whose final group is the one you are editing.**
 
 ### Open / next
+- **Web:** Show-certainty off hides the difference between the 112 unlocated
+  places and located ones (only the popup says so). Persistent state of the
+  toggle across reloads is not stored. Hand-check Change and Density
+  options card on narrow screens.
 - **More rivers (still not fetched):** same as the morning's note below,
   now also tried 5 extra public mirrors with no luck (see above). The
   backend being flaky rather than fully dead (5 of 28 rivers did succeed)
