@@ -7,6 +7,33 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), seventh session: literature check of hand-placed places
+
+### Done
+- Checked the 146 places "placed by hand; no literature recorded" against
+  Engel, Heller, the Popisi book and its place index, the corpus and their list
+  neighbours. Report: `docs/hand_check.md`; reasons in `place_evidence.csv`.
+- Applied the 14 moves from the report (user approved, including the two pins
+  that had come from the user, `Mykethyncz` and `Petrowcz`).
+- Split `Zenthmyklos` (1495), `Drasowch`/1517 supplement rows and the Zagreb
+  county `Othok`. New place IDs 4158–4161; no existing ID changed.
+- Added I. Peklić, "Posjed Dijankovec" (Cris 7/1, 2005) to the corpus
+  (`sources/corpus/peklic_dijankovec.txt`, this laptop only), the bibliography
+  and the README list.
+
+- Popup headings no longer say "no literature recorded" or "found in the
+  literature since"; the tracking stays in `docs/`.
+
+### State at end of day
+- Map places 1,852: green 1041 / yellow 777 / red 34. 4,161 raw places;
+  1,826 of 1,865 authorities located. Validation passes. Committed and pushed.
+
+### Open / next
+- The disputed and undecided places in `docs/hand_check.md`.
+- Add the Peklić article to the corpus on the other laptop.
+
+---
+
 ## 2026-12-07 (Mon), sixth session: cleaner "Why here" texts and references
 
 ### Done

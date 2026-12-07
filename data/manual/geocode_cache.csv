@@ -1566,3 +1566,14 @@ county,query,lat,lon,display_name,source
 3,Simonoucz (okolica Kontovec),45.65,17.2,"FUZZY - area only: 1507, listed in the Kontovec block between Ilova and Simonwelge",manual
 1,Wythkowcz (okolica Bijela),45.5627565,17.2903219,"FUZZY - area only: Wythkowcz (1507) and Wychkowcz (1517) sit inside the Bela estate block. Was Vitkovec near Zabno (Pavleš), which matches by name only",manual
 1,Woykowcz (okolica Kreštelovac),45.5765405,17.0519967,"FUZZY - area only: 1507 and 1517 listed with Kreštelovac, Vamhida and Veliki Grđevac. Was merged with Vitkovec; the Popisi index keeps it separate",manual
+1,Suha Mlaka,45.6901755,17.9056209,Engel 1KÖ85 Szuhamlaka = Suha Mlaka (Szerecsen 1495-1565); listed among the Podravina villages around Čađavica,manual
+1,Mikleuš,45.6108873,17.8089372,"Zenth Myklos of 1507-1513: Engel 1KÖ87 Szentmiklós = Mikleuš, market town 1507-1517; listed with Bakowcza and Slatinski Drenovac. Buturac no. 452 also gives Mikleuš; the Popisi index says Donji Miholjac",manual
+1,Repušnica,45.4951716,16.7293402,Engel 1KÖ114 Kaptolovc = Repušnica; the neighbouring entries are around Kutina,manual
+1,Budrovac,45.9846315,17.0567113,Engel 1KÖ170 Budrovc = Budrovac (Budor family 1495-1517); listed with Čepelovac and Kloštar Podravski,manual
+3,Budrovac Lukački,45.8920653,17.4747183,"Engel 3VC1 Budrovc = Budrovac Lukački, of the Virovitica estate and hospital; the neighbouring entries are around Virovitica",manual
+1,Bancz (okolica Kutina),45.5186851,16.7911430,FUZZY - area only: Heller mentions it with Kutina and the neighbouring entries are there; Engel 1KÖ161 Banci = Batina,manual
+1,Chakowcz (okolica Pupelica),45.8798969,17.0362289,FUZZY - area only: Engel 7KÖ169 suggests Pupelica with a question mark; listed beside Bwtkafeld,manual
+4,Jaztrebynzkywerh (okolica Pokupsko),45.4852572,15.9919061,"FUZZY - area only: Heller (Zagrabiensis) places it in the area of Pokupsko, where the neighbouring entries are",manual
+1,Petrowcz (okolica Raven),45.9888598,16.4849942,FUZZY - area only: listed among the villages around Raven in 1495 and 1543,manual
+1,Zenth Myklos (okolica Korenovo),45.8529588,16.8114639,FUZZY - area only: Heller cites this 1495 entry in the history of Zlobochyna; listed among the villages around Miletinec,manual
+4,Othok (kod Kosnice),45.7506038,16.0853697,FUZZY - area only: the 1517 entries stand with Zagreb and Kosnica; the Popisi index puts an Othok by Kosnica,manual

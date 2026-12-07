@@ -479,7 +479,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 478,Casma,1,16,modern,0
 479,Cerabarda,1,243,manual,1
 480,Cerztwecz,1,244,manual,0
-481,Chakowcz,1,245,manual,0
+481,Chakowcz,1,245,manual,1
 482,"Chakowcz, Brezyna",1,246,manual,1
 483,Chaktornya,1,247,manual,0
 484,Chalyncz,2,248,modern,0
@@ -767,7 +767,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 766,Drasewcz,1,405,manual,0
 767,Drasimercz,1,406,manual,0
 768,Draskowcz,1,404,manual,0
-769,Drasowch,1,404,manual,0
+769,Drasowch,1,405,manual,0
 770,Drasowcz,1,404,manual,0
 771,Drawamelleke,1,407,manual,0
 772,Drawamelleky,1,407,manual,0
@@ -2259,9 +2259,9 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2258,Okych-in pertinentiis castri et plebanorum,4,1086,modern,0
 2259,"Olywercz, Kothnak",1,1088,manual,1
 2260,Omellya,4,1089,manual,0
-2261,Omellye,4,1090,manual,1
+2261,Omellye,4,1090,manual,0
 2262,Omelya,4,1089,manual,0
-2263,Omelye,4,1090,manual,1
+2263,Omelye,4,1090,manual,0
 2264,Omilia,4,1091,manual,0
 2265,Omnii Sancti,1,1092,manual,0
 2266,"Omnii Sancti (Svi Sveti, Sesvete)",1,1092,manual,0
@@ -3818,7 +3818,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3817,Ztubicza Superior,4,455,modern,0
 3818,Zudoucz,1,1786,orthographic-exact,0
 3819,Zudowcz,1,1786,orthographic-exact,0
-3820,Zuha Mlacha,1,1787,manual,1
+3820,Zuha Mlacha,1,1787,manual,0
 3821,Zuha Mlaka,1,1788,manual,0
 3822,Zuhamlacha,1,1789,manual,1
 3823,Zuhodol,2,1402,modern,0
@@ -4156,3 +4156,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 4155,Petrowcz (fratres),3,1168,manual,1
 4156,Ray (Batthyány),1,1311,manual,1
 4157,Zenth Myhal (ad Zenthlazlo),1,1703,manual,0
+4158,Zenth Myklos (Korenovo),1,1864,manual,1
+4159,Drasowch (Korenovo),1,405,manual,0
+4160,Othok (Pokupsko),4,1123,manual,1
+4161,Othok (Kosnica),4,1865,manual,1

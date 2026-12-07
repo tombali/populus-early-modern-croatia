@@ -287,10 +287,10 @@
     reason:"Identified as follows",
     doubt:"Doubtful identification",
     area:"Approximate position",
-    confirmed:"Matched on the modern name; found in the literature since",
-    dataset:"Modern name as given in the transcribed dataset; no literature recorded",
-    name:"Matched on the modern name; no literature recorded",
-    hand:"Placed by hand; no literature recorded",
+    confirmed:"Matched on the modern name",
+    dataset:"Modern name as given in the transcribed dataset",
+    name:"Matched on the modern name",
+    hand:"Placed by hand",
     none:"Not located"};
   function refHtml(k){
     const b=(DATA.bib||{})[k]; if(!b)return "";

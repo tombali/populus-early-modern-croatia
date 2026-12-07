@@ -96,7 +96,6 @@ place_id,source_key,locator,attested_form,modern,level
 382,engel,Engel 1ZB6,Bryzthno,Gornja Bistra,confirms
 382,heller_zagr,Popisi 17,Bryzthno,Gornja Bistra,confirms
 384,engel,Engel 3VD11,Budindol,Budinščina,confirms
-391,heller_cris,Popisi 8,Bwudrocz,Budrovac,supports
 401,engel,Engel 12ZB37,Bukovec,Bukovec Zelinski,supports
 424,engel,Engel 2ZB72,Buzin,Buzin,confirms
 414,heller_zagr,Popisi 256,Bwsyn,Buzin,confirms
@@ -121,7 +120,6 @@ place_id,source_key,locator,attested_form,modern,level
 488,engel,Engel 9KÖ130,Csanyó,Čanjevo,confirms
 500,heller_cris,Popisi 15,Chebenowcz,Cepidlak,confirms
 3955,engel,Engel 26KÖ43,Csemernica,Čemernica Lonjska,confirms
-511,engel,Engel 1VD25,Stefanec,Štefanec,supports
 3534,engel,Engel 1VD24,Szentbertalan,Bartolovec,supports
 532,engel,Engel 3ZB81,Csernkovc,Črnkovec,confirms
 521,heller_zagr,Popisi 376,Chernkoczy,Črnkovec,supports
@@ -147,7 +145,6 @@ place_id,source_key,locator,attested_form,modern,level
 1625,engel,Engel 2VD6,Krapina,Krapina,confirms
 616,engel,Engel 25ZB62,Krascsics,Krašić,supports
 616,heller_zagr,Popisi 22,Craschych,Krašić,confirms
-618,engel,Engel 2KÖ71,Kravarina,Grahovljani,supports
 4007,heller_cris,Popisi 17,Crisiensis,Križevci,supports
 4025,heller_cris,Popisi 60,Czerowicza,in the area of Đurđevac,supports
 658,heller_cris,Popisi 94,Zenthgyerghwara,in the area of Đurđevac,supports
@@ -355,7 +352,6 @@ place_id,source_key,locator,attested_form,modern,level
 1470,engel,Engel 24ZB53,Klincsaszela,Klinča Sela,confirms
 1467,heller_zagr,Popisi 228,Klynchaszela,Klinča Sela,confirms
 1474,engel,Engel 2VD19,Kneginec,Kneginec,supports
-1475,engel,Engel 2VD19,Kneginec,Gornji Kneginec,supports
 1485,heller_zagr,Popisi 5,Kobylych,Kobilić,supports
 1487,heller_zagr,Popisi 5,Kobylych,Kobilić,supports
 1492,engel,Engel 2ZB77,Lovnica,Lomnica,supports
@@ -457,7 +453,6 @@ place_id,source_key,locator,attested_form,modern,level
 1927,engel,Engel 22KÖ166,Markovc,Markovac,confirms
 1925,heller_cris,Popisi 28,Markowcz,Markovac,confirms
 1905,heller_cris,Popisi 9,Magalocz,Maglenca,confirms
-1997,engel,Engel 1KÖ61,Megyericse,Međurić,supports
 1919,engel,Engel 1VD18,Marcsan,Marčan,confirms
 1922,engel,Engel 22KÖ166,Markovc,Markovac,supports
 1928,engel,Engel 21ZB20,Markusevc,Markuševec,confirms
@@ -498,7 +493,6 @@ place_id,source_key,locator,attested_form,modern,level
 2051,engel,Engel 18KÖ130,Mokrica,Mokrice Miholečke,confirms
 2054,engel,Engel 7ZB53,Molvice,Molvice,confirms
 2054,heller_zagr,Popisi 21,Molwycze,Molvice,confirms
-2061,engel,Engel 1KÖ46,Monoszló,Moslavina,supports
 2066,heller_cris,Popisi 13,Morawecz,in the area of Martinac Trojstveni,supports
 2071,engel,Engel 4ZB37,Moykowcz,Majkovec,confirms
 2071,heller_zagr,Popisi 208,Moykowcz,Majkovec,confirms
@@ -533,7 +527,6 @@ place_id,source_key,locator,attested_form,modern,level
 2237,engel,Engel 5ZB88,Šiljakovina,Šiljakovina,supports
 2236,heller_zagr,Popisi 252,Sellyakowyna,Šiljakovina,confirms
 2241,engel,Engel 62KÖ43,Okcsevc,Općevac,confirms
-2267,engel,Engel 1KÖ46,Monoszló,Moslavina,supports
 2274,engel,Engel 1KÖ27,Opatovc,Apatovac,confirms
 2273,heller_cris,Popisi 51,Opathowcz,Apatovac,confirms
 2293,engel,Engel 10ZB20,Opporovc,Oporovec,confirms
@@ -616,7 +609,6 @@ place_id,source_key,locator,attested_form,modern,level
 2555,heller_cris,Popisi 10,Popwd,in the area of Bršljanica,supports
 2573,engel,Engel 16KÖ166,Prascsovc,Praščevac,confirms
 2581,engel,Engel 16KÖ166,Prascsovc,Prašćevac,supports
-4014,heller_cris,Popisi 94,Prybynowcz,in the area of Rovišće,supports
 2585,engel,Engel 2KÖ43,Precsec,Prečec,confirms
 2584,heller_cris,Popisi 23,Prechecz,Prečec,confirms
 2587,engel,Engel 1KÖ92,Predrihó,Gornje Predrijevo,confirms
@@ -630,10 +622,7 @@ place_id,source_key,locator,attested_form,modern,level
 2618,engel,Engel 2KÖ170,Progovc,Prugovac,confirms
 2620,engel,Engel 2KÖ170,Prugovc,Prugovac,confirms
 2620,heller_cris,Popisi 104,Prwgowcez,Prugovac,supports
-2621,engel,Engel 42ZB62,Pribics,Pribić,supports
-2621,heller_zagr,Popisi 419,Prybiche,Pribić,supports
 2625,heller_zagr,Popisi 380,Prygorye,Prigorje,supports
-2645,heller_cris,Popisi 25,Pychowlyncz,in the area of Ivanska,supports
 2649,heller_zagr,Popisi 81,Pzaryewo,Psarjevo,confirms
 2656,engel,Engel 3ZB84,Rakitovc,Rakitovec,supports
 2656,heller_zagr,Popisi 192,Rachitouech,Rakitovec,supports
@@ -684,7 +673,6 @@ place_id,source_key,locator,attested_form,modern,level
 2800,heller_zagr,Popisi 230,Rosenycza,Roženica,confirms
 2807,engel,Engel 1KÖ10,Rojcsa,Rovišće,supports
 2807,heller_cris,Popisi 27,Roycha,Rovišće,confirms
-2808,engel,Engel 1KÖ10,Ricse,Rovišće,supports
 2824,engel,Engel 11KÖ166,Cirkvena,Cirkvena,supports
 2824,heller_cris,Popisi 52,Cyrquena,Cirkvena,supports
 2833,engel,Engel 8ZB23,Samsonovc,Šašinovec,confirms
@@ -744,8 +732,6 @@ place_id,source_key,locator,attested_form,modern,level
 3093,heller_zagr,Popisi 208,Thwrkowschyna,Turkovčina,confirms
 3257,engel,Engel 1ZB23,Ugrinovc,Vugrovec,confirms
 3255,heller_zagr,Popisi 81,Samsonowcz,in the area of Vugrovec,supports
-3198,engel,Engel 73KÖ166,Vecseszlavc,Većeslavec,supports
-3133,heller_cris,Popisi 15,Wechezlawcez,Većeslavec,supports
 3213,engel,Engel 26KÖ130,Velike,Velika,confirms
 3136,engel,Engel 9ZB30,Velika Gora,Velika Gora,confirms
 3218,engel,Engel 8ZB46,Verbovna,Vrbovo,supports
@@ -796,8 +782,6 @@ place_id,source_key,locator,attested_form,modern,level
 3459,engel,Engel 9VD25,Zbeljo,Zbelava,supports
 3466,engel,Engel 9KÖ165,Zdencsec,Zdenčec,confirms
 3480,heller_zagr,Popisi 286,Ozterwna,Ostrna,confirms
-3485,engel,Engel 77KÖ43,Szelce,Novoselec,supports
-3483,heller_zagr,Popisi 392,Zelcze,Novoselec,supports
 3498,engel,Engel 1ZB38,Zelina,Zelina,confirms
 3487,heller_zagr,Popisi 149,Zelyna,Zelina,confirms
 3490,heller_zagr,Popisi 149,Zelyna,Zelina,supports
@@ -809,8 +793,6 @@ place_id,source_key,locator,attested_form,modern,level
 3596,engel,Engel 1KÖ21,Szentbenedek,Babinac,supports
 3547,engel,Engel 1KÖ11,Kapronca,Koprivnica,supports
 3547,heller_cris,Popisi 27,Kapruncza,Koprivnica,confirms
-3551,heller_cris,Popisi 94,Zenthgyerghwara,in the area of Đurđevac,supports
-3637,engel,Engel 2KÖ44,Szentmiklós,Donji Miklouš,supports
 3590,heller_cris,Popisi 94,Zenthgyerghwara,in the area of Đurđevac,supports
 3593,engel,Engel 1VD11,Zajezda,Zajezda,supports
 3598,engel,Engel 1VD24,Szentbertalan,Bartolovec,supports
@@ -826,7 +808,6 @@ place_id,source_key,locator,attested_form,modern,level
 3694,engel,Engel 5VD9,Zlatar,Zlatar,confirms
 3702,engel,Engel 33ZB59,Szlaveticsi,Slavetić,supports
 3704,engel,Engel 33ZB59,Szlaveticsi,Slavetić,supports
-3714,engel,Engel 1KÖ46,Monoszló,Moslavina,supports
 3760,engel,Engel 2VD29,Orehovica,Orehovica,confirms
 3792,heller_zagr,Popisi 47,Zthawethichy,Slavetić,confirms
 3803,engel,Engel 1ZB7,Zthelbycha,Stubica,supports

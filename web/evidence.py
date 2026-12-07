@@ -223,6 +223,8 @@ def build_evidence(con):
             basis = "name"
         else:
             basis = "hand"
+        if "is not located" in reason:
+            basis = "area"
         if "this is doubtful" in reason:
             basis = "doubt"
         e = {"b": basis}

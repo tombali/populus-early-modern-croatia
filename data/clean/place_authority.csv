@@ -48,9 +48,9 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 47,Wakegh,Bukvik kod Velike Trnovitice,1,2,2,manual,0,45.6868539,16.9580499,0,1,"Bakheg/Wakegh - Heller Crisiensis izravno citira nasu Popisi: 1507 Bakheg (Popisi 31); 1511 Wakegh (Popisi 100) = Bukvik FN, juzno od Velike Trnovitice; isti zapis u dvije godine popisa",manual
 48,Bakolcza,Donja Bukovica,1,1,2,manual,0,45.6600000,17.7669444,0,0,Donja Bukovica = Bakolcza (user-pinned),manual
 49,Bakolcza Zygeth,Donja Bukovica,1,1,1,manual,0,45.6600000,17.7669444,0,0,Donja Bukovica = Bakolcza (user-pinned),manual
-50,Bakowcza,Mali Bukovec,1,2,12,manual,0,46.285702,16.738299,0,0,"Općina Mali Bukovec, Varaždinska županija, Hrvatska",pavles
+50,Bakowcza,Donja Bukovica,1,2,12,manual,0,45.6600000,17.7669444,0,1,Donja Bukovica = Bakolcza (user-pinned),manual
 51,Bakwa,Špišić Bukovica,3,1,1,manual,0,45.8578490,17.3011788,0,0,"Špišić Bukovica - Engel (Engel2021) 1VC5 Felsőbakva = Špišić Bukovica, mezőváros in Virovitica county, Heller Ver. 174, Újlaki 1347-1524; our c3 entries sit with Also Bakwa, Zenth Berthalam, Zkakala, Kyralowcz (Virovitica estate)",manual
-52,Bancz,Baničevec,1,1,4,manual,1,45.9209000,16.2929000,0,0,Baničevec=Bancz,manual
+52,Bancz,Bancz (okolica Kutina),1,1,4,manual,1,45.5186851,16.7911430,0,0,FUZZY - area only: Heller mentions it with Kutina and the neighbouring entries are there; Engel 1KÖ161 Banci = Batina,manual
 53,Banczy,Banczy (okolica Kutina),1,1,1,manual,1,45.5186851,16.7911430,0,0,"FUZZY - map outlier: all rows (170) listed with Kutina; Velika, far from Baničevec. No source identification; pinned at the list area (~Kutina)",manual
 54,Banowch,Gorica Miholečka,1,1,1,manual,1,46.0540578,16.4253175,0,0,Gorica Miholečka (Heller sweep),manual
 55,Banowch,Gorica Miholečka,1,1,2,manual,1,46.0540578,16.4253175,0,0,Gorica Miholečka (Heller sweep),manual
@@ -119,7 +119,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 118,Besenowcz,Rovišće,1,2,3,manual,1,45.9461086,16.7317296,0,0,"Rovišće (Pakrac/Rovišće district tiers, sourced)",manual
 119,Bethowcz,Botovac,3,1,1,manual,1,45.8497688,17.3880479,0,0,"Botovac -- Adamcek (cited in Cimin, 'Srednjovjekovno naselje Petrovac kod Virovitice') identifies this as one of the small estates/hamlets of the Petrovac/Svi Sveti (Mendzenth) area south of Virovitica -- no surviving modern settlement findable (Nominatim: 0 results, consistent with the paper's own point that 1.5 centuries of Ottoman depopulation erased precise locations for many of these). Placed at Petrovac itself as an approximate area anchor.",manual
 120,Bezchyanowcz (okolica Dišnik),Bezchyanowcz (okolica Dišnik),1,2,3,manual,1,45.6076839,16.8758897,0,0,FUZZY - map outlier split off Velike Sesvete (rows 3886): listed with Ivanec Križevački; Dišnik; Tomašica; Kaniška Iva. No source identification; pinned at the list area (~Dišnik),manual
-121,Bigzaagh,Božjakovina,4,1,1,manual,0,45.8194685,16.2871783,0,0,"Božjakovina, Općina Brckovljani, Zagrebačka županija, Hrvatska",manual
+121,Bigzaagh,Bisag,4,1,1,manual,0,46.0333333,16.2833333,0,1,Bisag [corrected by user: 46 02N 16 17E],manual
 122,Bikzaad,Bisag,4,1,2,manual,0,46.0333333,16.2833333,0,0,Bisag [corrected by user: 46 02N 16 17E],manual
 123,Varasd,Varaždin,2,8,41,modern,0,46.3079645,16.3378198,0,0,"Grad Varaždin, Varaždinska županija, Hrvatska",nominatim
 124,Byskwpcz,Biškupec Zelinski,4,7,29,manual,0,45.9615472,16.2325242,0,1,"Byskwpcz - Heller Zagr. Biškupec Zelinski: 1507 Byskwpch episcopi Zagrabiensis (Popisi 18), 1509, 1517 (80), 1546 (147), 1553 (154), 1566 (188), 1573 (251), 1596 (365), 1600 = our entries, always with Zelyna and Pezeryo",manual
@@ -195,13 +195,13 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 194,"Brokwnyowcz, Glawnycza","Brokunjovec, Glavnica",4,2,3,modern,0,45.9315133,16.1417444,0,0,Glavnica (anchor for Brokunjovec/Glavnica compound),manual
 195,Brysnyak,Brysnyak (okolica Bijela),1,2,2,manual,1,45.5628,17.2903,0,0,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
 196,Bryzthno,Gornja Bistra,4,1,1,singleton,0,45.9198183,15.8986398,0,0,"Gornja Bistra, Općina Bistra, Zagrebačka županija, Hrvatska",nominatim
-197,Bwdrowcz,Gudovec,1,4,9,manual,0,45.881140,16.784635,0,0,"Gudovac, Grad Bjelovar, Bjelovarsko-bilogorska županija, 43251, Hrvatska",pavles
+197,Bwdrowcz,Budrovac,1,4,9,manual,0,45.9846315,17.0567113,0,1,Engel 1KÖ170 Budrovc = Budrovac (Budor family 1495-1517); listed with Čepelovac and Kloštar Podravski,manual
 198,"Budyndol, Pomperoucz, Hansevcz","Budinščina, Pomnerovac",2,1,2,singleton,0,46.1269062,16.2037628,0,0,"Općina Budinšćina, Krapinsko-zagorska županija, 49284, Hrvatska",nominatim
 199,Bukovcz,Zvonik,1,1,2,manual,0,45.8983710,16.6365112,0,0,"Zvonik, Općina Farkaševac, Zagrebačka županija, 10344, Hrvatska",nominatim
 200,Bwschyncz,Buščinec,1,2,7,manual,0,45.882398,16.672339,0,0,"[approx: kraj Bolča] Bolč, Općina Farkaševac, Zagrebačka županija, Hrvatska",pavles-approx
 201,Bwdyslwcz,Budislavec,2,2,2,manual,1,46.2800000,16.2350000,0,0,Bwdyslwcz/Bwdislawcz - Heller Comitatus Varasdiensis: Budislavec; koordinate od korisnika (46 16 48N 16 14 06E),manual
 202,Bwdnak,Sesvete,1,1,1,manual,0,45.6960000,17.0300000,0,0,"Sesvete/Svi Sveti = Omnium sanctorum, oko Velikog Grđevca (approx, offset)",manual
-203,Bwdrowcz,Budrovac,3,2,4,manual,0,45.9846315,17.0567113,0,0,Budrovac (miss-recovery sweep),manual
+203,Bwdrowcz,Budrovac Lukački,3,2,4,manual,0,45.8920653,17.4747183,0,1,"Engel 3VC1 Budrovc = Budrovac Lukački, of the Virovitica estate and hospital; the neighbouring entries are around Virovitica",manual
 204,Bwdyndoll,Budinščina - Pomnerovac,2,2,3,manual,0,46.1269062,16.2037628,0,1,"Budinščina - Engel (Engel2021) 3VD11 Budinvölgye (Budindol) = Budinščina, Heller Var. 21, nob. 1517-1598; 1543 neighbours Pomperowcz, Gotthalowcz (Gotalovec), Zayezda (Zajezda)",manual
 205,Bwdyndol - Hansewcz,Budinščina - Pomnerovac,2,1,11,manual,1,46.1269062,16.2037628,0,0,"Budinščina - Engel (Engel2021) 3VD11 Budinvölgye (Budindol) = Budinščina, Heller Var. 21, nob. 1517-1598; 1543 neighbours Pomperowcz, Gotthalowcz (Gotalovec), Zayezda (Zajezda)",manual
 206,Bwdyndol - Hansewcz - Pomperowcz,Budinščina - Pomnerovac,2,1,1,manual,1,46.1269062,16.2037628,0,0,"Budinščina - Engel (Engel2021) 3VD11 Budinvölgye (Budindol) = Budinščina, Heller Var. 21, nob. 1517-1598; 1543 neighbours Pomperowcz, Gotthalowcz (Gotalovec), Zayezda (Zajezda)",manual
@@ -243,7 +243,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 242,Karlowcz,Karlovec Ludbreški,1,6,21,manual,0,46.2876860,16.6287750,0,1,"Karlovec Ludbreški - Engel (Engel2021) 1KÖ2 Karlovc = Karlovec Ludbreški, Heller Var. 75, Hásságyi 1495-1517; listed with Lwdbreg, Zenth Gerg ad Lwdbreg, Bednya, Kothnyak",manual
 243,Chereborda,Cerovo brdo (Vojakovački Osijek),1,6,10,manual,1,46.1270325,16.5386404,0,0,"Cerova/Cerovo brdo = isto sto i Osijek (Vojakovacki Osijek), drzao Banffy - Pavles/rankopavles",manual
 244,Cherztwecz,Čvrstec,1,11,32,manual,0,46.0044639,16.6638832,0,0,"Sveti Petar Čvrstec, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, Hrvatska",nominatim
-245,Chakowcz,Čaklovac,1,1,17,manual,0,45.4530837,17.2847740,0,0,"Čaklovac, Grad Pakrac, Požeško-slavonska županija, Hrvatska",manual
+245,Chakowcz,Chakowcz (okolica Pupelica),1,1,17,manual,1,45.8798969,17.0362289,0,0,FUZZY - area only: Engel 7KÖ169 suggests Pupelica with a question mark; listed beside Bwtkafeld,manual
 246,"Chakowcz, Brezyna","Chakowcz, Brezyna (okolica Patkovac)",1,1,1,manual,1,45.8539000,16.9294000,0,0,"FUZZY - map outlier: all rows (4184) listed with Maglenca; Patkovac; Babinac; Severin, far from Čaklovac. No source identification; pinned at the list area (~Patkovac)",manual
 247,Chaktornya,Čaklovac,1,1,2,manual,0,45.4530837,17.2847740,0,0,"Čaklovac, Grad Pakrac, Požeško-slavonska županija, Hrvatska",manual
 248,Chalyncz,Čalinec,2,5,16,modern,0,46.2890601,16.1806256,0,0,"Čalinec, Općina Maruševec, Varaždinska županija, Hrvatska",nominatim
@@ -402,8 +402,8 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 401,Drascha ad Gemenecz,Graberje Ivaničko,1,1,1,manual,1,45.7101594,16.4712034,0,0,Graberje Ivaničko (Heller sweep),manual
 402,Drascha ad Gemlech,Graberje Ivaničko,1,2,2,manual,1,45.7101594,16.4712034,0,0,Graberje Ivaničko (Heller sweep),manual
 403,Draschyna ad Gemlecz,Graberje Ivaničko,1,1,1,manual,1,45.7101594,16.4712034,0,0,Graberje Ivaničko (Heller sweep),manual
-404,Drasowch,Dijakovac,1,4,8,manual,0,45.7006,17.3514,0,0,"Dijakovac, Grubišno Polje (user coords)",manual
-405,Drasewcz,Korenovo,1,1,1,manual,0,45.8585850,16.8114639,0,0,"Veliko Korenovo, Grad Bjelovar, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
+404,Drasowch,Dijakovac,1,3,4,manual,0,45.7006,17.3514,0,0,"Dijakovac, Grubišno Polje (user coords)",manual
+405,Drasewcz,Korenovo,1,3,5,manual,0,45.8585850,16.8114639,0,0,"Veliko Korenovo, Grad Bjelovar, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 406,Drasimercz,Draganec,1,1,1,manual,0,45.7806315,16.6253194,0,0,"Donji Draganec, Grad Čazma, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 407,Drawamelleke,Kloštar Podravski,1,2,3,manual,0,45.9736940,17.1663312,0,0,Kloštar Podravski (Engel map co-location),manual
 408,Dremowa,Drenova,4,1,1,manual,0,45.9332276,16.1779492,0,1,"Donja Drenova, Grad Sveti Ivan Zelina, Zagrebačka županija, Hrvatska",nominatim
@@ -690,7 +690,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 689,Jawowcz (Jalsowcz),Čvrstec,1,1,1,manual,1,46.0044639,16.6638832,0,0,"Sveti Petar Čvrstec, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, Hrvatska",nominatim
 690,Jawroch,Javorovac,1,1,1,manual,0,46.0478578,16.8973574,0,0,Javorovac (Heller sweep),manual
 691,Jezenowcz,Jesenovec,4,4,34,modern,0,45.9191269,16.1428838,0,0,"Jesenovec, Grad Zagreb, Hrvatska",nominatim
-692,Jaztrebynzkywerh,Jastrebarski Vrh,4,3,9,manual,1,45.6700000,15.6500000,0,0,Jastrebarski Vrh (county-4 sweep),manual
+692,Jaztrebynzkywerh,Jaztrebynzkywerh (okolica Pokupsko),4,3,9,manual,1,45.4852572,15.9919061,0,0,"FUZZY - area only: Heller (Zagrabiensis) places it in the area of Pokupsko, where the neighbouring entries are",manual
 693,Jaztrebarzka-castrum cum pertinentiis,Jaztrebarzka-castrum cum pertinentiis (okolica Bistrica),4,1,1,manual,1,45.9972059,16.1227427,0,0,"FUZZY - map outlier: all rows (11012) listed with Toplice (Jastrebarsko); Reka; Bistrica; Globočec; Žitomir; Sušobreg, far from Jastrebarsko. No source identification; pinned at the list area (~Bistrica)",manual
 694,"Jegwdowcz, Botyncz","Ježdovec, Botinec",4,2,2,orthographic-exact,0,45.7766808,15.8460330,0,0,"Ježdovec, Grad Zagreb, Hrvatska",nominatim
 695,"Jegywdowcz, Syslawych","Ježdovec, Šišljavić",4,3,3,modern,0,45.7766808,15.8460330,0,0,"Ježdovec, Grad Zagreb, Hrvatska",nominatim
@@ -717,7 +717,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 716,"Kapolna, Dobowycza","Kapela, Dubovica",1,2,5,modern,0,45.9897100,16.8443705,0,0,"Kapela, Općina Kapela, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 717,"Kapolna, Dobowycza, Othok, Jemryhowcz","Kapela, Dubovica, Otok, Imbriovec",1,1,2,singleton,0,45.9897100,16.8443705,0,0,"Kapela, Općina Kapela, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
 718,Kaproncza,Koprivnica,1,11,16,modern,0,46.1672461,16.8102183,0,0,"Koprivnica, Grad Koprivnica, Koprivničko-križevačka županija, 48000, Hrvatska",nominatim
-719,Kaptholowcz,Ivanska,1,1,1,manual,0,45.7794464,16.8063455,0,0,Ivanska (leftover reds-with-modern batch),manual
+719,Kaptholowcz,Repušnica,1,1,1,manual,0,45.4951716,16.7293402,0,1,Engel 1KÖ114 Kaptolovc = Repušnica; the neighbouring entries are around Kutina,manual
 720,Karpowcz,Karlovec,2,1,1,manual,1,46.2889000,16.6281000,0,0,Karlovec = Karpowcz (user),manual
 721,Kasyna,Kašina,4,2,2,orthographic-exact,0,45.9076390,16.1255313,0,0,"Kašina, Grad Zagreb, Hrvatska",nominatim
 722,Kazmethyna,Kaznetina kod Mučne,1,2,2,manual,1,46.1150000,16.7450000,0,0,"Kaznetina (Heller: Kaznethyn u pertinencijama Koprivnice, Gegend Mucna/Vlajislav; Podravina04: nekad dio koprivnickog vlastelinstva); priblizno kod Velike Mucne",manual
@@ -997,7 +997,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 996,Myholya,Letovanić,4,4,29,manual,0,45.5078202,16.1989220,0,0,"Letovanić, Općina Lekenik, Sisačko-moslavačka županija, Hrvatska",nominatim
 997,Mikchewcz,Mičevec,4,3,3,modern,0,45.7529444,16.0531946,0,0,"Mičevec, Grad Velika Gorica, Zagrebačka županija, Hrvatska",nominatim
 998,Mikechincz,Sveti Martin (Križevci),1,1,1,manual,0,45.9977247,16.5185702,0,1,"Heller Crisiensis (PDF p.77) cross-ref Mikechincz/Miketincz(e) -> Martinec (p.74): 1464 Mykethyncz; 1520 Mykethyncz (Popisi 123); 1910 Sveti Martin; 1973 Martinec; MA AD Kemlek. OSM name Sveti Martin, Grad Križevci",manual
-999,Mykethyncz,Mičetinec,1,4,13,manual,0,46.0075,17.0183,0,0,Mičetinec (user coords),manual
+999,Mykethyncz,Sveti Martin (Križevci),1,4,13,manual,0,45.9977247,16.5185702,0,1,"Heller Crisiensis (PDF p.77) cross-ref Mikechincz/Miketincz(e) -> Martinec (p.74): 1464 Mykethyncz; 1520 Mykethyncz (Popisi 123); 1910 Sveti Martin; 1973 Martinec; MA AD Kemlek. OSM name Sveti Martin, Grad Križevci",manual
 1000,Mykwlych,Mikulići,4,9,18,manual,0,45.8472620,15.9288418,0,1,"Mikulići, Mjesni odbor Medvedgrad, Gradska četvrt Črnomerec, Zagreb, Grad Zagreb, 10168, Hrvatska",nominatim
 1001,Mylethyncz,Miletinec,1,5,79,manual,0,45.933300,16.733300,0,0,Miletinec (user-provided),manual
 1002,Mirina,"Mirkovec, Brezova",4,3,3,orthographic-exact,0,46.0540852,15.9325918,0,0,"Mirkovec, Općina Sveti Križ Začretje, Krapinsko-zagorska županija, Hrvatska",nominatim
@@ -1088,7 +1088,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1087,"Okych, Tersych",Okić,4,1,1,singleton,0,45.7487818,15.7067533,0,0,"Okić, Grad Samobor, Zagrebačka županija, 10435, Hrvatska",nominatim
 1088,Olywercz - Kothnak,Pavlin Kloštar,1,2,2,manual,1,46.0073012,16.8288694,0,0,"Pavlin Kloštar, Općina Kapela, Bjelovarsko-bilogorska županija, 43203, Hrvatska",nominatim
 1089,Omelya,Omilje (Blaškovec),4,2,11,manual,0,45.9097981,16.1900805,0,1,"Omylya - Engel (Engel2021) 4ZB30 Omilja = Blaškovec: Omilje (Hnt. 1910), next to Brekunjevec, nob. 1507-1598; group ZB30 holds Adamovec, Jesenovec, Drenova, Marócsa (Moravče) = our neighbours Adamowcz, Jezenowcz, Drenowa. Heller Zagr. Omillia: 1442 Omelya distr Marowcza, 1520 Omelye (Popisi 116), 'grenzte an Brekunjevec'. Was pinned at Marča (misread of Marowcza = Moravče); pin at Blaškovec",manual
-1090,Omelye,Omelja kod Marče,4,2,10,manual,1,45.7200000,16.3500000,0,0,Omelja kod Marče (county-4 sweep),manual
+1090,Omelye,Omilje (Blaškovec),4,2,10,manual,0,45.9097981,16.1900805,0,1,"Omylya - Engel (Engel2021) 4ZB30 Omilja = Blaškovec: Omilje (Hnt. 1910), next to Brekunjevec, nob. 1507-1598; group ZB30 holds Adamovec, Jesenovec, Drenova, Marócsa (Moravče) = our neighbours Adamowcz, Jezenowcz, Drenowa. Heller Zagr. Omillia: 1442 Omelya distr Marowcza, 1520 Omelye (Popisi 116), 'grenzte an Brekunjevec'. Was pinned at Marča (misread of Marowcza = Moravče); pin at Blaškovec",manual
 1091,Omylya,Omilje (Blaškovec),4,4,9,manual,0,45.9097981,16.1900805,0,1,"Omylya - Engel (Engel2021) 4ZB30 Omilja = Blaškovec: Omilje (Hnt. 1910), next to Brekunjevec, nob. 1507-1598; group ZB30 holds Adamovec, Jesenovec, Drenova, Marócsa (Moravče) = our neighbours Adamowcz, Jezenowcz, Drenowa. Heller Zagr. Omillia: 1442 Omelya distr Marowcza, 1520 Omelye (Popisi 116), 'grenzte an Brekunjevec'. Was pinned at Marča (misread of Marowcza = Moravče); pin at Blaškovec",manual
 1092,Omnium Sanctorum,Marča,1,3,5,manual,0,45.7542128,16.4945913,0,1,"Heller Crisiensis, Marča: eccl omnium sanctorum, 1499 in prov Iwanich, 1507/20 Omnium Sanctorum (Popisi 23, 124); our 1517 row 100203 sits in the same Ivanić slot as 1513 and 1520",manual
 1093,Omnii Sancti ad Monozlo,Moslavina,1,1,3,manual,1,45.6433859,16.6830138,0,0,"Moslavina (whole area, user-pinned)",manual
@@ -1120,8 +1120,8 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1119,Orthonowcz,Orthonowcz (Antunovac kod Lipika?),1,2,4,manual,1,45.5012882,17.0012394,0,0,"FUZZY - Engel (Engel2021) 4KÖ61 Ortonovc: 'Antunovac? (Szerdahely és Szentlélek mellett 1495-1507)', vasmegyericsei group; our neighbours Pekerzerdahel/Zerdahel and Zenthlelek match, the modern name is Engel's own guess",manual
 1120,Ostercz,Oštrc,2,9,43,modern,0,46.1664,16.0845,0,0,"Oštrc (Oštrcgrad), Varaždinska županija, Hrvatska",manual
 1121,Othnya Zenth Pal,Stari Pavljani,1,2,3,manual,0,45.8605809,16.8746878,0,1,"Stari Pavljani, Grad Bjelovar, Bjelovarsko-bilogorska županija, Hrvatska",nominatim
-1122,Othok,Samoborski Otok,4,1,8,manual,1,45.8372681,15.7319730,0,0,Samoborski Otok (c4 reds-with-modern batch),manual
-1123,Othok,Othok (kod Kluke),4,1,1,manual,1,45.6070000,15.9810000,0,0,"FUZZY - 1574 Othok listed with Klywka (Kluka, FN E Pokupsko), Kowachewcz, Wynnagora, Zmolyak, Rosenycza (Roženica): a village in the Pokupsko / Vukomeričke gorice area, not Samoborski Otok; not identified in Engel or Heller. Pinned at Kluka",manual
+1122,Othok,Samoborski Otok,4,1,1,manual,1,45.8372681,15.7319730,0,0,Samoborski Otok (c4 reds-with-modern batch),manual
+1123,Othok,Othok (kod Kluke),4,2,6,manual,1,45.6070000,15.9810000,0,0,"FUZZY - 1574 Othok listed with Klywka (Kluka, FN E Pokupsko), Kowachewcz, Wynnagora, Zmolyak, Rosenycza (Roženica): a village in the Pokupsko / Vukomeričke gorice area, not Samoborski Otok; not identified in Engel or Heller. Pinned at Kluka",manual
 1124,"Otthok, Jemryhowcz","Otok, Imbriovec",1,1,1,singleton,0,45.7934210,16.5881516,0,0,"Otok, Svinjarec, Općina Dubrava, Grad Čazma, Zagrebačka županija, Hrvatska",nominatim
 1125,Otthok-superior et inferior Zenthilona apud Zamobor,Samoborski Otok,4,1,1,manual,0,45.8372681,15.7319730,0,0,Samoborski Otok (c4 reds-with-modern batch),manual
 1126,Owar,Starigrad,1,1,2,manual,0,46.1400000,16.8100000,0,0,"Starigrad, predgrađe Koprivnice (user; Petrić: =Owar)",manual
@@ -1170,7 +1170,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1169,Petrowyna,Petrovina,4,6,54,orthographic-exact,0,45.6928387,16.0312510,0,0,"Petrovina Turopoljska, Grad Velika Gorica, Zagrebačka županija, Hrvatska",nominatim
 1170,Petrwsowcz,Petruševec,4,4,5,modern,0,45.7717668,16.0592337,0,0,"Mjesni odbor Petruševec, Gradska četvrt Peščenica - Žitnjak, Zagreb, Grad Zagreb, Hrvatska",nominatim
 1171,Petrowcz,Petrovac,3,2,7,manual,1,45.8497688,17.3880479,0,0,"Barcan, 'Virovitica u srednjem vijeku' (diplomski rad), p.17: the estate Svi Sveti (Mendzenth/Mindzenth) is connected to the village Petrovac (Petrowcz) immediately north of medieval Virovitica, citing Cimin's 2021 Podravina excavation report (a 2016 rescue dig confirming the site on 19th-c. survey maps and modern topographic maps). Petrovac survives today as a named suburb of Virovitica at this exact spot, superseding the earlier Podravske Sesvete guess.",manual
-1172,Petrowcz,Dijakovac,1,1,2,manual,1,45.7006,17.3514,0,0,"Dijakovac, Grubišno Polje (user coords)",manual
+1172,Petrowcz,Petrowcz (okolica Raven),1,1,2,manual,1,45.9888598,16.4849942,0,0,FUZZY - area only: listed among the villages around Raven in 1495 and 1543,manual
 1173,Petrowyna,Petrovina,1,2,18,manual,1,45.5271000,17.1602000,0,0,"Petrovina (okolica Gornjih Sređana, Pálffy 1556; approx)",manual
 1174,Petrowyna in Farkasowcz,Petrovina,1,1,1,manual,1,45.5271000,17.1602000,0,0,"Petrovina (okolica Gornjih Sređana, Pálffy 1556; approx)",manual
 1175,Pezedolcz ad Belam,Čaglić,1,1,1,manual,1,45.3866531,17.1570441,0,0,Donji Čaglić (Buturac: Zent Gerg ad Belam corresponds to the parish church of St. George in Čaglić),manual
@@ -1351,7 +1351,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1350,Royche,Rovišće,1,1,6,manual,0,45.9461086,16.7317296,0,0,"Rovišće (Pakrac/Rovišće district tiers, sourced)",manual
 1351,Rwchlewcz,,1,1,2,singleton,0,,,0,0,,
 1352,Rwdynwelge,Rwdynwelge (okolica Zajezda),2,1,1,manual,1,46.1557,16.1801,0,0,"FUZZY - area only: list neighbours cluster there (Zajezda, Oštrc, Marigutić); no source names the place",manual
-1353,Ryeka,Rijeka Koprivnička,1,1,1,manual,0,46.1479748,16.8496364,0,0,Rijeka Koprivnička (c1 single-word sweep),manual
+1353,Ryeka,Gornja Rijeka,1,1,1,manual,0,46.1097000,16.3924000,0,1,Gornja Rijeka = Reka/Kis Kemlek (Heller),manual
 1354,Rypach,Rypach (okolica Zagreb - Grič),4,1,1,manual,1,45.8162301,15.9735992,0,0,"FUZZY - map outlier: all rows (5512) listed with Bliznec; Mikulići; Podbrežje; Donja Stubica; Zagreb - Grič; Susedgrad; Žažina, far from Ripač. No source identification; pinned at the list area (~Zagreb - Grič)",manual
 1355,Sabacz,Sabac,2,1,7,manual,1,46.1640284,15.8700586,0,0,Sabac - Kegleviceva kurija kod Krapine - Adamcek p.217 (Sabacz); priblizno,manual
 1356,Sabnycza,Sveti Ivan Žabno,1,7,55,modern,0,45.9464805,16.6055861,0,0,Hwzarcz (Husarec) - Pavles: negdje oko danasnjeg Zabna,manual
@@ -1704,7 +1704,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1703,Zenth Mohal,Miholjanec,1,3,3,manual,0,46.0397401,16.948046,0,1,"Engel 1KÖ15 Kapronca-Szentmihály = Miholjanec (Virje), bishop of Zagreb 1507-1517, Heller Cris. 154; our Zenth Mohal / Zenthmihal villicatus ad Zenthlazlo listed with Đurđevac, Novigrad Podravski, Temerje, Bjelovar - was Tomašica",manual
 1704,Zenthmyhal,Miholec (Zenthmyhal),1,3,8,manual,0,46.0545405,16.4462061,0,1,"Engel 1KÖ33 Szentmihály = Miholec, bishop of Zagreb 1517-1520, Heller Cris. 153; our Zenthmyhal listed with Kalnik, Fodorovec, Kostanjevec, Gušćerovec, Dubovec - was Tomašica",manual
 1705,Zenth Myhal,Mihovljan,2,1,1,manual,1,46.1335743,15.9700106,0,0,"Općina Mihovljan, Krapinsko-zagorska županija (Buturac: eccl. S. Mychaelis prope Komor = danas Mihovljan, neighboring Radoboj/Lobor citations confirm)",manual
-1706,Zenthmyklos,Donji Miklouš,1,2,15,manual,0,45.721007,16.691019,0,0,"Donji Miklouš, Grad Čazma, Bjelovarsko-bilogorska županija, Hrvatska",pavles
+1706,Zenthmyklos,Mikleuš,1,2,14,manual,0,45.6108873,17.8089372,0,1,"Zenth Myklos of 1507-1513: Engel 1KÖ87 Szentmiklós = Mikleuš, market town 1507-1517; listed with Bakowcza and Slatinski Drenovac. Buturac no. 452 also gives Mikleuš; the Popisi index says Donji Miholjac",manual
 1707,Zenth Nedele,Nedeljanec,2,2,2,manual,0,46.2890570,16.2912974,0,1,"Zenth Nedele/Zenth Nedelew = Nedeljanec, Opcina Vidovec (1505 Hungaricana urbarium 'Varasd megyei Zamlachya es Zenth Nedele'; Adamcek, Agrarni odnosi p.127: Batthyany estate Zamlaca = sela Zamlace, Nedeljanec, Gajanec, Sunetinci; census list-position also adjacent to Zamlachye/Beretinec/Trnovec cluster). Replaces a wrong Sveta Nedelja-near-Samobor pin, ~72km outside county.",manual
 1708,Zenthpal,Pavlovac,1,2,11,manual,0,45.7117664,17.0670595,0,0,"Pavlovac, Veliki Grđevac (Pavleš)",manual
 1709,Zenth Pal ad Zenth Gergwara,Đurđevac,1,1,1,manual,1,46.0410468,17.0678562,0,0,"Đurđevac (dj->đ fix, county-1)",manual
@@ -1785,8 +1785,8 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1784,Ztreza,Streza,1,2,13,manual,0,46.0125000,16.8144000,0,0,Streza = Pavlinski samostan Svih Svetih (medieval Pauline monastery),nominatim
 1785,Ztrwga,Hlebine,1,1,1,manual,0,46.1532306,16.9670121,0,1,"Hlebine (Buturac+Heller: church of Struga vanished near Svetinjski brijeg on the Drava, dedication passed to Hlebine). Heller Crisiensis Hlebine entry cites our 1507 Zthrunga (Popisi 28), 1513 (60), 1517 (95), 1520 Ztruga (128)",manual
 1786,Zwdowcz,Sudovec,1,3,8,orthographic-exact,0,46.1058330,16.3630500,0,0,"Sudovec, Grad Novi Marof, Varaždinska županija, Hrvatska",nominatim
-1787,Zuha Mlacha,Mlaka,1,1,2,manual,1,45.904094,16.293197,0,0,"Mlaka, Općina Rakovec, Zagrebačka županija, Hrvatska",pavles
-1788,Zwha Mlaka,Mlaka,1,3,10,manual,0,45.904094,16.293197,0,0,"Mlaka, Općina Rakovec, Zagrebačka županija, Hrvatska",pavles
+1787,Zuha Mlacha,Suha Mlaka,1,1,2,manual,0,45.6901755,17.9056209,0,1,Engel 1KÖ85 Szuhamlaka = Suha Mlaka (Szerecsen 1495-1565); listed among the Podravina villages around Čađavica,manual
+1788,Zwha Mlaka,Suha Mlaka,1,3,10,manual,0,45.6901755,17.9056209,0,1,Engel 1KÖ85 Szuhamlaka = Suha Mlaka (Szerecsen 1495-1565); listed among the Podravina villages around Čađavica,manual
 1789,Zuhamlacha,Zuha Mlaka,1,1,1,manual,1,46.2010000,16.7650000,0,0,Zuha Mlaka - podrucje Globoki/Botinovec/Dolanec sjeverno od Koprivnice (Pavles 106),manual
 1790,Zwhodol,Suhodol Zelinski,4,2,5,manual,0,45.9266474,16.2173760,0,1,"Suhodol Zelinski - Engel (Engel2021) 10ZB37 Suhodol = Suhodol Zelinski, Heller Zagr. II 136, nob. 1566 - bukovci urad. 1598; our 1553-1567 entries always with Zelyna, Pezeryo, Byskwpcz (Biškupec Zelinski)",manual
 1791,Zwchowcz,Suhaja,1,1,6,manual,0,45.7204224,16.6261119,0,1,"Heller Crisiensis (PDF p.113), entry Suhaja: 1507/20 Zwchowcz prov Chasmensis (Popisi 24, 125); 1781/82 Szuhaja; 1973 Suhaja (Čazma)",manual
@@ -1862,3 +1862,5 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1861,Zenth Gywrgh,Juranščina,2,2,2,manual,0,46.1420082,16.1174817,0,1,"Engel (Engel2021) 8VD10 Juranci (Szentgyörgy) = Juranščina, Belec estate 1517; our 1517 plebanus entry is listed with Belec and Lobor",manual
 1862,"Werbowcz, Zwrmancz, Vesenye",Werbowcz (okolica Klenovec Humski),2,2,2,manual,1,46.208408,15.727235,0,0,"FUZZY - Engel 11VD1 Verbovc/Szentvid = west of Klenovec Humski (St. Veit on the 1910 map), Brandenburgi 1513; our 1517 Werbowcz, Zwrmancz, Vesenye belongs to domini Marchionis (George of Brandenburg) beside Krapina and Bwssyn. Area only",manual
 1863,Omnii Sancti (Dombro),Sesvete (provincia Dombro),1,1,1,manual,1,46.0524417,16.6726777,0,0,"FUZZY - list position: 1512 All Saints parish priest in Provincia Dombrensis, where Myndzenth (Hungarian All Saints) = Velike Sesvete",manual
+1864,Zenth Myklos,Zenth Myklos (okolica Korenovo),1,1,1,manual,1,45.8529588,16.8114639,0,0,FUZZY - area only: Heller cites this 1495 entry in the history of Zlobochyna; listed among the villages around Miletinec,manual
+1865,Othok,Othok (kod Kosnice),4,1,2,manual,1,45.7506038,16.0853697,0,0,FUZZY - area only: the 1517 entries stand with Zagreb and Kosnica; the Popisi index puts an Othok by Kosnica,manual
