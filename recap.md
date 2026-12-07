@@ -7,6 +7,24 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), eighteenth session: Prezeka and Hrwsowcz
+
+### Done
+- Prezeka checked, no change. Hrwsowcz split between Rusevac, Ruskovac and the
+  Krestelovac area (`docs/name_match_recheck.md`). New place IDs 4200-4202.
+- Pitfall: a split must leave each old place at least one main-sheet row
+  (source_row below 100000), or all later place IDs shift. Caught by the ID
+  comparison and redone. Not committed.
+
+### State at end of day
+- Map places 1,871: green 1034 / yellow 803 / red 34. 4,202 raw places; 1,845 of
+  1,884 authorities located. Validation passes; no existing place ID changed.
+
+### Open / next
+- The rest of the groups flagged by the year-by-year screen.
+- Decide on Crysancz, Brestowcz, Fychowcz, Leschan.
+- Consider fixing the line endings in `tools/resolve.py`.
+
 ## 2026-12-07 (Mon), seventeenth session: six more merged names
 
 ### Done

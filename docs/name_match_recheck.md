@@ -194,3 +194,18 @@ The three "near Velike Sesvete" pins did depend on the old saint pins:
 - `Crysthalowcz` is back with Kreštelovac (green).
 - `Garazdyncz` is in the area Heller gives, south-west of Grđevac (yellow).
 - `Beludowyna` 1533 follows Garazdyncz (yellow).
+
+## Prezeka and Hrwsowcz (2026-12-07)
+
+**Prezeka = Preseka: no change.** The entries are listed with Rakovec, Velika,
+Pogančec and Dijaneš; Heller (Cris. 193) and Engel (20KÖ40) agree. The screen
+flagged jumps between list sections. One 1495 entry (row 359) is listed with
+villages further east; there is no source to move it.
+
+**Hrwsowcz** (applied):
+
+| Entries | Now | Colour |
+|---|---|---|
+| by Čvrstec (parish, priory, Thahy) and with Bušić | Ruševac, unchanged (74KÖ166, Cris. 209) | green |
+| Laurentius dux, 1507-1517 | Ruškovac (Heller cites Popisi 32, 64) | green |
+| Repych family and neighbours, 1495, 1517 | area of Kreštelovac | yellow |
