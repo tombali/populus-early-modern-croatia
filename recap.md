@@ -21,6 +21,7 @@ day, and what is open next.
 - Split three saint names that each covered several villages: Zenth Gergh,
   Zenth Iwan and Myndzenth (table in `docs/name_match_recheck.md`).
 - New place IDs 4175-4192 in all.
+- Today's work (fourteenth to sixteenth sessions) is in commit `29c4119`.
 
 ### State at end of day
 - Map places 1,863: green 1028 / yellow 801 / red 34. 4,192 raw places; 1,837 of
