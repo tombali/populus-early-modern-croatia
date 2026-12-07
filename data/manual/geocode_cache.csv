@@ -1672,3 +1672,37 @@ county,query,lat,lon,display_name,source
 4,Sela Ostrna (okolica Božjakovine),45.8300000,16.2300000,FUZZY - area only: listed with the Bozjakovina villages,manual
 4,Strelča Sela (okolica Cerja Pokupskog),45.5300000,16.0200000,FUZZY - area only: listed with Cerje Pokupsko and Augustanovec,manual
 1,Ebres (okolica Rasinje),46.1900000,16.7200000,FUZZY - area only: listed with Rasinja and its neighbours,manual
+1,Donji Dubovec,46.0053000,16.4606000,Heller Cris. 59 Dubovec,manual
+1,Begetinec (okolica Đurđevca),46.0300000,17.0000000,FUZZY - area only: listed with the villages west of Đurđevac,manual
+1,Bekethyncz (okolica Garića),45.6700000,16.8800000,FUZZY - area only: listed with the villages around Garić,manual
+1,Bekethincz (okolica rijeke Bijele),45.4300000,17.1800000,FUZZY - area only: listed with the villages by the Bijela river,manual
+1,Mochyla (okolica Podravskih Sesveta),45.9900000,17.1100000,FUZZY - area only: listed with Sesvete and Budrovac,manual
+1,Dolanec (kod Podravske Subotice),46.1880000,16.7600000,Pavles: toponym Dolanec east of Subotica,manual
+2,Ciglenica Zagorska,46.0745000,15.9199000,"Engel 5VD7, held by Puhakoci 1543",manual
+4,Thwran (okolica Volavja),45.6550000,15.6058000,FUZZY - area only: listed with the Volavje villages,manual
+1,Globočec (okolica Gornje Reke),46.0400000,16.4500000,FUZZY - area only: listed with Gornja Reka and Tkalec,manual
+1,Globočica (okolica Dubrave),45.8300000,16.5600000,FUZZY - area only: listed with the Dubrava villages,manual
+4,Zenkowcz (okolica Božjakovine),45.8600000,16.2300000,FUZZY - area only: listed with Božjakovina and Sveta Helena,manual
+1,Rogozna (okolica Međurače),45.8000000,16.9000000,FUZZY - area only: listed with Međurača and Obrovnica,manual
+1,Kapela i Dubovica (okolica Imbriovca),46.2700000,16.7900000,FUZZY - area only: listed with Imbriovec and Veliki Otok,manual
+4,Bukovčak,45.6246000,15.9402000,"Heller Zagr. Bukovcak, citing Popisi 239 and 265",manual
+4,Radmanci (okolica Bukovčaka),45.6300000,15.9600000,FUZZY - area only: listed with Bukovčak,manual
+4,Sveta Jana (kod Jastrebarskog),45.7186000,15.5931000,the Sveta Jana by Jastrebarsko,manual
+4,Dolanski Jarak,45.6780000,15.6260000,Heller Zagr. 80: south of Malunje; approximate point,manual
+1,Brestovec (okolica Đelekovca),46.2500000,16.8000000,FUZZY - area only: listed with Imbriovec and Rasinja,manual
+1,Brezowcz (okolica Grabrića),45.9100000,16.5000000,FUZZY - area only: listed with Grabrić and Gradec,manual
+1,Brestovec (okolica Bjelovara),45.9400000,16.8300000,FUZZY - area only: listed with the villages around Bjelovar,manual
+1,Brezthowcz (okolica Bršljanice),45.5800000,16.8500000,FUZZY - area only: listed with Bršljanica,manual
+1,Fychowcz (okolica Martinca),45.9500000,16.8500000,FUZZY - area only: listed with Martinac and Botinac,manual
+2,Jalševec i Ladislavec (okolica Zlatara),46.1080000,16.0620000,FUZZY - area only: listed with the Zagorje villages around Zlatar and Lobor,manual
+1,Zlawschyna (okolica Visokog),46.0900000,16.3900000,FUZZY - area only: listed with Visoko and the Kalnik villages,manual
+1,Brezthowycza (okolica Čvrsteca),46.0400000,16.6700000,FUZZY - area only: listed with Cvrstec,manual
+2,Krysancz (okolica Špičkovine),46.0288000,15.9626000,FUZZY - area only: Spychko family; Spickovina is named after them (Klaic),manual
+2,Krysancz Gredycze Prosenik (okolica Špičkovine),46.0288000,15.9626000,FUZZY - area only: Spychko family; Spickovina is named after them (Klaic),manual
+1,Srijedska,45.7198000,16.7908000,"Engel 17KO165 Szerdahely, bishop of Zagreb 1495-1517",manual
+1,Velike Sredice,45.8843000,16.8184000,"Engel 40KO6 Jakoszerdahely, nobles 1422-1517",manual
+1,Gregorchyncz (okolica Narte),45.8300000,16.7900000,FUZZY - area only: listed with Narta and its neighbours,manual
+1,Gwrgewcz (okolica Grabrića),45.9100000,16.5100000,FUZZY - area only: listed with Grabrić and Gradec,manual
+1,Gregorowcz (okolica Bjelovara),45.8900000,16.8300000,FUZZY - area only: listed with the villages around Bjelovar,manual
+1,Zenth Marthon (okolica Korenova),45.9100000,16.8400000,FUZZY - area only: listed with Korenovo and its neighbours,manual
+1,Stara Rača,45.8061621,16.9466290,"Engel 7KO22 Racsa = Raca (Stara); Heller Cris. Raca, citing Popisi 7, 31",manual

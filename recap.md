@@ -7,6 +7,26 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), twentieth session: rest of the namesake screen
+
+### Done
+- Went through the remaining flagged groups; applied the second batch in
+  `docs/name_match_recheck.md`. New place IDs 4209-4215. Not committed.
+- Then moved Dolyane to Dolanski Jarak (user decision), applied Brestowcz and
+  Fychowcz, and settled Jalševec/Ladislavec, Slanje and Bušin.
+- Moved Crysancz/Krysancz to an area by Špičkovina, then read the last flagged
+  groups: Zerdahel, Racha, Gregorchyncz, Gwrgewcz, Gregorowcz, Zenth Marthon.
+  New place IDs up to 4219.
+
+### State at end of day
+- Map places 1,894: green 1033 / yellow 827 / red 34. 4,219 raw places; 1,868 of
+  1,907 authorities located. Validation passes; no existing place ID changed.
+
+### Open / next
+- Raw data: source row 10248 (Gregorowcz) is dated 1675, probably 1576. Check
+  the book before changing it.
+- Consider fixing the line endings in `tools/resolve.py`.
+
 ## 2026-12-07 (Mon), nineteenth session: namesake villages
 
 ### Done

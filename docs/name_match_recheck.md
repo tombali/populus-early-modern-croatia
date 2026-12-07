@@ -236,3 +236,60 @@ castles listed away from where they stand.
 Pitfall: the geocode cache ignores text after a comma, so a new name like
 "Sela, Ostrna (...)" overwrites the coordinate of "Sela". Use no comma, and
 compare all pins with HEAD after a rebuild.
+
+## Namesake villages, second batch (2026-12-07)
+
+| Entries | Moved to | Colour |
+|---|---|---|
+| Dwbowcz | Donji Dubovec (Heller Cris. 59) | green |
+| Czyglenycza, Puhakóci family | Ciglenica Zagorska (Engel 5VD7) | green |
+| Bwkowschak | Bukovčak (Heller Zagr.) | green |
+| Dolyancz | Dolanec east of Podravska Subotica (Pavleš) | green |
+| Fabyanowcz of the bishop | Habjanovac (Engel 42KÖ43) | green |
+| Thoplycza of Skarta | Škarićevo (Engel 3VD5) | green |
+| Podgorya | Sveta Jana by Jastrebarsko (was the one near Gvozd) | green |
+| Mochyla | area of Podravske Sesvete (Heller, Pavleš) | yellow |
+| Bekethyncz | Beketinec keeps one; areas of Đurđevac, Garić, Bijela | yellow |
+| Rogozna | area of Međurača (Engel 4KÖ20) | yellow |
+| Thwran | area of Volavje (Heller Zagr. 157) | yellow |
+| Globochecz | areas of Gornja Reka and Dubrava | yellow |
+| Zenkowcz | area of Božjakovina | yellow |
+| Kapolna, Dobowycza | area of Imbriovec | yellow |
+| Radmanczy | area of Bukovčak (Heller) | yellow |
+
+Checked and left alone: Moslavačka Slatina, Andraševec, Prikraj and Dubrava
+Farkašička (Heller cites these entries), and groups that are mostly parish
+priests, castles or estates listed away from where they stand.
+
+Left open for lack of a source: Jalševec/Ladislavec, Bušin, Slanje.
+
+## Decisions and follow-ups (2026-12-07)
+
+- Dolyane: moved to Dolanski Jarak (green) on the user's decision.
+- Brestowcz: area between Đelekovec and Imbriovec (Pavleš), with the later
+  Brezthowcz entries from the same lists. The other Brezowcz entries pinned at
+  Brezovec near Zelina went to areas by Grabrić, Bjelovar, Čvrstec, Bršljanica.
+- Fychowcz (1495): area of Martinac. The 1517 entry stays at Finčevec.
+- Leschan: unchanged (yellow). Engel's Lještani is far from its list neighbours.
+- Jalševec/Ladislavec: area of Zlatar (Engel 10VD8).
+- Slanje: Engel 2KÖ5 names other holders, so Zlawschyna is an area pin by Visoko.
+- Bušin: unchanged; Engel 16VD4 and the 1513-1517 neighbours support it.
+- Web searches found nothing further on Ladislavec, Bušin or Slavšćina.
+
+## Last pass over the screen (2026-12-07)
+
+The groups called harmless above had not all been read. Reading them gave:
+
+| Entries | Moved to | Colour |
+|---|---|---|
+| Crysancz, Krysancz (51 entries, Spychko family) | area of Špičkovina | yellow |
+| Zerdahel, the bishop's market town | Srijedska (Engel 17KÖ165) | green |
+| Zerdahel, nobles by Bjelovar | Velike Sredice (40KÖ6) | green |
+| Racha, market town | Stara Rača (Heller; Engel 7KÖ22), off Račica | green |
+| Gregorchyncz by Narta | area of Narta | yellow |
+| Gwrgewcz of Krychych | area of Grabrić | yellow |
+| Gregorowcz by Bjelovar | area of Bjelovar | yellow |
+| Zenth Marthon of Wythez and Garazda | area of Korenovo | yellow |
+
+Not changed: Lučelnica (listed near Ježdovec, no source), and the groups for
+Sisak, Čazma, Vukovina, Bobovica and Hrastovica.

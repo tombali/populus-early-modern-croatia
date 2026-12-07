@@ -113,7 +113,6 @@ place_id,reason,sources,note_hash
 708,,,82ab8bc326
 716,"Only the area is known: its owner Andrew Henning also holds Kravarsko, listed just before it, and a 1500 charter puts Kravarsko and Cerje in Henning's Želin estate. Reading Czerzka as ""of Cerje"" is an inference.",antonic;popisi,6ff671f13a
 717,"Pavleš: a vanished village between Koprivnica and Koprivnički Bregi, near Peturkova gorica.",pavles_podravina,4e52068a60
-722,,,4224f9b526
 734,Only the area is known: Heller places it with Grđevac.,heller_cris,2fffa7631b
 741,The editors of the tax lists give Iwanych here as Ivanić.,,9a610b00b3
 745,"Buturac: corresponds to Jazavica (not the 18th-century Dragalić), a lordship of Bijela abbey near Sirač.",,a2a7f76202
@@ -562,3 +561,38 @@ place_id,reason,sources,note_hash
 4208,Only the area is known. The entries are listed with the Božjakovina villages.,,
 3480,Only the area is known. The entries are listed with the Božjakovina villages.,,
 3798,Only the area is known. The entries are listed with Cerje Pokupsko and Augustanovec.,,
+781,Heller (Križevci 59) cites these entries under Dubovec by Rakovec.,heller_cris,
+137,"Only the area is known. Heller (Križevci 13) puts this Begetincz west of Đurđevac, apart from Beketinec.",heller_cris,
+4210,Only the area is known. The entries are listed with the villages around Garić.,,
+136,Only the area is known. The entries are listed with the villages by the Bijela river.,,
+2045,"Only the area is known. Heller (Križevci 157) and Pavleš put Mochyla near Sesvete and Budrovac, not at Močila by Koprivnica.",heller_cris,
+727,"Pavleš places Dolanec east of Podravska Subotica, where the name survives; the entries are listed there.",,
+2635,"Engel (5VD7) gives Ciglenica Zagorska to the Puhakóci family, who hold these entries.",engel,
+850,Engel (42KÖ43) gives Habjanovac to the bishop of Zagreb; these entries are listed with the Dubrava villages.,engel,
+3089,"Only the area is known. Heller (Zagreb 157) records a Turen by Upper Volavje; the entries are listed there, far from Turanj by Karlovac.",heller_zagr,
+970,Only the area is known. The entries are listed with Gornja Reka and Tkalec.,,
+974,Only the area is known. The entries are listed with the Dubrava villages.,,
+2913,Only the area is known. The entries are listed with Božjakovina and Sveta Helena.,,
+2775,Only the area is known. Engel (4KÖ20) places Rogozna between two villages near Međurača and Obrovnica.,engel,
+1416,Only the area is known. The entries are listed with Imbriovec and Veliki Otok.,,
+402,"Heller cites the entries of 1570 and 1574 (Popisi 239, 265) under Bukovčak.",heller_zagr,
+2660,Only the area is known. Heller puts Radmanci near Bukovčak and Vukovina.,heller_zagr,
+2495,"The entries are listed with Jastrebarsko; the pin had been on a different Sveta Jana, near Gvozd.",,
+722,"Heller (Zagreb 80) cites the entries of 1566 to 1598 under Dolanski Jarak, south of Malunje.",heller_zagr,
+350,Only the area is known. Pavleš places a vanished Brestovec between Đelekovec and Imbriovec; the entries are listed there.,,
+354,Only the area is known. The entries are listed with Grabrić and Gradec.,,
+4214,"Only the area is known. Pavleš puts a Brestovec around present-day Bjelovar, where these entries are listed.",,
+4215,Only the area is known. The entries are listed with Bršljanica.,,
+919,Only the area is known. The entries are listed with Martinac and Botinac.,,
+1292,"Only the area is known. Engel (10VD8) has a Ladislavec near Zlatar; Jalševec Svibovečki, the old pin, is far from these entries.",engel,
+3698,"Only the area is known. Engel (2KÖ5) gives Slanje to other families than these, and the lists put Zlawschyna near Visoko.",engel,
+3998,Only the area is known. The entry is listed with Čvrstec and the villages near it.,,
+640,Only the area is known. The Spychko family holds these entries and Špičkovina is named after them (Klaić); the lists put them by Zabok.,,
+1639,Only the area is known. The Spychko family holds these entries and Špičkovina is named after them (Klaić); the lists put them by Zabok.,,
+4216,Engel (17KÖ165) identifies the bishop of Zagreb’s Szerdahely as Sredska; these entries are the market town of the bishop.,engel;heller_cris,
+4217,Engel (40KÖ6) gives Velike Sredice to nobles; these entries are listed with the villages around Bjelovar.,engel,
+1059,Only the area is known. The entries are listed with Narta and its neighbours.,,
+1093,Only the area is known. The entries are listed with Grabrić and Gradec.,,
+4218,Only the area is known. The entries are listed with the villages around Bjelovar.,,
+4219,Only the area is known. The entries are listed with Korenovo and its neighbours.,,
+2651,"Heller cites the market town of 1495 to 1517 under Rača, and Engel (7KÖ22) identifies it as Stara Rača.",heller_cris;engel,

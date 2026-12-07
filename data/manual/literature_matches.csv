@@ -21,7 +21,7 @@ place_id,source_key,locator,attested_form,modern,level
 119,heller_zagr,Popisi 18,Bedenycha,Bedenica,confirms
 123,engel,Engel 2ZB45,Bedenica,Bedenica,confirms
 123,heller_zagr,Popisi 18,Bedenycha,Bedenica,supports
-137,engel,Engel 25KÖ130,Beketinc,Beketinec,confirms
+135,engel,Engel 25KÖ130,Beketinc,Beketinec,confirms
 143,engel,Engel 10VD12,Ivánc,Ivanec,confirms
 4098,engel,Engel 1VD13,Lepoglava,Lepoglava,confirms
 157,engel,Engel 2VD10,Belec,Belec,confirms
@@ -72,11 +72,7 @@ place_id,source_key,locator,attested_form,modern,level
 325,engel,Engel 7KÖ6,Botinac,Botinac,supports
 325,heller_cris,Popisi 13,Bothyncz,Botinac,supports
 342,engel,Engel 9KÖ42,Brcevec,Brčevec,supports
-348,heller_cris,Popisi 129,Bresowcaz,Breza,supports
 355,heller_zagr,Popisi 21,Brezowycza,Brezovica,confirms
-354,engel,Engel 36KÖ166,Brezovc,Brezovec,confirms
-353,heller_cris,Popisi 577,Brezowcz,Brezovec,supports
-353,heller_zagr,Popisi 428,Brezowcz,Brezovec,supports
 362,engel,Engel 1ZB160,Breszt,Brest Pokupski,supports
 362,heller_zagr,Popisi 20,Brezth,Brest Pokupski,confirms
 364,engel,Engel 36KÖ166,Brezovc,Brezovec,supports
@@ -154,7 +150,6 @@ place_id,source_key,locator,attested_form,modern,level
 703,engel,Engel 1KÖ38,Dobovc,Dubovec,confirms
 710,engel,Engel 4KÖ75,Dobrakucsa,Dobra Kuća,supports
 709,engel,Engel 4KÖ75,Dobrakucsa,Dobra Kuća,supports
-727,engel,Engel 3KÖ38,Doljanc,Doljanec,supports
 738,engel,Engel 39KÖ43,Dombró,Dubrava,confirms
 738,heller_cris,Popisi 519,Dombro,Dubrava,supports
 739,engel,Engel 39KÖ43,Dombró,Dubrava,confirms
@@ -170,7 +165,6 @@ place_id,source_key,locator,attested_form,modern,level
 775,engel,Engel 7ZB30,Drenova,Drenova,confirms
 774,heller_zagr,Popisi 48,Drenowa,Drenova,confirms
 777,engel,Engel 6VD18,Druskovec,Druškovec,supports
-787,engel,Engel 8KÖ125,Dubovica,Dubovica,supports
 782,engel,Engel 8KÖ125,Dubovica,Dubovica,confirms
 795,engel,Engel 4KÖ41,Dulepszka,Dulepska,confirms
 792,heller_cris,Popisi 14,Dwlebska,Dulepska,confirms
@@ -202,7 +196,6 @@ place_id,source_key,locator,attested_form,modern,level
 886,heller_zagr,Popisi 18,Bedenycha,Bedenica,supports
 887,engel,Engel 1ZB9,Felsosztubica,Gornja Stubica,supports
 887,heller_zagr,Popisi 18,Bosyako,Božjakovina,supports
-3986,heller_cris,Popisi 92,Fynchowcz,Finčevec,supports
 928,engel,Engel 1KÖ34,Galgonca,Glogovnica,confirms
 932,engel,Engel 12ZB53,Galgovo,Galgovo,confirms
 932,heller_zagr,Popisi 156,Galgowo,Galgovo,confirms
@@ -289,8 +282,6 @@ place_id,source_key,locator,attested_form,modern,level
 1283,engel,Engel 1ZB73,Jakusevc,Jakuševec,confirms
 1287,engel,Engel 37KÖ166,Jalesz,Podjales,supports
 1289,heller_cris,Popisi 24,Jalkowcz,in the area of Galovac,supports
-1300,engel,Engel 10VD8,Ladiszlavec,Ladislavec,supports
-1292,heller_zagr,Popisi 392,Jalsewcz,Jalševec,supports
 1311,engel,Engel 1ZB138,Jamnica,Jamnica,confirms
 1314,heller_zagr,Popisi 47,Jampnycza,Jamnica,confirms
 1312,engel,Engel 1ZB138,Jamnica,Jamnica,confirms
@@ -322,7 +313,6 @@ place_id,source_key,locator,attested_form,modern,level
 1412,engel,Engel 14ZB89,Kamenje,Kamanje,supports
 1412,heller_zagr,Popisi 153,Kamenie,Kamanje,confirms
 1414,engel,Engel 6KÖ6,Kapela,Kapela,confirms
-1418,engel,Engel 8KÖ125,Dubovica,Dubovica,confirms
 1417,engel,Engel 8KÖ125,Dubovica,Dubovica,supports
 1421,engel,Engel 1KÖ11,Kapronca,Koprivnica,confirms
 1427,heller_cris,Popisi 27,Kapruncza,Koprivnica,confirms
@@ -377,7 +367,6 @@ place_id,source_key,locator,attested_form,modern,level
 1622,heller_zagr,Popisi 436,Kralyowcz,Kraljevec,supports
 1629,engel,Engel 1ZB88,Kravarszka,Kravarsko,supports
 1630,engel,Engel 2KÖ71,Kravarina,Grahovljani,confirms
-1639,engel,Engel 25VD3,Gredice,Gredice,confirms
 1660,engel,Engel 2ZB84,Kuce,Kuće,supports
 1660,heller_zagr,Popisi 118,Kwchye,Kuće,confirms
 1661,engel,Engel 2ZB84,Kuce,Kuće,supports
@@ -650,8 +639,6 @@ place_id,source_key,locator,attested_form,modern,level
 2882,engel,Engel 3ZB81,Csernkovc,Črnkovec,confirms
 2882,heller_zagr,Popisi 376,Chernkoczy,Črnkovec,supports
 4072,engel,Engel 2VD25,Semovec,Semovec,supports
-3515,engel,Engel 25ZB1,Zenkovc,Šenkovec,confirms
-2913,heller_zagr,Popisi 111,Senkowcz,Šenkovec,confirms
 2917,engel,Engel 7ZB23,Serjavinc,Žerjavinec,supports
 2916,heller_zagr,Popisi 18,Seryawynch,Žerjavinec,confirms
 2921,heller_zagr,Popisi 18,Symonowcz,Šimunovec,confirms
@@ -777,3 +764,4 @@ place_id,source_key,locator,attested_form,modern,level
 3800,heller_zagr,Popisi 179,Ztrelechko,Strelečko,supports
 3827,engel,Engel 10KÖ130,Szudovc,Sudovec,supports
 3826,engel,Engel 53KÖ166,Vinarc,Vinarec,confirms
+3986,heller_cris,Popisi 92,Fynchowcz,Finčevec,supports
