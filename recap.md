@@ -11,7 +11,7 @@ day, and what is open next.
 
 ### Done
 - Went through the remaining flagged groups; applied the second batch in
-  `docs/name_match_recheck.md`. New place IDs 4209-4215. Not committed.
+  `docs/name_match_recheck.md`. New place IDs 4209-4215. All committed in `6c6e82a`.
 - Then moved Dolyane to Dolanski Jarak (user decision), applied Brestowcz and
   Fychowcz, and settled Jalševec/Ladislavec, Slanje and Bušin.
 - Moved Crysancz/Krysancz to an area by Špičkovina, then read the last flagged
