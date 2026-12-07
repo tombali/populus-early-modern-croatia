@@ -12,6 +12,10 @@ import math
 import os
 import re
 import sqlite3
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from evidence import build_evidence  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "db", "tax_lists.sqlite")
@@ -395,6 +399,7 @@ def build():
                     raise SystemExit(f"year_notes.csv: no map year {n['year']}")
                 year_notes[n["year"]] = n["note"]
 
+    evidence, bib = build_evidence(con)     # the popup's "Why here"
     years = sorted({int(y) for y in burden})
     con.close()
 
@@ -423,6 +428,8 @@ def build():
         "tierCounts": tier_counts,
         "notes": notes,
         "detail": detail,
+        "evidence": evidence,
+        "bib": bib,
         "yearNotes": year_notes,
         "geo": geo,
     }

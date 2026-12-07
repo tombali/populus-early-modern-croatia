@@ -221,3 +221,31 @@ silently.
 
 First batch: 12 hearth counts entered as "1.2" where the book prints 1½ (the
 1567 and 1568 lists, pp. 200–216).
+
+## "Why here" in the map popup
+
+The popup explains each pin (`web/evidence.py`). Its text comes from the note
+in `geocode_cache.csv` (`display_name`) that supplied the coordinate; working
+remarks (who pinned it, earlier pins, batch labels) are stripped. Write new
+notes in English and name the source, so they can be shown as they are.
+`python web/evidence.py --croatian` lists notes that still need translating.
+
+### `bibliography.csv`
+
+`key, pattern, citation, url`. A note matching `pattern` (a regular
+expression) cites `citation` in the popup. The pattern `(?!)` never matches:
+such a source is cited only by key.
+
+### `place_evidence.csv`
+
+`place_id, reason, sources`. Replaces the automatic text for the place that
+`place_id` belongs to. A `reason` starting with `+` is added to the automatic
+text instead. `sources` is an optional `;`-separated list of bibliography keys.
+A replacement does not follow a later change of pin: update or delete it when
+you move the place.
+
+### `literature_matches.csv`
+
+Written by `python tools/confirm_literature.py`; do not edit by hand. Sources
+found to name a place that cites none. Re-run after adding literature or
+moving pins; conflicts are listed in `docs/literature_check.md`.

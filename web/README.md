@@ -86,6 +86,10 @@ Deploy the whole `web/` folder (`index.html`, `map.html`, `charts.html`, `explor
   coordinates, so the place is scattered around its **county town**.
   The **Show certainty** checkbox (on by default) switches this off: every place
   is then drawn in the same green.
+- **Click a marker** for its details. **Why here** in that popup gives the
+  reason for the pin, the literature cited, and the historical spellings; where
+  none is recorded it says so. The data come from `web/evidence.py` and the
+  curation files described in `data/manual/README.md`.
 - Today's **county borders** and the **Sava / Drava / Mura / Kupa** rivers are
   drawn for geographic context (from OpenStreetMap, embedded — no live map
   tiles).

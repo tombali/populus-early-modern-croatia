@@ -345,7 +345,9 @@ views:
   Sava/Drava/Mura/Kupa rivers for context. Marker area = tax base; ring or fill
   colour = how confident the location is (green / yellow / red; the **Show
   certainty** checkbox turns this off and draws everything green).
-  Un-geocoded places are scattered around their county town.
+  Un-geocoded places are scattered around their county town. Clicking a place
+  and opening **Why here** shows the reason for its pin, the literature behind
+  it and its historical spellings, or says that no literature is recorded.
   - *Taxable selišta* - the taxable *selišta* of each place (the county tax
     base collapses across the century: Križevci ~18,000 in 1507, under 100 by
     1596).

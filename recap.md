@@ -7,6 +7,33 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), fifth session: "Why here" in the map popup
+
+### Done
+- **Popup:** a collapsed *Why here* block: reason, basis, literature, spellings
+  (`web/evidence.py`, `web/js/map.js`). Step 06 now carries the geocode note
+  into `place_authority.geo_note` / `geo_source`.
+- **New curation files** (see `data/manual/README.md`): `bibliography.csv`,
+  `place_evidence.csv` (translations and list-position reasons). Write new
+  geocode notes in English and name the source.
+- **`tools/confirm_literature.py`** searched the 976 places that cited no
+  source (Engel, Heller, books): 355 confirmed, 204 supported, 417 nothing.
+  Output `data/manual/literature_matches.csv`; takes a few minutes; needs
+  `Desktop/engel.csv` and `sources/corpus/`.
+
+### State at end of day
+- Map unchanged: green 1039 / yellow 778 / red 34. Validation passes; pids
+  unchanged. Committed with this entry.
+
+### Open / next
+- `docs/literature_check.md`: 53 possible conflicts with Heller to
+  check by hand (e.g. Bwdrowcz pinned at Gudovec, Heller: Budrovac), and the
+  green places with nothing found (271).
+- Some popup notes still read like working notes (e.g. `Zenth Laczlo`):
+  improve them in `place_evidence.csv` as they turn up.
+
+---
+
 ## 2026-12-07 (Mon), fourth session: area pins and Ray
 
 ### Done
@@ -34,7 +61,11 @@ day, and what is open next.
 - Validation passes. Committed with this entry.
 
 ### Open / next
-- Batthyány Ray: only a weak lead near Međurača.
+- Batthyány Ray: checked, **left red**. Međurača rests on one list (1507);
+  1495 and 1517 neighbours point elsewhere. No Ray in Engel's Batthyány
+  villages or the corpus; 1513/1520 lack that stretch of the list.
+  Hungaricana charters (Ray, Raj, Chepyn, Chehowyna, László Batthyány in
+  Körös): nothing for this Ray; the Rayk hits are the Zala family.
 
 ---
 

@@ -81,7 +81,7 @@ def exact_geocode_key(modern):
 
 
 def load_geocode_cache():
-    """(county, query) -> (lat, lon) from the county-aware geocode cache.
+    """(county, query) -> (lat, lon, note, source) from the geocode cache.
 
     Two kinds of key share the dict: ("exact", county, name-with-qualifier)
     and (county, geocode_key(name)), the bare name without its qualifier.
@@ -97,7 +97,8 @@ def load_geocode_cache():
                 # case-insensitive key: ALL-CAPS source names and proper-cased
                 # manual pins must resolve to the same coordinate.
                 county, q = r.get("county", ""), r["query"]
-                ll = (r["lat"], r["lon"])
+                ll = (r["lat"], r["lon"], r.get("display_name") or "",
+                      r.get("source") or "")
                 out[("exact", county, exact_geocode_key(q))] = ll
                 bare = (county, geocode_key(q))
                 qualified = exact_geocode_key(q) != geocode_key(q)
@@ -274,8 +275,9 @@ def main():
         # it green; the map then ignores the compilers' "?" on its spellings.
         confirmed = 1 if nr_override == "0" else 0
 
-        lat, lon = geocode.get(("exact", cid, exact_geocode_key(modern)),
-                               geocode.get((cid, geocode_key(modern)), ("", "")))
+        lat, lon, geo_note, geo_source = geocode.get(
+            ("exact", cid, exact_geocode_key(modern)),
+            geocode.get((cid, geocode_key(modern)), ("", "", "", "")))
 
         # Some register lines are not settlements but fiscal/social categories,
         # and can never be pinned to a point -- flag them out of the map (kept in
@@ -297,7 +299,8 @@ def main():
 
         auth_rows.append([aid, canonical_name, modern, cid, len(members),
                           sum(m["n_entries"] for m in members), method,
-                          needs_review, lat, lon, hide_from_map, confirmed])
+                          needs_review, lat, lon, hide_from_map, confirmed,
+                          geo_note, geo_source])
         for m in members:
             cross_rows.append([m["place_id"], m["historical_name"], cid, aid,
                                method, needs_review])
@@ -331,7 +334,7 @@ def main():
         w.writerow(["authority_id", "canonical_name", "modern_place",
                     "county_id", "n_variants", "n_entries", "method",
                     "needs_review", "lat", "lon", "hide_from_map",
-                    "confirmed"])
+                    "confirmed", "geo_note", "geo_source"])
         w.writerows(auth_rows)
     with open(CROSSWALK_CSV, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)

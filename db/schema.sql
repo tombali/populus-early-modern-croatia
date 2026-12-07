@@ -110,6 +110,8 @@ CREATE TABLE place_authority (
     lon            REAL,
     hide_from_map  INTEGER DEFAULT 0,  -- 1 = not a settlement (fiscal estate-lump
                                        -- heading, e.g. "Bona-*"); excluded from map
+    geo_note       TEXT,               -- geocode_cache note behind lat/lon
+    geo_source     TEXT,               -- nominatim | manual | pavles...
     confirmed      INTEGER DEFAULT 0   -- 1 = set green by a curator override
                                        -- (needs_review 0 in place_overrides.csv);
                                        -- the map then ignores modern_uncertain

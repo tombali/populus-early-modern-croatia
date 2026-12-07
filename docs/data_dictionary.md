@@ -63,7 +63,7 @@ only explicitly-attested rows.
 | `status_codes` | code list | `code`, `english`, `canonical`, `needs_review` |
 | `title_codes` | code list | `code`, `english`, `canonical`, `needs_review` |
 | `institution_codes` | code list | `code`, `english`, `canonical`, `needs_review` |
-| `place_authority` | canonical place (variant-merged) | `authority_id`, `canonical_name`, `modern_place`, `county_id`, `n_variants`, `n_entries`, `method`, `needs_review`, `lat`, `lon`, `hide_from_map` |
+| `place_authority` | canonical place (variant-merged) | `authority_id`, `canonical_name`, `modern_place`, `county_id`, `n_variants`, `n_entries`, `method`, `needs_review`, `lat`, `lon`, `hide_from_map`, `geo_note`, `geo_source` |
 | `place_crosswalk` | raw place → authority | `place_id`, `authority_id`, `method`, `needs_review` |
 | `place_mentions` | one toponym named in a place cell | `mention_id`, `place_id`, `toponym`, `source_fragment` |
 

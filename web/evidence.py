@@ -1,0 +1,199 @@
+"""Why each place is where it is: the data behind the popup's "Why here".
+
+The reasons start as working notes in data/manual/geocode_cache.csv (carried
+into place_authority.geo_note). tidy() turns a note into reader-facing text;
+data/manual/place_evidence.csv replaces it for single places;
+data/manual/bibliography.csv turns the names a note cites into full
+references; data/manual/literature_matches.csv (tools/confirm_literature.py)
+adds sources found to confirm or support a place.
+
+Run directly to print the tidied texts that still look like working notes.
+"""
+import csv
+import os
+import re
+import sqlite3
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MANUAL = os.path.join(ROOT, "data", "manual")
+
+# words that must never reach the public page
+INTERNAL = re.compile(
+    r"\b(user|korisni\w+|maintainer|FUZZY|sweep|batch|relabel|Nominatim|OSM|"
+    r"geocod\w+|cache|auto-match\w*|PDF|OCR)\b|[a-z]+_[a-z0-9_]+", re.I)
+# a note still written in Croatian: needs a row in place_evidence.csv
+CROATIAN = re.compile(
+    r"\b(nestal\w+|vlastelinstv\w+|pribli[zž]no|izravno|odnosno|izme[dđ]u|"
+    r"ju[zž]no|sjeverno|isto\w*|ista|danas\w*|drzao|držao|selo|posjed\w*|"
+    r"geokodiran|zapis|godine|odgovara|negdje|predij)\b", re.I)
+# a geocoder's address string, which identifies nothing
+ADDRESS = re.compile(r"županija(, \d{5})?(, Hrvatska)?\s*$")
+
+
+def _rows(name):
+    path = os.path.join(MANUAL, name)
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+def tidy(note, source=""):
+    """Reader-facing version of a geocode_cache note ('' if it says nothing)."""
+    t = (note or "").strip()
+    if not t:
+        return ""
+    if source == "nominatim" or ADDRESS.search(t):
+        # keep only a bracketed remark that cites something
+        keep = [b for b in re.findall(r"\[([^\]]*)\]", t)
+                if re.search(r"Heller|Engel|Buturac|Pavle|Popisi", b)]
+        t = " ".join(keep)
+    m = re.search(r"map outlier.*?listed with (.*?)(?:, far from .*?)?\.\s*"
+                  r"No source identification", t)
+    if m:
+        return (f"In the tax list it stands with {m.group(1)}. No source "
+                "identifies it, so it is placed among those neighbours.")
+    t = re.sub(r"^FUZZY\s*[-—:]\s*", "", t)
+    t = re.sub(r"\[map:[^\]]*\]\s*", "", t)
+    # who pinned it, and which working pass: not the reader's business
+    t = re.sub(r"[;,]?\s*koordinate od korisnika\s*\([^)]*\)", "", t)
+    t = re.sub(r"[.;,]?\s*Coordinates from user\s*\([^)]*\)", "", t)
+    t = re.sub(r",? with the user's approval", "", t)
+    t = re.sub(r"\s*[\(\[][^()\[\]]*\b(user|maintainer|sweep|batch|fix|"
+               r"co-location|tiers|relabel|OSM|Nominatim|cache|PDF p)\b"
+               r"[^()\[\]]*[\)\]]", "", t, flags=re.I)
+    t = re.sub(r"\s*\((was|corrects)\b[^()]*(\([^()]*\))?[^()]*\)", "", t, flags=re.I)
+    t = re.sub(r"\s+[-–—]\s*was\b[^.;]*", "", t)
+    # history of earlier pins: whole clauses
+    parts = re.split(r"(?<=[.;])\s+(?=[A-ZŠĐČŽa-z(\[])", t)
+    drop = re.compile(r"^\(?(previously|was\b|split (from|off)|replaces|moved off|"
+                      r"corrects|correction|geocoded)|\b(user|maintainer|old cache|"
+                      r"auto-match\w*|auto-geocode|geocoder|singleton|Nominatim)\b|"
+                      r"^moved\b|supersed|old pin|kept =1", re.I)
+    t = " ".join(p for p in parts if not drop.search(p))
+    t = re.sub(r"\(?\b[a-z]+(?:_[a-z0-9]+)+\b,?\s*:?\)?", "", t)
+    t = t.replace(" (Engel2021)", "").replace("(OCR; ", "(")
+    t = re.sub(r"\s*[—–-]\s*fuzzy at", "; placed approximately at", t)
+    t = re.sub(r",?\s*\b(fuzzy|relabel)\b", "", t)
+    t = t.replace("not on OSM", "not on modern maps")
+    t = re.sub(r"\bOur\b", "The", t)
+    t = re.sub(r"\bour\b", "the", t)
+    t = re.sub(r"\s{2,}", " ", t).strip(" ;,-—")
+    t += ")" * (t.count("(") - t.count(")"))   # a dropped clause closed it
+    # a bare label ("Voćin", "Baničevec=Bancz") is not a reason
+    return t[0].upper() + t[1:] if len(t) >= 35 else ""
+
+
+def references(text, county, bib):
+    keys = [b["key"] for b in bib if re.search(b["pattern"], text or "")]
+    # the generic key only when no particular volume or article was named
+    for stem in ("heller", "pavles", "andric"):
+        if any(k.startswith(stem + "_") for k in keys) and stem in keys:
+            keys.remove(stem)
+    if "heller" in keys:
+        vol = {1: "heller_cris", 2: "heller_var", 3: "heller_ver",
+               4: "heller_zagr"}.get(county)
+        if vol:
+            keys[keys.index("heller")] = vol
+    return keys
+
+
+def build_evidence(con):
+    """(evidence by authority id, bibliography used) for the map payload."""
+    bib = _rows("bibliography.csv")
+    cur = con.cursor()
+    spell, given, auth_of = {}, {}, {}
+    for pid, aid, name, modern in cur.execute("""
+        SELECT x.place_id, x.authority_id, x.historical_name, p.modern_place
+        FROM place_crosswalk x JOIN places p ON p.place_id = x.place_id
+        ORDER BY x.place_id"""):
+        auth_of[str(pid)] = aid
+        if name not in spell.setdefault(aid, []):
+            spell[aid].append(name)
+        if modern:
+            given.setdefault(aid, set()).add(modern.casefold().strip(" ?,"))
+    curated = {}
+    for r in _rows("place_evidence.csv"):
+        if r["place_id"] not in auth_of:
+            raise SystemExit(f"place_evidence.csv: no place {r['place_id']}")
+        curated.setdefault(auth_of[r["place_id"]], []).append(r)
+    found = {}
+    for r in _rows("literature_matches.csv"):
+        aid = auth_of.get(r["place_id"])
+        if aid and r["level"] in ("confirms", "supports"):
+            m = [r["source_key"], r["locator"], r["attested_form"],
+                 r["modern"], 1 if r["level"] == "confirms" else 0]
+            if m not in found.setdefault(aid, []):
+                found[aid].append(m)
+
+    evidence, used = {}, set()
+    for aid, modern, county, lat, review, note, source in cur.execute("""
+        SELECT authority_id, modern_place, county_id, lat, needs_review,
+               geo_note, geo_source FROM place_authority
+        WHERE COALESCE(hide_from_map, 0) = 0"""):
+        note = note or ""
+        reason = tidy(note, source)
+        refs = references(note, county, bib) if lat is not None else []
+        rows = curated.get(aid, [])
+        if CROATIAN.search(reason):
+            reason = ""          # untranslated working note: references only
+        added = []
+        for c in rows:
+            keys = c["sources"].split(";") if c["sources"] else []
+            if c["reason"].startswith("+"):          # add to the automatic text
+                added.append(c["reason"][1:].strip())
+                refs = refs + [k for k in keys if k not in refs]
+            else:                                    # replace it
+                reason = c["reason"]
+                refs = keys or refs
+        reason = " ".join(x for x in [reason] + added if x)
+        matches = found.get(aid, [])
+        if lat is None:
+            basis = "none"
+        elif re.search(r"FUZZY|\bapprox|pribli[zž]no|area only", note, re.I):
+            basis = "area"
+        elif refs or reason:
+            basis = "cited" if refs else "reason"
+        elif any(m[4] for m in matches):
+            basis = "confirmed"
+        elif (modern or "").casefold() in given.get(aid, ()):
+            basis = "dataset"
+        elif source == "nominatim":
+            basis = "name"
+        else:
+            basis = "hand"
+        e = {"b": basis}
+        if reason:
+            e["r"] = reason
+        if refs:
+            e["s"] = refs
+        if matches:
+            e["m"] = matches
+        if len(spell.get(aid, [])) > 1:
+            e["v"] = spell[aid]
+        evidence[str(aid)] = e
+        used.update(refs, (m[0] for m in matches))
+    missing = used - {b["key"] for b in bib}
+    if missing:
+        raise SystemExit(f"bibliography.csv: unknown source keys {sorted(missing)}")
+    return evidence, {b["key"]: [b["citation"], b["url"]]
+                      for b in bib if b["key"] in used}
+
+
+if __name__ == "__main__":
+    import collections
+    import sys
+    sys.stdout.reconfigure(encoding="utf-8")
+    con = sqlite3.connect(os.path.join(ROOT, "db", "tax_lists.sqlite"))
+    ev, _ = build_evidence(con)
+    print(collections.Counter(e["b"] for e in ev.values()))
+    for aid, e in ev.items():
+        if INTERNAL.search(e.get("r", "")):
+            print("INTERNAL", aid, e["r"])
+    bib = _rows("bibliography.csv")
+    for aid, name, note, src in con.execute(
+            "SELECT authority_id, canonical_name, geo_note, geo_source "
+            "FROM place_authority WHERE lat IS NOT NULL"):
+        t = tidy(note, src)
+        if CROATIAN.search(t) and "--croatian" in sys.argv:
+            print("HR", aid, name, "|", t)

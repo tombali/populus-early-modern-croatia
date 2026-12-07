@@ -36,7 +36,7 @@ LOAD_ORDER = [
     ("place_authority", "place_authority.csv",
      ["authority_id", "canonical_name", "modern_place", "county_id",
       "n_variants", "n_entries", "method", "needs_review", "lat", "lon",
-      "hide_from_map", "confirmed"]),
+      "hide_from_map", "confirmed", "geo_note", "geo_source"]),
     ("place_crosswalk", "place_crosswalk.csv",
      ["place_id", "historical_name", "county_id", "authority_id",
       "method", "needs_review"]),

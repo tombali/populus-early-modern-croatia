@@ -281,6 +281,34 @@
   }
   const sharedModern=r=>!multi(r)?r.p.modern
     :(new Set(r.members.map(m=>m.p.modern)).size===1?r.p.modern:"");
+  // "Why here": the reason for the pin and the literature behind it
+  // (web/evidence.py; data/manual/bibliography.csv)
+  const BASIS={cited:"Identified from the literature below",
+    reason:"Identified as follows",
+    area:"Approximate position",
+    confirmed:"Matched on the modern name; found in the literature since",
+    dataset:"Modern name as given in the transcribed dataset; no literature recorded",
+    name:"Matched on the modern name; no literature recorded",
+    hand:"Placed by hand; no literature recorded",
+    none:"Not located"};
+  function refHtml(k){
+    const b=(DATA.bib||{})[k]; if(!b)return "";
+    return `<li>${b[1]?`<a href="${esc(b[1])}" target="_blank" rel="noopener">${esc(b[0])}</a>`:esc(b[0])}</li>`;
+  }
+  function whyOne(m,named){
+    const e=(DATA.evidence||{})[m.p.id]; if(!e)return "";
+    const found=lvl=>(e.m||[]).filter(x=>x[4]===lvl).map(([k,loc,form,mod])=>
+      `<li><i>${esc(form)}</i> = ${esc(mod)}${loc?` (${esc(loc)})`:""}`
+      +`<span class="ps-h2">${esc(((DATA.bib||{})[k]||[k])[0])}</span></li>`).join("");
+    const yes=found(1), maybe=found(0);
+    return (named?`<div class="pw-n">${esc(m.p.name)}</div>`:"")
+      +`<div class="pw-b">${BASIS[e.b]||""}</div>`
+      +(e.r?`<div class="pw-r">${esc(e.r)}</div>`:"")
+      +(e.s?`<div class="ps-h">Literature</div><ul>${e.s.map(refHtml).join("")}</ul>`:"")
+      +(yes?`<div class="ps-h">Same form, same place</div><ul>${yes}</ul>`:"")
+      +(maybe?`<div class="ps-h">Similar form, same place</div><ul>${maybe}</ul>`:"")
+      +(e.v?`<div class="ps-h2">Spellings: ${e.v.map(esc).join(", ")}</div>`:"");
+  }
   function popupHtml(r,tier,year){
     const p=r.p, notes=(DATA.notes||{})[year]||{};
     const det=(DATA.detail||{})[year]||{};
@@ -316,17 +344,21 @@
       +cz+extra+list+stHtml+loc
       +`<div class="pc"><span class="dot" style="background:var(--${TIER[tier].k})">`
       +`</span>${TIER[tier].label}</div>`
-      +noteHtml;
+      +noteHtml
+      +`<details class="pw"><summary>Why here</summary><div class="pw-body">`
+      +mem.map(m=>whyOne(m,multi(r))).join("")+`</div></details>`;
   }
   function showPopup(r,tier,year,ev){
     pop.innerHTML=popupHtml(r,tier,year);
     pop.hidden=false; hideTip();
-    const w=pop.offsetWidth,h=pop.offsetHeight;
-    let x=ev.clientX+14, y=ev.clientY-h/2;
-    x=Math.min(Math.max(x,8),innerWidth-w-8);
-    y=Math.min(Math.max(y,8),innerHeight-h-8);
-    pop.style.left=x+"px"; pop.style.top=y+"px";
+    const place=()=>{
+      const w=pop.offsetWidth,h=pop.offsetHeight;
+      const x=Math.min(Math.max(ev.clientX+14,8),innerWidth-w-8);
+      const y=Math.max(Math.min(ev.clientY-h/2,innerHeight-h-8),8);
+      pop.style.left=x+"px"; pop.style.top=y+"px";};
+    pop.scrollTop=0; place();
     pop.querySelector(".popup-x").onclick=closePopup;
+    pop.querySelector(".pw").ontoggle=place;   // it grows: keep it on screen
   }
   addEventListener("keydown",e=>{if(e.key==="Escape")closePopup();});
 
