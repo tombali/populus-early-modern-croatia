@@ -118,7 +118,7 @@ Found on the way, checked and applied the same day (new place ID 4163):
 1ZB103); `Zotezka` (Engel 11VD7, Golec family, who hold our entry);
 `Domankwsowcz` and `Iwelowcz` (Heller: area of Grđevac); `Prychrethye` (Heller:
 area of Dijakovac); `Sidynna`, `Sydyna` (Heller: area of Domankuš/Rovišće);
-`Poklechan` (Heller, Varaždin: area south of Brezje Dravsko); `Zlathyna` in
+`Poklechan` (later changed to yellow, see the end of this file); `Zlathyna` in
 Varaždin county (Adamček: a vineyard hill of the Oštrc estate).
 
 ### Still nothing
@@ -130,8 +130,6 @@ Werh`, `Inferior Lwkawcz`, `Korbawa`.
 
 - The rest of the Đurđevac estate list: checked and applied, see the last
   section.
-- `Zlathyna` of the Ivanić list is green at Moslavačka Slatina, but Heller marks
-  it `?=`.
 - `Pwnekowcz`: Heller's area is about 35 km from its neighbours in the lists.
 
 `Dyakowch` cites Peklić, who takes it to be Dijankovec; its neighbours are
@@ -159,3 +157,13 @@ Opinions on `Zredysche` (all given in the popup):
 The 1495 `Nowak` (row 82) joined the 1513 `Nowak` near Gornji Miholjac and
 Jugovac (yellow), by its place in the list. The Popisi index puts it by Voćin;
 the popup says so.
+
+## Poklechan, checked and applied 2026-12-07
+
+- `Poklechancz` 1507 (was Brezje Dravsko?) and `Poklechan` 1513, 1517 are now one
+  yellow place at Poklečan in Varaždin, by list position, the Margrave as holder
+  and the district name. Heller's area south of Brezje Dravsko seems to be a
+  second village of the name; the popup says so.
+- `Zlathyna` (Ivanić list) stays green: Heller's `?=` applies only to the 1461
+  form, not to our entries.
+- `Kozolowcz` stays green at Gatalovec (Heller; Engel 1KÖ131 = Brzaja).

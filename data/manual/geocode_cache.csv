@@ -1597,3 +1597,4 @@ county,query,lat,lon,display_name,source
 1,Nowak (okolica Miholjanec),46.0397401,16.9480460,"FUZZY - area only: Pavleš places the Novak village district of the Đurđevac estate near the Hotova one, around Miholjanec",manual
 1,Loka (okolica Gornja Šuma),46.1325000,17.0407000,"FUZZY - area only: Pavleš points to the name Luka by Gornja Šuma, north-east of Đurđevac; Heller says near Pavlin Kloštar",manual
 1,Zredysche (okolica Plavšinca),46.1030000,16.9300000,FUZZY - area only: Pavleš places Središče at the field name Sredice north-east of Plavšinac; Heller and others disagree,manual
+2,Poklečan (kod Varaždina),46.3080326,16.3394411,FUZZY - area only: Poklečan district of Varaždin; entries listed with the town. Position as given by the user for Poklečan,manual

@@ -7,6 +7,22 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), thirteenth session: Poklechan, Zlathyna, Kozolowcz
+
+### Done
+- The three `Poklechan(cz)` entries are one yellow place at Poklečan in Varaždin
+  (user approved).
+- Checked `Zlathyna` (Ivanić) and `Kozolowcz`: both stay green. The earlier
+  doubt about `Zlathyna` was a misreading of Heller's `?=`.
+
+### State at end of day
+- See `docs/hand_check.md`. 1,816 of 1,855 authorities located. Validation
+  passes; no place ID changed.
+
+### Open / next
+- Still no source: `Bresnycze`, `Clwch`, `Dwgy Werh`, `Inferior Lwkawcz`,
+  `Korbawa`.
+
 ## 2026-12-07 (Mon), twelfth session: the Đurđevac estate list
 
 ### Done
@@ -22,8 +38,7 @@ day, and what is open next.
   of 1,856 authorities located. Validation passes; no place ID changed.
 
 ### Open / next
-- `Zlathyna` (Ivanić) is green although Heller marks it `?=`; `Poklechan` is
-  green although Heller gives only an area; check the Gatalovec pin.
+- Nothing outstanding from this session.
 
 ## 2026-12-07 (Mon), eleventh session: second pass on "nothing decisive"
 
@@ -45,8 +60,6 @@ day, and what is open next.
 ### Open / next
 - Check the rest of the Đurđevac estate list (`Prykray`, `Zredysche`,
   `Zenthgyergh`).
-- `Zlathyna` (Ivanić) is green although Heller marks it `?=`; `Poklechan` is
-  green although Heller gives only an area.
 - Still no source: `Bresnycze`, `Clwch`, `Dwgy Werh`, `Inferior Lwkawcz`,
   `Korbawa`.
 
