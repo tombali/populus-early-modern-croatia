@@ -14,7 +14,7 @@ day, and what is open next.
   Krestelovac area (`docs/name_match_recheck.md`). New place IDs 4200-4202.
 - Pitfall: a split must leave each old place at least one main-sheet row
   (source_row below 100000), or all later place IDs shift. Caught by the ID
-  comparison and redone. Not committed.
+  comparison and redone. Commit `827da51`.
 
 ### State at end of day
 - Map places 1,871: green 1034 / yellow 803 / red 34. 4,202 raw places; 1,845 of
