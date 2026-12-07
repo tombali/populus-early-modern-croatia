@@ -221,6 +221,7 @@ place_id,reason,sources,note_hash
 1778,Engel 7VD25 Lestakovec = Leštakovec.,engel,5605f1fb1d
 1780,Listed jointly with Zwhodol; the pin is at Leštakovec (Engel 7VD25).,engel,5605f1fb1d
 1793,"Ljubešćica, a dependency of Veliki Kalnik held by Egerváry (Blagec 2017). Engel 10KÖ30 Lyubescsica = Ljubešćica (Heller Var. 97), Nagykemlék estate 1495–1520.",,68deec91f0
+1812,"Only the area is known: Pavleš treats Loka as a village district of the Đurđevac estate with a crossing on the Drava, and points to the name Luka by Gornja Šuma. Heller instead places it in the area of Pavlin Kloštar.",pavles_podravina;heller_cris,e38c2fb3d5
 1818,"Heller records Lose across the Sava in 1462, in the area of Lomnica and Odra; the lists give it to the nobles of the Zagreb Field.",,a5095813e9
 1819,"Heller's Lowkowcz entry cites these entries (Popisi 24, 55, 125). The 1520 'Lowchowcz' is listed next to Fabyanowcz (Narta); the position is approximate.",,4bad891953
 1822,"Heller (Cris.) cites 1507 Lubena (Popisi 25), 1512 (50) and 1520 Lwbena (126); Engel 86KÖ166 Lubena, held by the bishop of Zagreb in 1517. Neighbours: Gradecz, Grabrych, Zwynarcz.",,e05f750b63
@@ -252,6 +253,8 @@ place_id,reason,sources,note_hash
 2164,Heller (Varaždin county volume) mentions Nassenyna / Naseuyna together with Mirkovec.,,6df6e256e0
 2168,"A Hungaricana record of 1505 names Zamlača and Zenth Nedele in Varaždin county, and Adamček (Agrarni odnosi, p. 127) lists Nedeljanec in the Batthyány estate of Zamlača. The lists place it beside Zamlača, Beretinec and Trnovec.",,440a751653
 2171,"On the Brezovica estate near Vaška and Virovitica (Adamček, p. 219). Approximate.",,ed591320be
+2196,"Only the area is known. The 1513 entry is listed with Vaška, Gornji Miholjac and Jugovac, and the index of the tax-list edition places it by Vaška. The 1495 entry stands in the same part of the list, next to Jugovac, although the index places that one by Voćin.",popisi,4e0581ea6f
+2198,"Only the area is known: Pavleš places the Novak village district of the Đurđevac estate near that of Hotova, in the area of Miholjanec. The index of the tax-list edition places it by Prodavić (Virje).",pavles_podravina;popisi,50f93f660d
 2216,"Heller cites 1495 Obranowcz Zenthmichael (Popisi 11) and, with a question mark, connects it with the Obtova wood north of Grubišno Polje. The position is approximate.",,e5e88ce391
 2218,"Buturac: the parish of St Elijah (Obrež) lies between Toplice and Maruševec, in Varaždin county; it is not Obrež Kalnički.",,db1eb61c4b
 2260,"Engel 4ZB30 Omilja = Omilje by Blaškovec, next to Brekunjevec, held by nobles 1507–1598; its group holds Adamovec, Jesenovec and Drenova, the neighbours in the lists. Heller (Zagr.) cites 1520 Omelye (Popisi 116). Placed at Blaškovec.",,b524920b08
@@ -285,6 +288,7 @@ place_id,reason,sources,note_hash
 2583,Heller places it in the area of Rovišće and Topolovac.,heller_cris,03b9d4cda4
 2588,"Klaić, 'Popis ratne daće 1543' (p. 87), has the Lepoglava Paulines' Prigorje followed by Graberje and Orehovica; the 1596 list gives the same neighbours. Placed at Prigorje near Đurmanec.",,f6950c0176
 2609,"Heller (Cris., pp. 12–13): the market town Brezovica under Great Kalnik (1495 Brezoycza, 1512 Prezovicha, 1517 Brezoycza) was later absorbed into the village of Kalnik. Engel 2KÖ30 Brezovica = Kalnik. The 1513 neighbours are the other villages of the Great Kalnik estate.",,93dc58ae91
+2611,"Only the area is known: this village district of the Đurđevac estate has vanished. Pavleš, calling it a guess, puts it between Bregi, Jeduševac and Delovi on one side and Hlebine on the other. Petrić suggested Staro selo south of Jeduševac, which Pavleš rejects. Heller says only the area of Đurđevac. Engel lists Prikraj Križevački, but not as part of this estate.",pavles_podravina;heller_cris;engel,5462abcc57
 2614,"Heller (Zagr.) under Brkiševina cites 1507 Berkwssewyna (Popisi 20), 1509 (46) and 1576 (281). The 1520 'Berkwssewyna, Pokwpya ad Thopozka' is the Topusko abbey's estate on the Kupa.",,33525b85a3
 2621,Heller cites the 1520 Prybychy of the nobles under Pribić.,heller_zagr,9865e97aa5
 2622,Only the area is known: Heller places it by Dijakovac and Grubišno Polje.,heller_cris,eb2cd09d17
@@ -416,7 +420,7 @@ place_id,reason,sources,note_hash
 3618,Pálosfalvi (p. 44): part of the same group of Rohfi estates around Kutenya (Kutina). Approximate.,,c3fc608501
 3642,Szentpéter near Koprivnica is Peteranec.,,6590b56b40
 3643,Szentpéter near Koprivnica is Peteranec.,,6590b56b40
-3661,"Pavleš (pp. 160–161): Sredice / Središće (Zerdahel), a vanished village of the Đurđevac estate near Novigrad Podravski.",pavles_podravina,07a48d45fa
+3661,"Only the area is known, and the authorities disagree. Heller, Csánki and Engel (1KÖ142) give Gornje Sredice. Engel's entry for the Đurđevac estate (14KÖ12) gives a church ruin at Svetinjski Breg by Hlebine. Buturac places the parish near Novigrad Podravski (no. 326), and also links the 1501 parish priest of Zredysche with St Ladislaus at Vlaislav (no. 275). Brdarić put it at Srdinac by Novigrad, and Petrić came to accept Plavšinac. Pavleš, followed here, places it at the field name Sredice north-east of Plavšinac, near the site Klisa with a medieval cemetery and church foundations, and finds no medieval settlement of this name at Gornje Sredice.",pavles_podravina;heller_cris;engel;buturac,18fdc08999
 3664,"Satnički vrh, a deserted holding in the Pokupsko area (Adamček, p. 130). Approximate.",,2fce0692d2
 3676,"Adamček, as cited by Čimin, counts it among the small estates of the Petrovac / Svi Sveti (Mendzenth) area south of Virovitica. No surviving settlement is known, so it is placed at Petrovac; the position is approximate.",,ca35f74c95
 3692,Only the area is known: Adamček names Zlatina among the vineyard hills of the Oštrc estate.,adamcek,a1db82ef16
@@ -429,7 +433,6 @@ place_id,reason,sources,note_hash
 3766,Heller gives Gornje Sredice; in the Middle Ages in the Kamarcha archdeaconry.,,bd3106c036
 3767,The editors of the tax lists give Iwanych here as Ivanić.,,9a610b00b3
 3769,Heller places it near Ivanić-Grad; the position is approximate.,,7eb928db1c
-3771,Heller gives Gornje Sredice; in the Middle Ages in the Kamarcha archdeaconry.,,bd3106c036
 3785,"Andrić (2010, p. 18) lists Stara Sela among the villages of the Miholjac district of the Szigetvár estate. The 1507 and 1513 entries stand with that estate's other Slavonian villages. The exact site is unknown; placed approximately at Donji Miholjac.",,ea5215096c
 3793,Heller records Ztermecz in the Pribić district in 1441: today's Strmac Pribički.,heller_zagr,835e0b3249
 3801,"Buturac and Heller: the vanished church of Struga near the Drava passed its dedication to Hlebine. Heller cites 1507 (Popisi 28), 1513 (60), 1517 (95) and 1520 (128).",,c5ace8278d

@@ -128,11 +128,34 @@ Werh`, `Inferior Lwkawcz`, `Korbawa`.
 
 ### Noticed on the way, not checked
 
-- The rest of the Đurđevac estate list has other doubtful pins (`Prykray`,
-  `Zredysche`, `Zenthgyergh`).
+- The rest of the Đurđevac estate list: checked and applied, see the last
+  section.
 - `Zlathyna` of the Ivanić list is green at Moslavačka Slatina, but Heller marks
   it `?=`.
 - `Pwnekowcz`: Heller's area is about 35 km from its neighbours in the lists.
 
 `Dyakowch` cites Peklić, who takes it to be Dijankovec; its neighbours are
 around Miletinec, so the popup calls this doubtful.
+
+## Đurđevac estate list, checked and applied 2026-12-07
+
+| Entry | Was | Now | Basis |
+|---|---|---|---|
+| `Zenthgyergh` 1517 (2 rows) | near Brezovica Gradina | Đurđevac, green | Engel 1KÖ12; Popisi index |
+| `Zenth Gerg`, `Zenthgerg(h)`, 1507-1520 (5 rows) | Sveti Đurđ | Đurđevac, green | same, and list position |
+| `Prykray` | Prikraj Križevački, green | between Hlebine and Delovi, yellow | Pavleš (a guess) |
+| `Nowak` | Novaki (Dubrava), green | around Miholjanec, yellow | Pavleš; Popisi index "by Prodavić" |
+| `Loka`, `Loky` | Luka (Vrbovec), green | by Gornja Šuma, yellow | Pavleš; Heller says Pavlin Kloštar |
+| `Zredysche`, `Zredyscze`, `Zeredyscha` | Gornje Sredice / Novigrad | north-east of Plavšinac, yellow | Pavleš, see below |
+
+Opinions on `Zredysche` (all given in the popup):
+- Gornje Sredice: Heller; Csánki (as reported by Pavleš); Engel 1KÖ142.
+- Svetinjski Breg church ruin by Hlebine: Engel 14KÖ12 (Đurđevac estate).
+- Near Novigrad Podravski: Buturac no. 326. Buturac no. 275 also links the 1501
+  parish priest of Zredysche with St Ladislaus at Vlaislav.
+- Srdinac by Novigrad: Brdarić; Plavšinac: Petrić (both as reported by Pavleš).
+- Field name Sredice north-east of Plavšinac, by the Klisa church site: Pavleš.
+
+The 1495 `Nowak` (row 82) joined the 1513 `Nowak` near Gornji Miholjac and
+Jugovac (yellow), by its place in the list. The Popisi index puts it by Voćin;
+the popup says so.

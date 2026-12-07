@@ -7,6 +7,24 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), twelfth session: the Đurđevac estate list
+
+### Done
+- Applied (user approved), details in `docs/hand_check.md`: the St George
+  entries to Đurđevac; `Prykray`, `Nowak`, `Loka` and `Zredysche` to area pins
+  within the estate (yellow). The `Zredysche` popup gives every opinion.
+- Six splits, new place IDs 4165-4170.
+- The 1495 `Nowak` joined the 1513 one near Jugovac (yellow); the popup gives
+  the index's Voćin too.
+
+### State at end of day
+- Map places 1,843: green 1035 / yellow 774 / red 34. 4,170 raw places; 1,817
+  of 1,856 authorities located. Validation passes; no place ID changed.
+
+### Open / next
+- `Zlathyna` (Ivanić) is green although Heller marks it `?=`; `Poklechan` is
+  green although Heller gives only an area; check the Gatalovec pin.
+
 ## 2026-12-07 (Mon), eleventh session: second pass on "nothing decisive"
 
 ### Done

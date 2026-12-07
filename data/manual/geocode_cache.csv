@@ -1593,3 +1593,7 @@ county,query,lat,lon,display_name,source
 1,Brezyna (okolica Dišnik),45.6076839,16.8758897,FUZZY - area only: listed with Dišnik and Kaniška Iva; no source identifies it,manual
 1,Lyppycha (okolica Čazma),45.7483719,16.6132008,FUZZY - area only: Heller places it south-east of Čazma,manual
 4,Pwztha Dwsycza (okolica Dužica),45.5381486,16.2364540,FUZZY - area only: a deserted holding that bordered Dužica (Heller),manual
+1,Prykray (okolica Hlebina),46.1320000,16.9550000,"FUZZY - area only: Pavleš guesses the Prikraj village district of the Đurđevac estate lay between Bregi, Jeduševac, Delovi and Hlebine; Heller says near Đurđevac",manual
+1,Nowak (okolica Miholjanec),46.0397401,16.9480460,"FUZZY - area only: Pavleš places the Novak village district of the Đurđevac estate near the Hotova one, around Miholjanec",manual
+1,Loka (okolica Gornja Šuma),46.1325000,17.0407000,"FUZZY - area only: Pavleš points to the name Luka by Gornja Šuma, north-east of Đurđevac; Heller says near Pavlin Kloštar",manual
+1,Zredysche (okolica Plavšinca),46.1030000,16.9300000,FUZZY - area only: Pavleš places Središče at the field name Sredice north-east of Plavšinac; Heller and others disagree,manual
