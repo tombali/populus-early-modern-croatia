@@ -1534,3 +1534,35 @@ county,query,lat,lon,display_name,source
 3,Ugrinovac-Lacina,45.69,17.15,"FUZZY - listed in the Kontovec block with Kontovec, Ilova, Chernecz and Rastovac (Peteryancz) near Grubišno Polje. Was at Petrovac south of Virovitica (Adamček via Čimin), 20-25 km north. Pavleš (Gordova i Kontovec) puts Ogrunovec by the Ilova.",manual
 3,Ugrinovac,45.69,17.15,"FUZZY - listed in the Kontovec block with Kontovec, Ilova, Chernecz and Rastovac (Peteryancz) near Grubišno Polje. Was at Petrovac south of Virovitica (Adamček via Čimin), 20-25 km north. Pavleš (Gordova i Kontovec) puts Ogrunovec by the Ilova.",manual
 1,Zobkethyncz (okolica Garešnica),45.645963,16.8698,"FUZZY - Johannes Gerebeni 1507 (Zolkethyncz) and 1517 (Zobkethyncz), equated by the Popisi index; listed with Hrustopecowyna, Deche and Podgorya, so pinned with that group. Was Đurđevac",manual
+1,Luchychowcz (okolica Hercegovac),45.6432,17.0173,"FUZZY - area only: list neighbours cluster there (Hercegovac, Tomašica, Kreštelovac); no source names the place",manual
+1,Naghfalw (okolica Garešnica),45.5765,17.0091,"FUZZY - area only: list neighbours cluster there (Garešnica, Kreštelovac, Hercegovac); no source names the place",manual
+1,Kwkchowcz (okolica Križevci),46.0247,16.5458,"FUZZY - area only: list neighbours cluster there (Križevci, Gunjak, Mikovec); no source names the place",manual
+1,Kwskoucz (okolica Ivanska),45.7794,16.7073,"FUZZY - area only: list neighbours cluster there (Ivanska, Suhaja, Komuševac); no source names the place",manual
+1,Gotaleryancz (okolica Kalnik),46.0775,16.4464,"FUZZY - area only: list neighbours cluster there (Kalnik, Fodorovec, Vinarec); no source names the place",manual
+1,Werussewych (okolica Bijela),45.5628,17.2903,"FUZZY - area only: list neighbours cluster there (Bijela, Iwanusowcz, Dobra Kuća); no source names the place",manual
+1,Pavkowcz (okolica Bijela),45.5816,17.2903,"FUZZY - area only: list neighbours cluster there (Bijela, Iwanusowcz, Dobra Kuća); no source names the place",manual
+1,Kys Lownyk (okolica Vaška),45.8117,17.6364,"FUZZY - area only: list neighbours cluster there (Vaška, Jugovac, Dworyancz); no source names the place",manual
+2,Serdethyncz (okolica Oštrc),46.1318,16.1205,"FUZZY - area only: list neighbours cluster there (Oštrc, Belec, Petruševec); no source names the place",manual
+1,Zromercz (okolica Čazma),45.7914,16.5901,"FUZZY - area only: list neighbours cluster there (Čazma, Zvekovac, Svinjarec); no source names the place",manual
+1,Supa (okolica Repinec),45.9447,16.5053,"FUZZY - area only: list neighbours cluster there (Repinec, Remetinec Križevački, Podjales); no source names the place",manual
+2,Rwdynwelge (okolica Zajezda),46.1557,16.1801,"FUZZY - area only: list neighbours cluster there (Zajezda, Oštrc, Marigutić); no source names the place",manual
+1,Modrowcz (okolica Međurić),45.4569,16.9381,"FUZZY - area only: list neighbours cluster there (Međurić, Duhovi, Wydowcz); no source names the place",manual
+1,Furmeghoch (okolica Streza),46.0073,16.8289,"FUZZY - area only: list neighbours cluster there (Streza, Martinac Trojstveni, Pavlin); no source names the place",manual
+2,Kochewcz (okolica Zabok),46.0609,15.9125,"FUZZY - area only: list neighbours cluster there (Zabok, Vino, Gubaševo); no source names the place",manual
+1,Trombetharyewcz (okolica Graberje Ivaničko),45.7100,16.4710,"FUZZY - area only: listed in the Ivanić district of the bishopric (1512-1520), among Graberje, Draschya and Tremecz",manual
+1,Syprak (okolica Graberje Ivaničko),45.7100,16.4710,"FUZZY - area only: 1507 provincia ad Iwanych, between Tremecz and Graberya",manual
+1,Raykowcz (okolica Narta),45.8330,16.8060,"FUZZY - area only: Čazma district, listed with Raynok, Narta and Marocha near Ivanska in 1507-1517",manual
+4,Zmolyak (okolica Roženica),45.5438,16.0095,"FUZZY - area only: listed beside Othok and Rostenycza in six lists, 1570-1582",manual
+1,Ahmath (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Saranowcz (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Zagorya (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Baranowcz (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Hercowcz (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Charzyncz (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Brysnyak (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Ponkowcz (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Zrwkowcz (okolica Bijela),45.5628,17.2903,"FUZZY - area only: listed inside the Bela estate block (1507, 1517) with Bela, Chernesoucz and Wythkowcz",manual
+1,Ray (okolica Graberje Ivaničko),45.7100,16.4710,"FUZZY - area only: the trumpeter's Ray, Ivanić district 1507-1520, between Draschya and Gyurgyekovec",manual
+3,Simonoucz (okolica Kontovec),45.65,17.2,"FUZZY - area only: 1507, listed in the Kontovec block between Ilova and Simonwelge",manual
+1,Wythkowcz (okolica Bijela),45.5627565,17.2903219,"FUZZY - area only: Wythkowcz (1507) and Wychkowcz (1517) sit inside the Bela estate block. Was Vitkovec near Zabno (Pavleš), which matches by name only",manual
+1,Woykowcz (okolica Kreštelovac),45.5765405,17.0519967,"FUZZY - area only: 1507 and 1517 listed with Kreštelovac, Vamhida and Veliki Grđevac. Was merged with Vitkovec; the Popisi index keeps it separate",manual

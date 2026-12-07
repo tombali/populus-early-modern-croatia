@@ -7,6 +7,37 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), fourth session: area pins and Ray
+
+### Done
+- **29 reds got FUZZY yellow area pins** (user: do it). Rule: at least 65% of
+  the listed neighbours within 10 km, both sides, 3+ places. Added by
+  district or estate: Trombetharyewcz, Syprak (Ivanić), Raykowcz (Narta),
+  Zmolyak (Roženica) and the Bela estate block (at Bijela).
+- **Ray:** the Popisi book prints RAY everywhere, never Rayk (Rayk = Rajk in
+  Zala county). Two holdings: the trumpeter's Ray (Ivanić, yellow at
+  Graberje) and Batthyány's Ray (rows 1541, 3851 split to pid 4156, with
+  1495 `Ray, Chepyn`): left red, neighbours disagree.
+- A qualified modern name ("X (y)") falls back to the bare name "X" in the
+  geocode lookup; keep unresolved names free of brackets.
+
+- **User: apply all three** (yellow area pins):
+  - Simonoucz at Kontovec. It had been left unpinned on 2 December only
+    because no place with a Virovitica link was known then.
+  - Wythkowcz/Wychkowcz at Bijela (was green at Vitkovec near Žabno,
+    Pavleš; name match only).
+  - Woykowcz split from them, near Kreštelovac.
+
+### State at end of day
+- Map green 1039 / yellow 778 / red 34. 4,156 places, 1,864 authorities,
+  1,825 located, 12,664 of 12,799 entries mappable.
+- Validation passes. Committed with this entry.
+
+### Open / next
+- Batthyány Ray: only a weak lead near Međurača.
+
+---
+
 ## 2026-12-07 (Mon), third session: Benchethyncz and the 1520 Petrowcz
 
 ### Done
