@@ -1646,3 +1646,13 @@ county,query,lat,lon,display_name,source
 1,Zenth Iwan (okolica Čazme),45.7483719,16.6132008,FUZZY - area only: Heller: the St John village bordered Cazma,manual
 1,Zenth Iwan (okolica Dišnika),45.6076839,16.8758897,FUZZY - area only: Heller gives the area of Disnik / Palesnik,manual
 1,Myndzenth (okolica Opčevca),45.7300000,16.6800000,FUZZY - area only: listed with Brsljanica and Opcevac; no source names the place,manual
+4,Hraščina,46.1104300,16.2272600,"Engel 3ZB46 Hrascsina, Greben estate",manual
+4,Petrovina Jastrebarska,45.6748100,15.5791200,Engel 1ZB64: Petrovina of the Zagreb chapter; Heller Zagr. 57,manual
+1,Viljevo,45.7471877,18.0452182,"Engel 1KÖ83 Villyo = Viljevo, Ujlaki 1517",manual
+1,Mala Bršljanica,45.5781100,16.8383400,"Engel 3KÖ151 Podgorjaszentmihaly, north of Mala Brsljanica; Heller Cris. 185",manual
+1,Megwrechye (okolica Korenova),45.8585850,16.8114639,FUZZY - area only: Heller gives the area of Korenovo / Sredice,manual
+1,Podgorya (okolica Prugovca),45.9699075,17.1202283,"FUZZY - area only: Heller gives the area of Prugovac, with a question mark",manual
+1,Podgorya (okolica Đurđica),45.7908804,16.8200000,FUZZY - area only: Heller gives the area west of Djurdjic,manual
+1,Orehowcz (okolica Gračenice),45.5149669,16.6540389,FUZZY - area only: Heller gives the area of Gracenica / Marino Selo,manual
+1,Garazdyncz (okolica Grđevca),45.7000000,17.0200000,FUZZY - area only: Heller gives the area south and south-west of Grdjevac,manual
+1,Beludowyna (okolica Grđevca),45.7000000,17.0200000,FUZZY - area only: listed with Garazdyncz; no source names the place,manual

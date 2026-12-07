@@ -448,6 +448,7 @@ place_id,source_key,locator,attested_form,modern,level
 1973,engel,Engel 4VD18,Marjasovc,Maruševec,supports
 1974,engel,Engel 4VD18,Marjasovc,Maruševec,supports
 4064,engel,Engel 42KÖ6,Filetinc,Bjelovar,supports
+1997,engel,Engel 1KÖ61,Megyericse,Međurić,supports
 2000,heller_cris,Popisi 105,Meglech,in the area of Pupelica,supports
 2005,heller_cris,Popisi 161,Megye,Međa,supports
 2119,engel,Engel 72KÖ166,Mindszent,Velike Sesvete,supports
@@ -539,7 +540,7 @@ place_id,source_key,locator,attested_form,modern,level
 2434,engel,Engel 7ZB37,Peszerjo,Psarjevo,supports
 2466,heller_zagr,Popisi 117,Pezerya,Psarjevo,confirms
 2462,engel,Engel 1ZB64,Petrovina,Petrovina,confirms
-2438,heller_zagr,Popisi 147,Petrovina,Petrovina,confirms
+2439,heller_zagr,Popisi 147,Petrovina,Petrovina,confirms
 2439,palosfalvi,,Pethrowyna,Petrovina,confirms
 2442,heller_zagr,Popisi 19,Petrwsowcz,Petruševec,confirms
 2468,engel,Engel 3ZB18,Bwkowcz,Bukovec,confirms

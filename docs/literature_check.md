@@ -2,9 +2,9 @@
 
 Written by `tools/confirm_literature.py`; nothing here changes a pin or a colour.
 
-- Places searched: 786
+- Places searched: 787
 - With a confirming source: 346
-- With support only: 173
+- With support only: 174
 - Nothing found: 267
 
 ## Possible conflicts
@@ -56,4 +56,4 @@ Zenthendree = Bušetina (okolica Virovitice)
 
 ### Zagreb (47)
 
-Abbatia (Opathowyna) = Dolac; Bapcha = Črnkovec; Bedwdnycze = Bedenica; Bwkowschak = Bukovšćak; Bykzad = Bisag; Byztrycza = Bistrica; Chernomercz = Črnomerec; Crisium-civitas taxa 500 fl = Križevci; Dedochay sub Pokwpye = Lijevi Degoj; Districtus Capituli Zagrabiensis = Kaptol; Dwbowecz = Dubovac; Dworysche Superior = Dvorišće, Orehovec; Gerecz = Gradec (Zagreb); Gragyan = Gradna; Hraschyna = Hrašće; Hrazthye = Hrašće Turopoljsko; Hrelychy = Hrelić; Inferior Lwkawcz = Lukavec Turopoljski; Jwrowlyan = Jurjevčani; Kozthanyewcz = Kostanjevec; Lekenyk, Lwkawecz = Lekenik. Lukavec; Lwkavacz, Obres = Lukavec. Obrež; Lyppowcz pertinentie = Lipovec; Medwe = Medvedgrad; Mirina = Mirkovec, Brezova; Mykowcz = Mikovec; Nowe Chyche = Nove Čiče; Okych = Okić; Okych, Tersych = Okić; Peherio i Bedenycha = Psarjevo, Bedenica; Persynowcz = Kobilić; Podgorya = Sveta Jana; Pwztha Dwssycza, Hergowych Uterque = Dužica; Radmanczy = Bukovšćak; Sancta Clara-area prope Zawam = Sv. Klara; Sczezhwpnycze, Zlanowch sub Medwewar = Medvedgrad; Selyn-cum pertinentiis = Želin; Sypak = Šipak; Thwropolia = Turopolje; Turkousschyna aliter Zuhodol = Turkovčina; Vicus Latinorum = Laška ulica (Zagreb); Zamobor = Samobor; Zela = Sela; Zenth Iwan = Sv. Ivan; Zenth Miklos = Crkva Sv. Nikole u Poljanici Bistranskoj; Ztare Chyche = Staro Čiće; Zythecz = Sisak Sisek
+Abbatia (Opathowyna) = Dolac; Bapcha = Črnkovec; Bedwdnycze = Bedenica; Bwkowschak = Bukovšćak; Bykzad = Bisag; Byztrycza = Bistrica; Chernomercz = Črnomerec; Crisium-civitas taxa 500 fl = Križevci; Dedochay sub Pokwpye = Lijevi Degoj; Districtus Capituli Zagrabiensis = Kaptol; Dwbowecz = Dubovac; Dworysche Superior = Dvorišće, Orehovec; Gerecz = Gradec (Zagreb); Gragyan = Gradna; Hrascha = Hrašće; Hrazthye = Hrašće Turopoljsko; Hrelychy = Hrelić; Inferior Lwkawcz = Lukavec Turopoljski; Jwrowlyan = Jurjevčani; Kozthanyewcz = Kostanjevec; Lekenyk, Lwkawecz = Lekenik. Lukavec; Lwkavacz, Obres = Lukavec. Obrež; Lyppowcz pertinentie = Lipovec; Medwe = Medvedgrad; Mirina = Mirkovec, Brezova; Mykowcz = Mikovec; Nowe Chyche = Nove Čiče; Okych = Okić; Okych, Tersych = Okić; Peherio i Bedenycha = Psarjevo, Bedenica; Persynowcz = Kobilić; Podgorya = Sveta Jana; Pwztha Dwssycza, Hergowych Uterque = Dužica; Radmanczy = Bukovšćak; Sancta Clara-area prope Zawam = Sv. Klara; Sczezhwpnycze, Zlanowch sub Medwewar = Medvedgrad; Selyn-cum pertinentiis = Želin; Sypak = Šipak; Thwropolia = Turopolje; Turkousschyna aliter Zuhodol = Turkovčina; Vicus Latinorum = Laška ulica (Zagreb); Zamobor = Samobor; Zela = Sela; Zenth Iwan = Sv. Ivan; Zenth Miklos = Crkva Sv. Nikole u Poljanici Bistranskoj; Ztare Chyche = Staro Čiće; Zythecz = Sisak Sisek

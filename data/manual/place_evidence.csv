@@ -230,7 +230,6 @@ place_id,reason,sources,note_hash
 1882,Only the area is known: Heller places it south-east of Čazma.,heller_cris,1124793341
 1893,"Heller (Cris., pp. 12–13): the market town Brezovica under Great Kalnik (1495 Brezoycza, 1512 Prezovicha, 1517 Brezoycza) was later absorbed into the village of Kalnik. Engel 2KÖ30 Brezovica = Kalnik. The 1513 neighbours are the other villages of the Great Kalnik estate.",,93dc58ae91
 1902,"Pavleš (pp. 163, 195): a vanished village of the Đurđevac estate near Molve and Delovi.",pavles_podravina,5ede7cb784
-1908,Engel 1KÖ61 Vasmegyericse = Međurić.,engel,8a0e9346c2
 1912,"Gornja Reka on the Little Kalnik (Kys Kemlek) estate, after Heller and Adamček.",,f578312dee
 1924,"Engel 2KÖ127 Mártonpataka (Marthonpathaka) = Martinpotok (Heller Ver. 116), held 1379–1493; always listed with Achyna (Voćin), Hom, Dragowyna and Blasewerh.",,60747fb4ea
 1929,"Heller: 1507 Maroucha in the Čazma province, near Ivanska (not the Moravče in Zagreb county). In 1512–1520 it is listed with Narta, Rastovac and Đurđic. Approximate.",,7eec77895a
@@ -534,3 +533,16 @@ place_id,reason,sources,note_hash
 4189,Only the area is known. The entries are listed with the Simonfi holdings near Zdenci.,engel,
 4190,Only the area is known. The entries are listed with Bršljanica and Opčevac.,,
 2030,"Engel (8KÖ67) puts this Mindszent north of Voćarica; the entries are the parish priest's, listed with Svetačje.",engel,
+2004,Engel 1KÖ61: Vasmegyericse is Međurić. The hospital and parish entries are listed with the villages around it.,engel,
+2009,"Engel (1KÖ20) gives Megyericse, now Međurača, to the Megyericsei family; these are their holdings, listed with the villages around it.",engel;heller_cris,
+4194,Only the area is known. Heller gives the area of Korenovo and Sredice.,heller_cris,
+1171,"Engel (3ZB46) gives Hraščina in Zagorje to the Greben estate; these entries are listed with Žitomir, Sušobreg and Bisag, not with Turopolje.",engel,
+4196,"Engel (1ZB64) gives this Petrovina to the Zagreb chapter, which holds these entries; they are listed with Volavje and Slavetić.",engel;heller_zagr,
+3171,Engel (1KÖ83) puts Villyó of the Újlaki family at Viljevo; the entries are listed with the villages around Donji Miholjac.,engel,
+2494,"Engel (3KÖ151) puts Podgorje of the Rohfi family north of Mala Bršljanica, and Heller gives the same area.",engel;heller_cris,
+4197,"Only the area is known. Heller gives the area of Prugovac, with a question mark; Engel (3KÖ170) suggests Kozarevac.",heller_cris;engel,
+4198,Only the area is known. Heller gives the area west of Đurđic.,heller_cris,
+4199,Only the area is known. Heller gives the area of Gračenica and Marino Selo.,heller_cris,
+3920,Only the area is known. Heller gives the area south and south-west of Grđevac.,heller_cris,
+175,"Only the area is known. The entry is listed with Garazdyncz, which Heller puts south-west of Grđevac.",heller_cris,
+641,Crysthalowcz is Kreštelovac (Engel 1KÖ59); its neighbours in the list lie near it.,engel,

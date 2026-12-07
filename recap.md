@@ -7,6 +7,24 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), seventeenth session: six more merged names
+
+### Done
+- Split Megwrechye, Hraschyna, Petrowyna, Podgorya and Orehowcz, moved the
+  Vyllo entries to Viljevo, and fixed the three "near Velike Sesvete" pins.
+  Table in `docs/name_match_recheck.md`.
+- New place IDs 4193-4199. Not committed.
+
+### State at end of day
+- Map places 1,870: green 1033 / yellow 803 / red 34. 4,199 raw places; 1,844 of
+  1,883 authorities located. Validation passes; no existing place ID changed.
+
+### Open / next
+- Merged names still to check: Prezeka, Hrwsowcz, then the rest of the 78
+  groups flagged by the year-by-year screen.
+- Decide on Crysancz, Brestowcz, Fychowcz, Leschan.
+- Consider fixing the line endings in `tools/resolve.py`.
+
 ## 2026-12-07 (Mon), sixteenth session: check against the Heller page images
 
 ### Done

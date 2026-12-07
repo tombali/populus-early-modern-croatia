@@ -175,3 +175,22 @@ pin with its neighbours across all of a group's entries at once.
 
 Not checked: `Zenth Iwan` = `Sv. Ivan` (2 entries), and the area pins named
 "okolica Velike Sesvete", which may rest on the old single Myndzenth pin.
+
+## Six more merged names (applied 2026-12-07)
+
+| Name | Moved off the old pin | To | Colour |
+|---|---|---|---|
+| Megwrechye (was Međurić) | the Megyericsei family's estate | Međurača (Engel 1KÖ20) | green |
+| | 1495, one entry | area of Korenovo (Heller Cris. 152) | yellow |
+| Hraschyna (was Hrašće) | Zagorje entries, 1567-1596 | Hraščina (3ZB46) | green |
+| Petrowyna (was Turopolje) | the Zagreb chapter's entries | Petrovina by Jastrebarsko (1ZB64) | green |
+| Wyhel (Novo Mjesto) | `Vyllo`, `Vyllyo` 1507, 1513 | Viljevo (1KÖ83) | green |
+| Podgorya (was one Podgorje) | Rohfi holdings and parish | Mala Bršljanica (3KÖ151) | green |
+| | 1507, 1517, by Kloštar | area of Prugovac (Cris. 185) | yellow |
+| | 1512-1520, Čazma district | area west of Đurđic (Cris. 185) | yellow |
+| Orehowcz (Orehovec) | 1495, Moslavina entries | area of Gračenica (Cris. 97) | yellow |
+
+The three "near Velike Sesvete" pins did depend on the old saint pins:
+- `Crysthalowcz` is back with Kreštelovac (green).
+- `Garazdyncz` is in the area Heller gives, south-west of Grđevac (yellow).
+- `Beludowyna` 1533 follows Garazdyncz (yellow).
