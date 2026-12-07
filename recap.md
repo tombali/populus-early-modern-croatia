@@ -19,7 +19,7 @@ day, and what is open next.
   checked pins into `data/manual/place_evidence.csv`.
 - New rule in `CLAUDE.md` (user): every name check uses Engel, Heller, the
   tax-list book with its place index, and the rest of the corpus / web.
-- Committed and pushed at the end of the session.
+- Committed and pushed as `dc33d47`.
 
 ### State at end of day
 - Map places 1,883: green 1015 / yellow 834 / red 34. 4,222 raw places; 1,857 of
