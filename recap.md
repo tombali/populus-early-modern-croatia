@@ -7,6 +7,31 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), third session: Benchethyncz and the 1520 Petrowcz
+
+### Done
+- Row 5336 (1520 friars' Petrowcz) split to `Petrowcz (fratres)` (pid 4155)
+  and joined to `Peteryancz` (Rastovac). Same slot and 2 selišta as 1507
+  Petryancz and 1513/1517 Petrowdolecz. The friars also have a second entry
+  in the Kontovec slot (Petrosancz / Peteryancz), so likely two holdings.
+- Checked `Benchethyncz`: one row (1517, Jwchethych, 3 selišta). No location
+  in the Popisi index, Heller Crisiensis or Engel; its list neighbours are
+  scattered. The Đurđevac pin is the user's own (829c65f): not changed.
+
+- Searched the web (Hrčak, Academia) and the corpus for Benchethyncz: no
+  location. **User: mark it unlocated** (Đurđevac pin removed).
+
+### State at end of day
+- Map green 1040 / yellow 746 / red 64. 4,155 places, 1,863 authorities,
+  1,794 located, 12,602 of 12,799 entries mappable.
+- Validation passes. Committed with this entry.
+
+### Open / next
+- Trombetharyewcz sits in the Ivanić district: could take an area pin.
+- Area pins from neighbours alone for other reds: not tried.
+
+---
+
 ## 2026-12-07 (Mon), second session: list positions and Heller Virovitica
 
 ### Done

@@ -96,7 +96,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 95,Belwdowyna,Čaglić,1,1,6,manual,0,45.3866531,17.1570441,0,1
 96,Belyowcz (okolica Hercegovac),Belyowcz (okolica Hercegovac),1,2,3,manual,1,45.6553617,17.0090772,0,0
 97,Belywdowcz,Đurđevac,1,1,1,manual,0,46.0410468,17.0678562,0,0
-98,Zobkethyncz,Đurđevac,1,1,1,manual,1,46.0410468,17.0678562,0,0
+98,Benchethyncz,Benchethyncz,1,1,1,manual,1,,,0,0
 99,Benedicowcz,Beketinec,1,2,6,manual,1,46.0139151,16.4367650,0,0
 100,Benedikowcz,Bršljanica,1,3,12,manual,0,45.5827915,16.8519325,0,0
 101,Benkowcz,Benkovec (Bednja),2,2,14,manual,0,46.2182215,15.9929708,0,1
@@ -1166,10 +1166,10 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1165,Peschenycza,Pešćenica,4,5,11,modern,0,45.8123638,16.0078639,0,0
 1166,Pesthenye,Pištana,1,4,40,manual,0,45.5333333,17.8833333,0,0
 1167,Pezeryo,Psarjevo,4,6,93,modern,0,45.9434583,16.2203369,0,0
-1168,Peteryancz,Rastovac,3,5,11,manual,1,45.6834247,17.2777986,0,0
+1168,Peteryancz,Rastovac,3,6,12,manual,1,45.6834247,17.2777986,0,0
 1169,Petrowyna,Petrovina,4,6,54,orthographic-exact,0,45.6928387,16.0312510,0,0
 1170,Petrwsowcz,Petruševec,4,4,5,modern,0,45.7717668,16.0592337,0,0
-1171,Petrowcz,Petrovac,3,2,8,manual,1,45.8497688,17.3880479,0,0
+1171,Petrowcz,Petrovac,3,2,7,manual,1,45.8497688,17.3880479,0,0
 1172,Petrowcz,Dijakovac,1,1,2,manual,1,45.7006,17.3514,0,0
 1173,Petrowyna,Petrovina,1,2,18,manual,1,45.5271000,17.1602000,0,0
 1174,Petrowyna in Farkasowcz,Petrovina,1,1,1,manual,1,45.5271000,17.1602000,0,0
