@@ -18,7 +18,7 @@ day, and what is open next.
 - Added Krmpotić to `data/manual/bibliography.csv`.
 - Prasnycza moved from Zdenčac to a yellow area by Trema (user), with
   Praznycha; Pavleš against Heller.
-- Committed and pushed at the end of the session.
+- Committed and pushed as `937a592`.
 
 ### State at end of day
 - Map places 1,831: green 968 / yellow 829 / red 34 (fewer places because
