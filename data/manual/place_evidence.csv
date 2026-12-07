@@ -5,6 +5,8 @@ place_id,reason,sources,note_hash
 22,,,86a5794cce
 33,"Medieval Soploncza (Szaplonca): Engel 1KÖ76 gives Veliki Baštaji, Pálffy the ruin of Stupčanica near Veliki Bastaji, and the Popisi index Stupčanica.",engel;palffy;popisi,67166ac045
 34,"Medieval Soploncza (Szaplonca): Engel 1KÖ76 gives Veliki Baštaji, Pálffy the ruin of Stupčanica near Veliki Bastaji, and the Popisi index Stupčanica.",engel;palffy;popisi,67166ac045
+36,"Heller (Zagrabiensis) cites the Totuševina entries under Topolovac, recorded in 1726 as Topoloucz sive Totuseuina.",heller_zagr,66a9fdd9c3
+37,"Heller (Zagrabiensis) cites the Totuševina entries under Topolovac, recorded in 1726 as Topoloucz sive Totuseuina.",heller_zagr,66a9fdd9c3
 41,"Lower Svetačje near Novska (oppidum Inferior Zemche), after Adamček, p. 87. Approximate.",,a42bb438eb
 69,,heller_cris;pavles_krizari,962ef97ad6
 74,"Heller (Zagr.) identifies Athak with Otok Zaprudski, the Zagreb chapter's island between the Sava and the Savica, citing 1507 (Popisi 18) and 1566 (Popisi 190). The entries are always listed with Pobresye (Podbrežje) and other chapter villages. Today the Otok quarter of Novi Zagreb.",,2ebe03b7a3
@@ -54,6 +56,8 @@ place_id,reason,sources,note_hash
 358,"Heller (Cris., pp. 12–13): the market town Brezovica under Great Kalnik (1495 Brezoycza, 1512 Prezovicha, 1517 Brezoycza) was later absorbed into the village of Kalnik. Engel 2KÖ30 Brezovica = Kalnik. The 1513 neighbours are the other villages of the Great Kalnik estate.",,93dc58ae91
 361,"Heller (Varaždin county volume) gives Poklechancz as Brezje Dravsko, with a question mark.",,9d32aad083
 369,"Pavleš, in his study of the Gordova and Kontovec estates, places it at Ilova near Grubišno Polje.",,e15986bc5a
+370,Only the area is known: the entries of 1495–1517 stand with Dišnik and Kaniška Iva; no source identifies the place.,popisi,4c463c3621
+371,Only the area is known: listed in 1513 among the Chakowcz entries.,popisi,5e3a191b9a
 373,Placed south of Moravče after Heller; the position is approximate.,,c69d64283e
 376,Placed south of Moravče after Heller; the position is approximate.,,c69d64283e
 378,The entry names Brokunjovec together with Glavnica; it is placed at Glavnica.,,3d24636ca6
@@ -111,6 +115,7 @@ place_id,reason,sources,note_hash
 716,"Only the area is known: its owner Andrew Henning also holds Kravarsko, listed just before it, and a 1500 charter puts Kravarsko and Cerje in Henning's Želin estate. Reading Czerzka as ""of Cerje"" is an inference.",antonic;popisi,6ff671f13a
 717,"Pavleš: a vanished village between Koprivnica and Koprivnički Bregi, near Peturkova gorica.",pavles_podravina,4e52068a60
 722,,,4224f9b526
+734,Only the area is known: Heller places it with Grđevac.,heller_cris,2fffa7631b
 741,The editors of the tax lists give Iwanych here as Ivanić.,,9a610b00b3
 745,"Buturac: corresponds to Jazavica (not the 18th-century Dragalić), a lordship of Bijela abbey near Sirač.",,a2a7f76202
 746,"Engel 1KÖ148 Dragalin = Jablanac Jasenovački (next to Tersztenice 1334–1495, Roždanik 1495, Szombathely 1501), held by the abbot of Bela 1495–1517. The 1495 neighbours Therzthenycze, Rosenyk and Peklencze (Engel 10KÖ67 Paklenica) fit. The position is approximate.",,dad256ec65
@@ -128,6 +133,7 @@ place_id,reason,sources,note_hash
 870,"Buturac: Also and Felsew Chesmyche, the lower and upper pair, near Bjelovar.",,67c7a1d128
 874,"The 1520 'Felsew Pozawye / Zablathye' is listed with Schytharyewo (Ščitarjevo), Selin, Kwchye (Kuće), Peschenycza and Lekenik, on the Sava below Zagreb and not at Susedgrad. Engel 1ZB82 Zablatje = Zablatje Posavsko (Heller Zagr. II 178: north of Bukevje). The entry joins the upper Posavje district with Zablatje, so the position is approximate.",,5af07c939f
 875,"Medieval Soploncza (Szaplonca): Engel 1KÖ76 gives Veliki Baštaji, Pálffy the ruin of Stupčanica near Veliki Bastaji, and the Popisi index Stupčanica.",engel;palffy;popisi,67166ac045
+879,"Heller (Zagrabiensis) cites the Totuševina entries under Topolovac, recorded in 1726 as Topoloucz sive Totuseuina.",heller_zagr,66a9fdd9c3
 898,"Engel 12VD7 Ferkuljevec = Frkuljevec Mihovljanski, the neighbouring village of the same name.",engel,e763e76247
 906,"The castle of Fejérkő is Bijela Stijena near Okučani; placed there approximately, for its district.",,e57052f356
 920,"The castle of Fejérkő is Bijela Stijena near Okučani; placed there approximately, for its district.",,e57052f356
@@ -145,9 +151,11 @@ place_id,reason,sources,note_hash
 997,"This is Zbelava (Engel 9VD25 Zbelava, Zbeljo), listed as Zbelevo, Gorycza in 1507 and Zbelyo, Gorycza, Dolyancz in 1517; Swpanych, one of the 1543 owners, holds Zbelyo in 1553–1568.",engel;popisi,ca2badb2c6
 1001,"Heller: 1574 Gorycza Maiori, 1806/08 Mala/Velika Goricza, today Velika Gorica.",,cc4f4359a7
 1009,"The place index of the Popisi edition gives 'Gorycze (near Prodavić)', p. 28; Prodavić is Virje.",,ec5d0d7ee9
-1037,,,537c380e0c
+1037,Listed jointly with Jamnica; Engel 1ZB103 Gradec = Gradac Pokupski.,engel,537c380e0c
 1057,Heller mentions it together with Bosiljevo Čazmansko.,,38ed012422
 1085,"Heller cites 1495 Obranowcz Zenthmichael (Popisi 11) and, with a question mark, connects it with the Obtova wood north of Grubišno Polje. The position is approximate.",,e5e88ce391
+1146,Only the area is known: a deserted holding that bordered Dužica.,heller_zagr,a9ffb47db7
+1161,"Only the area is known: Heller connects it, with a question mark, with the Hotova stream west of Đurđevac.",heller_cris,41ada3e474
 1172,Buturac: Hraschyna is today's parish of Hrašćina; he cites these tax lists.,,f4b3a5a004
 1193,"Heller places it in the area of Stare Plavnice and Svinjarec, closer to the Čazma province named in the lists. The position is approximate.",,bb81ea90f6
 1219,Pavleš: somewhere around today's Žabno. Approximate.,pavles_cirkvena,668de67742
@@ -156,6 +164,7 @@ place_id,reason,sources,note_hash
 1233,"A vanished island in the Drava (Zrepicar / Crepnicar) just east of Varaždin; the river has since changed course, so the point is approximate. Discussed by R. Horvat, Krčelić, Istvánffy and V. Klaić. In the lists 'Insula' and 'Zrepychar-insula' share the same districts, so they appear to be one place.",,72d3a34484
 1237,"Pavleš (pp. 160–161): Sredice / Središće (Zerdahel), a vanished village of the Đurđevac estate near Novigrad Podravski.",pavles_podravina,07a48d45fa
 1253,The editors of the tax lists give Iwanych here as Ivanić.,,9a610b00b3
+1256,Only the area is known: Heller places it in the area of Grđevac.,heller_cris,2fffa7631b
 1257,"Heller (p. 51): 1495 Ivilowoz of the hermit friars (Popisi 7), in the area of Grđevac. Approximate, placed near Veliki Grđevac.",,bccc5cdef9
 1261,"Heller (Varaždin county, p. 65) records Jacopolcz in 1501, six years before the 1507 list, and the later forms lead to Jakopovec. It lies about 5 km from Varaždinske Toplice, among the places listed with it.",,43eef50523
 1282,Buturac: Zent Gerg ad Belam is the parish church of St George in Čaglić.,,5a47f10e11
@@ -192,6 +201,7 @@ place_id,reason,sources,note_hash
 1563,"Heller (Varaždin county volume) gives Koskolcz as Koskovec, with a question mark.",,5132ed4053
 1569,"Pavleš (2009): Kutnjak was a separate holding beside the Rasinja estate from 1392; he cites these tax lists (Popisi 27, 28, 60, 95, 128).",,09411b55be
 1573,Buturac: the church of the Holy Trinity of Radboa is today's parish of Radoboj.,,7b26474968
+1589,"Documents of 1535 and later give Kozolocz as another name for Gathaloucz (Heller, Crisiensis), so this is Gatalovec.",heller_cris,27c918af38
 1634,"The Veliki Grđevac monograph (p. 53) records that Fanchy forfeited the manor Kraljevec in Virovitica county in 1557; the holders in the lists are Johannes and Petrus Fanchy. Placed at Petrovac, its neighbour in the 1507 list.",,b757cb0b44
 1644,A church of the Holy Cross ('de Krisoliani') is recorded near Ludbreg.,,1c70f6ee71
 1650,"Pavleš: Kopino / Kwpinno, with the Hasady family, can be placed roughly around today's Žabno and Cirkvena; its size matches the tax lists. Approximate.",heller_cris;buturac;pavles_cirkvena,731d79e1d8
@@ -216,8 +226,7 @@ place_id,reason,sources,note_hash
 1822,"Heller (Cris.) cites 1507 Lubena (Popisi 25), 1512 (50) and 1520 Lwbena (126); Engel 86KÖ166 Lubena, held by the bishop of Zagreb in 1517. Neighbours: Gradecz, Grabrych, Zwynarcz.",,e05f750b63
 1823,"Ljubešćica, a dependency of Veliki Kalnik held by Egerváry (Blagec 2017). Engel 10KÖ30 Lyubescsica = Ljubešćica (Heller Var. 97), Nagykemlék estate 1495–1520.",,68deec91f0
 1833,"Ljubešćica, a dependency of Veliki Kalnik held by Egerváry (Blagec 2017). Engel 10KÖ30 Lyubescsica = Ljubešćica (Heller Var. 97), Nagykemlék estate 1495–1520.",,68deec91f0
-1882,,,86a5794cce
-1886,,,86a5794cce
+1882,Only the area is known: Heller places it south-east of Čazma.,heller_cris,1124793341
 1893,"Heller (Cris., pp. 12–13): the market town Brezovica under Great Kalnik (1495 Brezoycza, 1512 Prezovicha, 1517 Brezoycza) was later absorbed into the village of Kalnik. Engel 2KÖ30 Brezovica = Kalnik. The 1513 neighbours are the other villages of the Great Kalnik estate.",,93dc58ae91
 1902,"Pavleš (pp. 163, 195): a vanished village of the Đurđevac estate near Molve and Delovi.",pavles_podravina,5ede7cb784
 1908,Engel 1KÖ61 Vasmegyericse = Međurić.,engel,8a0e9346c2
@@ -270,6 +279,7 @@ place_id,reason,sources,note_hash
 2452,Pálffy's list of 1556 places Petrovina near Gornji Sređani; the position is approximate.,,2d957e74ac
 2454,Pálffy's list of 1556 places Petrovina near Gornji Sređani; the position is approximate.,,2d957e74ac
 2463,Buturac: Zent Gerg ad Belam is the parish church of St George in Čaglić.,,5a47f10e11
+2523,Heller (Varasdiensis) places Poklechan south of Brezje Dravsko.,heller_var,05e15a6dba
 2524,"Heller (Varaždin county volume) gives Poklechancz as Brezje Dravsko, with a question mark.",,9d32aad083
 2563,"Heller (Comitatus Veroecensis, p. 151) records Powsyncz (1409/16, 1464) and suggests the area of Pivnica, with a question mark.",,7b7dc30dcf
 2583,Heller places it in the area of Rovišće and Topolovac.,heller_cris,03b9d4cda4
@@ -277,8 +287,12 @@ place_id,reason,sources,note_hash
 2609,"Heller (Cris., pp. 12–13): the market town Brezovica under Great Kalnik (1495 Brezoycza, 1512 Prezovicha, 1517 Brezoycza) was later absorbed into the village of Kalnik. Engel 2KÖ30 Brezovica = Kalnik. The 1513 neighbours are the other villages of the Great Kalnik estate.",,93dc58ae91
 2614,"Heller (Zagr.) under Brkiševina cites 1507 Berkwssewyna (Popisi 20), 1509 (46) and 1576 (281). The 1520 'Berkwssewyna, Pokwpya ad Thopozka' is the Topusko abbey's estate on the Kupa.",,33525b85a3
 2621,Heller cites the 1520 Prybychy of the nobles under Pribić.,heller_zagr,9865e97aa5
+2622,Only the area is known: Heller places it by Dijakovac and Grubišno Polje.,heller_cris,eb2cd09d17
+2638,"Only the area is known: Heller cites Pwnek and Pwnekowcz together, west to south-west of Đurđevac, although their neighbours in the lists are around Križevci.",heller_cris,ad6bdf113f
 2639,Heller places it south-west of Đurđevac; the position is approximate.,,ad6bdf113f
 2640,Heller places it south-west of Đurđevac; the position is approximate.,,ad6bdf113f
+2643,Only the area is known: a deserted holding that bordered Dužica.,heller_zagr,a9ffb47db7
+2644,Only the area is known: a deserted holding that bordered Dužica.,heller_zagr,a9ffb47db7
 2645,Heller places it in the area of Ivanska and Samarica.,heller_cris,e1ed3eae2e
 2650,"A variant of Rachycza Zenth Istwan, listed next to it in 1513. Engel 1KÖ143 Racsica, north-east of Babinac (Heller Cris. 269). Pavleš (2024) puts St Stephen's church of Račica around today's Bačkovica or a little east.",,f5da9674e5
 2657,"Engel 7KÖ130 Radesics = Radešić (Heller Var. 135), Great Kalnik estate 1517–1520. The 1533 neighbours are Gywrynowcz (Đurinovec), Persynoucz and Lwbewschycza (Ljubešćica); Pavleš treats Peršinovec, Đurinovec and Radešić as one village district of Veliki Kalnik.",engel;heller_var;pavles_orehovec,2f8b5520ca
@@ -309,10 +323,12 @@ place_id,reason,sources,note_hash
 2839,"Heller cites the 1566 and 1588 entries (Popisi 190, 342): a fort on the Lonja near Božjakovina. Approximate.",,1f540c2c71
 2871,The entry names Šćerbinec together with Ratkovec; it is placed at Ratkovec.,,a85f3931e5
 2876,The entry names Šćerbinec together with Ratkovec; it is placed at Ratkovec.,,a85f3931e5
+2918,Only the area is known: Heller places it by Domankuš and Rovišće.,heller_cris,03b9d4cda4
 2927,"Medieval Soploncza (Szaplonca): Engel 1KÖ76 gives Veliki Baštaji, Pálffy the ruin of Stupčanica near Veliki Bastaji, and the Popisi index Stupčanica.",engel;palffy;popisi,67166ac045
 2928,"Medieval Soploncza (Szaplonca): Engel 1KÖ76 gives Veliki Baštaji, Pálffy the ruin of Stupčanica near Veliki Bastaji, and the Popisi index Stupčanica.",engel;palffy;popisi,67166ac045
 2932,"Pálosfalvi (p. 44): a holding of the Rohfi family of Kutenya (Kutina), listed with Glogowy.",,8a44c97673
 2937,Heller (Varaždin county volume) gives Srachyncz as Sračinec.,,faa3318c94
+2963,Only the area is known: Heller places it by Domankuš and Rovišće.,heller_cris,03b9d4cda4
 3001,"The Temerje area near Koprivnica, between Herešin and Draganovec. Pavleš (2014) describes a Temerje group of the Grabovnik estate; Heller cites the entries of 1495–1520 and places them in the area of Herešin and Prugovac. No exact village; approximate.",,7bfaa89d64
 3002,"The Temerje area near Koprivnica, between Herešin and Draganovec. Pavleš (2014) describes a Temerje group of the Grabovnik estate; Heller cites the entries of 1495–1520 and places them in the area of Herešin and Prugovac. No exact village; approximate.",,7bfaa89d64
 3003,"The archaeological site Slatina-Turbina, north-west of Slatina on the Turbina stream.",,45de67c485
@@ -332,6 +348,7 @@ place_id,reason,sources,note_hash
 3072,Engel 1ZB114 Topuszkó = Topusko.,engel,0ae0fbe3fe
 3074,"Heller (Crisiensis, p. 121) cites 1495 and 1517 Tharnowcz (Popisi 9, 97); today Velika Trnava.",,6ad3e46e17
 3076,"Heller (Zagr. M–Z) cites 1507 Thwsowch (Popisi 18), 1517 Thossowcz (80) and 1568 (211), in the area of Bedenica; the 1517 entry is listed with Bedenica. Only the area is known, so it is placed at Bedenica.",,8dc010aa3f
+3077,"Heller (Zagrabiensis) cites the Totuševina entries under Topolovac, recorded in 1726 as Topoloucz sive Totuseuina.",heller_zagr,66a9fdd9c3
 3096,Placed near Kloštar Podravski after Engel's map.,,1ea1e4c451
 3101,"Listed among the dependencies of Achyna, which is Voćin (Engel 1KÖ78). The village itself is not located.",engel,c11d414126
 3102,"Listed among the dependencies of Achyna, which is Voćin (Engel 1KÖ78). The village itself is not located.",engel,c11d414126
@@ -376,6 +393,7 @@ place_id,reason,sources,note_hash
 3513,Pavleš: an estate of St John held by the military orders; the village is named for its church.,pavles_krizari,10b65a5a2b
 3518,"Heller (Varaždin county, p. 65) records Jacopolcz in 1501, six years before the 1507 list, and the later forms lead to Jakopovec. It lies about 5 km from Varaždinske Toplice, among the places listed with it.",,43eef50523
 3520,"Heller (Zagr. M–Z, p. 39) follows the parish of St Martin from 1324 'prope Zelnam' through 1507 'Bosyako, plebani Sancti Martini' (Popisi 18), 1566 (190) and 1598 (396) to today's Prozorje.",,d8c6494545
+3525,"Only the area is known: the entry is the hermits' own and stands among those of Dobra Kuća, so it is taken to be the Pauline monastery of St Anne, founded in 1412, whose church stands at Donja Vrijeska.",damjanovic;buturac,70148e9dbb
 3531,"Begović (Pitomača kroz prošlost 1, pp. 39–40): the medieval parish of St Bartholomew (Zentbertel) is today's Turnašica.",,325318b03e
 3538,"Buturac: the parish of Zenth Demether in Zemche is today's parish of Novska. Engel instead gives the market town of Szencseszentdemeter as Jasenovac, so the identifications disagree.",,0313cd5896
 3546,Buturac: Zent Gerg ad Belam is the parish church of St George in Čaglić.,,5a47f10e11
@@ -388,9 +406,11 @@ place_id,reason,sources,note_hash
 3568,"Heller (Comitatus Crisiensis, p. 249) cites the market town Zenth Laczlo of 1507 (Popisi 28) and the bishop's Zenthlazlo of 1520 (Popisi 128) under Vlajislav; Engel 1KÖ13 Szentlászló = Vlajislav, held by the bishop of Zagreb 1507–1517. In all four lists from 1507 to 1520 it appears as two large holdings and a parish priest's.",engel;heller_cris,dd722d1b02
 3570,"Engel 30KÖ166 = Velika Lovrečina, as in the Popisi index.",engel;popisi,71e4be7692
 3573,"Buturac: the parish of Zenth Demether in Zemche is today's parish of Novska. Engel instead gives the market town of Szencseszentdemeter as Jasenovac, so the identifications disagree.",,0313cd5896
+3574,Only the area is known: Buturac (no. 109) places the St Margaret parish of Dobra Kuća at today's Koreničani.,buturac,4b4a6ab97d
 3579,Buturac: the church of St Michael near Komor is today's Mihovljan.,,48702c8a0c
 3583,Buturac: the church of St Michael near Komor is today's Mihovljan.,,48702c8a0c
 3586,"A Hungaricana record of 1505 names Zamlača and Zenth Nedele in Varaždin county, and Adamček (Agrarni odnosi, p. 127) lists Nedeljanec in the Batthyány estate of Zamlača. The lists place it beside Zamlača, Beretinec and Trnovec.",,440a751653
+3590,Heller (Crisiensis) cites the St Paul entries of 1507–1520 under Ferdinandovac; they stand in the Đurđevac estate lists.,heller_cris,9c8e0b0673
 3604,"One of the villages of the medieval Virovitica district (Šišić), near Bušetina, Bazje and Budrovac.",,50b21021d2
 3615,"Heller (Varaždin county, p. 65) records Jacopolcz in 1501, six years before the 1507 list, and the later forms lead to Jakopovec. It lies about 5 km from Varaždinske Toplice, among the places listed with it.",,43eef50523
 3618,Pálosfalvi (p. 44): part of the same group of Rohfi estates around Kutenya (Kutina). Approximate.,,c3fc608501
@@ -399,9 +419,11 @@ place_id,reason,sources,note_hash
 3661,"Pavleš (pp. 160–161): Sredice / Središće (Zerdahel), a vanished village of the Đurđevac estate near Novigrad Podravski.",pavles_podravina,07a48d45fa
 3664,"Satnički vrh, a deserted holding in the Pokupsko area (Adamček, p. 130). Approximate.",,2fce0692d2
 3676,"Adamček, as cited by Čimin, counts it among the small estates of the Petrovac / Svi Sveti (Mendzenth) area south of Virovitica. No surviving settlement is known, so it is placed at Petrovac; the position is approximate.",,ca35f74c95
+3692,Only the area is known: Adamček names Zlatina among the vineyard hills of the Oštrc estate.,adamcek,a1db82ef16
 3713,"The Popisi index places this Zloboda by Moslavina, apart from the one by Čazma.",popisi,90c904d84e
 3715,Engel 12KÖ7 Szubotica = Subotica Podravska.,engel,b36c504e8a
 3758,Engel 1KÖ101 Szopje = Sopje.,engel,7493841ba2
+3759,"Engel 11VD7 Szuteszka, on the Sutinsko stream by Mače, held by the Golec family, who also appear on this entry.",engel,2e099eb198
 3764,Heller (Varaždin county volume) gives Zotyzka as Soteska near Radoboj.,,f06c460ec4
 3765,Heller (Varaždin county volume) gives Srachyncz as Sračinec.,,faa3318c94
 3766,Heller gives Gornje Sredice; in the Middle Ages in the Kamarcha archdeaconry.,,bd3106c036
@@ -414,11 +436,12 @@ place_id,reason,sources,note_hash
 3815,"Buturac and Heller: the vanished church of Struga near the Drava passed its dedication to Hlebine. Heller cites 1507 (Popisi 28), 1513 (60), 1517 (95) and 1520 (128).",,c5ace8278d
 3822,"The area of Globoki, Botinovec and Dolanec north of Koprivnica (Pavleš, p. 106).",pavles_podravina,9af3c010fb
 3833,"Heller places it in the area of Stare Plavnice and Svinjarec, closer to the Čazma province named in the lists. The position is approximate.",,bb81ea90f6
-3837,Placed at Sušica near Sveti Ivan Žabno on the likeness of the name.,,1b7e902dd8
+3837,"Only the area is known: Pavleš places Sušica on the stream by Sveta Ana, south-west of Đurđevac, citing these tax lists.",pavles_podravina,cd48d395f7
 3845,"Szigetvár (Zygeth), neighbouring Bakolca and Darnóc according to Pálosfalvi; the position is approximate.",,e3ab202eac
 3854,"Engel 1KÖ72 Szircs = Sirač, as in the Popisi index.",engel;popisi,843500645b
 3867,"Engel 3VD5 Toplica = Škarićevo (Heller Var. 152), held by Skarica in 1507–13, matching Thoplycza of Stephanus Skertha (1507) and Stephanus Seretha (1513) in the Zabok judicial district. It is not Varaždinske Toplice.",,8b6a5bed88
 3965,From its position in the lists: the 1517 entry of Thomas Zlywarych (4 sessions) stands where this holding stood in 1512. Placed between Galovac and Narta.,,59927a1feb
+4164,Heller (Crisiensis) cites the St Paul entries of 1507–1520 under Ferdinandovac; they stand in the Đurđevac estate lists.,heller_cris,9c8e0b0673
 2563,"+ Powsevcz stands in the same place in the lists, with the same holder, as Powsyncz.",,
 3475,"+ Zehanowcz stands in the same place in the lists, with the same holder, as Zanowcz.",,
 2450,+ The place index of the Popisi edition equates Petrowdolecz with Peteryancz.,popisi,

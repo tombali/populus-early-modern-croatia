@@ -1586,3 +1586,10 @@ county,query,lat,lon,display_name,source
 1,Jalsowcz (okolica Koruška),46.0197899,16.5309211,"FUZZY - area only: the small nobles' Jalsowcz, listed with Koruška, Glogovnica, Repinec and Križevci; no source identifies it",manual
 1,Beludowyna (okolica Velike Sesvete),46.0524417,16.6726777,"FUZZY - area only: 1533, listed with Garazdyncz, Wragowcz and Myndzenth; neither the Đurđevac village district nor the Belwdowyna by Čaglić",manual
 4,Dobrowa Czerzka (okolica Kravarsko),45.5864987,16.0471926,"FUZZY - area only: 1507, Andrew Henning's, listed right after his Kravarsko; a 1500 charter puts Kravarsko and Cerje in his Želin estate (Antonić)",manual
+1,Zwsycza (okolica Sveta Ana),46.0010926,16.9986506,"FUZZY - area only: Pavleš places Sušica on the stream by Sveta Ana, south-west of Đurđevac",manual
+1,Hothowa (potok Hotova),46.0229116,16.9825981,"FUZZY - area only: Heller connects it, with a question mark, with the Hotova stream west of Đurđevac",manual
+1,Zenth Anna (okolica Donja Vrijeska),45.6393152,17.2645308,"FUZZY - area only: the Pauline monastery of St Anne by Dobra Kuća, whose church stands at Donja Vrijeska (Damjanović)",manual
+1,Zenthmargith (okolica Koreničani),45.6505260,17.3608867,FUZZY - area only: Buturac places the St Margaret parish of Dobra Kuća at today's Koreničani,manual
+1,Brezyna (okolica Dišnik),45.6076839,16.8758897,FUZZY - area only: listed with Dišnik and Kaniška Iva; no source identifies it,manual
+1,Lyppycha (okolica Čazma),45.7483719,16.6132008,FUZZY - area only: Heller places it south-east of Čazma,manual
+4,Pwztha Dwsycza (okolica Dužica),45.5381486,16.2364540,FUZZY - area only: a deserted holding that bordered Dužica (Heller),manual

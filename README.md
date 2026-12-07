@@ -73,7 +73,7 @@ geographic hierarchy repeats on every row, and there are no stable identifiers.
   from the Popisi edition for lists the spreadsheet left out (1517 Križevci
   and Varaždin, 1566 Varaždin; see `data/manual/README.md`)
 - 4 counties
-- 4,163 raw places (1,862 after variant merging)
+- 4,164 raw places (1,858 after variant merging)
 - 4,445 taxpayers
 - tax types *dica* (land tax) and *dimnica* (hearth tax)
 
@@ -433,6 +433,8 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 - Nikolina Antonić, "Nacrt povijesnog i prostornog razvoja srednjovjekovnog
   vlastelinstva Želin u 13. i 14. stoljeću", *Zbornik Odsjeka za povijesne
   znanosti HAZU* 39 (2021), 23–70
+- Dragan Damjanović, "Historicističke obnove crkve Svete Ane u Donjoj
+  Vrijeski", *Scrinia Slavonica* 9 (2009), 125–160
 - Branko Begović (ed.), *Općina Veliki Grđevac: monografija* (Općina Veliki
   Grđevac, 2019)
 - Branko M. Begović Bego, *Pitomača kroz prošlost 1* (Pitomača, 2015)
@@ -553,7 +555,7 @@ cached in `data/manual/geocode_cache.csv`.
   inside the counties the lists cover (so a same-name place elsewhere in Croatia
   is rejected, not mis-mapped), and several query variants are tried per name.
   After the manual identification passes (Heller, Engel, Buturac and others),
-  1,823 of 1,862 authorities are located, making **12,664 of 12,799 entries
+  1,819 of 1,858 authorities are located, making **12,664 of 12,799 entries
   (98%) mappable** via `v_entries_authority`; all coordinates lie within the
   covered region. The remaining 117 authorities have no convincing
   identification; names Nominatim missed are listed in

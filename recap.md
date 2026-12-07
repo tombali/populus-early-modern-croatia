@@ -7,6 +7,33 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), eleventh session: second pass on "nothing decisive"
+
+### Done
+- Applied the second pass in `docs/hand_check.md` (user approved): Sušica to
+  Sveta Ana, the Đurđevac-list St Paul to Ferdinandovac (split, new place ID
+  4164), Hotova, Gatalovec, Donja Vrijeska, Koreničani, Dišnik, Pwnek;
+  Lyppycha and the deserted Dužica entries to yellow; sources added to the
+  popups of the confirmed ones.
+- Added D. Damjanović's article on St Anne's church (Hrčak) to the
+  bibliography, README and corpus (the corpus text is on this laptop only).
+- `web/evidence.py`: a reason starting "Only the area is known" now shows as
+  "Approximate position".
+
+### State at end of day
+- Map places 1,845: green 1039 / yellow 772 / red 34. 4,164 raw places; 1,819
+  of 1,858 authorities located. Validation passes; no place ID changed.
+
+### Open / next
+- Check the rest of the Đurđevac estate list (`Prykray`, `Zredysche`,
+  `Zenthgyergh`).
+- `Zlathyna` (Ivanić) is green although Heller marks it `?=`; `Poklechan` is
+  green although Heller gives only an area.
+- Still no source: `Bresnycze`, `Clwch`, `Dwgy Werh`, `Inferior Lwkawcz`,
+  `Korbawa`.
+
+---
+
 ## 2026-12-07 (Mon), tenth session: `Gorychan, Zbelye` and `Dobrowa Czerzka`
 
 ### Done

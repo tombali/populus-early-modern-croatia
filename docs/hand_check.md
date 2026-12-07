@@ -90,15 +90,49 @@ Found on the way, checked and applied the same day (new place ID 4163):
   Reading `Czerzka` as "of Cerje" is an inference; no source names this
   Dubrava. Moved to the area near Kravarsko, yellow.
 
-## Nothing decisive found
+## Second pass on the "nothing decisive" group, checked and applied 2026-12-07
 
-`Totusewyna` (Topolovac), `Bresnycze` (Breznica near Voćin), `Brezyna`,
-`Clwch`, `Domankwsowcz`, `Dwgy Werh`, `Dyakowch`, `Pwztha Dwsycza` and
-`Hergowicza` (Dužica), `Gradacz Jampnycza`, `Hothowo`, `Inferior Lwkawcz`,
-`Iwelowcz`, `Korbawa`, `Kozolowcz`, `Lyppycha`, `Lypsycza`, `Chezmycza Zenth
-Iwan`, `Poklechan`, `Prychrethye`, `Pwnek`, `Sidynna`, `Zenth Anna`,
-`Zenthmargith`, `Zenth Pal ad Zenth Gergwara`, `Zlathyna`, `Zotezka`,
-`Zwsycza`.
+### Moved
 
-`Dyakowch` now cites Peklić, who takes it to be Dijankovec; its neighbours are
+| Entry | Was | Now | Evidence |
+|---|---|---|---|
+| `Zwsycze`, `Zwsycza`, `Zwsycha`, `Zwzicha` (1507–1520, Đurđevac estate; 8 rows) | Đurđevac; Sveti Ivan Žabno area; Žunci | Sveta Ana by Đurđevac, yellow | Pavleš, Podravina, places Sušica on the stream by Sveta Ana, citing these lists |
+| `Zenth Pal ad Zenth Gergwara` and the other St Paul rows of the Đurđevac list (rows 1325, 3124, 100653, 100676, 5204) | Đurđevac; Pavlovac | Ferdinandovac, green | Heller (Crisiensis) cites the 1507–1520 forms under Ferdinandovac |
+| `Hothowo` 1507 and `Hothowa` 1513–1520 | Đurđevac; Begovača | Hotova stream west of Đurđevac, yellow | Heller: `?=` Hotova stream, belonging to Đurđevac |
+| `Zenth Anna` (1495) | Dijakovac | St Anne's church, Donja Vrijeska, yellow | Pauline monastery of St Anne by Dobra Kuća (Damjanović, Buturac); listed among the Dobra Kuća entries |
+| `Zenthmargith` (1507, 1517) | Međurača | Koreničani, yellow | Buturac no. 109: the St Margaret parish of Dobra Kuća was at today's Koreničani |
+| `Kozolowcz` (1507) | Veliki Grđevac | Gatalovec, green | 1535 and later: `Kozolocz` alias `Gathaloucz` (Heller; Veliki Grđevac monograph) |
+| `Brezyna` (1495, 1507, 1517) | Čaklovac | area near Dišnik, yellow | Neighbours only |
+| `Brezyna, Chakowcz` (1513) | Čaklovac | with `Chakowcz` near Pupelica, yellow | Neighbours only |
+| `Pwnek` (1507) | Đurđevac | same pin as `Pwnekowcz` | Heller cites both together ("area W–SW of Đurđevac") |
+
+### Changed to yellow, pin unchanged
+
+- `Lyppycha`, `Lypsycza`: green to yellow. Heller: area south-east of Čazma.
+- `Pwztha Dwsycza`, `Hergowicza, Pwzta Dwsa`: green to yellow. Heller: it
+  bordered Dužica.
+
+### Pin kept, source added to the popup
+
+`Totusewyna` ×4 (Heller, Zagrabiensis: Topolovac); `Gradacz Jampnycza` (Engel
+1ZB103); `Zotezka` (Engel 11VD7, Golec family, who hold our entry);
+`Domankwsowcz` and `Iwelowcz` (Heller: area of Grđevac); `Prychrethye` (Heller:
+area of Dijakovac); `Sidynna`, `Sydyna` (Heller: area of Domankuš/Rovišće);
+`Poklechan` (Heller, Varaždin: area south of Brezje Dravsko); `Zlathyna` in
+Varaždin county (Adamček: a vineyard hill of the Oštrc estate).
+
+### Still nothing
+
+`Bresnycze` (Buturac only says the Voćin–Virovitica area), `Clwch`, `Dwgy
+Werh`, `Inferior Lwkawcz`, `Korbawa`.
+
+### Noticed on the way, not checked
+
+- The rest of the Đurđevac estate list has other doubtful pins (`Prykray`,
+  `Zredysche`, `Zenthgyergh`).
+- `Zlathyna` of the Ivanić list is green at Moslavačka Slatina, but Heller marks
+  it `?=`.
+- `Pwnekowcz`: Heller's area is about 35 km from its neighbours in the lists.
+
+`Dyakowch` cites Peklić, who takes it to be Dijankovec; its neighbours are
 around Miletinec, so the popup calls this doubtful.

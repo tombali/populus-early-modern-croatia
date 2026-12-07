@@ -266,7 +266,6 @@ place_id,source_key,locator,attested_form,modern,level
 1140,palosfalvi,,Herbortya,Veliki Poganac,confirms
 1157,engel,Engel 13KÖ166,Horszova,Hrsovo,supports
 1160,engel,Engel 2KÖ132,Otnyaszentpál,Stari Pavljani,supports
-1162,heller_cris,Popisi 94,Zenthgyerghwara,in the area of Đurđevac,supports
 1163,engel,Engel 1KÖ11,Kapronca,Koprivnica,supports
 1163,heller_cris,Popisi 27,Kapruncza,Koprivnica,confirms
 3997,engel,Engel 76KÖ166,Hrastyán,Raščani,supports
@@ -681,7 +680,6 @@ place_id,source_key,locator,attested_form,modern,level
 2913,heller_zagr,Popisi 111,Senkowcz,Šenkovec,confirms
 2917,engel,Engel 7ZB23,Serjavinc,Žerjavinec,supports
 2916,heller_zagr,Popisi 18,Seryawynch,Žerjavinec,confirms
-2918,heller_cris,Popisi 127,Sidina,in the area of Rovišće,supports
 2921,heller_zagr,Popisi 18,Symonowcz,Šimunovec,confirms
 2994,engel,Engel 3ZB43,Žitomir,Žitomir,supports
 2991,heller_zagr,Popisi 188,Sythomeer,Žitomir,confirms
@@ -689,7 +687,6 @@ place_id,source_key,locator,attested_form,modern,level
 2931,heller_zagr,Popisi 18,Sosemberk,Sušobreg,confirms
 2944,engel,Engel 1VD25,Stepanovc,Štefanec,confirms
 3807,heller_cris,Popisi 24,Ztholnycoucz,in the area of Galovac,supports
-2963,heller_cris,Popisi 127,Sidina,in the area of Rovišće,supports
 2965,engel,Engel 5ZB88,Šiljakovina,Šiljakovina,supports
 2967,engel,Engel 5ZB88,Šiljakovina,Šiljakovina,supports
 2969,engel,Engel 1ZB38,Zelina,Zelina,confirms
@@ -789,7 +786,6 @@ place_id,source_key,locator,attested_form,modern,level
 3596,engel,Engel 1KÖ21,Szentbenedek,Babinac,supports
 3547,engel,Engel 1KÖ11,Kapronca,Koprivnica,supports
 3547,heller_cris,Popisi 27,Kapruncza,Koprivnica,confirms
-3590,heller_cris,Popisi 94,Zenthgyerghwara,in the area of Đurđevac,supports
 3593,engel,Engel 1VD11,Zajezda,Zajezda,supports
 3598,engel,Engel 1VD24,Szentbertalan,Bartolovec,supports
 3642,engel,Engel 3KÖ11,Szentpéter,Peteranec,supports
@@ -813,4 +809,3 @@ place_id,source_key,locator,attested_form,modern,level
 3800,heller_zagr,Popisi 179,Ztrelechko,Strelečko,supports
 3827,engel,Engel 10KÖ130,Szudovc,Sudovec,supports
 3826,engel,Engel 53KÖ166,Vinarc,Vinarec,confirms
-3838,heller_cris,Popisi 94,Zenthgyerghwara,in the area of Đurđevac,supports
