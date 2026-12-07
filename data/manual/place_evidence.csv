@@ -108,6 +108,7 @@ place_id,reason,sources,note_hash
 701,"Buturac: Gornji Dobovec is today's Tkalec, in the parish of Mali Raven (Popisi 26, 52, 57, 92, 121). Placed between Gornji and Donji Tkalec.",,0b846e5a1e
 704,"Virovitica itself (Wereucze / Werewcze, Engel's Verőce), the town of the Virovitica estate. In 1517 'Oppidum / Wreucze' is listed with Dobownyk and Werewcze.",,061928d716
 708,,,82ab8bc326
+716,"Only the area is known: its owner Andrew Henning also holds Kravarsko, listed just before it, and a 1500 charter puts Kravarsko and Cerje in Henning's Želin estate. Reading Czerzka as ""of Cerje"" is an inference.",antonic;popisi,6ff671f13a
 717,"Pavleš: a vanished village between Koprivnica and Koprivnički Bregi, near Peturkova gorica.",pavles_podravina,4e52068a60
 722,,,4224f9b526
 741,The editors of the tax lists give Iwanych here as Ivanić.,,9a610b00b3
@@ -141,6 +142,7 @@ place_id,reason,sources,note_hash
 979,Heller places it in the area south-south-west of Grđevac.,heller_cris,2fffa7631b
 980,"Pavleš (2009): Gorbonokfew lay south of Đurđevac on the Đurđevac estate; the entry's own 'ad Zenth Gergwara' means Đurđevac. Approximate, placed at Đurđevac.",,e097db2a61
 995,"Heller: 1574 Gorycza Maiori, 1806/08 Mala/Velika Goricza, today Velika Gorica.",,cc4f4359a7
+997,"This is Zbelava (Engel 9VD25 Zbelava, Zbeljo), listed as Zbelevo, Gorycza in 1507 and Zbelyo, Gorycza, Dolyancz in 1517; Swpanych, one of the 1543 owners, holds Zbelyo in 1553–1568.",engel;popisi,ca2badb2c6
 1001,"Heller: 1574 Gorycza Maiori, 1806/08 Mala/Velika Goricza, today Velika Gorica.",,cc4f4359a7
 1009,"The place index of the Popisi edition gives 'Gorycze (near Prodavić)', p. 28; Prodavić is Virje.",,ec5d0d7ee9
 1037,,,537c380e0c

@@ -430,6 +430,9 @@ and worked examples, then re-run `python pipeline/run_all.py`.
 - Stanko Andrić, "Slavonska srednjovjekovna parahidronimija", in *Oranica je
   rodila mene: zbornik Stipe Damjanovića*, ed. Milica Lukić & Mateo Žagar
   (Filozofski fakultet Osijek, 2019)
+- Nikolina Antonić, "Nacrt povijesnog i prostornog razvoja srednjovjekovnog
+  vlastelinstva Želin u 13. i 14. stoljeću", *Zbornik Odsjeka za povijesne
+  znanosti HAZU* 39 (2021), 23–70
 - Branko Begović (ed.), *Općina Veliki Grđevac: monografija* (Općina Veliki
   Grđevac, 2019)
 - Branko M. Begović Bego, *Pitomača kroz prošlost 1* (Pitomača, 2015)

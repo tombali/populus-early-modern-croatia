@@ -76,11 +76,19 @@ Found on the way, checked and applied the same day (new place ID 4163):
     the area near Koruška, yellow.
   - Nothing found supports Čvrstec for either set.
 
-## No source, but the neighbours point elsewhere
+## Neighbours pointed elsewhere, checked and applied 2026-12-07
 
-- `Dobrowa Czerzka` (1507): 44 km from its neighbours around Kravarsko.
-- `Gorychan, Zbelye` (1543): pinned at Goričan; the neighbours are around
-  Zbelava (24 km).
+- **`Gorychan, Zbelye`** (1543, 4 rows, at Goričan, 24 km off). It is Zbelava
+  (Engel 9VD25 Zbelava, Zbeljo). The same village is listed as `Zbelevo,
+  Gorycza` in 1507 and `Zbelyo, Gorycza, Dolyancz` in 1517, and `Swpanych`, one
+  of the 1543 owners, holds `Zbelyo` in 1553–1568. Goričan in Međimurje then
+  belonged to Zala county (Engel 1ZL213). Moved to Zbelava, green.
+- **`Dobrowa Czerzka`** (1507, 12 selišta, at Dobrova, 44 km off; the user's
+  pin). Its owner Andrew Henning also holds Kravarsko, and it is listed right
+  after it. A 1500 charter giving Henning's Želin estate includes Kravarsko and
+  Cerje (N. Antonić, *Zbornik Odsjeka za povijesne znanosti HAZU* 39, 2021).
+  Reading `Czerzka` as "of Cerje" is an inference; no source names this
+  Dubrava. Moved to the area near Kravarsko, yellow.
 
 ## Nothing decisive found
 

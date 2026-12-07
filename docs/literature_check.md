@@ -2,10 +2,10 @@
 
 Written by `tools/confirm_literature.py`; nothing here changes a pin or a colour.
 
-- Places searched: 862
+- Places searched: 860
 - With a confirming source: 355
 - With support only: 184
-- Nothing found: 323
+- Nothing found: 321
 
 ## Possible conflicts
 
@@ -54,15 +54,15 @@ Heller gives the same form, in a list year of ours, with another place. OCR of t
 | Podgradie | Blinja | Podgradie | Podgradje / Podgradje Bistričko | Zagr., Popisi 47 |
 | Sypak | Šipak | Sypak | Šipak Pfarre | Zagr., Popisi 156 |
 
-## Green places with nothing found (211)
+## Green places with nothing found (210)
 
 ### Križevci (125)
 
 Also Thothwssewyna = Topolovac; Also Totusewyna = Topolovac; Athak = Otok; Athak, Themerye = Otok; Athak,Tamerye, Kamarchya = Otok, Demerje; Banthusovcz = Bolč; Bedowcz = Klokočevac; Bela = Bijela; Belcheucz = Grabrić; Belcz = Bolč; Belkowcz = Grabrić; Belowarcz = Bjelovar; Bolch = Bolč; Bothcafeld = Mikleuška; Bothynowcz = Botinovec; Bresnycze = Breznica; Brestoycha = Kobasičari; Bukovcz = Zvonik; Bykalla = Korenovo; Bykchelethincz = Hampovica; Bynowcz = Čepelovac; Chernareka = Hercegovac; Cherztwecz Zenth Pether = Sveti Petar Čvrstec; Chwdowcz, Wynarcz = Sudovec i Vinarec; Chwthenya = Kutina; Clwch = Lipovac Lonjski; Copathowcz = Gornja Kovačica; Coznethyno = Mučna; Coztanowcz = Kostanjevac; Crisium-civitas inferior = Križevci (inf.); Crisium-civitas superior = Križevci (sup.); Czekno = Bršljanica; Deche = Dišnik; Declyna = Diklenica; Dercowcz = Dereza Čazmanska; Derkowcz = Dereza Čazmanska; Dimikowcz = Gradec; Dobrokychya = Dobra Kuća; Drasowch = Dijakovac; Dwgy Werh = Dugi vrh; Felse Chezmyche = Botinac; Felsew Gerzencze = Gračenica; Felsew Totusewyna = Topolovac; Fodrowcz = Fodorovec; Fwka = Fuka; Fynchewcz = Finčevec; Globochecz = Lipovčani; Graberiancz = Dulepska; Gradysche = Bršljanica; Gramchoucz = Stare Plavnice; Grekzynchk = Mučna; Gywgancz = Kaniška Iva; Halehosowcz = Pavlin Kloštar; Haznarcz - Turkoucz = Sudovec; Herzowa = Hrsovo; Hom = Hum; Horeowcz = Gračenica; Iwancz = Ivanec; Jelakowcz, Zablatya = Đelekovec, Zabletje; Jemryhoucz, Othok = Imbriovec, Otok; Jemryhowcz = Imbriovec; Kapolna, Bednye = Kapela; Kernyn = Botinac; Klenocz = Klenovec; Kochycze = Konščani; Koledyncz, Kwzmyncz, Jelekowcz = Koledinec, Kuzminec, Đeelekovec; Komosowcz = Komuševac; Kopynno = Haganj; Kozak = Čemernica Lonjska; Koztanyoucz, Rauen = Kostanjevec, Raven; Kozthanyowcz = Kostanjevec; Krenyn = Botinac; Lathkowyna = Bršljanica; Lazecz = Čemernica Lonjska; Lazen = Stare Plavnice; Loka = Luka; Lyplan = Bolč; Lyppycha = Čazma; Lypsycza = Čazma; Lypyncz = Lipovo Brdo; Manchewcz = Mučna; Marthynowcz = Martinac Trojstveni; Mislenincz = Remetinec Križevački; Monchewcz = Galovac; Mosyna = Pupelica; Mykusewcz = Miklouš; Nethech = Ferdinandovac; Nofkowcz = Novaki; Nowak = Novaki; Obed = Obedišće; Orehowcz Zent Peter = Orehovec Sveti Petar; Otthok, Jemryhowcz = Otok, Imbriovec; Ozwgo = Osuđevo; Pathak = Potok; Paulowcz = Paruževac; Podbresye = Čepelovac; Polye = Polje (kod Križa); Praznycha = Praščevac; Rassa = Rača; Rawen = Raven; Rawen, Kozthanyowez = Raven; Sanctus Dominicus = Domankuš; Satran = Bršljanica; Swystowcz = Klokočevac; Terbennye = Turbina kod Slatine; Thorchecz = Tomašica; Thothwsewyna = Topolovac; Twlowa = Pavlin; Vidincz = Čemernica Lonjska; Werbowcz = Vrbovo; Woynowcz = Vojnovec; Wyhel = Novo Mjesto; Wzmowcz = Kusanovec; Yeresyn = Herešin; Zalathnok = Slatina; Zenth Adrian = Oderjan; Zenth Marthon = Sv. Martin; Zenthgerg = Sv. Đurđ; Zenthkyral = Hercegovac; Zenthlelek = Duhovi; Zenthlelek cum pertinentiis = Duhovi; Zenthmargith = Međurača; Zenthmyhal = Tomašica; Ztreza = Streza; Zyskan = Sišćani
 
-### Varaždin (31)
+### Varaždin (30)
 
-Bela = Bela; Bela, Threm = Bela; Berethyncz = Beretinec; Chazarwara = Cesargrad; Czyglenycza = Ciglenica; Fodorowczy = Fodorovec; Gorychan - Zbelye = Goričan; Gorycza sive Pregrada = Goričanovec; Kozthel = Kostel; Krysancz = Križanec; Krysowlyan = Križovljan; Marthyncz = Martinec (orehovički); Marygolthowcz = Marigutić; Nagh Thabor = Veliki Tabor; Ostercz = Oštrc; Pohakowcz, Czyglenycze = Ciglenica; Poklechan = Poklečan; Prepwstowcz = Prepuštovec; Pwhakowcz, Czyglenycza = Ciglenica (zagorska); Rathkowcz, Germchar = Ratkovec, Grančar; Rathkowcz, Kolarowcz = Ratkovec; Scherbyncz = Šćerbinec, Ratkovec; Tharnowcz, Berethyncz = Trnovec, Beretinec; Thernowcz = Trnovec; Thrakostyan = Trakošćan; Tracostyan = Trakošćan; Wychazela = Viča Sela; Wynno = Vino; Zamlacha = Zamlača; Zenth Kelemen = Kalnik; Zotezka = Sutinske Toplice
+Bela = Bela; Bela, Threm = Bela; Berethyncz = Beretinec; Chazarwara = Cesargrad; Czyglenycza = Ciglenica; Fodorowczy = Fodorovec; Gorycza sive Pregrada = Goričanovec; Kozthel = Kostel; Krysancz = Križanec; Krysowlyan = Križovljan; Marthyncz = Martinec (orehovički); Marygolthowcz = Marigutić; Nagh Thabor = Veliki Tabor; Ostercz = Oštrc; Pohakowcz, Czyglenycze = Ciglenica; Poklechan = Poklečan; Prepwstowcz = Prepuštovec; Pwhakowcz, Czyglenycza = Ciglenica (zagorska); Rathkowcz, Germchar = Ratkovec, Grančar; Rathkowcz, Kolarowcz = Ratkovec; Scherbyncz = Šćerbinec, Ratkovec; Tharnowcz, Berethyncz = Trnovec, Beretinec; Thernowcz = Trnovec; Thrakostyan = Trakošćan; Tracostyan = Trakošćan; Wychazela = Viča Sela; Wynno = Vino; Zamlacha = Zamlača; Zenth Kelemen = Kalnik; Zotezka = Sutinske Toplice
 
 ### Virovitica (1)
 

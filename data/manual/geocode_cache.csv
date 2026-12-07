@@ -1585,3 +1585,4 @@ county,query,lat,lon,display_name,source
 1,Jalsowcz (okolica Botinovec),46.2063162,16.7707449,"FUZZY - area only: Pavleš (Podravina monograph) places Jalšovec near Koprivnički Ivanec, probably along the stream from Botinovec to the Vratnec",manual
 1,Jalsowcz (okolica Koruška),46.0197899,16.5309211,"FUZZY - area only: the small nobles' Jalsowcz, listed with Koruška, Glogovnica, Repinec and Križevci; no source identifies it",manual
 1,Beludowyna (okolica Velike Sesvete),46.0524417,16.6726777,"FUZZY - area only: 1533, listed with Garazdyncz, Wragowcz and Myndzenth; neither the Đurđevac village district nor the Belwdowyna by Čaglić",manual
+4,Dobrowa Czerzka (okolica Kravarsko),45.5864987,16.0471926,"FUZZY - area only: 1507, Andrew Henning's, listed right after his Kravarsko; a 1500 charter puts Kravarsko and Cerje in his Želin estate (Antonić)",manual

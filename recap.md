@@ -7,6 +7,24 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), tenth session: `Gorychan, Zbelye` and `Dobrowa Czerzka`
+
+### Done
+- Applied (user approved, including the user's Dobrova pin):
+  `Gorychan, Zbelye` to Zbelava (green); `Dobrowa Czerzka` to the Kravarsko
+  area (yellow). Added N. Antonić's Želin article (already in the corpus) to
+  the bibliography and README.
+
+### State at end of day
+- Map places 1,849: green 1044 / yellow 771 / red 34. Validation passes. No
+  place ID changed.
+
+### Open / next
+- Only the "nothing decisive" places in `docs/hand_check.md` remain from the
+  hand-placed check.
+
+---
+
 ## 2026-12-07 (Mon), ninth session: `Beludowyna` and `Jalsowcz`
 
 ### Done
