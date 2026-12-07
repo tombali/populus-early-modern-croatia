@@ -353,3 +353,95 @@ The checked pins now carry their evidence in `data/manual/place_evidence.csv`
 "transcribed dataset" note any more. Prigorje, Šipak and Klenovec say that no
 gazetteer identification was found. Each row is tied to the pin's current note,
 so it drops out if the pin changes.
+
+## Full pass over the "Matched on the modern name" places (2026-12-07)
+
+All 233 places still carrying that note were read against Engel, the Heller
+text, the tax-list book and its place index, and the rest of the corpus. None
+carries the note now. Every pin has a reason in `place_evidence.csv`.
+
+- Confirmed where it was: 68.
+- Moved to an identified village: 13; joined to an entry already on
+  the map: 15.
+- Only the area known (yellow, approximate pin): 135.
+- Left as it was: 2 (Prasnycza, see below).
+- 59 places went from green to yellow; 25 from yellow to green.
+
+Limits of this pass:
+- Heller was read from the text layer; the page images were not opened.
+- The web was searched only for the unresolved names with the most entries
+  (Bedowcz, Haznarcz, Kordwssowcz, Scherbyncz, Persynowcz, Banthusowcz,
+  Belchewcz, Derkowcz). It identified none of them.
+- A yellow pin whose reason says no source identifies the name rests on list
+  neighbours alone, and those neighbours are themselves not all certain.
+
+`Prasnycza` (2574, 2577) was first left at Zdenčac and then moved (user) to a
+yellow pin by Trema, together with `Praznycha` (2582): Pavleš (Čvrstec article)
+shows the Prašnica estate bordering Osuđevo, where the list neighbours are.
+Heller's "area of Zdenčac" is about 40 km away.
+
+Moved more than 3 km, or moved or joined on a source:
+
+| pid | Entry | Was | Now | km | Evidence |
+|---|---|---|---|---|---|
+| 2773 | Rogaryewcz | Babinac | Rogaryewcz (okolica Zvekovca) | 20 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2527 | Pokorenowcz | Bijela | Pokorenowcz (okolica rijeke Bijele) | 17 | The tax-list book's index places it by Bijela, and it is listed with the villages along the Bijela stream. |
+| 1768 | Leschan | Bijela | Lještani | 24 | Engel (3KÖ120) identifies Lestany as Lještani, held by the abbot of Bijela; the entry is listed with Čovac and Badljevina. |
+| 231 | Blacha | Bjelovar | Blaca (okolica Koprivnice) | 27 | Pavleš places Blaca on the Temerje estate, between Koprivnica and Bregi. |
+| 107 | Banthusovcz | Bolč | Banthusowcz (okolica Gradeca) | 9 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 154 | Belcz | Bolč | Belchewcz (okolica Grabrića) | 13 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 1767 | Leschakowcz | Bolč | Leschakowcz (okolica Kreštelovca) | 45 | The 1495 entries are listed around Kreštelovac, and the book's index keeps them apart from the Lesthakowcz by Gradec. |
+| 1451 | Kernyn, Mathwsalowcz | Botinac | Botinac | 0 | The same Kernyn as the other entries here: Engel (6KÖ107) points to Stara Gradina, Heller towards Kladare. |
+| 1636 | Krenyn, Mathowcz | Botinac | Botinac | 0 | The same Krenyn as the other entries here: Engel (6KÖ107) points to Stara Gradina, Heller towards Kladare. |
+| 422 | Bwyanowcz | Botinovec | Bwyanowcz (okolica Bujavice) | 89 | The 1495 entry is listed with Čaglić and Blagaj; Engel (1KÖ65) records Bujavica there. |
+| 2397 | Paulosancz, Bresowcz | Breza | Pawlochancz, Brezowcz (okolica Korenovo) | 7 | Listed among the Korenovo villages, with Pawlochancz; the tax-list book's index joins the two spellings. |
+| 364 | Brezthowcz, Dechyna | Brezovec | Brezovac (kod Bjelovara) | 44 | Heller (Križevci volume) cites these entries under Brezovac by Bjelovar; they are listed with the Bjelovar villages. |
+| 3322 | Wragoucz | Bršljanica | Wragowcz (okolica Grđevca) | 16 | Listed with Grđevac and Pavlovac. Pálosfalvi records the Ördög family of Vragovc but does not place it. |
+| 2824 | Sabnycza,Bablyak, Czyrquena | Cirkvena | Sveti Ivan Žabno | 4 | Sabnycza is Sveti Ivan Žabno (Pálosfalvi; Engel records Žavnica). |
+| 688 | Dercowcz | Dereza Čazmanska | Derkowcz (okolica Ivanske) | 16 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 3721 | Zolnya | Domankuš | Zolnya (okolica Slanja) | 26 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2496 | Podgorya-ad Zenthlelek | Duhovi | Podgorya (okolica Garića) | 14 | The 1517 entries are listed with Grbavac, Hercegovac and Garešnica. The book's index puts a Podgorya by Gorbonok; which is meant is not settled. |
+| 1022 | Graberiancz | Dulepska | Greberanec | 21 | Engel (68KÖ166) identifies Graberjanc as Greberanec by Dijankovec. |
+| 4224 | Monchowcz (Rouischa) | None | Monchowcz (okolica Rovišća) | 13 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 1558 | Korythno, Bolch | Gradec | Koritna | 6 | Engel (36KÖ43) and Heller identify Korythno as Koritno in the Dubrava district. |
+| 1156 | Horeowcz | Gračenica | Orehovcz (okolica Kutina) | 11 | The tax-list book's index places this Orehovcz by Kutina. |
+| 871 | Felsew Gerzencze | Gračenica | Mikleuška (kod Kutine) | 9 | Engel (2KÖ124) identifies Upper Gerzence as Mikleuška, held by Erdődy. |
+| 4223 | Adamowcz (Zdencz) | Adamovec | Adamowcz (okolica Zdenaca) | 49 | The tax-list book's index places this Adamowcz by Zdenci. |
+| 1497 | Kolaryewcz | Haganj | Kolaryewcz (okolica Bolča) | 7 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 125 | Bedkowcz | Klokočevac | Bedowcz (okolica Svetog Ivana Žabnog) | 12 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2936 | Spanicz | Klokočevac | Spanicz (okolica Svetog Ivana Žabnog) | 12 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2958 | Swystowcz | Klokočevac | Swystowcz (okolica Rovišća) | 5 | Heller (Križevci volume) puts it around Domankuš and Rovišće. |
+| 351 | Brestoycha | Kobasičari | Brezthowycza (okolica Čvrsteca) | 14 | Heller (Križevci volume) suggests the Brezine wood west of Kobasičari; it is listed with Čvrstec. |
+| 1494 | Kochycze | Konščani | Kochycze (okolica Međurače) | 30 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 3229 | Werh, Zerdahel | Korenovo | Gudovac | 3 | Gudovac was also called Werh (Heller, citing 1458). |
+| 3352 | Wuzmoucz | Kusanovec | Wzmowcz (okolica Čemernice) | 10 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 972 | Globochecz, Polyana | Lipovčani | Globočec (okolica Gornje Reke) | 27 | Listed with the Gornja Reka villages, far from Lipovčani. |
+| 585 | Chyglana | Mala Ciglena | Cyglena (okolica Dulepske) | 46 | Heller (Križevci volume) puts it around Dulepska and Lubena. |
+| 1946 | Marthynowcz | Martinac Trojstveni | Marthynowcz (okolica Rovišća) | 16 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 1070 | Gregsynch | Mučna | Grexincz (okolica Koprivničkog Ivanca) | 16 | Pavleš places the Grexyncz estate in the area of Ivanec, north of Koprivnica. |
+| 2724 | Raznethyne | Mučna | Raznethyno (okolica Starigrada) | 10 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2184 | Nofkowcz | Novaki | Nofkowcz (okolica Bolča) | 5 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2926 | Sokowcz | Paruževac | Sokowcz (okolica Gradeca) | 5 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2259 | Olywercz, Kothnak | Pavlin Kloštar | Oliverec | 14 | The tax-list book's index and Pavleš record the same Olywercz. |
+| 2647 | Pylethyncz | Pavlin Kloštar | Pylethyncz (okolica Velikih Sesveta) | 12 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 916 | Foryanowcz | Prašćevac | Foryanowcz (okolica Zvekovca) | 12 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2582 | Praznycha | Praščevac | Praznycha (okolica Treme) | 9 | Pavleš shows that the Prašnica estate bordered Osuđevo, and puts it by Trema. |
+| 2000 | Meglech | Pupelica | Maglenca | 9 | Engel (4KÖ18) identifies Meglec as Maglenča. |
+| 1907 | Magerlak | Remetinec | Madžarevo | 33 | Engel (2KÖ31) identifies Magyarlak as Madžarevo; the entries are listed with Grana and Čanjevo. |
+| 1049 | Gramchoucz | Stare Plavnice | Hromchowcz (okolica Čazme) | 21 | Listed with the Čazma villages, far from Stare Plavnice. No source identifies the name. |
+| 1740 | Lazen | Stare Plavnice | Lazen (okolica Narte) | 10 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 578 | Chwdowcz | Sudovec i Vinarec | Chwdowcz (okolica Međurače) | 51 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 1405 | Kamarya | Čaire | Mala Trnovitica | 20 | Engel (1KÖ157) identifies Kamarja as Mala Trnovitica; the entries are listed with the Trnovitica villages. |
+| 159 | Belesowcz | Čepelovac | Belosowcz (okolica Kloštra Podravskog) | 7 | Engel (1KÖ17) identifies Belosovc with Kloštar Podravski, but the lists enter it separately from the town; Heller gives only the area. |
+| 179 | Belwsowcz | Čepelovac | Beloševec (okolica Koprivnice) | 20 | These entries are listed with Temerje; Pavleš places a Beloševec on the Temerje estate. |
+| 2373 | Palata | Čvrstec | Palotha (okolica Osijeka Vojakovačkog) | 17 | Pavleš puts the parish of Palotha by the village of Osijek; Engel (2KÖ29) suggests the same. |
+| 3593 | Zenth Wyd, Zayezda | Zajezda | Vidovec (Varaždin) | 16 | The tax-list book's index joins Zenth Wyd with Vidovec; the entries are listed with the Vidovec villages. |
+| 788 | Dwbowecz | Dubovac | Dubovec (kod Gornje Stubice) | 70 | Heller (Zagreb volume) cites this entry under Dubovec, in the Stubica district. |
+| 955 | Gerecz | Gradec (Zagreb) | Gerecz (okolica Adamovca) | 18 | The holder is a Parys, the family of Adamovec. The pin rests on its neighbours in the lists; no source identifies the name. |
+| 1977 | Maryncz | Jakuševec | Maryncz (okolica Velike Gorice) | 7 | Krmpotić records a vanished Marinci in Turopolje. The pin rests on its neighbours in the lists; no source identifies the name. |
+| 2422 | Persynowcz | Kobilić | Persynowcz (okolica Bukovčaka) | 10 | Krmpotić records a vanished Peršinovec in Turopolje. The pin rests on its neighbours in the lists; no source identifies the name. |
+| 3141 | Vicus Latinorum | Laška ulica (Zagreb) | Vlaška ulica (Zagreb) | 5 | Engel (1ZB17) identifies the Latin street as Zagreb's Laška, now Vlaška, ulica. |
+| 71 | Area Capitulari-vicus | Laška ulica (Zagreb) | Area capitularis (Zagreb, Kaptol) | 6 | The entry is the chapter's own ground in Zagreb. |
+| 3042 | Thernowcz | Markuševačka Trnava | Thernowcz (okolica Donje Lomnice) | 19 | The pin rests on its neighbours in the lists; no source identifies the name. |
+| 3797 | Zthrebynzky Werh | Pokupsko | Jaztrebynzkywerh (okolica Pokupsko) | 0 | Listed with the other hill districts by Pokupsko. |
+| 1913 | Malchewcz | Remete | Malchewcz (okolica Zeline) | 22 | The pin rests on its neighbours in the lists; no source identifies the name. |

@@ -7,6 +7,29 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), twenty-second session: "Matched on the modern name"
+
+### Done
+- Full pass over the 233 places with that note (user): 68 confirmed,
+  13 moved, 15 joined, 135 area only (yellow),
+  2 left. 59 went green to yellow, 25 yellow to green. Table
+  and limits in `docs/name_match_recheck.md`.
+- Three names split (`place_splits.csv`): new place IDs 4223-4225.
+- Added Krmpotić to `data/manual/bibliography.csv`.
+- Prasnycza moved from Zdenčac to a yellow area by Trema (user), with
+  Praznycha; Pavleš against Heller.
+- Committed and pushed at the end of the session.
+
+### State at end of day
+- Map places 1,831: green 968 / yellow 829 / red 34 (fewer places because
+  variants of one name now share a pin). 4,225 raw places; 1,805 of 1,844
+  authorities located. Validation passes; no existing place ID changed.
+
+### Open / next
+- Heller page images not checked for this pass.
+- 8 "hand" and 5 "doubt" notes; source row 10248 dated 1675 (probably 1576);
+  line endings in `tools/resolve.py`.
+
 ## 2026-12-07 (Mon), twenty-first session: "transcribed dataset" pins
 
 ### Done

@@ -1733,3 +1733,122 @@ county,query,lat,lon,display_name,source
 4,Pusta Dužica (okolica Dužice),45.5381000,16.2365000,FUZZY - area only: listed with Sisak and Žažina,manual
 4,Zenthmyklos (okolica Poljanice Bistranske),45.9015000,15.8763000,"FUZZY - area only: listed with Brdovec, Bistra and Merenje",manual
 2,Karpowcz (okolica Zajezde),46.1700000,16.2200000,FUZZY - area only: listed with Zajezda and Bela,manual
+1,Rogaryewcz (okolica Zvekovca),45.8500000,16.5000000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Jakwpowcz (okolica Bijele),45.5627565,17.2903219,FUZZY - area only: The tax-list book's index places this Jakwpowcz by Bijela.,manual
+1,Pokorenowcz (okolica rijeke Bijele),45.4300000,17.1800000,"FUZZY - area only: The tax-list book's index places it by Bijela, and it is listed with the villages along the Bijela stream.",manual
+1,Woznekowcz (zapadno od Bjelovara),45.9060000,16.8000000,FUZZY - area only: Heller (Križevci volume) puts it west of Bjelovar.,manual
+1,Mathwssowcz (zapadno od Bjelovara),45.9120000,16.7900000,FUZZY - area only: Heller (Križevci volume) puts it west of Bjelovar.,manual
+1,Blaca (okolica Koprivnice),46.1450000,16.8600000,"FUZZY - area only: Pavleš places Blaca on the Temerje estate, between Koprivnica and Bregi.",manual
+1,Banthusowcz (okolica Gradeca),45.8700000,16.5700000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Belchewcz (okolica Grabrića),45.9010000,16.5060000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Leschakowcz (okolica Kreštelovca),45.5770000,17.0520000,"FUZZY - area only: The 1495 entries are listed around Kreštelovac, and the book's index keeps them apart from the Lesthakowcz by Gradec.",manual
+1,Lesthakowcz (okolica Bolča),45.8910000,16.6760000,FUZZY - area only: Heller (Križevci volume) puts it around Bolč and Gradec.,manual
+1,Lyplyan (okolica Bolča),45.8908489,16.6763101,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Felse Chezmyche (okolica Botinca),45.9996711,16.8612684,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Bwyanowcz (okolica Bujavice),45.4280000,17.0250000,FUZZY - area only: The 1495 entry is listed with Čaglić and Blagaj; Engel (1KÖ65) records Bujavica there.,manual
+1,Brezovac (kod Bjelovara),45.8697605,16.8365017,Heller (Križevci volume) cites these entries under Brezovac by Bjelovar; they are listed with the Bjelovar villages.,manual
+1,Wragowcz (okolica Grđevca),45.6200000,17.0500000,FUZZY - area only: Listed with Grđevac and Pavlovac. Pálosfalvi records the Ördög family of Vragovc but does not place it.,manual
+1,Popwd (okolica Bršljanice),45.5827915,16.8519325,FUZZY - area only: Heller (Križevci volume) gives only the area of Bršljanica.,manual
+1,Satran (okolica Bršljanice),45.5827915,16.8519325,FUZZY - area only: Heller and Engel (7KÖ50) give only the area of Bršljanica.,manual
+1,Derkowcz (okolica Ivanske),45.7900000,16.8000000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Declyna (okolica Bjelovara),45.9400000,16.8600000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Andraswelgh (okolica Dišnika),45.6076839,16.8758897,FUZZY - area only: Heller (Križevci volume) suggests the area of Dišnik.,manual
+1,Zolnya (okolica Slanja),46.2000000,16.6200000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Dombrensi (okolica Dubrave),45.8423033,16.5349328,"FUZZY - area only: The entry names nobles of the Dubrava district, not a village.",manual
+1,Podgorya (okolica Garića),45.6400000,16.9500000,"FUZZY - area only: The 1517 entries are listed with Grbavac, Hercegovac and Garešnica. The book's index puts a Podgorya by Gorbonok; which is meant is not settled.",manual
+1,Greberanec,46.0414269,16.5086265,Engel (68KÖ166) identifies Graberjanc as Greberanec by Dijankovec.,manual
+1,Herbolthowcz (okolica Fuke),45.8863448,16.5287441,FUZZY - area only: Heller (Križevci volume) puts it around Fuka and Haganj.,manual
+1,Jelkowcz (okolica Galovca),45.8439994,16.8524578,FUZZY - area only: Heller (Križevci volume) puts it around Galovac and Ivanska.,manual
+1,Ztholnykowcz (okolica Galovca),45.8439994,16.8524578,FUZZY - area only: Heller (Križevci volume) puts it around Galovac.,manual
+1,Monchowcz (okolica Galovca),45.8440000,16.8520000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Monchowcz (okolica Rovišća),45.9500000,16.7300000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Kopachowcz (okolica Gornje Kovačice),45.7710030,17.1093385,FUZZY - area only: Heller (Križevci volume) places it at Gornja Kovačica only with a question mark.,manual
+1,Zenthandras (okolica Grabovnice),45.7471599,16.6470799,FUZZY - area only: Heller (Križevci volume) gives only the area of Grabovnica.,manual
+1,Koritna,45.8649029,16.4996386,Engel (36KÖ43) and Heller identify Korythno as Koritno in the Dubrava district.,manual
+1,Dimitrowcz (okolica Gradeca),45.9229065,16.4895691,FUZZY - area only: Heller (Križevci volume) puts it around Gradec and Koritno.,manual
+1,Mikleuška (kod Kutine),45.5772037,16.7267116,"Engel (2KÖ124) identifies Upper Gerzence as Mikleuška, held by Erdődy.",manual
+1,Adamowcz (okolica Svetog Ivana Žabnog),45.9350000,16.6100000,FUZZY - area only: The tax-list book's index places this Adamowcz by Križevci.,manual
+1,Adamowcz (okolica Zdenaca),45.6600000,17.1000000,FUZZY - area only: The tax-list book's index places this Adamowcz by Zdenci.,manual
+1,Kolaryewcz (okolica Bolča),45.8910000,16.6600000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Kopino (okolica Svetog Ivana Žabnog),45.9400000,16.6000000,FUZZY - area only: Heller puts it around Haganj and Žabno; Pálosfalvi names Kopinno together with Sveti Ivan Žabno.,manual
+1,Byczkelethyncz (okolica Hampovice),46.0156843,16.9540763,"FUZZY - area only: Heller (Križevci volume) gives only the area of Hampovica; the name adds ""by Koprivnica"".",manual
+1,Wrathysyncz (okolica Hercegovca),45.6553617,17.0090772,FUZZY - area only: Heller (Križevci volume) puts it around Hercegovac and Zdenci.,manual
+1,Zenthkyral (okolica Hercegovca),45.6553617,17.0090772,"FUZZY - area only: The sources disagree: Heller puts it at Hercegovac, Engel (1KÖ154) at Klokočevac on the Ilova, Buturac by Grubišno Polje.",manual
+1,Chernareka (okolica Hercegovca),45.6553617,17.0090772,"FUZZY - area only: The sources disagree: Heller puts it at Hercegovac, Engel (1KÖ154) at Klokočevac on the Ilova.",manual
+1,Gywgancz (okolica Kaniške Ive),45.5289318,16.9230556,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Bedowcz (okolica Svetog Ivana Žabnog),45.9500000,16.6400000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Spanicz (okolica Svetog Ivana Žabnog),45.9620000,16.6450000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Swystowcz (okolica Rovišća),45.9600000,16.7600000,FUZZY - area only: Heller (Križevci volume) puts it around Domankuš and Rovišće.,manual
+1,Lwchan (okolica Komuševca),45.7908706,16.6240677,FUZZY - area only: Heller (Križevci volume) puts it around Komuševac and Svinjarec.,manual
+1,Kochycze (okolica Međurače),45.8000000,16.8900000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Mogovina (okolica Koprivnice),46.1672461,16.8102183,"FUZZY - area only: Heller and Petrić put Mogovina near Koprivnica, without a site.",manual
+1,Aladarowcz (okolica Korenova),45.8585850,16.8114639,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Pawlowcz (okolica Korenova),45.8585850,16.8114639,FUZZY - area only: Heller (Križevci volume) offers Paljevine only with a question mark.,manual
+1,Zerdahel (okolica Korenova),45.8585850,16.8114639,FUZZY - area only: The tax-list book's index places this Zerdahel by Miletinec.,manual
+1,Drasewcz (okolica Korenova),45.8585850,16.8114639,FUZZY - area only: Heller (Križevci volume) puts it around Korenovo and Sredice.,manual
+1,Lywpkowcz (okolica Korenova),45.8585850,16.8114639,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Wzmowcz (okolica Čemernice),45.7500000,16.4400000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Neznan (okolica Maglenče),45.9211719,16.9320077,FUZZY - area only: Heller (Križevci volume) gives only the area of Maglenča.,manual
+1,Paschyncz (okolica Maglenče),45.9211719,16.9320077,"FUZZY - area only: Engel (9KÖ169) places it between Knežanci and Neznan, with a question mark.",manual
+1,Knesancz (okolica Maglenče),45.9210000,16.9320000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Moravcz (okolica Martinca),45.9490000,16.9160000,FUZZY - area only: Heller (Križevci volume) puts it around Martinac and Pavlin Kloštar.,manual
+1,Marthynowcz (okolica Rovišća),45.9900000,16.7200000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Grexincz (okolica Koprivničkog Ivanca),46.2000000,16.8100000,"FUZZY - area only: Pavleš places the Grexyncz estate in the area of Ivanec, north of Koprivnica.",manual
+1,Raznethyno (okolica Starigrada),46.1400000,16.8100000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Nofkowcz (okolica Bolča),45.8700000,16.6200000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Gregoryancz (okolica Novigrada Podravskog),46.0757469,16.9497812,FUZZY - area only: Pavleš records two villages called Gregorjanec on the Đurđevac estate. The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Zdenchan (okolica Novigrada Podravskog),46.0757469,16.9497812,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Zerchewcz (okolica Općevca),45.7280399,16.5571761,FUZZY - area only: Heller (Križevci volume) puts it around Čemernica and Općevac.,manual
+1,Knesecz (okolica Zvekovca),45.8300000,16.5000000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Sokowcz (okolica Gradeca),45.8700000,16.5400000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Halehosowcz (okolica Pavlin Kloštra),46.0073012,16.8288694,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Hedrihowcz (okolica Pavlin Kloštra),46.0073012,16.8288694,FUZZY - area only: Heller (Križevci volume) gives only the area of Pavlin Kloštar.,manual
+1,Pylethyncz (okolica Velikih Sesveta),46.0400000,16.6800000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Foryanowcz (okolica Zvekovca),45.8300000,16.5600000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Praznycha (okolica Treme),45.9949000,16.6133000,"FUZZY - area only: Pavleš shows that the Prašnica estate bordered Osuđevo, and puts it by Trema.",manual
+1,Pryzthawcz (okolica Ravna),45.9888598,16.4849942,FUZZY - area only: Heller (Križevci volume) gives only the area of Raven.,manual
+1,Myslenyncz (okolica Remetinca),45.9239375,16.5385563,FUZZY - area only: Heller (Križevci volume) only notes that it is listed with Remetinec.,manual
+1,Alexandrocz (okolica Repinca),45.9496503,16.5053178,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Provincia episcopi (okolica Stare Kapele),45.8909545,16.6063210,"FUZZY - area only: The entry is the bishop's district, not a village.",manual
+1,Hromchowcz (okolica Čazme),45.7550000,16.6300000,"FUZZY - area only: Listed with the Čazma villages, far from Stare Plavnice. No source identifies the name.",manual
+1,Lazen (okolica Narte),45.8050000,16.8000000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Haznarcz (okolica Visokog),46.1000000,16.3400000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Chwdowcz (okolica Međurače),45.8100000,16.8700000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Themennycze (okolica Hercegovca),45.6500000,17.0100000,"FUZZY - area only: Listed with Hercegovac and Palešnik. Engel (6KÖ57) puts a Temennica held by the Pán family further east, so this is not settled.",manual
+1,Thorchecz (okolica Tomašice),45.6432165,17.0173219,"FUZZY - area only: Heller identifies it as Tomašica, Engel (2KÖ115) as Malo Vukovje.",manual
+1,Bukovcz (okolica Zvonika),45.8983710,16.6365112,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Mala Trnovitica,45.7108476,16.9342933,Engel (1KÖ157) identifies Kamarja as Mala Trnovitica; the entries are listed with the Trnovitica villages.,manual
+1,Kozak (okolica Čemernice),45.7658591,16.4168812,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Lazecz (okolica Čemernice),45.7658591,16.4168812,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Wydyncz (okolica Čemernice),45.7658591,16.4168812,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Belosowcz (okolica Kloštra Podravskog),45.9800000,17.1300000,"FUZZY - area only: Engel (1KÖ17) identifies Belosovc with Kloštar Podravski, but the lists enter it separately from the town; Heller gives only the area.",manual
+1,Beloševec (okolica Koprivnice),46.1400000,16.8800000,FUZZY - area only: These entries are listed with Temerje; Pavleš places a Beloševec on the Temerje estate.,manual
+1,Podbrežje (okolica Čepelovca),45.9949728,17.0425162,FUZZY - area only: Heller gives only the area; Engel (5KÖ17) offers Budančevica with a question mark.,manual
+1,Palotha (okolica Osijeka Vojakovačkog),46.1270000,16.5390000,FUZZY - area only: Pavleš puts the parish of Palotha by the village of Osijek; Engel (2KÖ29) suggests the same.,manual
+1,Breschyna (okolica Čvrsteca),46.0044639,16.6638832,FUZZY - area only: Pavleš notes that it is listed with the villages around Čvrstec. The pin rests on its neighbours in the lists; no source identifies the name.,manual
+1,Kelemynoch (okolica Čvrsteca),46.0044639,16.6638832,FUZZY - area only: Pavleš notes that it is listed with the villages around Čvrstec. The pin rests on its neighbours in the lists; no source identifies the name.,manual
+2,Kochycze (okolica Martijanca),46.2667778,16.5423856,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+2,Kordwssowcz (okolica Petruševca),46.1213711,16.1387745,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+2,Scherbyncz (okolica Šćrbinca),46.1178680,16.1246421,"FUZZY - area only: Šćrbinec, a hamlet of Zlatar, carries the name and lies by the Ratkovec entries it is listed with; no gazetteer identifies it.",manual
+2,Geremchari (okolica Ratkovca),46.1181671,16.0847006,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+2,Thomassewcz (okolica Varaždina),46.3079645,16.3378198,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Thassolcz (okolica Bedenice),46.0326343,16.2432436,FUZZY - area only: Heller (Zagreb volume) gives only the area of Bedenica.,manual
+4,Threm (okolica Beloslavca),46.0350995,16.2204103,FUZZY - area only: Heller (Zagreb volume) puts it around Beloslavec and Šimunovec.,manual
+4,Dubovec (kod Gornje Stubice),46.0227789,16.0303744,"Heller (Zagreb volume) cites this entry under Dubovec, in the Stubica district.",manual
+4,Gerecz (okolica Adamovca),45.9050000,16.1650000,"FUZZY - area only: The holder is a Parys, the family of Adamovec. The pin rests on its neighbours in the lists; no source identifies the name.",manual
+4,Maryncz (okolica Velike Gorice),45.7300000,16.0900000,FUZZY - area only: Krmpotić records a vanished Marinci in Turopolje. The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Ladanye (okolica Jastrebarskog),45.6716565,15.6503928,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Persynowcz (okolica Bukovčaka),45.6400000,16.0800000,FUZZY - area only: Krmpotić records a vanished Peršinovec in Turopolje. The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Vlaška ulica (Zagreb),45.8139221,15.9835171,"Engel (1ZB17) identifies the Latin street as Zagreb's Laška, now Vlaška, ulica.",manual
+4,"Area capitularis (Zagreb, Kaptol)",45.8146000,15.9785000,FUZZY - area only: The entry is the chapter's own ground in Zagreb.,manual
+4,Myholya (okolica Letovanića),45.5078202,16.1989220,FUZZY - area only: Heller (Zagreb volume) gives only the area of Letovanić.,manual
+4,Dedochay (okolica Pokupskog),45.4759167,15.9621188,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Lwsye (okolica Lomnice),45.7149347,15.9999240,FUZZY - area only: Heller (Zagreb volume) puts it around Lomnica and Odra.,manual
+4,Dworane (okolica Malunja),45.6913591,15.6262795,FUZZY - area only: Heller (Zagreb volume) puts it around Jastrebarsko and Malunje.,manual
+4,Thernowcz (okolica Donje Lomnice),45.7100000,16.0400000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Sczezhwpnycze (okolica Medvedgrada),45.8695479,15.9408864,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Pokupski vrh (okolica Pokupskog),45.4852572,15.9919061,FUZZY - area only: A hill district near Pokupsko (Adamček); no village of the name.,manual
+4,Malchewcz (okolica Zeline),45.9450000,16.2400000,FUZZY - area only: The pin rests on its neighbours in the lists; no source identifies the name.,manual
+4,Cherwylno (okolica Strezojeva),45.5271615,16.0376546,FUZZY - area only: Heller (Zagreb volume) gives only the area of Strezojevo.,manual
+4,Thwropolya (Turopolje),45.6491798,16.1402032,"FUZZY - area only: The entry is the priest of Turopolje, a district rather than a village.",manual
+1,Prasnycza (okolica Treme),45.9960000,16.6190000,"FUZZY - area only: Pavleš shows that the Prašnica estate bordered Osuđevo and puts it by Trema, where the entries are listed; Heller names the area of Zdenčac instead.",manual
