@@ -56,25 +56,44 @@ def main():
     modern_by_place = defaultdict(Counter)
     uncertain_by_place = defaultdict(bool)
     place_keys, sheet_keys, first_row = set(), set(), {}
+    splits = load_place_splits()
+    natural_keys = set()  # keys with at least one row not moved by a split
+    # Splits of spreadsheet rows added after the first supplement-row split
+    # are "late": they must not take part in the numbering of earlier places.
+    late, seen_supp = set(), False
+    for s in splits:
+        if int(s) >= SUPPLEMENT_FIRST_ROW:
+            seen_supp = True
+        elif seen_supp:
+            late.add(int(s))
+    split_pos = {n: i for i, n in reversed(list(enumerate(splits.values())))}
     for r in rows:
         if not r["place_historical"]:
             continue
         k = (r["place_historical"], r["county_name_hr"], r["comitatus_latin"])
         place_keys.add(k)
-        first_row.setdefault(k, int(r["source_row"]))
-        if int(r["source_row"]) < SUPPLEMENT_FIRST_ROW:
+        if int(r["source_row"]) not in {int(s) for s in splits}:
+            natural_keys.add(k)
+        if int(r["source_row"]) not in late:
+            first_row.setdefault(k, int(r["source_row"]))
+        if (int(r["source_row"]) < SUPPLEMENT_FIRST_ROW
+                and int(r["source_row"]) not in late):
             sheet_keys.add(k)
         if r["modern_place"]:
             modern_by_place[k][r["modern_place"]] += 1
         if r["modern_uncertain"] == "1" or (r["modern_place"] == "" and
                                             r["modern_uncertain"] == "1"):
             uncertain_by_place[k] = True
-    # Places created by data/manual/place_splits.csv are numbered after all
-    # others, in file order, and places named only in the Popisi supplement
-    # after those, in order of first appearance (the supplement only grows at
-    # the end), so neither ever shifts an existing place_id
-    # (place_overrides.csv is keyed on place_id).
-    split_order = list(dict.fromkeys(load_place_splits().values()))
+    # Places created by data/manual/place_splits.csv from spreadsheet rows are
+    # numbered after all others, in file order; places named only in the
+    # Popisi supplement after those, in order of first appearance (the
+    # supplement only grows at the end); and new names made by a supplement-row
+    # or late split last of all, in file order, so none of these shifts an
+    # existing place_id (place_overrides.csv is keyed on place_id). Such a
+    # split may also move a row into a spelling that already exists.
+    split_order = list(dict.fromkeys(
+        v for s, v in splits.items()
+        if int(s) < SUPPLEMENT_FIRST_ROW and int(s) not in late))
     rank = {n: i for i, n in enumerate(split_order)}
     supp_only = {k for k in place_keys
                  if k not in sheet_keys and k[0] not in rank}
@@ -82,7 +101,9 @@ def main():
                          if k[0] not in rank and k not in supp_only) +
                   sorted((k for k in place_keys if k[0] in rank),
                          key=lambda k: (rank[k[0]], k)) +
-                  sorted(supp_only, key=lambda k: (first_row[k], k)))
+                  sorted(supp_only, key=lambda k: (
+                      (0, first_row[k], k) if k in natural_keys
+                      else (1, split_pos[k[0]], k))))
     place_id = {k: i + 1 for i, k in enumerate(place_keys)}
     place_rows = []
     for k in place_keys:

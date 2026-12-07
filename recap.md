@@ -7,6 +7,67 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), second session: list positions and Heller Virovitica
+
+### Done
+- **List-position method** (user's suggestion): the lists keep the same order
+  across years, so a red can be matched to the entry in the same slot.
+  - Omnium Sanctorum 1517: row 100203 = Marča (green); row 100243 split into
+    `Omnii Sancti ad Monozlo` (`place_splits.csv`).
+  - Powsevcz = Powsyncz (Pivnica, same holder), Zehanowcz = Zanowcz
+    (Stanovac, same holder), Petrowdolecz (yellow FUZZY).
+- **`pipeline/03_build_dimensions.py`:** a supplement row can now be split
+  without shifting place IDs (this replaces the morning's open item).
+- **Heller *Veroecensis* on Google Books** (id `Hk4KAQAAIAAJ`): search with
+  `books.google.hr/books?id=Hk4KAQAAIAAJ&q=TERM&redir_esc=y`. Exact words
+  only. Only Powsyncz (p.151) hit, and its snippet stops before a modern name.
+
+- **All Saints pins fixed** (user asked): `Omnii Sancti` and `Omnii Sancti
+  (Svi Sveti, Sesvete)` now join Marča; row 2354 moved to `Omnii Sancti ad
+  Monozlo`; row 2567 split into `Omnii Sancti (Dombro)` (new pid 4153,
+  yellow at Velike Sesvete).
+- **`pipeline/03_build_dimensions.py`:** spreadsheet-row splits listed after
+  the first supplement-row split are "late" and no longer shift place IDs.
+- **List-position pass over all reds:** 14 located, 2 pairs of reds merged.
+  - Joined as variants, green: Crawloch (Karlovec Ludbreški), Zlawstina
+    (Slanje), Chabwssowcz (Gubaševo).
+  - Joined as variants, yellow: Werhancz, Dawch, Chernossowcz, Pothkraycz,
+    Inoskowcz.
+  - Own FUZZY yellow pins: Gergyanowcz, Selynok, Tremlan, Cwlpowcz,
+    Jalsownyk, Lezkov.
+  - Merged, still red: Brysnyak + Grysnyak, Furmeghoch + Fwrmegewcz.
+
+- `Podkraych` joined to `Podkrayta` (user: yes). `Petrowdolecz` moved to
+  `Peteryancz` (Rastovac): the Popisi index says "Petrowdolecz v.
+  Peteryancz", correcting the pin given earlier today.
+
+- **Gorica split** (user: yes): Čazma entries to `Gorycza (kod Čazme)` (new
+  pid 4154, yellow near Ivanska); `Gorycze ad Zenth Gergwara` yellow at
+  Virje; Rasinja stays green.
+- **Kontovec block moved** (user: yes) from Petrovac to Grubišno Polje,
+  yellow: Simundol, Krtovec, Fodorovac, Kutetinac, Čisto Hrastje, Lacina,
+  Ugrinovac(-Lacina). Orehovac left (Engel 1VC13 Orehovc, Borova?).
+- **Popisi place index vs reds:** no red is located by it. Merged Hercowcz +
+  Heryowcz and Trambeth + Trombetharyewcz; it confirms the earlier
+  Brysnyak and Furmeghoch merges.
+
+- **User: yes to both.** Zolkethyncz + Zobkethyncz share a yellow pin by
+  Garešnica (was Đurđevac); Petrosancz joined to `Peteryancz` (Rastovac).
+
+### State at end of day
+- Map green 1040 / yellow 747 / red 63. 4,154 places, 1,863 authorities,
+  1,795 located, 12,603 of 12,799 entries mappable.
+- Validation passes; earlier pids unchanged. Committed with this entry.
+
+### Open / next
+- `Benchethyncz` is still at Đurđevac; check it against its list neighbours.
+- Row 5336 (1520 friars' `Petrowcz`) likely `Peteryancz`.
+- Trombetharyewcz sits in the Ivanić district: could take an area pin.
+- Area pins from neighbours alone for other reds: not tried.
+- Too weak to apply: Grymowcz/Raykowcz, Dyewsewcz/Dyakowcz, Lepenyak.
+
+---
+
 ## 2026-12-07 (Mon): all reds against the literature
 
 ### Done
