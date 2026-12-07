@@ -7,6 +7,66 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), sixteenth session: check against the Heller page images
+
+### Done
+- Read the Heller scans (`Desktop/populus knjige/`) for today's pins. The OCR
+  had misled in places; use the page images, not the OCR, to attribute an entry.
+- Corrected: Czerye to Cerje Pokupsko, Dobrawa 1570-1579 to Dubrava
+  Farkasicka, the Berislavic Mlaka entries to Mala Mlaka, Belowarcz off
+  Bjelovar (yellow, near Gostovic). Two popup texts reworded.
+- Split the Markowcz group (33 entries) into the Dubravski, Trojstveni and
+  Krizevacki villages plus approximate pins; table in
+  `docs/name_match_recheck.md`.
+- Split three saint names that each covered several villages: Zenth Gergh,
+  Zenth Iwan and Myndzenth (table in `docs/name_match_recheck.md`).
+- New place IDs 4175-4192 in all.
+
+### State at end of day
+- Map places 1,863: green 1028 / yellow 801 / red 34. 4,192 raw places; 1,837 of
+  1,876 authorities located. Validation passes; no existing place ID changed.
+
+### Open / next
+- Decide on the four second-pass findings (Crysancz, Brestowcz, Fychowcz,
+  Leschan).
+- Next merged groups to check: Megwrechye, Hraschyna, Petrowyna, Wyhel,
+  Podgorya, Orehowcz, then Prezeka and Hrwsowcz.
+- Consider fixing the line endings in `tools/resolve.py`.
+
+## 2026-12-07 (Mon), fifteenth session: recheck of the name-matched places
+
+### Done
+- Screened all 621 "Matched on the modern name" places and applied groups A-D of
+  `docs/name_match_recheck.md` (user: "do all"): wrong homonym pins moved,
+  area-only identifications to yellow, disputed ones marked doubtful.
+- Four splits, new place IDs 4171-4174. Regenerated `literature_matches.csv`.
+- Updated the counts in `README.md`.
+
+### State at end of day
+- Map places 1,846: green 1016 / yellow 796 / red 34. 4,174 raw places; 1,820 of
+  1,859 authorities located. Validation passes; no existing place ID changed.
+
+### Open / next
+- Decide on the four second-pass findings at the end of
+  `docs/name_match_recheck.md` (Crysancz, Brestowcz, Fychowcz, Leschan).
+- Consider fixing the line endings in `tools/resolve.py`.
+
+## 2026-12-07 (Mon), fourteenth session: Lazachowcz
+
+### Done
+- `Lazachowcz` (6 entries, 1495-1520) moved off Ludbreg to a yellow area pin
+  between Apatovac and Vojakovac (user approved). Details in
+  `docs/hand_check.md`.
+- Note: `tools/resolve.py` appends CRLF rows to `place_overrides.csv` and
+  `geocode_cache.csv`; converted to LF by hand this time.
+
+### State at end of day
+- Map places 1,842: green 1034 / yellow 774 / red 34. Validation passes; no
+  place ID changed.
+
+### Open / next
+- Consider fixing the line endings in `tools/resolve.py`.
+
 ## 2026-12-07 (Mon), thirteenth session: Poklechan, Zlathyna, Kozolowcz
 
 ### Done

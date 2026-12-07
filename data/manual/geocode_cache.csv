@@ -1598,3 +1598,51 @@ county,query,lat,lon,display_name,source
 1,Loka (okolica Gornja Šuma),46.1325000,17.0407000,"FUZZY - area only: Pavleš points to the name Luka by Gornja Šuma, north-east of Đurđevac; Heller says near Pavlin Kloštar",manual
 1,Zredysche (okolica Plavšinca),46.1030000,16.9300000,FUZZY - area only: Pavleš places Središče at the field name Sredice north-east of Plavšinac; Heller and others disagree,manual
 2,Poklečan (kod Varaždina),46.3080326,16.3394411,FUZZY - area only: Poklečan district of Varaždin; entries listed with the town. Position as given by the user for Poklečan,manual
+1,Lazačovec (okolica Apatovca),46.11,16.58,FUZZY - area only: Pavleš places Lazačovec in the Kalnik district; position between Apatovac and Vojakovac estimated from list order,manual
+4,Ljubljanica (kod Mahova),45.557671,16.3991548,Heller Zagr.: Lywblyana is Ljubljanica south of Mahovo,manual
+1,Podravska Slatina,45.7014436,17.7016641,Engel 1KOe95: Zalatnok is Podravska Slatina,manual
+1,Slatina (kod Dišnika),45.6076839,16.8758897,FUZZY - area only: Heller gives a field name Slatina south of Dišnik,manual
+1,Sveti Martin (okolica Slatine),45.7014436,17.7016641,FUZZY - area only: the heading places it at Zalathnok,manual
+4,Novakovec Bisaški,46.0101854,16.2742458,Heller Zagr.: Novakovec Bisaski; Engel 2ZB47,manual
+4,Cerje Letovaničko,45.5491643,16.1416114,Heller Zagr.: Czerye near Kravarsko,manual
+4,Podgradje Bistričko,46.0259262,16.0917884,Heller Zagr.: Podgradie of 1509 is Podgradje Bistricko,manual
+1,Nowak (okolica Voćina),45.617,17.55,FUZZY - area only: the heading places it on the Vocin (Atyina) estate,manual
+1,Bothcafeld (okolica Patkovca),45.854,16.929,FUZZY - area only: Buturac places it by Patkovac,manual
+1,Rassa (okolica Trnakovca),45.3238871,17.203635,"FUZZY - area only: Pavles: south-east of Krizevci county, not Raca; Engel 19KOe121 around Trnakovac",manual
+1,Blagorodovac,45.5540279,17.0368534,Engel 3KOe59: Mecsenice is Blagorodovac,manual
+1,Benedikowcz (okolica Lipovca Lonjskog),45.782,16.451,FUZZY - area only: Heller gives the area of Lipovac Lonjski,manual
+1,Lypyncz (okolica Pašijana),45.636,16.9,FUZZY - area only: Heller suggests the field name Lipovo brdo west of Pasijan,manual
+1,Mihalowcz (okolica Severina),45.8397,16.9657,FUZZY - area only: list position,manual
+1,Myhalowcz (okolica Vaške),45.815,17.666,FUZZY - area only: list position,manual
+1,Myhalewcz (okolica Lipovca Lonjskog),45.782,16.451,FUZZY - area only: Heller mentions it with Lipovac Lonjski,manual
+1,Kapolna (okolica Ludbrega),46.2495239,16.6180913,FUZZY - area only: listed inside the Ludbreg estate,manual
+1,Leczkowcz (okolica Kutine),45.5186851,16.791143,FUZZY - area only: Heller and Engel 3KOe150: around Kutina,manual
+1,Wogrynowcz (okolica Gušćerovca),46.0539835,16.484678,FUZZY - area only: Heller: area of Guscerovec,manual
+1,Bwyancz (okolica Svetačja),45.336,16.951,FUZZY - area only: list position,manual
+1,Gradysche (okolica Pakraca),45.434,17.2,FUZZY - area only: list position,manual
+1,Lwpkowcz (okolica Gudovca),45.8811395,16.7846354,FUZZY - area only: list position,manual
+1,Deche (okolica Dišnika),45.6076839,16.8758897,FUZZY - area only: near Disnik (Heller),manual
+1,Lathkowyna (okolica Bršljanice),45.583,16.852,FUZZY - area only: Heller gives the area only,manual
+1,Czekno (okolica Bršljanice),45.583,16.852,FUZZY - area only: near Brsljanica (Boesendorfer),manual
+1,Cyglena (okolica Dulepske),45.895,16.343,FUZZY - area only: Heller: area of Dulepska and Lubena,manual
+1,Neznanheg (okolica Čepelovca),45.995,17.043,FUZZY - area only: Heller: area of Cepelovac and Maglenca,manual
+1,Bynowcz (okolica Čepelovca),45.995,17.043,FUZZY - area only: Heller: Cepelovac or Klostar Podravski,manual
+1,Twlowa (okolica Pavlin Kloštra),46.007,16.829,FUZZY - area only: Heller: area of Pavlin Klostar,manual
+4,Cerje Pokupsko,45.5012922,15.9637466,Heller Zagr.: the 1570 Czerye is Cerje Pokupsko; Engel 5ZB105,manual
+1,Belowarcz (okolica Gostovića),45.9283718,16.4445035,FUZZY - area only: Heller says it bordered Gostovic,manual
+1,Markovac Dubravski,45.8476548,16.4905018,"Heller Cris.: Markovac Dubravski (Popisi 25, 125); Engel 35KÖ43",manual
+1,Markovac Trojstveni,45.9193334,16.8742369,"Heller Cris.: Markovac Trojstveni (Popisi 28, 129); Engel 19KÖ6",manual
+1,Markovac Križevački,45.9506472,16.6918903,Heller Cris.: Markovac Križevački (Popisi 25); Engel 12KÖ166,manual
+1,Markowcz (okolica Kenđelovca),45.945945,16.673362,FUZZY - area only: Heller gives the area of Kendjelovec,manual
+1,Machkowcz (okolica Pogančeca),45.9455926,16.3865448,"FUZZY - area only: listed with Pogancec, Bisag and Dijanes; no source names the place",manual
+1,Machowcz (okolica Temerja),46.1550000,16.8500000,FUZZY - area only: listed with the Temerje entries; no source names the place,manual
+1,Makowcz (okolica Međurića),45.4569000,16.9381000,FUZZY - area only: listed with Medjuric and Rogoza; no source names the place,manual
+1,Malikowcz (okolica Korenova),45.8585850,16.8114639,FUZZY - area only: the 1517 entry is listed with Korenovo; the 1520 one elsewhere,manual
+1,Wogrynocz (okolica Gušćerovca),46.0539835,16.484678,FUZZY - area only: Heller gives the area of Guscerovec / Markovac Dubravski,manual
+1,Podravske Sesvete,46.0046800,17.2239400,"Engel 4KÖ17 Mindszent = Podravske Sesvete, Vitez family 1495-1517",manual
+1,Ivanac (kod Kapana),45.8080400,17.5175200,"Engel 10KÖ107 Ivanc: Ivanac north of Kapan, Berzoce estate",manual
+1,Zenth Gergh (okolica Zdenaca),45.6000000,17.1800000,FUZZY - area only: Engel 3KÖ57: Tapolcaszentgyorgy lay between Dimicskfolde and Izdenc,manual
+1,Myndzenth (okolica Zdenaca),45.6000000,17.1800000,FUZZY - area only: listed with the Simonfi holdings by Zdenci; Engel 4KÖ57 uncertain,manual
+1,Zenth Iwan (okolica Čazme),45.7483719,16.6132008,FUZZY - area only: Heller: the St John village bordered Cazma,manual
+1,Zenth Iwan (okolica Dišnika),45.6076839,16.8758897,FUZZY - area only: Heller gives the area of Disnik / Palesnik,manual
+1,Myndzenth (okolica Opčevca),45.7300000,16.6800000,FUZZY - area only: listed with Brsljanica and Opcevac; no source names the place,manual

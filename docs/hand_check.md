@@ -167,3 +167,11 @@ the popup says so.
 - `Zlathyna` (Ivanić list) stays green: Heller's `?=` applies only to the 1461
   form, not to our entries.
 - `Kozolowcz` stays green at Gatalovec (Heller; Engel 1KÖ131 = Brzaja).
+
+## Lazachowcz, checked and applied 2026-12-07
+
+- Moved from Ludbreg to a yellow area pin between Apatovac and Vojakovac (user
+  approved). Ludbreg came from the holder (`plebani de Lywdbregh`).
+- Pavleš, *Podravina* 8/16 (2009): Lazačovec, in the Kalnik district. No entry
+  found in Engel or in Heller's Križevci volume. The exact position is estimated
+  from the list neighbours.
