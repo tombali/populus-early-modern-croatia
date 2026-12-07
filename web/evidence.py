@@ -10,6 +10,7 @@ adds sources found to confirm or support a place.
 Run directly to print the tidied texts that still look like working notes.
 """
 import csv
+import hashlib
 import os
 import re
 import sqlite3
@@ -36,6 +37,53 @@ def _rows(name):
         return []
     with open(path, encoding="utf-8") as fh:
         return list(csv.DictReader(fh))
+
+
+# repetitive wording of the working notes, put into plain English
+WORDING = [
+    (r"(?i)^Area only: list neighbours cluster there \(([^)]*)\); no source names the place",
+     r"No source names this place. Its neighbours in the lists lie together (\1), so only the area is known."),
+    (r"(?i)^Area only: ", "Only the area is known: "),
+    (r"\.? ?Area only(?=;|\.|$)", ". Only the area is known"),
+    (r"(?i)^List position: ", "From its position in the lists: "),
+    (r"\b[Pp]in(ned)? approx(imately)?\b", "placed approximately"),
+    (r"\b[Pp]inned\b", "placed"),
+    (r"\b[Pp]in (at|just)\b", r"placed \1"),
+    (r"\bat the ([^.;]*?) pin\b", r"at the \1 point"),
+    (r"(?<=\. )placed\b", "Placed"),
+    (r"[;,.]? *\b[Aa]pprox\.?$", ". The position is approximate"),
+    (r"\bapprox\b", "approximately"),
+    (r"\bmez\u0151v\u00e1ros\b", "market town"),
+    (r"\bnagykeml\u00e9ki\b", "Great Kalnik"), (r"\braholcai\b", "Orahovica"),
+    (r"\bver\u0151cei\b", "Virovitica"), (r"\braszinyai\b", "Rasinja"),
+    (r"\bkrapinai\b", "Krapina"), (r"\bcs\u00e1sz\u00e1rv\u00e1ri\b", "Cesargrad"),
+    (r"\bokicsi\b", "Oki\u0107"), (r"\bdobrakucsai\b", "Dobra Ku\u0107a"),
+    (r"\batyinai\b", "Vo\u0107in"), (r"\bmusinai\b", "Musina"),
+    (r"\bludbregi\b", "Ludbreg"), (r"\btrakosty\u00e1ni\b", "Trako\u0161\u0107an"),
+    (r"\bberstyan\u00f3ci\b", "Br\u0161ljanica"), (r"\bzselini\b", "\u017delin"),
+    (r"\bbukovci\b", "Bukovec"),
+    (r"\b(uradalom\b|urad\.)", "estate"), (r"\bnob\.", "nobles"),
+    (r"\bz\u00e1gr\u00e1bi p\u00fcsp\u00f6k\b", "bishop of Zagreb"),
+    (r"\begyh\u00e1zi nemesek\b", "church nobles"),
+    (r"\bpl\u00e9b\.", "parish priest"), (r"\bv\u00e1nai perjel\b|\bvr\u00e1nai perjel\b", "prior of Vrana"),
+    (r"\btoplicai ap\u00e1t\b", "abbot of Topusko"),
+    (r"\bK\u00f6r\u00f6s county\b", "Kri\u017eevci county"),
+    (r"\bprov\.? Dombrensis\b", "in the Dubrava province"),
+    (r"\bprov\.? Chasmensis\b", "in the \u010cazma province"),
+    (r"- \? Gegend\b", "; perhaps in the area of"),
+    (r"\bGegend\b", "area of"),
+    (r"\bthe c3 entries\b", "the Virovitica county entries"),
+    (r"~", "about "), (r" -> ", " to "), (r"= the\b", "matching the"),
+    (r"\bthe ((?:[A-Z][\w/]+)(?: [\d/-]+)?) listed\b", r"\1 is listed"),
+    (r"\bPavles\b", "Pavle\u0161"), (r"\bPalosfalvi\b", "P\u00e1losfalvi"),
+    (r"\bCimin\b", "\u010cimin"), (r"\bAdamcek\b", "Adam\u010dek"),
+    (r"'?\b[Mm]it ([^';.]+?) erw[aä]hnt'?", r"mentioned with \1"),
+    (r"\b(\w+) \(\1\)", r"\1"),
+    (r"; Exact\b", ". Exact"),
+    (r" +;", ";"),
+    # a leading "Form - " label before the citation it repeats
+    (r"^[^:.]{3,60}? - (?=Engel \d|Heller )", ""),
+]
 
 
 def tidy(note, source=""):
@@ -78,6 +126,9 @@ def tidy(note, source=""):
     t = t.replace("not on OSM", "not on modern maps")
     t = re.sub(r"\bOur\b", "The", t)
     t = re.sub(r"\bour\b", "the", t)
+    t = t.strip(" ;,-—")
+    for pattern, repl in WORDING:
+        t = re.sub(pattern, repl, t)
     t = re.sub(r"\s{2,}", " ", t).strip(" ;,-—")
     t += ")" * (t.count("(") - t.count(")"))   # a dropped clause closed it
     # a bare label ("Voćin", "Baničevec=Bancz") is not a reason
@@ -126,15 +177,23 @@ def build_evidence(con):
             if m not in found.setdefault(aid, []):
                 found[aid].append(m)
 
-    evidence, used = {}, set()
+    evidence, used, stale = {}, set(), []
     for aid, modern, county, lat, review, note, source in cur.execute("""
         SELECT authority_id, modern_place, county_id, lat, needs_review,
                geo_note, geo_source FROM place_authority
         WHERE COALESCE(hide_from_map, 0) = 0"""):
         note = note or ""
         reason = tidy(note, source)
-        refs = references(note, county, bib) if lat is not None else []
-        rows = curated.get(aid, [])
+        # a sentence about an earlier pin does not support this one
+        current = re.sub(r"\b(Was|was pinned|Previously|Replaces)\b[^.]*", "", note)
+        refs = references(current, county, bib) if lat is not None else []
+        stamp = hashlib.sha1(note.encode("utf-8")).hexdigest()[:10]
+        rows = []
+        for c in curated.get(aid, []):
+            if c.get("note_hash") and c["note_hash"] != stamp:
+                stale.append(c["place_id"])     # the pin's note has changed
+            else:
+                rows.append(c)
         if CROATIAN.search(reason):
             reason = ""          # untranslated working note: references only
         added = []
@@ -145,7 +204,9 @@ def build_evidence(con):
                 refs = refs + [k for k in keys if k not in refs]
             else:                                    # replace it
                 reason = c["reason"]
-                refs = keys or refs
+                refs = [] if keys == ["-"] else keys or refs
+        if reason and reason[-1] not in ".!?)'":
+            reason += "."
         reason = " ".join(x for x in [reason] + added if x)
         matches = found.get(aid, [])
         if lat is None:
@@ -162,6 +223,8 @@ def build_evidence(con):
             basis = "name"
         else:
             basis = "hand"
+        if "this is doubtful" in reason:
+            basis = "doubt"
         e = {"b": basis}
         if reason:
             e["r"] = reason
@@ -173,6 +236,9 @@ def build_evidence(con):
             e["v"] = spell[aid]
         evidence[str(aid)] = e
         used.update(refs, (m[0] for m in matches))
+    if stale:
+        print(f"  place_evidence.csv: skipped rows whose note changed, "
+              f"place_id {', '.join(stale)}")
     missing = used - {b["key"] for b in bib}
     if missing:
         raise SystemExit(f"bibliography.csv: unknown source keys {sorted(missing)}")

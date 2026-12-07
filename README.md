@@ -73,7 +73,7 @@ geographic hierarchy repeats on every row, and there are no stable identifiers.
   from the Popisi edition for lists the spreadsheet left out (1517 Križevci
   and Varaždin, 1566 Varaždin; see `data/manual/README.md`)
 - 4 counties
-- 4,156 raw places (1,864 after variant merging)
+- 4,157 raw places (1,863 after variant merging)
 - 4,445 taxpayers
 - tax types *dica* (land tax) and *dimnica* (hearth tax)
 
@@ -402,6 +402,8 @@ and worked examples, then re-run `python pipeline/run_all.py`.
   M–Z (Band 11/2, München 1980) (Die historischen Ortsnamen von Ungarn)
 - Georg Heller, *Comitatus Varasdiensis* (Die historischen Ortsnamen von
   Ungarn, Serie A, Band 8, München 1977)
+- Georg Heller, *Comitatus Veroecensis* (Die historischen Ortsnamen von
+  Ungarn, Band 6, München 1976; consulted in Google Books snippets)
 - Magyar Nemzeti Levéltár Országos Levéltára, Diplomatikai Levéltár
   (DL) charter regests, searchable via Hungaricana
   (archives.hungaricana.hu, *Oklevelek*)
@@ -546,7 +548,7 @@ cached in `data/manual/geocode_cache.csv`.
   inside the counties the lists cover (so a same-name place elsewhere in Croatia
   is rejected, not mis-mapped), and several query variants are tried per name.
   After the manual identification passes (Heller, Engel, Buturac and others),
-  1,825 of 1,864 authorities are located, making **12,664 of 12,799 entries
+  1,824 of 1,863 authorities are located, making **12,664 of 12,799 entries
   (98%) mappable** via `v_entries_authority`; all coordinates lie within the
   covered region. The remaining 117 authorities have no convincing
   identification; names Nominatim missed are listed in

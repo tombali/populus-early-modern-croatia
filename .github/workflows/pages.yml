@@ -3,7 +3,7 @@ name: Deploy web viz to GitHub Pages
 on:
   push:
     branches: [main]
-    paths: ["web/**", "db/tax_lists.sqlite", ".github/workflows/pages.yml"]
+    paths: ["web/**", "db/tax_lists.sqlite", "data/manual/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:

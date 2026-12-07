@@ -7,6 +7,40 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), sixth session: cleaner "Why here" texts and references
+
+### Done
+- **Reasons rewritten** in plain English: by hand in
+  `data/manual/place_evidence.csv`, repetitive wording by rules in
+  `web/evidence.py` (`WORDING`). New column `note_hash`: a rewrite is skipped,
+  with a build warning, once the geocode note changes. `geocode_cache.csv` is
+  untouched.
+- **References:** Heller's Virovitica volume is now *Comitatus Veroecensis*
+  (München 1976). Pavleš places cite the particular work, found by searching
+  the corpus; new bibliography keys for those works.
+- New popup heading "Doubtful identification"; `map.js?v=80`.
+- Deployment now also triggers on `data/manual/**`.
+- The failed deployment of `a1d1ad6` had been re-run; the site is up to date
+  with that commit.
+
+### State at end of day
+- Terrain is on by default.
+- **Moved:** `Zenth Laczlo` (1507, 1513) to Vlajislav, with the 1517/1520
+  entries (it is the same bishop's holding; Ladislav Sokolovački is first
+  recorded in 1781/82). The 1513 `Zenth Myhal` of 20 selišta (source row 3112)
+  split off from Miholec to Miholjanec (new pid 4157, `place_splits.csv`).
+- Map: green 1039 / yellow 777 / red 34. 4,157 places, 1,863 authorities,
+  1,824 located. Validation passes; existing pids unchanged. Committed with
+  this entry.
+
+### Open / next
+- The 1507 `Athak, Themerye` (row 1306) is pinned at an Otok near Čazma,
+  matched by name only, among Koprivnica entries.
+- Pavleš work not established: `Radoysche`, `Regowcz`, `Zenthpal` (two
+  entries).
+
+---
+
 ## 2026-12-07 (Mon), fifth session: "Why here" in the map popup
 
 ### Done

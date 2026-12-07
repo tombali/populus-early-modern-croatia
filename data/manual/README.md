@@ -238,11 +238,12 @@ such a source is cited only by key.
 
 ### `place_evidence.csv`
 
-`place_id, reason, sources`. Replaces the automatic text for the place that
+`place_id, reason, sources, note_hash`. Replaces the automatic text for the place that
 `place_id` belongs to. A `reason` starting with `+` is added to the automatic
-text instead. `sources` is an optional `;`-separated list of bibliography keys.
-A replacement does not follow a later change of pin: update or delete it when
-you move the place.
+text instead. `sources` is an optional `;`-separated list of bibliography keys
+(`-` for none). `note_hash` ties a replacement to the geocode note it rewrote
+(the first 10 hex digits of the note's SHA-1): when the pin gets a new note, the
+row is skipped and the build says so. Leave it empty to apply the row always.
 
 ### `literature_matches.csv`
 

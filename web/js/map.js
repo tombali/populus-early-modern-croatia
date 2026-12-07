@@ -193,9 +193,9 @@
   // at every zoom instead of growing with the viewBox magnification.
   // The marker-size slider scales them too, by sqrt(msizeMult): gentler.
   let showLabels=false;
-  // shaded relief layer (web/img/terrain.png, covering WORLD); off by
+  // shaded relief layer (web/img/terrain.png, covering WORLD); on by
   // default, toggled by #terrain-toggle
-  let showTerrain=false;
+  let showTerrain=true;
   // modern country and county borders; on by default, toggled by
   // #borders-toggle (the coastline and rivers always show)
   let showBorders=true;
@@ -285,6 +285,7 @@
   // (web/evidence.py; data/manual/bibliography.csv)
   const BASIS={cited:"Identified from the literature below",
     reason:"Identified as follows",
+    doubt:"Doubtful identification",
     area:"Approximate position",
     confirmed:"Matched on the modern name; found in the literature since",
     dataset:"Modern name as given in the transcribed dataset; no literature recorded",
@@ -818,8 +819,9 @@
   if(bordersToggle)bordersToggle.onchange=()=>{
     showBorders=bordersToggle.checked; sync();};
 
-  // ---- terrain toggle (off by default; the image loads on first use) -------
+  // ---- terrain toggle (on by default) --------------------------------------
   const terrainToggle=$("terrain-toggle");
+  if(terrainToggle)terrainToggle.checked=showTerrain;   // not a restored state
   if(terrainToggle)terrainToggle.onchange=()=>{
     showTerrain=terrainToggle.checked; sync();};
 
