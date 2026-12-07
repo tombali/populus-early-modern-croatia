@@ -2,10 +2,10 @@
 
 Written by `tools/confirm_literature.py`; nothing here changes a pin or a colour.
 
-- Places searched: 766
-- With a confirming source: 338
-- With support only: 170
-- Nothing found: 258
+- Places searched: 596
+- With a confirming source: 339
+- With support only: 84
+- Nothing found: 173
 
 ## Possible conflicts
 
@@ -14,46 +14,31 @@ Heller gives the same form, in a list year of ours, with another place. OCR of t
 | Place | Our pin | Heller's form | Heller's place | Ref |
 |---|---|---|---|---|
 | Bykalla | Korenovo | Bikaalya | Bršljanica / Lipovac Lonjski | Cris., Popisi 54 |
-| Iwancz | Ivanec | Iwanich | Bosiljevo Čazmansko | Cris., Popisi 90 |
 | Krenyn - Mathowcz | Botinac | Krenyn | Kladare | Cris., Popisi 61 |
 | Krenyn - Pothna M. | Botinac | Krenyn | Kladare | Cris., Popisi 61 |
 | Knesecz | Paruževac | Knesech | Kobasičari | Cris., Popisi 1265 |
 | Kolaryewecz | Haganj | Kolaryowcz | Kompator | Cris., Popisi 91 |
-| Rawen, Kozthanyowez | Raven | Kozthanyovez | Koštanj / Kostanj | Cris., Popisi 161 |
-| Athak,Tamerye, Kamarchya | Otok, Demerje | Camarcha | Novigrad Podravski | Cris., Popisi 129 |
-| Paulowcz | Paruževac | Pawlowcz | Paljevine | Cris., Popisi 61 |
 | Pawlowcz - Palche Polye | Korenovo | Pawlowcz | Paljevine | Cris., Popisi 61 |
 | Ztreza | Streza | Ztreza | Pavlin Kloštar / Pavlzn Kloštar | Cris., Popisi 13 |
-| Pathak | Potok | Pathak | Mali Potočec | Cris., Popisi 14 |
-| Wyhel | Novo Mjesto | Wyhel | Zaistovec | Cris., Popisi 1 |
 | Zerchewecz | Općevac | Zerchevecz | Zetkan / Čemernica Lonjska / Zlaunyn Općevac | Cris., Popisi 54 |
 | Bapcha | Črnkovec | Babcha | Augustanovac / Auguštanovec | Zagr., Popisi 31 |
 | Dedochay sub Pokwpye | Lijevi Degoj | Pokwpye | Barbaric / Barbarici Kravarski | Zagr., Popisi 166 |
-| Gragyan | Gradna | Gragyan | Gračan | Zagr., Popisi 18 |
-| Medwe | Medvedgrad | Medwewar | Gračan | Zagr., Popisi 18 |
-| Pwztha Dwssycza, Hergowych Uterque | Dužica | Hergowych | Mala Gorica / Nebojan | Zagr., Popisi 20 |
-| Selyn-cum pertinentiis | Želin | Selyn | Jagodno | Zagr., Popisi 266 |
-| Lekenyk, Lwkawecz | Lekenik. Lukavec | Lukavec | Luka / Luka Pokupska | Zagr., Popisi 156 |
-| Lwkavacz, Obres | Lukavec. Obrež | Lwkawacz | Lukavec | Zagr., Popisi 279 |
-| Byztrycza | Bistrica | Byzthrycha | Marija Bistrica | Zagr., Popisi 18 |
-| Mirina | Mirkovec, Brezova | Myryna | Merenje | Zagr., Popisi 134 |
-| Abbatia (Opathowyna) | Dolac | Abbatia | Opatovina | Zagr., Popisi 18 |
 | Sypak | Šipak | Sypak | Šipak Pfarre | Zagr., Popisi 156 |
 
-## Green places with nothing found (169)
+## Green places with nothing found (87)
 
-### Križevci (99)
+### Križevci (67)
 
-Athak, Themerye = Otok; Athak,Tamerye, Kamarchya = Otok, Demerje; Banthusovcz = Bolč; Bedowcz = Klokočevac; Bela = Bijela; Belcheucz = Grabrić; Belcz = Bolč; Belkowcz = Grabrić; Bolch = Bolč; Bothynowcz = Botinovec; Bresnycze = Breznica; Brestoycha = Kobasičari; Bukovcz = Zvonik; Bykalla = Korenovo; Bykchelethincz = Hampovica; Chernareka = Hercegovac; Cherztwecz Zenth Pether = Sveti Petar Čvrstec; Chwdowcz, Wynarcz = Sudovec i Vinarec; Chwthenya = Kutina; Clwch = Lipovac Lonjski; Copathowcz = Gornja Kovačica; Coznethyno = Mučna; Coztanowcz = Kostanjevac; Crisium-civitas inferior = Križevci (inf.); Crisium-civitas superior = Križevci (sup.); Declyna = Diklenica; Dercowcz = Dereza Čazmanska; Derkowcz = Dereza Čazmanska; Dimikowcz = Gradec; Dobrokychya = Dobra Kuća; Drasowch = Dijakovac; Dwgy Werh = Dugi vrh; Felse Chezmyche = Botinac; Felsew Gerzencze = Gračenica; Fodrowcz = Fodorovec; Fwka = Fuka; Fynchewcz = Finčevec; Graberiancz = Dulepska; Gramchoucz = Stare Plavnice; Grekzynchk = Mučna; Gywgancz = Kaniška Iva; Halehosowcz = Pavlin Kloštar; Haznarcz - Turkoucz = Sudovec; Herzowa = Hrsovo; Hom = Hum; Horeowcz = Gračenica; Iwancz = Ivanec; Jelakowcz, Zablatya = Đelekovec, Zabletje; Jemryhoucz, Othok = Imbriovec, Otok; Jemryhowcz = Imbriovec; Kapolna, Bednye = Kapela; Klenocz = Klenovec; Kochycze = Konščani; Koledyncz, Kwzmyncz, Jelekowcz = Koledinec, Kuzminec, Đeelekovec; Komosowcz = Komuševac; Kopynno = Haganj; Kozak = Čemernica Lonjska; Koztanyoucz, Rauen = Kostanjevec, Raven; Kozthanyowcz = Kostanjevec; Lazecz = Čemernica Lonjska; Lazen = Stare Plavnice; Loka = Luka; Lyplan = Bolč; Manchewcz = Mučna; Marthynowcz = Martinac Trojstveni; Mislenincz = Remetinec Križevački; Monchewcz = Galovac; Mykusewcz = Miklouš; Nethech = Ferdinandovac; Nofkowcz = Novaki; Obed = Obedišće; Orehowcz Zent Peter = Orehovec Sveti Petar; Otthok, Jemryhowcz = Otok, Imbriovec; Ozwgo = Osuđevo; Pathak = Potok; Paulowcz = Paruževac; Podbresye = Čepelovac; Polye = Polje (kod Križa); Praznycha = Praščevac; Rawen = Raven; Rawen, Kozthanyowez = Raven; Sanctus Dominicus = Domankuš; Satran = Bršljanica; Swystowcz = Klokočevac; Terbennye = Turbina kod Slatine; Thorchecz = Tomašica; Vidincz = Čemernica Lonjska; Werbowcz = Vrbovo; Woynowcz = Vojnovec; Wyhel = Novo Mjesto; Wzmowcz = Kusanovec; Yeresyn = Herešin; Zenth Adrian = Oderjan; Zenth Marthon = Sv. Martin; Zenthkyral = Hercegovac; Zenthlelek = Duhovi; Zenthlelek cum pertinentiis = Duhovi; Ztreza = Streza; Zyskan = Sišćani
+Banthusovcz = Bolč; Bedowcz = Klokočevac; Bela = Bijela; Belcheucz = Grabrić; Belcz = Bolč; Belkowcz = Grabrić; Bothynowcz = Botinovec; Bresnycze = Breznica; Brestoycha = Kobasičari; Bukovcz = Zvonik; Bykalla = Korenovo; Bykchelethincz = Hampovica; Chernareka = Hercegovac; Cherztwecz Zenth Pether = Sveti Petar Čvrstec; Chwthenya = Kutina; Copathowcz = Gornja Kovačica; Coznethyno = Mučna; Declyna = Diklenica; Dercowcz = Dereza Čazmanska; Derkowcz = Dereza Čazmanska; Dimikowcz = Gradec; Dobrokychya = Dobra Kuća; Drasowch = Dijakovac; Dwgy Werh = Dugi vrh; Felse Chezmyche = Botinac; Felsew Gerzencze = Gračenica; Fynchewcz = Finčevec; Graberiancz = Dulepska; Gramchoucz = Stare Plavnice; Grekzynchk = Mučna; Gywgancz = Kaniška Iva; Halehosowcz = Pavlin Kloštar; Haznarcz - Turkoucz = Sudovec; Herzowa = Hrsovo; Horeowcz = Gračenica; Klenocz = Klenovec; Kochycze = Konščani; Komosowcz = Komuševac; Kopynno = Haganj; Kozak = Čemernica Lonjska; Lazecz = Čemernica Lonjska; Lazen = Stare Plavnice; Lyplan = Bolč; Manchewcz = Mučna; Marthynowcz = Martinac Trojstveni; Mislenincz = Remetinec Križevački; Monchewcz = Galovac; Mykusewcz = Miklouš; Nethech = Ferdinandovac; Nofkowcz = Novaki; Ozwgo = Osuđevo; Podbresye = Čepelovac; Praznycha = Praščevac; Sanctus Dominicus = Domankuš; Satran = Bršljanica; Swystowcz = Klokočevac; Terbennye = Turbina kod Slatine; Thorchecz = Tomašica; Vidincz = Čemernica Lonjska; Wzmowcz = Kusanovec; Yeresyn = Herešin; Zenth Adrian = Oderjan; Zenthkyral = Hercegovac; Zenthlelek = Duhovi; Zenthlelek cum pertinentiis = Duhovi; Ztreza = Streza; Zyskan = Sišćani
 
-### Varaždin (24)
+### Varaždin (2)
 
-Bela = Bela; Bela, Threm = Bela; Berethyncz = Beretinec; Chazarwara = Cesargrad; Fodorowczy = Fodorovec; Gorycza sive Pregrada = Goričanovec; Kozthel = Kostel; Marthyncz = Martinec (orehovički); Marygolthowcz = Marigutić; Nagh Thabor = Veliki Tabor; Ostercz = Oštrc; Pohakowcz, Czyglenycze = Ciglenica; Prepwstowcz = Prepuštovec; Rathkowcz, Germchar = Ratkovec, Grančar; Rathkowcz, Kolarowcz = Ratkovec; Scherbyncz = Šćerbinec, Ratkovec; Tharnowcz, Berethyncz = Trnovec, Beretinec; Thernowcz = Trnovec; Thrakostyan = Trakošćan; Tracostyan = Trakošćan; Wychazela = Viča Sela; Wynno = Vino; Zamlacha = Zamlača; Zenth Kelemen = Kalnik
+Scherbyncz = Šćerbinec, Ratkovec; Tracostyan = Trakošćan
 
 ### Virovitica (1)
 
 Zenthendree = Bušetina (okolica Virovitice)
 
-### Zagreb (45)
+### Zagreb (17)
 
-Abbatia (Opathowyna) = Dolac; Bapcha = Črnkovec; Bedwdnycze = Bedenica; Bykzad = Bisag; Byztrycza = Bistrica; Chernomercz = Črnomerec; Crisium-civitas taxa 500 fl = Križevci; Dedochay sub Pokwpye = Lijevi Degoj; Districtus Capituli Zagrabiensis = Kaptol; Dwbowecz = Dubovac; Dworysche Superior = Dvorišće, Orehovec; Gerecz = Gradec (Zagreb); Gragyan = Gradna; Hrascha = Hrašće; Hrazthye = Hrašće Turopoljsko; Hrelychy = Hrelić; Inferior Lwkawcz = Lukavec Turopoljski; Jwrowlyan = Jurjevčani; Kozthanyewcz = Kostanjevec; Lekenyk, Lwkawecz = Lekenik. Lukavec; Lwkavacz, Obres = Lukavec. Obrež; Lyppowcz pertinentie = Lipovec; Medwe = Medvedgrad; Mirina = Mirkovec, Brezova; Mykowcz = Mikovec; Nowe Chyche = Nove Čiče; Okych = Okić; Okych, Tersych = Okić; Peherio i Bedenycha = Psarjevo, Bedenica; Persynowcz = Kobilić; Podgorya = Sveta Jana (kod Jastrebarskog); Pwztha Dwssycza, Hergowych Uterque = Dužica; Sancta Clara-area prope Zawam = Sv. Klara; Sczezhwpnycze, Zlanowch sub Medwewar = Medvedgrad; Selyn-cum pertinentiis = Želin; Sypak = Šipak; Thwropolia = Turopolje; Turkousschyna aliter Zuhodol = Turkovčina; Vicus Latinorum = Laška ulica (Zagreb); Zamobor = Samobor; Zela = Sela; Zenth Iwan = Sv. Ivan; Zenth Miklos = Crkva Sv. Nikole u Poljanici Bistranskoj; Ztare Chyche = Staro Čiće; Zythecz = Sisak Sisek
+Bapcha = Črnkovec; Bedwdnycze = Bedenica; Dedochay sub Pokwpye = Lijevi Degoj; Districtus Capituli Zagrabiensis = Kaptol; Dwbowecz = Dubovac; Gerecz = Gradec (Zagreb); Hrazthye = Hrašće Turopoljsko; Inferior Lwkawcz = Lukavec Turopoljski; Jwrowlyan = Jurjevčani; Persynowcz = Kobilić; Podgorya = Sveta Jana (kod Jastrebarskog); Sczezhwpnycze, Zlanowch sub Medwewar = Medvedgrad; Sypak = Šipak; Thwropolia = Turopolje; Turkousschyna aliter Zuhodol = Turkovčina; Vicus Latinorum = Laška ulica (Zagreb); Zythecz = Sisak Sisek

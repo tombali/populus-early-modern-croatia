@@ -23,6 +23,16 @@ The user works on two laptops, each with its own Claude Code.
   - Commit it together with the work, so the other laptop sees it.
 
 ## Rules
+- **Every place-name check uses all the sources**, for as long as it takes:
+  - Engel (`engel.csv`).
+  - Heller, with the page images when the OCR is unclear.
+  - The tax-list book itself (Adamček & Kampuš): headings, neighbouring
+    entries, and its place index, which separates same-name villages, e.g.
+    "(kod Kalnika)".
+  - The rest of the corpus (Pavleš, Buturac, Klaić, regesta and so on), and the
+    web if these don't settle it.
+  - A screen or script only picks where to look first; passing it is not a
+    check. Say which entries were not read.
 - Commit and push only when the user asks.
 - Map colours:
   - **Green:** a place Engel or Heller identifies as our exact entry,

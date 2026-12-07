@@ -1706,3 +1706,30 @@ county,query,lat,lon,display_name,source
 1,Gregorowcz (okolica Bjelovara),45.8900000,16.8300000,FUZZY - area only: listed with the villages around Bjelovar,manual
 1,Zenth Marthon (okolica Korenova),45.9100000,16.8400000,FUZZY - area only: listed with Korenovo and its neighbours,manual
 1,Stara Rača,45.8061621,16.9466290,"Engel 7KO22 Racsa = Raca (Stara); Heller Cris. Raca, citing Popisi 7, 31",manual
+2,Kelemen,46.2563000,16.4365000,Engel 8VD25 Szentkelemen; listed with Jakopovec and Zbelava,manual
+1,Iwancz (okolica Medinaca),45.7362000,17.7489000,FUZZY - area only: listed with Vaška and Sopje,manual
+4,Dvorišće (kod Rakovca),45.9450000,16.3337000,Engel 3KÖ40 Dvorišće Rakovečko,manual
+4,Kostanjevec (kod Donje Lomnice),45.6454000,15.9923000,Turopolje Kostanjevec; Heller Zagr.,manual
+4,Desna Martinska Ves,45.5845000,16.3695000,"Heller Zagr. M-Z, Martinska Ves on the Sava",manual
+1,Obedišće (kod Križa),45.6347000,16.5520000,"Engel 78KÖ43, bishop of Zagreb",manual
+4,Vukomerić,45.6156000,15.9486000,Heller Zagr. 87 cites Popisi 279,manual
+4,Donja Zelina,45.9114000,16.2324000,"Heller Zagr. A-L p.85 cites Popisi 18, 81, 134; book index: kod Zeline",manual
+1,Kostanjevec Riječki,46.1027000,16.3777000,Engel 6KÖ32; listed with Kalnik and Visoko,manual
+1,Lwka (okolica rijeke Bijele),45.4300000,17.1800000,FUZZY - area only: listed with the villages by the Bijela river,manual
+4,Veliki Lipovec,45.7704000,15.6343000,"Engel 1ZB59, Samobor estate",manual
+2,Orehowcz (okolica Orehovice),46.1015000,15.9757000,FUZZY - area only: listed with Krapina and Orehovica,manual
+2,Fodorowczy (okolica Gotalovca),46.1900000,16.0400000,FUZZY - area only: listed with Gotalovec and Krapina,manual
+1,Mlaka (okolica Ivanića),45.7100000,16.4700000,FUZZY - area only: listed with the villages around Ivanić,manual
+1,Polye (okolica Križa),45.7300000,16.4700000,FUZZY - area only: listed with the villages around Križ and Ivanić,manual
+1,Zelna (okolica Narte),45.8300000,16.7900000,FUZZY - area only: listed with Narta and Srijedska,manual
+4,Sveta Nedjelja (okolica Blaguše),45.9700000,16.1700000,FUZZY - area only: listed with Blaguša and Drenova,manual
+1,Gradečki Pavlovec,45.9058000,16.4743000,"Heller Cris. 177-178 cites Popisi 15, 25",manual
+1,Zenth Marthon (kod Powasahegha),46.1490500,16.6151850,FUZZY - area only: parish of St Martin of Powsahegh (Heller Cris. 190),manual
+2,Pregrada,46.1620000,15.7520000,Engel 17VD4 Gorica = Pregrada; Heller Var. Pregrada,manual
+4,Kraljevec Sesvetski,45.8163000,16.1751000,"Engel 38ZB20, Zagreb chapter 1334-1598",manual
+1,Ebres (okolica Korenova),45.8900000,16.8000000,"FUZZY - area only: listed with Miletinec, Gudovac and Korenovo",manual
+1,Loka (okolica Gradeca),45.9300000,16.5200000,"FUZZY - area only: listed with Repinec, Tučenik and Gradec",manual
+2,Ratkovec i Kolarovec (okolica Zaboka),46.0900000,15.8900000,"FUZZY - area only: listed with Zabok, Vino and Gubaševo",manual
+4,Pusta Dužica (okolica Dužice),45.5381000,16.2365000,FUZZY - area only: listed with Sisak and Žažina,manual
+4,Zenthmyklos (okolica Poljanice Bistranske),45.9015000,15.8763000,"FUZZY - area only: listed with Brdovec, Bistra and Merenje",manual
+2,Karpowcz (okolica Zajezde),46.1700000,16.2200000,FUZZY - area only: listed with Zajezda and Bela,manual

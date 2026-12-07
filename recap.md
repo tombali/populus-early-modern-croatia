@@ -7,6 +7,31 @@ day, and what is open next.
 
 ---
 
+## 2026-12-07 (Mon), twenty-first session: "transcribed dataset" pins
+
+### Done
+- Checked the 174 places whose popup said "Modern name as given in the
+  transcribed dataset" and moved the wrong ones (table in
+  `docs/name_match_recheck.md`). New place IDs 4220-4222.
+- Second pass (user: "fully check"): read all 145 remaining sheets one by one;
+  moved Pregrada, Kraljevec Sesvetski, Vrbovec, Ratkovec and five more.
+- Karpowcz moved to a yellow area by Zajezda (user). Wrote evidence for the 134
+  checked pins into `data/manual/place_evidence.csv`.
+- New rule in `CLAUDE.md` (user): every name check uses Engel, Heller, the
+  tax-list book with its place index, and the rest of the corpus / web.
+- Committed and pushed at the end of the session.
+
+### State at end of day
+- Map places 1,883: green 1015 / yellow 834 / red 34. 4,222 raw places; 1,857 of
+  1,896 authorities located; no place left on the dataset basis. Validation
+  passes; no existing place ID changed.
+
+### Open / next
+- No gazetteer identification: Prigorje, Šipak, Klenovec (Viča Sela and Sela
+  rest on the book only).
+- Raw data: source row 10248 (Gregorowcz) is dated 1675, probably 1576.
+- Consider fixing the line endings in `tools/resolve.py`.
+
 ## 2026-12-07 (Mon), twentieth session: rest of the namesake screen
 
 ### Done

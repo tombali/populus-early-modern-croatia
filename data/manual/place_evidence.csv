@@ -399,7 +399,6 @@ place_id,reason,sources,note_hash
 3554,Pavleš: an estate of St John held by the military orders; the village is named for its church.,pavles_krizari,10b65a5a2b
 3557,"Heller (Cris.) cites the parish of St James in 1495 (Popisi 12), 1507 (31) and 1520 (133); Engel 1KÖ53 Szentjakab = Sveti Jakob south of Ruškovac, a market town. The position is approximate (Adamček, p. 87).",,a2900bb9fb
 3560,"Heller (Cris.) cites the parish of St James in 1495 (Popisi 12), 1507 (31) and 1520 (133); Engel 1KÖ53 Szentjakab = Sveti Jakob south of Ruškovac, a market town. The position is approximate (Adamček, p. 87).",,a2900bb9fb
-3561,,,1c8e6e7465
 3566,"Listed among the dependencies of Achyna, which is Voćin (Engel 1KÖ78). The village itself is not located.",engel,c11d414126
 3568,"Heller (Comitatus Crisiensis, p. 249) cites the market town Zenth Laczlo of 1507 (Popisi 28) and the bishop's Zenthlazlo of 1520 (Popisi 128) under Vlajislav; Engel 1KÖ13 Szentlászló = Vlajislav, held by the bishop of Zagreb 1507–1517. In all four lists from 1507 to 1520 it appears as two large holdings and a parish priest's.",engel;heller_cris,dd722d1b02
 3570,"Engel 30KÖ166 = Velika Lovrečina, as in the Popisi index.",engel;popisi,71e4be7692
@@ -596,3 +595,166 @@ place_id,reason,sources,note_hash
 4218,Only the area is known. The entries are listed with the villages around Bjelovar.,,
 4219,Only the area is known. The entries are listed with Korenovo and its neighbours.,,
 2651,"Heller cites the market town of 1495 to 1517 under Rača, and Engel (7KÖ22) identifies it as Stara Rača.",heller_cris;engel,
+3561,"Engel (8VD25) identifies Szentkelemen, later held by the Zagreb chapter, as Kelemen near Varaždin; the entries are listed there.",engel,
+4220,"Only the area is known. Engel (1KÖ94) places the Kecer family’s Ivánc of 1517 at Medinci, with a question mark.",engel,
+804,Engel (3KÖ40) identifies this Dvorišće of the Rakovec estate as Dvorišće by Rakovec.,engel,
+1592,"The entries are listed with the Turopolje villages, where Heller records a Kostanjevec by Šiljakovina; the pin had been in the Remete part of Zagreb.",heller_zagr,
+1948,Heller cites these entries under Martinska Ves on the Sava near Sisak (also Engel 1ZB183).,heller_zagr;engel,
+2214,Engel (78KÖ43) gives this Obed to the bishop of Zagreb; the entries are listed with the villages around Križ.,engel;heller_cris,
+3282,Heller (Zagreb 87) cites these entries under Vukomerić (also Engel 7ZB75).,heller_zagr;engel,
+3580,"Heller (Zagreb, Donja Zelina) cites these entries under St Nicholas of Zelina, and the book’s own index puts them by Zelina.",heller_zagr,
+1590,Engel (6KÖ32) identifies this Kostanjevec as Kostanjevec Riječki; the entries are listed with Kalnik and Visoko. Heller instead puts them under Kostanj.,engel,
+1836,Only the area is known. The entries are listed with the villages by the Bijela river.,,
+1880,Engel (1ZB59) identifies the Lipovec of the Samobor lords as Veliki Lipovec.,engel,
+2308,Only the area is known. The entries are listed with Krapina and Orehovica.,,
+1415,"Engel (7KÖ125) gives this chapel village to the lords of Bednja, who hold the entry.",engel,
+913,Only the area is known. The entries are listed with Gotalovec and Krapina.,,
+2034,Only the area is known. The entries are listed with the villages around Ivanić.,,
+2549,Only the area is known. The entries are listed with the villages around Križ and Ivanić.,,
+3490,Only the area is known. The entries are listed with Narta and Srijedska.,,
+3521,Only the area is known. The entries are listed with Blaguša and Drenova.,,
+2398,Heller (Križevci 177) cites these entries under Gradečki Pavlovec.,heller_cris,
+3575,"Only the area is known. Heller (Križevci 190) cites this priest under Powsahegh, whose church was St Martin.",heller_cris,
+1002,"Engel (17VD4) and Heller (Varaždin, Pregrada) give ""Gorycza sive Pregrada"" as Pregrada.",engel,
+1622,"Engel (38ZB20) gives Sesvetski Kraljevec to the Zagreb chapter, which holds this entry; it is listed with Kašina and Oporovec.",engel,
+3158,"Engel (1KÖ42) identifies Vrbovec of the Rakovec estate; the priest’s ""Werbowcz"" of 1570 stands where the other lists have Vrbovec.",engel,
+832,"Only the area is known. The entries are listed with Miletinec, Gudovac and Korenovo.",,
+1805,"Only the area is known. The entries are listed with Repinec, Tučenik and Gradec.",,
+2706,Only the area is known. The Skarica family’s Ratkovec is listed with Zabok and Vino; Engel’s Ratkovec by Zlatar belonged to another family.,engel,
+2642,Only the area is known. Heller (Zagreb) says this deserted Dužica bordered on Dužica.,heller_zagr,
+3638,Only the area is known. The book’s index puts this St Nicholas by Brdovec; Heller only suggests the Poljanica Bistranska area for such a church.,heller_zagr,
+1435,"Only the area is known. The only entry (1507) stands between Zajezda and Bela. No source identifies the name, and the book lists it only in its index of persons (p. 633).",popisi,
+429,Engel (2KÖ130) identifies Bikszád as Bisag. Its neighbours in the lists lie around it.,engel,2d17d162a7
+439,Engel (2KÖ130) identifies Bikszád as Bisag. Its neighbours in the lists lie around it.,engel,2d17d162a7
+281,"Engel (24KÖ166, 25KÖ166) records Little and Great Bolč. Heller (Križevci volume) cites entries of this name under Bolč. Its neighbours in the lists lie around it.",engel;heller_cris,bf69c5c44f
+911,Engel (19KÖ130) identifies Fodrovc as Fodorovec. Its neighbours in the lists lie around it.,engel,0736ea58b6
+918,Engel (2KÖ166) records Fuka as a medieval settlement. Its neighbours in the lists lie around it.,engel,30db214a05
+1153,Engel (1KÖ97) records Hum as a medieval settlement. Its neighbours in the lists lie around it.,engel,eed19f14d5
+837,Engel (3KÖ141) identifies Emrihovc as Imbriovec. Its neighbours in the lists lie around it.,engel,a324c7a915
+1377,"Engel (3KÖ141, 1KÖ141) records Imbriovec and Veliki Otok, the two places named.",engel,a324c7a915
+1459,No gazetteer identification was found; the pin rests on the form of the name and on its neighbours in the lists.,,9de2c5582c
+1501,Engel (5KÖ7) records Koledinec in the Rasinja estate. Its neighbours in the lists lie around it.,engel,71ac898c64
+622,Engel (1KÖ36) identifies Körös as Križevci. Its neighbours in the lists lie around it.,engel,8714ed2e7a
+626,Engel (1KÖ36) identifies Körös as Križevci. Its neighbours in the lists lie around it.,engel,8714ed2e7a
+627,Engel (1KÖ36) identifies Körös as Križevci. Its neighbours in the lists lie around it.,engel,8714ed2e7a
+3519,Engel (30KÖ166) identifies Szentlorinc as Lovrečina. Heller (Križevci volume) cites entries of this name under Velika Lovračina. Its neighbours in the lists lie around it.,engel;heller_cris,71e4be7692
+2005,Engel (50KÖ166) identifies Medja as Međa. Its neighbours in the lists lie around it.,engel,ce31870b41
+3170,Engel (1ZB41) identifies Újhely as Novo Mjesto. Heller (Zagreb volume) cites entries of this name under Novo Mjesto. The tax-list book’s own index identifies it as Novo Mjesto. Its neighbours in the lists lie around it.,engel;heller_zagr;popisi,9c6a805e68
+2311,Heller (Križevci volume) cites entries of this name under Orehovec. Its neighbours in the lists lie around it.,heller_cris,79e3e51711
+2385,Engel (34KÖ43) identifies Parusovc as Paruževac. Heller (Križevci volume) cites entries of this name under Paruževac. Its neighbours in the lists lie around it.,engel;heller_cris,8832950f65
+1286,Engel (37KÖ166) identifies Jalesz as Podjales. Its neighbours in the lists lie around it.,engel,3f2254b560
+2520,Engel (25KÖ40) records Pogančec as a medieval settlement. Its neighbours in the lists lie around it.,engel,2f31825983
+2395,Heller (Križevci volume) cites entries of this name under Potok Kalnički. Its neighbours in the lists lie around it.,heller_cris,0d6ea72769
+2594,Engel (11KÖ130) identifies Preszecsna as Presečno.,engel,e864ae04b4
+2728,Engel (1KÖ7) identifies Raszinyakeresztúr as Rasinja. The tax-list book’s own index identifies it as Rasinja. Its neighbours in the lists lie around it.,engel;popisi,eaf7044347
+2736,Engel (1KÖ7) identifies Raszinyakeresztúr as Rasinja. The tax-list book’s own index identifies it as Rasinja. Its neighbours in the lists lie around it.,engel;popisi,eaf7044347
+2730,Engel (1KÖ7) identifies Raszinyakeresztúr as Rasinja. The tax-list book’s own index identifies it as Rasinja. Its neighbours in the lists lie around it.,engel;popisi,eaf7044347
+2738,Engel (1KÖ7) identifies Raszinyakeresztúr as Rasinja. The tax-list book’s own index identifies it as Rasinja. Its neighbours in the lists lie around it.,engel;popisi,eaf7044347
+2716,Engel (43KÖ166) records Raven as a medieval settlement. Its neighbours in the lists lie around it.,engel,da8fd4071f
+2718,Engel (43KÖ166) records Raven as a medieval settlement.,engel,da8fd4071f
+3818,Engel (10KÖ130) identifies Szudovc as Sudovec. Its neighbours in the lists lie around it.,engel,f683b2d347
+579,Engel (10KÖ130) identifies Szudovc as Sudovec. Its neighbours in the lists lie around it.,engel,ffc502fe22
+3025,Engel (85KÖ166) identifies Tocsenik as Tučenik. Its neighbours in the lists lie around it.,engel,15ba8de56c
+3316,Engel (2KÖ32) identifies Vojnovc as Vojnovec. Heller (Križevci volume) cites entries of this name under Vojnovec Kalnički. Its neighbours in the lists lie around it.,engel;heller_cris,f18f1521b8
+1371,Engel (4KÖ141) identifies Gyelekovc as Đelekovec. Its neighbours in the lists lie around it.,engel,c1891fa78d
+87,Engel (5VD17) records Babinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,e1f3e8fe8e
+3309,Engel (5VD17) records Babinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,e1f3e8fe8e
+512,Engel (1VD24) identifies Szentbertalan as Bartolovec. The tax-list book’s own index identifies it as Bartolovec. Its neighbours in the lists lie around it.,engel;popisi,9b8d13ca6a
+3598,Engel (1VD24) identifies Szentbertalan as Bartolovec. The tax-list book’s own index identifies it as Bartolovec. Its neighbours in the lists lie around it.,engel;popisi,9b8d13ca6a
+140,Engel (12VD12) records Bela as a medieval settlement.,engel,eb94a4693f
+145,Engel (12VD12) records Bela as a medieval settlement.,engel,eb94a4693f
+160,Engel (1VD21) records Beletinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,545ae49aca
+195,Engel (6VD27) records Beretinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,5a2d1dcf7d
+293,Engel (12VD9) records Borkovec as a medieval settlement. Its neighbours in the lists lie around it.,engel,84796359fc
+497,Engel (1VD3) identifies Császárvár as Cesargrad.,engel,7e496a3995
+777,Engel (6VD18) records Druškovec as a medieval settlement. Its neighbours in the lists lie around it.,engel,0352c1aa4b
+947,Engel (16VD18) identifies Gajanec as Gojanec. Its neighbours in the lists lie around it.,engel,9599ac786e
+1012,Engel (2VD11) records Gotalovec as a medieval settlement.,engel,e2a474f63e
+1078,Engel (4VD13) records a Gregurovec here.,engel,cee99ed574
+1118,Engel (9VD18) records Jurketinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,9e9d6d362e
+1389,Engel (9VD18) records Jurketinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,9e9d6d362e
+1474,"Engel (2VD19, 3VD19) records Lower and Upper Kneginec as holdings of Varaždin town. Its neighbours in the lists lie around it.",engel,ae3e5e2347
+1568,Engel (5VD18) identifies Korenyak as Korenjak. Its neighbours in the lists lie around it.,engel,64cba4fd98
+613,Engel (2VD4) records Kostel as a medieval settlement. Its neighbours in the lists lie around it.,engel,3ecf20a6df
+1561,Engel (7VD18) records Koškovec as a medieval settlement.,engel,bf246c8d68
+1728,Engel (10VD8) records Ladislavec as a medieval settlement. Its neighbours in the lists lie around it.,engel,f393b2a3b2
+1729,Engel (10VD8) records Ladislavec as a medieval settlement. Its neighbours in the lists lie around it.,engel,f393b2a3b2
+1923,Engel (5VD11) records Marigutić as a medieval settlement. Its neighbours in the lists lie around it.,engel,ce02b7aaac
+1941,Engel (3VD29) identifies Martinci as Martinec. Its neighbours in the lists lie around it.,engel,97f30e1ad2
+1971,Engel (4VD18) records Maruševec as a medieval settlement. Its neighbours in the lists lie around it.,engel,558d5ee2ae
+1974,Engel (4VD18) records Maruševec as a medieval settlement. Its neighbours in the lists lie around it.,engel,558d5ee2ae
+2337,Engel (1VD9) records the castle of Osterc here. Its neighbours in the lists lie around it.,engel,a1db82ef16
+2591,Engel (4VD11) records Prepuštovec as a medieval settlement. Its neighbours in the lists lie around it.,engel,92d60f73dd
+2625,No gazetteer identification was found; the pin rests on the form of the name and on its neighbours in the lists.,,a3f504cd33
+2703,Engel (13VD9) records Ratkovec as a medieval settlement. Its neighbours in the lists lie around it.,engel,a3fae067cb
+3491,Engel (4VD10) records Selnica as a medieval settlement.,engel,f5994bb5c7
+2908,Engel (2VD25) records Semovec as a medieval settlement. Its neighbours in the lists lie around it.,engel,bc9bacdfc0
+3078,Engel (1VD14) identifies Trakostyán as Trakošćan.,engel,8f25a4977e
+3000,Engel (1VD23) identifies Ternovec as Trnovec. Its neighbours in the lists lie around it.,engel,c69139f4a3
+3016,Engel (1VD23) identifies Ternovec as Trnovec. Its neighbours in the lists lie around it.,engel,c69139f4a3
+2146,Engel (1VD2) identifies Nagytabor as Veliki Tabor. The tax-list book’s own index identifies it as Veliki Tabor.,engel;popisi,7034d8067d
+3148,"Engel (31VD6, 38VD6) records Vino here. Its neighbours in the lists lie around it.",engel,1cee69efb5
+3168,The tax-list book (p. 139) enters it together with Zabok. Its neighbours in the lists lie around it.,popisi,06dc996905
+3453,Engel (1VD11) records Zajezda as a medieval settlement. Its neighbours in the lists lie around it.,engel,893644115d
+3431,Engel (13VD18) identifies Zamlacse as Zamlača. Its neighbours in the lists lie around it.,engel,c4c739e18f
+3432,Engel (13VD18) identifies Zamlacse as Zamlača. Its neighbours in the lists lie around it.,engel,c4c739e18f
+3450,"Engel (2VD12, 3VD10) records Završje by Belec.",engel,1f8fe6cce8
+3455,Engel (9VD25) records Zbelava as a medieval settlement. Its neighbours in the lists lie around it.,engel,ca2badb2c6
+484,Engel (3VD18) records Čalinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,1613b1f8dc
+3155,Engel (3VD18) records Čalinec as a medieval settlement. Its neighbours in the lists lie around it.,engel,1613b1f8dc
+438,Engel (2KÖ130) identifies Bikszád as Bisag. Its neighbours in the lists lie around it.,engel,2d17d162a7
+452,Engel (1ZB44) records Bistrica as a medieval settlement. Heller (Zagreb volume) cites entries of this name under Marija Bistrica. Its neighbours in the lists lie around it.,engel;heller_zagr,8b86dedae7
+3,"Engel (1ZB5) records the Zagreb abbot’s Opatovina, next to today’s Dolac. Its neighbours in the lists lie around it.",engel,1d7380a659
+49,Engel (1ZB7) identifies Alsósztubica as Donja Stubica. Its neighbours in the lists lie around it.,engel,5083009478
+806,Engel (11ZB32) records Dvorišće in the Božjakovina estate. Its neighbours in the lists lie around it.,engel,a1b8b1ecb7
+886,Engel (1ZB9) identifies Felsosztubica as Gornja Stubica. Its neighbours in the lists lie around it.,engel,13c651b053
+887,Engel (1ZB9) identifies Felsosztubica as Gornja Stubica. Its neighbours in the lists lie around it.,engel,13c651b053
+866,Engel (1ZB9) identifies Felsosztubica as Gornja Stubica.,engel,13c651b053
+1166,Engel (4ZB77) records Hrašće as a medieval settlement. Heller (Zagreb volume) cites entries of this name under Hrašće Turopoljska. Its neighbours in the lists lie around it.,engel;heller_zagr,cea09c9435
+1190,Engel (1ZB74) identifies Hrelici as Hrelić. Heller (Zagreb volume) cites entries of this name under Hrelić. Its neighbours in the lists lie around it.,engel;heller_zagr,a8d0d960ba
+1271,Engel (11ZB7) records Jakovlje as a medieval settlement. Its neighbours in the lists lie around it.,engel,8b2c7f72a0
+1336,Engel (2ZB30) records Jesenovec as a medieval settlement. Its neighbours in the lists lie around it.,engel,03e0539afc
+699,The entry is the Zagreb chapter’s whole district; the pin marks the Kaptol in Zagreb.,,b09f065058
+1457,Engel (41ZB48) records Kladje as a medieval settlement. Its neighbours in the lists lie around it.,engel,c6f8ced811
+1485,Engel (1ZB78) identifies Kobilici as Kobilić. Its neighbours in the lists lie around it.,engel,e9435596da
+1487,Engel (1ZB78) identifies Kobilici as Kobilić. Its neighbours in the lists lie around it.,engel,e9435596da
+1629,Engel (1ZB88) records Kravarsko as a medieval settlement.,engel,3c896288f7
+625,Engel (1KÖ36) identifies Körös as Križevci.,engel,1172237715
+1491,Engel (2ZB84) records Kuče as a medieval settlement. Its neighbours in the lists lie around it.,engel,8fe24a5a6e
+1754,Engel (2ZB180) records Lekenik as a medieval settlement.,engel,ca558f0956
+1814,"Engel (1ZB77, 2ZB77) records Upper and Lower Lomnica. Its neighbours in the lists lie around it.",engel,0b01b5bee7
+1815,"Engel (1ZB77, 2ZB77) records Upper and Lower Lomnica. Its neighbours in the lists lie around it.",engel,0b01b5bee7
+1227,Engel (1ZB75) records Lukavec as the seat of its estate. Its neighbours in the lists lie around it.,engel,23c4e91812
+1854,Engel (1ZB75) records Lukavec as the seat of its estate. Its neighbours in the lists lie around it.,engel,81d8b42cea
+1800,Engel (7ZB68) records Lučelnica as a medieval settlement. Heller (Zagreb volume) cites entries of this name under Lučelnica.,engel;heller_zagr,338c40576c
+1803,Engel (7ZB68) records Lučelnica as a medieval settlement. Heller (Zagreb volume) cites entries of this name under Lučelnica.,engel;heller_zagr,338c40576c
+1985,Engel (1ZB13) identifies Medvevár as Medvedgrad. The tax-list book’s own index identifies it as Medvedgrad. Its neighbours in the lists lie around it.,engel;popisi,712201809c
+2170,Engel (9ZB37) records Nespeš as a medieval settlement. Heller (Zagreb volume) cites entries of this name under Nespeš. Its neighbours in the lists lie around it.,engel;heller_zagr,ebf78850ec
+2190,Engel (6ZB83) records Čiče in the Želin estate. Heller (Zagreb volume) cites entries of this name under Novo and Staro Čiče. Its neighbours in the lists lie around it.,engel;heller_zagr,4354f801a8
+2226,The tax-list book’s own index places it in Turopolje. Its neighbours in the lists lie around it.,popisi,63c01d03c3
+2228,The tax-list book’s own index places it in Turopolje. Its neighbours in the lists lie around it.,popisi,63c01d03c3
+2242,Engel (1ZB53) records Okić as a medieval settlement. Its neighbours in the lists lie around it.,engel,2c15f7f90b
+2244,Engel (1ZB53) records Okić as a medieval settlement. Its neighbours in the lists lie around it.,engel,2c15f7f90b
+2483,Engel (1ZB35) records Podbrežje as a medieval settlement. Its neighbours in the lists lie around it.,engel,c30088d27b
+2502,Engel (1ZB84) records Podotočje as a medieval settlement.,engel,6a0027d142
+2525,Engel (4ZB105) records Pokupsko as a medieval settlement. Heller (Zagreb volume) cites entries of this name under Pokupsko. Its neighbours in the lists lie around it.,engel;heller_zagr,a4d50f67a2
+2405,"Engel (7ZB37, 8ZB37) records Lower and Upper Psarjevo. Its neighbours in the lists lie around it.",engel,fcf0559823
+2726,Engel (36ZB59) records Rastoki as a medieval settlement. Heller (Zagreb volume) cites entries of this name under Rastoki. Its neighbours in the lists lie around it.,engel;heller_zagr,78d643150a
+2830,Engel (1ZB48) records Samobor as a medieval settlement. Its neighbours in the lists lie around it.,engel,e35737f528
+3478,The tax-list book’s own index places it near Samobor. Its neighbours in the lists lie around it.,popisi,c9524cbf88
+3679,Engel (1ZB21) records Slanovec as a medieval settlement. Its neighbours in the lists lie around it.,engel,39b6f02b2a
+3696,Engel (33ZB59) records Slavetić as a medieval settlement. Its neighbours in the lists lie around it.,engel,d27808b054
+3697,Engel (33ZB59) records Slavetić as a medieval settlement. Its neighbours in the lists lie around it.,engel,d27808b054
+3780,Engel (6ZB83) records Čiče in the Želin estate. Heller (Zagreb volume) cites entries of this name under Novo and Staro Čiče. Its neighbours in the lists lie around it.,engel;heller_zagr,e2262cfa1d
+3800,Engel (10ZB161) records Strelečko as a medieval settlement. Its neighbours in the lists lie around it.,engel,7f1cf0887b
+3794,Engel (1ZB9) records Upper Stubica; the lists do not say which Stubica is meant. Its neighbours in the lists lie around it.,engel,13c651b053
+1930,Heller (Zagreb volume) cites entries of this name under Zelina. Its neighbours in the lists lie around it.,heller_zagr,79d8ca793f
+2838,Heller (Zagreb volume) cites entries of this name under Klara. Its neighbours in the lists lie around it.,heller_zagr,77c1d85d39
+3588,Engel (8ZB53) records Nedjelja in the Okić estate. Its neighbours in the lists lie around it.,engel,97c72c3d9e
+38,Engel (2ZB65) records Volavje as a medieval settlement. Its neighbours in the lists lie around it.,engel,4ef4d3f22d
+534,Engel (6ZB13) identifies Cernomerec as Črnomerec. Its neighbours in the lists lie around it.,engel,06deba0417
+2965,Engel (5ZB88) records Šiljakovina as a medieval settlement.,engel,243831bfee
+2966,Engel (5ZB88) records Šiljakovina as a medieval settlement. Its neighbours in the lists lie around it.,engel,243831bfee
+2978,No gazetteer identification was found; the pin rests on the form of the name and on its neighbours in the lists.,,7a5f245ca0
+2877,Engel (1ZB81) records Ščitarjevo as a medieval settlement. Its neighbours in the lists lie around it.,engel,16cabd1cd6
+2890,The tax-list book’s own index identifies it as Želin. Its neighbours in the lists lie around it.,popisi,54efe8af3b

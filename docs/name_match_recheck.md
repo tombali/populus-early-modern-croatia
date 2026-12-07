@@ -293,3 +293,63 @@ The groups called harmless above had not all been read. Reading them gave:
 
 Not changed: Lučelnica (listed near Ježdovec, no source), and the groups for
 Sisak, Čazma, Vukovina, Bobovica and Hrastovica.
+
+## Pins resting on the transcribed modern name (dataset basis)
+
+174 places showed "Modern name as given in the transcribed dataset". A screen
+(list neighbours, name similarity, Engel) picked those to read first; suspects
+were then read in Engel, Heller, the tax-list book and its place index.
+
+| Entries | Moved to | Colour | Evidence |
+|---|---|---|---|
+| Kozthanyewcz, Turopolje (43) | Kostanjevec by Donja Lomnica, off Zagreb-Remete | green | Heller Zagr. |
+| Kozthanyewcz, Kalnik (16) | Kostanjevec Riječki | green | Engel 6KÖ32; Heller differs (Kostanj) |
+| Martynzka Wez (14) | Desna Martinska Ves | green | Heller, Engel 1ZB183 |
+| Obed (9) | Obedišće by Križ | green | Engel 78KÖ43 |
+| Iwanich, the bishop's (7) | Ivanić-Grad, off Ivanec | green | Heller Cris.; Engel says Kloštar Ivanić |
+| Iwancz of Keczer (1) | area of Medinci | yellow | Engel 1KÖ94 |
+| Zenth Kelemen (6) | Kelemen, off Kalnik | green | Engel 8VD25 |
+| Paulowcz (7) | Gradečki Pavlovec (2), Pavlovac by Grđevac (5) | green | Heller Cris. 177 |
+| Zenth Miklos (4) | Donja Zelina | green | Heller Zagr. 85, book index |
+| Wokomercz (4) | Vukomerić | green | Heller Zagr. 87 |
+| Mirina (3) | Merenje | green | Heller, book index |
+| Athak, Themerye (5) | area of Temerje | yellow | Heller Cris. (Temerie), book index |
+| Gragyan, Mykowcz, Lyppowcz (4) | Gračani, Majkovec, Veliki Lipovec, Lipovac Lonjski | green | Heller, Engel, book index |
+| Ciglenica, Kapolna | Ciglenica Zagorska, Kapela Podravska | green | Engel |
+| Zelna, Zenth Nedelye, Lwka ad Belam, Polye, Mlaka, Fodorowczy, Orehowcz, Lyppyncz, Zenth Marthon | list area | yellow | neighbours |
+
+Lučelnica is confirmed by Heller (Zagreb volume).
+
+### Second pass: every remaining sheet read
+
+All 145 places still on the dataset basis were then read one by one: entries
+and list neighbours, Heller citations matched by year and spelling, Engel and
+the book's place index, with the book text, corpus and web where in doubt.
+
+| Entries | Moved to | Colour | Evidence |
+|---|---|---|---|
+| Gorycza sive Pregrada (3) | Pregrada, off Goričanovec | green | Engel 17VD4, Heller Var. |
+| Kralyowcz of the chapter (1) | Kraljevec Sesvetski | green | Engel 38ZB20 |
+| Werbowcz 1570 (2) | Vrbovec, off Vrbovo | green | list position, Engel 1KÖ42 |
+| Skarica's Ratkovec and Kolarovec (11) | area of Zabok | yellow | neighbours |
+| Pwztha Dwssycza (1) | area of Dužica | yellow | Heller Zagr. |
+| Zenthmyklos by Brdovec (1) | same spot, now approximate | yellow | book index, Heller |
+| Ebres 1520, Loka 1507 (2) | list areas | yellow | neighbours |
+
+Of the places listed earlier as unconfirmed, Engel does confirm Beretinec,
+Trnovec, Vino, Marigutić, Čalinec, Cesargrad and Veliki Tabor (the first
+script missed them). Viča Sela rests on the name and the book (p. 139,
+"Zabok et Wychazela"). Prigorje (Pauline), Šipak, Klenovec and Sela by
+Samobor have no gazetteer identification found; their names and list
+neighbours agree.
+
+Karpowcz (user decision: check and move): off Karlovec near Ludbreg to a
+yellow area by Zajezda. No source identifies it; the book has it only in the
+person index (p. 633, "Karpowcz Johannes 37"), and its one entry (p. 37)
+stands between Zajezda and Bela.
+
+The checked pins now carry their evidence in `data/manual/place_evidence.csv`
+(134 rows: 130 with a source, 4 with a reason only), so no place shows the bare
+"transcribed dataset" note any more. Prigorje, Šipak and Klenovec say that no
+gazetteer identification was found. Each row is tied to the pin's current note,
+so it drops out if the pin changes.
