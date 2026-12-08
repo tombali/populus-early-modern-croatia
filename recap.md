@@ -29,7 +29,7 @@ day, and what is open next.
   key `pavles_bednja`).
 - Gotcha: geocode cache rows are per county; a Varaždin or Virovitica entry
   needs its own row.
-- Not committed.
+- Committed and pushed as `f270bbd`.
 
 ### State at end of day
 - Map places 1,811: green 928 / yellow 849 / red 34. 4,227 raw places,
@@ -57,7 +57,7 @@ day, and what is open next.
   (1731-1733, 1742).
 - Popups corrected: `Zekowcz` and `Zwynarcz` are exact identifications in
   Heller and Engel. `Hromchowcz` got its own area name by Svinjarec.
-- Not committed.
+- Committed and pushed as `f270bbd`.
 
 ### State at end of day
 - Map places 1,821: green 945 / yellow 842 / red 34. 4,227 raw places,
