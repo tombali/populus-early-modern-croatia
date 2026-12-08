@@ -419,8 +419,8 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 418,Dworysche Superior,"Dvorišće, Orehovec",4,1,1,singleton,0,45.8238294,16.2758953,0,0,"Donje Dvorišće, Grad Dugo Selo, Zagrebačka županija, Hrvatska",nominatim
 419,"Dworysche, Orehowcz","Dvorišće, Orehovec",1,3,8,modern,0,45.9847825,16.6004514,0,0,"Dvorišće, Trema, Općina Sveti Ivan Žabno, Koprivničko-križevačka županija, 48214, Hrvatska",nominatim
 420,Dwsycza,Dužica,4,7,11,modern,0,45.5381486,16.2364540,0,0,Dužica (county-4 sweep),manual
-421,Dyakowch,Diankovec,1,1,1,manual,1,46.0413240,16.4817858,0,0,"Dijankovec, Grad Križevci, Koprivničko-križevačka županija, Hrvatska",manual
-422,Dyakowcz,Dyakowcz (okolica Duhovi),1,1,2,manual,1,45.5172405,17.0080166,0,0,"FUZZY - map outlier: all rows (3755) listed with Duhovi; Gornji Sređani; Miholec, far from Diankovec. No source identification; pinned at the list area (~Duhovi)",manual
+421,Dyakowch,Dyakowcz (okolica Miletinca),1,2,2,manual,1,45.933,16.733,0,0,"FUZZY - area only: listed among the Miletinec holdings in 1517 and 1520 (Popisi pp. 96, 129)",manual
+422,Dyakowcz,Dyakowcz (okolica Duhovi),1,1,1,manual,1,45.5172405,17.0080166,0,0,"FUZZY - map outlier: all rows (3755) listed with Duhovi; Gornji Sređani; Miholec, far from Diankovec. No source identification; pinned at the list area (~Duhovi)",manual
 423,Dyanfelde,Dyanfelde (Kajgana),1,3,5,manual,0,45.5884962,16.9730241,0,1,"Engel (Engel2021) 1KÖ113 Dianfölde = Kajgana (Szentiván határosa 1399), Heller Cris. 135; our neighbours Christalocz, Wamhyda, Chernareka, Chowkowyna, Deche fit the Garešnica area. Previously pinned at Dijankovec",manual
 424,Dyewsewcz,,1,1,1,singleton,0,,,0,0,,
 425,Dymitrowcz,Dymitrowcz (okolica Stari Gradec),1,1,1,manual,1,45.9247000,17.2925000,0,0,"FUZZY - map outlier: all rows (1897) listed with Pištana; Vaška; Kopačevac; Crešnjevica; Stari Gradec, far from Gradec. No source identification; pinned at the list area (~Stari Gradec)",manual
@@ -1486,7 +1486,7 @@ authority_id,canonical_name,modern_place,county_id,n_variants,n_entries,method,n
 1485,Wynno,Vino,2,3,11,orthographic-exact,0,46.0892201,15.8539643,0,0,"Donje Vino, Općina Krapinske Toplice, Krapinsko-zagorska županija, Hrvatska",nominatim
 1486,Vokachincz,Vokačinec (kod Žabna),1,1,1,manual,1,45.94,16.63,0,0,"Vokachincz - Heller Crisiensis p.124: 1495 Vokachinez (Popisi 15), Gegend Repinec/Zabno; priblizno kod Zabna",manual
 1487,Wokowyna,Vukovina,4,20,31,manual,0,45.6823954,16.1112977,0,1,review-tool confirmed,manual
-1488,Vokssyncz,Vukšin Šipak,4,1,1,manual,1,45.6192462,15.5669341,0,0,"FUZZY - Heller Zagrabiensis M-Z (PDF p.88), entry Vukšin Šipak: 1498 Woxynsyppak ad castr Ozal; 1553 Sypak plebani (Popisi 156); 1598 Wokssyn Sipek (Popisi 421); 1673 Vuksitseu. Name/date fit our 1596 Vokssyncz, but our list neighbours are Donja Stubica, Merenje, Susedgrad (>40 km)",manual
+1488,Vokssyncz,Vukšinec (kod Donje Stubice),4,1,1,manual,1,45.995,15.975,0,0,FUZZY - area only: Engel 26ZB7 Vukšinec north of Donja Stubica; no mapped point,manual
 1489,Wolyncz,Brlekovo,2,2,12,manual,1,46.0769444,16.1419444,0,0,Wolyncz/Volyncz - Heller Comitatus Varasdiensis: approx Brlekovo; koordinate od korisnika (46 04 37N 16 08 31E),manual
 1490,"Wolyncz, Chalyncz",Čalinec,2,3,5,modern,0,46.2890601,16.1806256,0,0,"Čalinec, Općina Maruševec, Varaždinska županija, Hrvatska",nominatim
 1491,Wrasylaz,Laz Bistrički,4,11,13,manual,0,45.9710422,16.0987558,0,0,"Laz Bistrički, Općina Marija Bistrica, Krapinsko-zagorska županija, Hrvatska",nominatim

@@ -7,6 +7,32 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), twenty-fourth session: the three doubtful pins
+
+### Done
+- `Dyakowch` (820): moved from Dijankovec to a yellow area by Miletinec, with
+  the 1517 `Dyakowcz` of the same Nicholas (row 100732, split, new place ID
+  4227). Popisi pp. 96 and 129; Peklić's reading does not fit the position.
+- `Vokssyncz` (3151): moved from Vukšin Šipak to a yellow area north of Donja
+  Stubica (Engel 26ZB7 Vukšinec; Popisi 1588 p. 340 and 1596 p. 362).
+- `Malikowcz`: unchanged, still "doubt"; note rewritten. Katušić's 1538
+  regest names the family but no location.
+
+### State at end of day
+- Map places 1,828: green 964 / yellow 830 / red 34. 4,227 raw places; 1,802 of
+  1,841 authorities located. Validation passes; no existing place ID changed.
+  Not committed.
+
+### Open / next
+- **Check `Malikowcz` later** (user): place IDs 1916 and 4055, "doubt" by
+  Korenovo. Same holder, Andrew Horwath, with villages around Korenovo in 1517
+  (Popisi p. 96) and towards Novigrad Podravski in 1520 (p. 129). Start with
+  Pavleš, *Podravina u srednjem vijeku*, p. 229, which indexes `Malykowch`;
+  that page was not found among the photos.
+- Vukšinec could be green once its spot is known (no mapped point found).
+- `Dyakowcz` by Duhovi (3755) not re-examined.
+- Heller page images for the yellow, area-only pins of the name-match pass.
+
 ## 2026-12-08 (Tue), twenty-third session: the open items
 
 ### Done

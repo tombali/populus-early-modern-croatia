@@ -73,7 +73,7 @@ geographic hierarchy repeats on every row, and there are no stable identifiers.
   from the Popisi edition for lists the spreadsheet left out (1517 Križevci
   and Varaždin, 1566 Varaždin; see `data/manual/README.md`)
 - 4 counties
-- 4,226 raw places (1,841 after variant merging)
+- 4,227 raw places (1,841 after variant merging)
 - 4,445 taxpayers
 - tax types *dica* (land tax) and *dimnica* (hearth tax)
 

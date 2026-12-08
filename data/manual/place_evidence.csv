@@ -972,3 +972,6 @@ place_id,reason,sources,note_hash
 820,"Peklić takes the tax lists' entry to be Dijankovec by Križevci, but our 1520 Dyakowch stands among the villages around Miletinec, about 20 km away, so this is doubtful.",peklic;popisi,
 2343,"Only the area is known: Heller lists this 1509 entry both under Samoborski Otok and under Žitnjak; in the list it stands between Ježdovec and Stupnik, so the pin follows the first.",heller_zagr;popisi,
 366,"Only the area is known: Pavleš distinguishes a Brestovica in the north-west of the Kalnik district, and this 1520 entry is listed between Globočec and Dubovec.",pavles_cvrstec;popisi,
+820,"Only the area is known: the lists of 1517 and 1520 enter Nicholas's Dyakowcz among the Miletinec holdings. Peklić reads these entries as Dijankovec by Križevci, about 20 km away, which does not fit their position.",popisi;peklic,
+3151,"Only the area is known: Engel (26ZB7) has a Vukšinec (Voksinc) north of Donja Stubica, in the Stubica lordship in 1499, and the lists of 1588 and 1596 enter Woksyncz among the Stubica holdings. Its exact spot is not mapped. Heller's Vukšin Šipak, more than 40 km away, does not fit.",engel;popisi;heller_zagr,
+1916,"The same Andrew Horwath holds it in 1517 and 1520. The 1517 list enters it with villages around Korenovo, the 1520 list with villages towards Novigrad Podravski, so this is doubtful.",popisi,

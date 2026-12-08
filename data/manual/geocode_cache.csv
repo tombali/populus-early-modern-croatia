@@ -1856,3 +1856,5 @@ county,query,lat,lon,display_name,source
 1,Breznica (okolica Voćina),45.745073,17.517561,FUZZY - area only: Buturac places the parish between Voćin and Virovitica,manual
 1,Dijakovac (okolica),45.7006,17.3514,"FUZZY - area only: user's pin; Heller offers the Djakovac / Dobra Kuća area with a question mark",manual
 1,Dugi vrh (okolica),46.0708460,16.3820790,"FUZZY - area only: user's pin; the name and list position fit, no gazetteer has the entry",manual
+1,Dyakowcz (okolica Miletinca),45.933,16.733,"FUZZY - area only: listed among the Miletinec holdings in 1517 and 1520 (Popisi pp. 96, 129)",manual
+4,Vukšinec (kod Donje Stubice),45.995,15.975,FUZZY - area only: Engel 26ZB7 Vukšinec north of Donja Stubica; no mapped point,manual
