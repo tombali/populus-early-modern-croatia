@@ -35,7 +35,7 @@ day, and what is open next.
 ### State at end of day
 - Map places 1,822: green 948 / yellow 840 / red 34. 4,227 raw places; 1,796 of
   1,835 authorities located. Validation passes; no place ID changed.
-  Not committed.
+  Committed and pushed as `b01099e`.
 
 ### Open / next
 - The 45 were picked by their popup wording; other green pins may also rest on
