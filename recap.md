@@ -7,6 +7,22 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (thirty-second session: overlapping pins and labels)
+
+### Done
+- `web/js/map.js`: pins within 150 m now count as one spot (before: only exact
+  coordinates). One label per spot names every place there; different
+  certainty dots are set apart. No pin moved. `map.js?v=82`.
+- Found by the user at Raščani (`Hraschan` / `Gwnnyak`, 5 m apart).
+
+### State at end of day
+- Map unchanged: 1,799 places, green 910 / yellow 855 / red 34.
+
+### Open / next
+- As in the thirty-first session below.
+
+---
+
 ## 2026-12-08 (Tue), thirty-first session: neighbour-distance screen
 
 ### Done

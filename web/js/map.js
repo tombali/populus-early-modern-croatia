@@ -365,7 +365,17 @@
 
   // ---- duplicate-coordinate spread (visual only; lat/lon unchanged) ------
   const GOLDEN=Math.PI*(3-Math.sqrt(5));
-  const coordKey=p=>`${p.lat},${p.lon}`;
+  // Pins within ~150 m count as one spot. An area pin typed a few metres off
+  // its village would otherwise sit hidden under it, the labels overprinted.
+  // Located places only; the best tier, then the lowest id, anchors a spot.
+  const spotOf=new Map();
+  {const anchors=[];
+   DATA.places.map(a=>byId[a[0]]).filter(p=>p.tier!==2)
+     .sort((a,b)=>a.tier-b.tier||a.id-b.id).forEach(p=>{
+       let s=anchors.find(q=>Math.hypot((q.lat-p.lat)*111200,(q.lon-p.lon)*77200)<150);
+       if(!s)anchors.push(s=p);
+       spotOf.set(p.id,`${s.lat},${s.lon}`);});}
+  const coordKey=p=>spotOf.get(p.id)||`${p.lat},${p.lon}`;
 
   function buildClusterLayout(all){
     const groups=new Map();
@@ -762,7 +772,7 @@
     // fallback (red) cloud behind, then yellow, then confident green on top;
     // within a tier largest first so small ones stay clickable.
     const raw=rowsOf(curYear).filter(r=>r.p&&!hiddenCounties.has(r.p.cty));
-    // merge places of one tier pinned at exactly the same coordinates
+    // merge places of one tier pinned at the same spot
     const groups=new Map(), all=[];
     raw.forEach(r=>{
       if(r.p.tier===2){all.push(r);return;}
@@ -773,6 +783,12 @@
     groups.forEach(g=>{g.members.sort((a,b)=>b.tax-a.tax);g.p=g.members[0].p;
       if(VW.merge)VW.merge(g);});
     const layout=buildClusterLayout(all);
+    // one label for a spot, naming every tier's places there
+    const atSpot=new Map();
+    if(showLabels)[0,1].forEach(t=>all.filter(r=>r.p.tier===t).forEach(r=>{
+      const k=coordKey(r.p);
+      if(!atSpot.has(k))atSpot.set(k,{first:r,members:[]});
+      atSpot.get(k).members.push(...(r.members||[r]));}));
     [2,1,0].forEach(tier=>{
       all.filter(r=>r.p.tier===tier).sort((a,b)=>radBase(b)-radBase(a)).forEach(r=>{
         const v=visPos(r,layout);
@@ -784,11 +800,12 @@
         c.addEventListener("click",ev=>{ev.stopPropagation();
           showPopup(r,tier,curYear,ev);});
         markersG.appendChild(c);
-        if(showLabels){
+        const spot=tier===2?null:atSpot.get(coordKey(r.p));
+        if(showLabels&&(!spot||spot.first===r)){
           const t=el("text",{x:v.x,y:v.y-rad(r)*sc-3*sc,
             class:"place-label","text-anchor":"middle",
             "font-size":(LABEL_SIZE*Math.sqrt(msizeMult)*sc).toFixed(2)});
-          t.textContent=titleOf(r);
+          t.textContent=titleOf(spot?{p:r.p,members:spot.members}:r);
           markersG.appendChild(t);
         }});});
   }
