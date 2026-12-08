@@ -35,7 +35,7 @@ day, and what is open next.
 ### State at end of day
 - Map places 1,828: green 964 / yellow 830 / red 34. 4,226 raw places; 1,802 of
   1,841 authorities located; 12,664 of 12,799 entries. Validation passes; no
-  existing place ID changed. Not committed.
+  existing place ID changed. Committed and pushed as `7f9e643`.
 
 ### Open / next
 - Still "doubt": Diankovec, Malikowcz, Vukšin Šipak.
