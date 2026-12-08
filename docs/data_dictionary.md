@@ -178,7 +178,7 @@ step 2.
   names several toponyms (note 5) into one row per toponym, so a name is
   searchable whether recorded alone or grouped (`SELECT place_id FROM
   place_mentions WHERE toponym LIKE …`). `source_fragment` keeps the raw piece.
-- **Geocoding deferred**: `places.lat` / `lon` are present but null; ~1,822
+- **Geocoding deferred**: `places.lat` / `lon` are present but null; ~1,821
   places lack a modern identification (see `validate.py` report).
 - **Inferred values**: the compilers' `*` marker (an editorially inferred
   value, per `docs/methodology.md`) is kept verbatim and surfaced as

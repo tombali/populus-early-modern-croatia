@@ -7,6 +7,27 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), thirtieth session: Babynschyna
+
+### Done
+- `Babynschyna` (88-90, 263) from green at Babinac Ivanski to a yellow area by
+  Korenovo: the same holders had it and Koren (Horwathych 1495, Othawlych
+  1513-1520). Heller's identification rests on the similar name; Engel does
+  not identify our entry.
+- Read: book neighbours and holders, Heller's text entry, Engel, the corpus,
+  one web search (nothing). Pavleš p. 199 puts a Babinščina in the Javorovec
+  vesnikat of the Đurđevac estate; whether that is ours is open.
+
+### State at end of day
+- Map places 1,808: green 923 / yellow 851 / red 34. 1,782 of 1,821
+  authorities located; validation passes, no place ID changed.
+
+### Open / next
+- Photos of Pavleš, *Podravina*, pp. 229-230 (Babinščina, Otavlić, Horvatić,
+  Malikovec) and p. 187; the user's Dijakovac pin.
+
+---
+
 ## 2026-12-08 (Tue), twenty-ninth session: Pavleš pass
 
 ### Done
