@@ -1897,3 +1897,12 @@ county,query,lat,lon,display_name,source
 1,Chasmafew (zapadno od Topolovice),45.783,17.2,FUZZY - area only: Engel puts Csázmafo west of Topolovica,manual
 1,Chebenowcz (između Markovca i Čvrsteca),45.975,16.691,FUZZY - area only: Pavleš suggests it lay between Markovac and Čvrstec,manual
 1,Babinščina (okolica Korenova),45.859,16.811,FUZZY - area only: held and taxed together with Koren (Korenovo),manual
+4,Pešćenica (kod Lekenika),45.6030434,16.1662285,"Pešćenica, Općina Lekenik (Engel 3ZB180)",manual
+1,Kapela Ravenska,46.0282876,16.4289645,Kapela Ravenska (Heller),manual
+1,Ramacha Welge (okolica Bršljanice),45.58,16.85,FUZZY - area only: Heller gives the area of Bršljanica,manual
+1,Zenaharazthya (okolica Dijakovca),45.7,17.165,FUZZY - area only: Heller gives the area of Dijakovac,manual
+1,Zdenčec (između Cirkvene i Žabna),45.95,16.62,FUZZY - area only: Pavleš puts the Zdenčec parish in the Cirkvena-Žabno area,manual
+1,Thomasdowcz (okolica Novigrada Podravskog),46.06,16.94,FUZZY - area only: listed with the villages around Novigrad Podravski,manual
+1,Zela (okolica Rovišća),45.95,16.72,"FUZZY - area only: listed with Rovišće, of the same owner",manual
+1,Borowe (okolica Zdenaca),45.7,17.1,FUZZY - area only: listed with George Bathory villages around Zdenci,manual
+1,Zwhodol (okolica Gojla),45.4875375,16.8593983,FUZZY - area only: Heller says it bordered on Gojlo,manual

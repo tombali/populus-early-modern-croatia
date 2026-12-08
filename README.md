@@ -73,7 +73,7 @@ geographic hierarchy repeats on every row, and there are no stable identifiers.
   from the Popisi edition for lists the spreadsheet left out (1517 Križevci
   and Varaždin, 1566 Varaždin; see `data/manual/README.md`)
 - 4 counties
-- 4,227 raw places (1,821 after variant merging)
+- 4,227 raw places (1,812 after variant merging)
 - 4,445 taxpayers
 - tax types *dica* (land tax) and *dimnica* (hearth tax)
 
@@ -555,7 +555,7 @@ cached in `data/manual/geocode_cache.csv`.
   inside the counties the lists cover (so a same-name place elsewhere in Croatia
   is rejected, not mis-mapped), and several query variants are tried per name.
   After the manual identification passes (Heller, Engel, Buturac and others),
-  1,782 of 1,821 authorities are located, making **12,664 of 12,799 entries
+  1,773 of 1,812 authorities are located, making **12,664 of 12,799 entries
   (98%) mappable** via `v_entries_authority`; all coordinates lie within the
   covered region. The remaining 39 authorities have no convincing
   identification; names Nominatim missed are listed in

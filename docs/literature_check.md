@@ -2,8 +2,8 @@
 
 Written by `tools/confirm_literature.py`; nothing here changes a pin or a colour.
 
-- Places searched: 347
-- With a confirming source: 333
+- Places searched: 339
+- With a confirming source: 325
 - With support only: 3
 - Nothing found: 11
 

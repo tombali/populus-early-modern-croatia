@@ -7,6 +7,37 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), thirty-first session: neighbour-distance screen
+
+### Done
+- Screened 993 green authorities for pins far (over ~10 km) from the places
+  listed around them: 70 flagged. Read a summary of each; checked page images
+  and other books only for the doubtful ones.
+- Green, moved: `Lwka, Rechycza` to Luka Pokupska; `Nowygrad aliter
+  Zdenchecz` to Novigrad (Prerovec); `Peschenicza` to Pešćenica by Lekenik;
+  `Ozwgyo, Zenthgergh` to Osuđevo (Pavleš); `Kapella` (1414) to Kapela
+  Ravenska; `Megereche cum provincia` to Međurić; `Koztanyewcz, Lekenyk ...`
+  to Kostanjevec by Donja Lomnica; `Welyke, Dwlepzka` to Donja Velika.
+- Yellow, moved: `Pristawcz` (Raven), `Ramacha Welge` (Bršljanica),
+  `Zenaharazthya` (Dijakovac), `Sancte Anna` (Donja Vrijeska), `Zdenchecz`
+  3466 (Cirkvena-Žabno), `Thomasdowcz` 3058 (Novigrad Podravski; 3061 stays
+  at Tomašica), `Zela` 3477 (Rovišće), `Borowe` (Zdenci).
+- Checked the 18 other green pins from the old "Heller sweep" pass: 17 hold
+  up; `Zwhodol` (3830) moved from Žunci (a misread line) to a yellow area by
+  Gojlo.
+
+### State at end of day
+- Map places 1,799: green 910 / yellow 855 / red 34. 1,773 of 1,812
+  authorities located; validation passes, no place ID changed.
+
+### Open / next
+- **Šimunovec, to be done later (user, 2026-12-08); do not move without a yes:** Heller, Engel and the list
+  neighbours put most `Symonowcz` entries east of Žitomir; only 1598
+  `Symuncheucz` fits the pin near Sesvete. Not moved.
+- Photos of Pavleš pp. 229-231 and 187; the user's Dijakovac pin.
+
+---
+
 ## 2026-12-08 (Tue), thirtieth session: Babynschyna
 
 ### Done
