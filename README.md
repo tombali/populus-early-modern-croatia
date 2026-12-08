@@ -73,7 +73,7 @@ geographic hierarchy repeats on every row, and there are no stable identifiers.
   from the Popisi edition for lists the spreadsheet left out (1517 Križevci
   and Varaždin, 1566 Varaždin; see `data/manual/README.md`)
 - 4 counties
-- 4,225 raw places (1,844 after variant merging)
+- 4,226 raw places (1,841 after variant merging)
 - 4,445 taxpayers
 - tax types *dica* (land tax) and *dimnica* (hearth tax)
 
@@ -110,8 +110,8 @@ the source implies but doesn't state). This repo keeps the `*` verbatim **and**
 sets `tax_entries.inferred = 1` on such rows (254 rows), so inferred data can be
 filtered (`WHERE inferred = 0`) rather than silently trusted. The compilers'
 authoritative list of **23 processed census years** is used by `validate.py`;
-two stray single-row years (`1578`, `1675`) fall outside it and are flagged as
-likely typos.
+one stray single-row year (`1578`) falls outside it and is flagged as a likely
+typo (a second, `1675`, was corrected to 1576 from the edition).
 
 ### 2. Overloaded cells - several facts crammed into one column
 Many columns mixed multiple pieces of information, which blocks filtering,
@@ -135,7 +135,7 @@ into atomic, typed fields (e.g. `tax_type`, `rate_forint`, `rate_denar`,
   (`Dica   `, `Relicta `, `Domini  `, `Comitatus Varasdiensis `).
 - **The year column held non-years**: `c, 1500` (circa, 102×), range/annotation
   notes like `NEDOSTAJE 193-197` and `Nedostaje 1517: 89-97, 105-112`, plus a
-  stray `1675` and a lone `1578`.
+  stray `1675` (since corrected) and a lone `1578`.
 - **Numbers carried inline uncertainty**: `8(?)` in the otherwise-numeric
   taxable column; halves such as `0.5` are legitimate.
 
@@ -555,7 +555,7 @@ cached in `data/manual/geocode_cache.csv`.
   inside the counties the lists cover (so a same-name place elsewhere in Croatia
   is rejected, not mis-mapped), and several query variants are tried per name.
   After the manual identification passes (Heller, Engel, Buturac and others),
-  1,805 of 1,844 authorities are located, making **12,664 of 12,799 entries
+  1,802 of 1,841 authorities are located, making **12,664 of 12,799 entries
   (98%) mappable** via `v_entries_authority`; all coordinates lie within the
   covered region. The remaining 39 authorities have no convincing
   identification; names Nominatim missed are listed in

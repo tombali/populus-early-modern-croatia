@@ -7,6 +7,40 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), twenty-third session: the open items
+
+### Done
+- Source row 10248: 1675 corrected to 1576 (Popisi p. 288) through
+  `value_corrections.csv`; the empty 1675 campaign is gone.
+- `tools/resolve.py` now appends LF line endings.
+- Heller page images read for the green pins of the last pass that rest on
+  Heller: all as cited. The Markuševačka Trnava note was reworded (Heller cites
+  1507 and 1517, not our 1573 form). Images for that pass's yellow, area-only
+  pins were not read.
+- The 13 "hand" and "doubt" notes checked:
+  - Small `Brezoycza` entries moved off the pin near Đurđevac: parish priest to
+    Kalnik; the 1495 (More), 1513 and two 1520 holdings to the Čvrstec
+    Brestovica (split, new place ID 4226); one 1520 holding to a yellow area by
+    Globočec.
+  - `Mosyna` joined to Šandrovac (green); `Korbawa` joined to Grđevac (green,
+    Heller cites it there).
+  - Breznica and Diankovec turned yellow (no source fixes them).
+  - Međurić, Lukavec, Dijakovac, Dugi vrh, Samoborski Otok: reasons recorded,
+    pins and colours unchanged.
+
+- Then (user: "yes, yes"): Dijakovac and Dugi vrh turned yellow, on the same
+  spots; the 1495 `Drasowcz` (770) joined the Drasewcz area by Korenovo.
+- Popup notes of the changed pins state the reasons (user).
+
+### State at end of day
+- Map places 1,828: green 964 / yellow 830 / red 34. 4,226 raw places; 1,802 of
+  1,841 authorities located; 12,664 of 12,799 entries. Validation passes; no
+  existing place ID changed. Not committed.
+
+### Open / next
+- Still "doubt": Diankovec, Malikowcz, Vukšin Šipak.
+- Heller page images for the yellow, area-only pins of the name-match pass.
+
 ## 2026-12-07 (Mon), twenty-second session: "Matched on the modern name"
 
 ### Done

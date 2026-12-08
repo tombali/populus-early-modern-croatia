@@ -151,8 +151,6 @@ place_id,source_key,locator,attested_form,modern,level
 932,engel,Engel 12ZB53,Galgovo,Galgovo,confirms
 932,heller_zagr,Popisi 156,Galgowo,Galgovo,confirms
 936,engel,Engel 1KÖ132,Galovc,Galovac,confirms
-994,engel,Engel 1KÖ24,Gordova,Grđevac,confirms
-993,palosfalvi,,Gordova,Grđevac,confirms
 945,engel,Engel 2VD11,Gatalovc,Gotalovec,confirms
 958,engel,Engel 1KÖ124,Grezence,Gračenica,supports
 958,heller_cris,Popisi 29,Gerzencze,Gračenica,confirms
@@ -314,7 +312,6 @@ place_id,source_key,locator,attested_form,modern,level
 1928,heller_zagr,Popisi 248,Markwssewcz,Markuševec,confirms
 1965,engel,Engel 4VD25,Martinyanc,Martijanec,confirms
 1943,engel,Engel 1VD7,Gubasevo,Gubaševo,confirms
-1997,engel,Engel 1KÖ61,Megyericse,Međurić,supports
 2119,engel,Engel 72KÖ166,Mindszent,Velike Sesvete,supports
 2124,heller_cris,Popisi 26,Mynzenth,Velike Sesvete,confirms
 2119,heller_zagr,Popisi 248,Myndzenth,Velike Sesvete,supports
@@ -333,7 +330,6 @@ place_id,source_key,locator,attested_form,modern,level
 2072,heller_zagr,Popisi 193,Korilowchi,Kurilovec,supports
 2073,engel,Engel 1ZB86,Mraclin,Mraclin,confirms
 2073,heller_zagr,Popisi 194,Mralin,Mraclin,supports
-2075,engel,Engel 1KÖ18,Musina,Šandrovac,confirms
 2085,buturac,,Myholcz,Miholec,confirms
 2086,buturac,,Myholcz,Miholec,confirms
 2101,engel,Engel 64KÖ166,Mikovc,Mikovec,confirms

@@ -77,7 +77,7 @@ def _append_rows(path, cols, rows):
     with open(path, "a", encoding="utf-8", newline="") as fh:
         if needs_nl:
             fh.write("\n")
-        w = csv.writer(fh)
+        w = csv.writer(fh, lineterminator="\n")  # the manual CSVs are LF
         for r in rows:
             w.writerow([r[c] for c in cols])
 

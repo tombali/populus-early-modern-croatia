@@ -80,9 +80,10 @@ only explicitly-attested rows.
 1495, 1500, 1507, 1509, 1512, 1513, 1517, 1520, 1533, 1543, 1546, 1553, 1554,
 1566, 1567, 1568, 1570, 1573, 1574, 1576, 1579, 1582, 1596 — **23 campaigns**.
 
-All 23 are present in the data. Two extra year values appear (`1578` and `1675`,
-one row each) that are **not** in this list; `pipeline/validate.py` flags them as
-likely transcription typos. They are kept verbatim for fidelity.
+All 23 are present in the data. One extra year value appears (`1578`, one row)
+that is **not** in this list; `pipeline/validate.py` flags it as a likely
+transcription typo and it is kept verbatim. A second, `1675` (source row 10248),
+was corrected to 1576 against the edition (`data/manual/value_corrections.csv`).
 
 ## Planned continuation (per the compilers)
 

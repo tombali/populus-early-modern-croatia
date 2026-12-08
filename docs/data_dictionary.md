@@ -178,14 +178,15 @@ step 2.
   names several toponyms (note 5) into one row per toponym, so a name is
   searchable whether recorded alone or grouped (`SELECT place_id FROM
   place_mentions WHERE toponym LIKE …`). `source_fragment` keeps the raw piece.
-- **Geocoding deferred**: `places.lat` / `lon` are present but null; ~1,844
+- **Geocoding deferred**: `places.lat` / `lon` are present but null; ~1,841
   places lack a modern identification (see `validate.py` report).
 - **Inferred values**: the compilers' `*` marker (an editorially inferred
   value, per `docs/methodology.md`) is kept verbatim and surfaced as
   `tax_entries.inferred`.
 - **Year anomalies**: all 23 census years the compilers list as processed are
-  present; two extra single-row years (`1578`, `1675`) are not in that list and
-  are flagged by `validate.py` as likely typos (kept verbatim).
+  present; one extra single-row year (`1578`) is not in that list and is flagged
+  by `validate.py` as a likely typo (kept verbatim). A `1675` was corrected to
+  1576 against the edition (`value_corrections.csv`).
 - **Parse issues** (currently 1: a folio-only annotation with no year) are
   logged to `data/interim/parse_issues.csv` — never silently dropped.
 - County glosses fixed one malformed source value (`Zagrebčka` → Zagreb);

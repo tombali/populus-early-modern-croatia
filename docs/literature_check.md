@@ -2,10 +2,10 @@
 
 Written by `tools/confirm_literature.py`; nothing here changes a pin or a colour.
 
-- Places searched: 362
-- With a confirming source: 338
-- With support only: 5
-- Nothing found: 19
+- Places searched: 352
+- With a confirming source: 336
+- With support only: 4
+- Nothing found: 12
 
 ## Possible conflicts
 
@@ -15,11 +15,11 @@ Heller gives the same form, in a list year of ours, with another place. OCR of t
 |---|---|---|---|---|
 | Sypak | Šipak | Sypak | Šipak Pfarre | Zagr., Popisi 156 |
 
-## Green places with nothing found (11)
+## Green places with nothing found (7)
 
-### Križevci (5)
+### Križevci (2)
 
-Bresnycze = Breznica; Drasowch = Dijakovac; Dwgy Werh = Dugi vrh; Klenocz = Klenovec; Terbennye = Turbina kod Slatine
+Klenocz = Klenovec; Terbennye = Turbina kod Slatine
 
 ### Varaždin (1)
 
@@ -29,6 +29,6 @@ Scherbyncz = Šćerbinec, Ratkovec
 
 Zenthendree = Bušetina (okolica Virovitice)
 
-### Zagreb (4)
+### Zagreb (3)
 
-Districtus Capituli Zagrabiensis = Kaptol; Inferior Lwkawcz = Lukavec Turopoljski; Podgorya = Sveta Jana (kod Jastrebarskog); Sypak = Šipak
+Districtus Capituli Zagrabiensis = Kaptol; Podgorya = Sveta Jana (kod Jastrebarskog); Sypak = Šipak

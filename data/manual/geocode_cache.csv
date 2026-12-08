@@ -1852,3 +1852,7 @@ county,query,lat,lon,display_name,source
 4,Cherwylno (okolica Strezojeva),45.5271615,16.0376546,FUZZY - area only: Heller (Zagreb volume) gives only the area of Strezojevo.,manual
 4,Thwropolya (Turopolje),45.6491798,16.1402032,"FUZZY - area only: The entry is the priest of Turopolje, a district rather than a village.",manual
 1,Prasnycza (okolica Treme),45.9960000,16.6190000,"FUZZY - area only: Pavleš shows that the Prašnica estate bordered Osuđevo and puts it by Trema, where the entries are listed; Heller names the area of Zdenčac instead.",manual
+1,Brezthoycza (okolica Globočeca),46.035,16.43,FUZZY - area only: listed between Globočec and Dubovec (Popisi p. 121); Pavleš distinguishes this Kalnik Brestovica from the one by Čvrstec,manual
+1,Breznica (okolica Voćina),45.745073,17.517561,FUZZY - area only: Buturac places the parish between Voćin and Virovitica,manual
+1,Dijakovac (okolica),45.7006,17.3514,"FUZZY - area only: user's pin; Heller offers the Djakovac / Dobra Kuća area with a question mark",manual
+1,Dugi vrh (okolica),46.0708460,16.3820790,"FUZZY - area only: user's pin; the name and list position fit, no gazetteer has the entry",manual
