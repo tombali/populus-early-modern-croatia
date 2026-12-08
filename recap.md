@@ -19,7 +19,7 @@ day, and what is open next.
   (`js/charts.js?v=10`). Browse filters stack; home header text is veiled.
 - Checked in Chrome phone emulation only, not on a real phone.
 - Committed together with the earlier `README.md` edit (place counts, 150 m
-  spots), and pushed.
+  spots), and pushed as 503263b.
 
 ### State at end of day
 - Data and map pins unchanged: 1,799 places, green 910 / yellow 855 / red 34.
