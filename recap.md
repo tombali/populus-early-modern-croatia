@@ -26,6 +26,7 @@ day, and what is open next.
   OCR in `sources/corpus/ivic_prilozi_starine35.txt` (git-ignored, this laptop
   only). 31 red/yellow names have a look-alike; those read are other places.
   No pins changed.
+- Committed and pushed as 164ea94.
 
 ### State at end of day
 - Map places 1,809: green 925 / yellow 850 / red 34. 1,783 of 1,822 authorities
