@@ -7,6 +7,43 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), twenty-sixth session: the green "area" pins
+
+### Done
+- Reviewed the 45 green pins whose popup called them approximate or area-only,
+  and applied on the user's yes.
+- Moved, still green: `Farkasowcz` (856) to Farkaševac; `Conthowcz` (600) to
+  Kontovac by Rašenica; `Hatko` / `Hothko` (1125, 1127, 1158) to Mali Grđevac;
+  `Powsahegh` (2558, 2559, 2562) to Srijem; `Bwschyncz` (406) to Bušić.
+- Moved, now yellow: `Bwdnak` (388) to Gunjak; `Mochylo` (2046) to the
+  Podravske Sesvete area; `Zygeth` (3845) to the Sopje area.
+- Turned yellow: Gunjak, `Mogovina` (joined 2050), `Gorbonokfew`, `Mochrycha`
+  (2043), `Zemche` (3505), `Bwchyncz` (386).
+- Popup reasons written or corrected for Grubišno Polje, Husarec, Fejérkő.
+- The user's three hand pins checked and confirmed, not moved: Bedna (Engel
+  1KÖ125), Kopačevac (Engel 9KÖ170), Jugovac (Engel 1KÖ100; Pavleš p. 192).
+  Reasons added.
+- User: **trust Pavleš over Heller**. The 1507-1543 `Bwsthyncz` / `Bwschyncz`
+  (406, 411, 412) moved from Bušić to a yellow area by Bolč (Pavleš, Cris 16,
+  2014; new bibliography key `pavles_gomila`). The 1495 `Bwchyncz` (386) moved
+  to Heller's Jakopovac / Stare Plavnice area. The 1520 `Kopochowcz` (1535)
+  joined the `Kopozowcz` group by Čazma, now yellow, pin just south-east.
+- Pavleš, *Podravina*, p. 187 (a `Buchyncz` noble) is not among the photos.
+- Heller pages not read: Kučan (Varaždin volume, letter K not photographed),
+  Marijanci and Martinpotok (Virovitica volume not in the corpus).
+
+### State at end of day
+- Map places 1,822: green 948 / yellow 840 / red 34. 4,227 raw places; 1,796 of
+  1,835 authorities located. Validation passes; no place ID changed.
+  Not committed.
+
+### Open / next
+- The 45 were picked by their popup wording; other green pins may also rest on
+  an area-only source (`Kopozowcz` was one).
+- `Hrwssowcz, Bwsthyncz` (1208, 4004) stays at Ruševac; not examined against
+  Pavleš.
+- **Check `Malikowcz` later**; the user's Dijakovac pin; Viča Sela and Sela.
+
 ## 2026-12-08 (Tue), twenty-fifth session: the ready-to-check items
 
 ### Done

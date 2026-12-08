@@ -1862,3 +1862,15 @@ county,query,lat,lon,display_name,source
 1,Swystowcz (okolica Klokočevca),45.925,16.778,"FUZZY - area only: Heller puts it, with a question mark, around Klokočevac, which also stands beside it in the 1495 list",manual
 2,Prigorje (okolica Đurmanca),46.1805003,15.7940169,FUZZY - area only: no gazetteer identifies the Paulines' Prigorje; placed by its list neighbours,manual
 1,Klenovec (okolica Orehovca),46.084003,16.446759,FUZZY - area only: no gazetteer identification; Pavleš places the estate near Orehovec,manual
+1,Kontovac (kod Rašenice),45.66,17.21,Engel 3KÖ56: Kontovac south of Rašenica; point approximate,manual
+1,Srijem (Powsahegh),46.0772,16.7199,Engel 1KÖ9: Posahegy = Srijem,manual
+1,Gunjak (okolica Većeslavca),46.0207,16.6494,FUZZY - area only: Heller gives the Sesvete area; Pavleš suggests a spot west of Većeslavec,manual
+1,Mochylo (okolica Podravskih Sesveta),46.015,17.215,"FUZZY - area only: Heller gives, with a question mark, the Sesvete area; the list neighbours are in Podravina",manual
+1,Zygeth (okolica Sopja),45.795,17.725,"FUZZY - area only: Engel 1KÖ91, around Sopje and Donje Predrijevo",manual
+1,Podgrađe (okolica Đurđevca),46.041,17.0679,"FUZZY - area only: south of Đurđevac (Heller, Pavleš)",manual
+1,Mokrice (okolica Svinjarca),45.8023,16.567,FUZZY - area only: Heller mentions it with Svinjarec,manual
+1,Svetačje (okolica Novske),45.3356,16.9511,FUZZY - area only: identified in the tax-list book index only,manual
+1,Buščinec (okolica Bolča),45.8824,16.6723,FUZZY - area only: no site known,manual
+1,Kopozowcz (okolica Čazme),45.72,16.65,"FUZZY - area only: Heller gives, with a question mark, the area south-east of Čazma",manual
+1,Buščinec (kod Bolča),45.8824,16.6723,FUZZY - area only: Pavleš puts Buščinec on the Velika stream near Bolč,manual
+1,Bwchyncz (okolica Jakopovca),45.96,16.8,"FUZZY - area only: Heller gives, with a question mark, the area of Jakupovac Kapelski and Stare Plavnice",manual
