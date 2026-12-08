@@ -14,6 +14,7 @@ day, and what is open next.
   coordinates). One label per spot names every place there; different
   certainty dots are set apart. No pin moved. `map.js?v=82`.
 - Found by the user at Raščani (`Hraschan` / `Gwnnyak`, 5 m apart).
+- Committed and pushed as 78345fd.
 
 ### State at end of day
 - Map unchanged: 1,799 places, green 910 / yellow 855 / red 34.
