@@ -1457,8 +1457,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 1456,Kis Kemlek-pertinencie ad,1,721,modern,0
 1457,Kladye,4,722,modern,0
 1458,Kladye villa,4,722,modern,0
-1459,Klenocz,1,723,modern,0
-1460,Klenowcz,1,723,modern,0
+1459,Klenocz,1,723,manual,1
+1460,Klenowcz,1,723,manual,1
 1461,"Klenowhch, Orehowcz",1,724,singleton,0
 1462,Klokochowcz,1,302,manual,0
 1463,"Klokochowcz, Milethyncz",1,302,manual,0
@@ -2623,8 +2623,8 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 2622,Prychrethye,1,1227,manual,1
 2623,Pryeszeka,1,1212,modern,0
 2624,Pryezeka,1,1212,modern,0
-2625,Prygorya,2,1228,modern,0
-2626,Prygorye,2,1228,modern,0
+2625,Prygorya,2,1228,manual,1
+2626,Prygorye,2,1228,manual,1
 2627,Prykray,1,1218,manual,1
 2628,Prykray,4,1229,manual,0
 2629,Prykray ad Zenth Gergwara,1,1218,manual,1
@@ -3149,7 +3149,7 @@ place_id,historical_name,county_id,authority_id,method,needs_review
 3148,Vinno,2,1485,orthographic-exact,0
 3149,Vokachincz,1,1486,manual,1
 3150,Vokowyna cum pertinentiis,4,1487,manual,0
-3151,Vokssyncz,4,1488,manual,1
+3151,Vokssyncz,4,1488,manual,0
 3152,Volaullya Superior,4,25,modern,0
 3153,Volawlya Superior,4,25,modern,0
 3154,Volyncz,2,1489,manual,1

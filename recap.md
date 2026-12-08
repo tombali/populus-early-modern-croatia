@@ -7,6 +7,36 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), twenty-fifth session: the ready-to-check items
+
+### Done
+- `Vokssyncz` (3151): moved to the user's spot, "Vukšinec kraj Donje Stubice"
+  (45.99284, 15.96867), now green (Engel 26ZB7, Stubica holdings).
+- Heller page images read for the yellow name-match pins. Two notes were wrong
+  and are fixed: `Swystowcz` (2958) is "Gegend Klokočevac", not Rovišće (pin
+  moved there); `Kernyn` / `Krenyn` (1450, 1451, 1636, 1637) has no "towards
+  Kladare", an OCR column mix-up. `Zenth Andras` was checked on the OCR text
+  only; the rest match their pages.
+- `Dyakowcz` by Duhovi (821): pin unchanged; the note now says that Heller
+  cites this entry under Djakovac (Dijakovac), about 30 km off.
+- Šipak: Heller (Zagreb, p. 113) does identify our entry. Prigorje (2625) and
+  Klenovec (1459): still no gazetteer identification; notes rewritten (Klenovec
+  from Pavleš, Cris 13/1, p. 173).
+- On the user's yes, Prigorje (2625, 2626) and Klenovec (1459, 1460) turned
+  yellow, with area pins on the same spots.
+
+### State at end of day
+- Map places 1,828: green 963 / yellow 831 / red 34. 4,227 raw places; 1,802 of
+  1,841 authorities located. Validation passes; no place ID changed.
+  Not committed.
+
+### Open / next
+- **Check `Malikowcz` later** (user): place IDs 1916 and 4055; start with
+  Pavleš, *Podravina u srednjem vijeku*, p. 229.
+- The user's Dijakovac pin is about 25 km east of its list neighbours; move
+  only if they say so.
+- Viča Sela and Sela rest on the book only; not re-examined.
+
 ## 2026-12-08 (Tue), twenty-fourth session: the three doubtful pins
 
 ### Done

@@ -1858,3 +1858,7 @@ county,query,lat,lon,display_name,source
 1,Dugi vrh (okolica),46.0708460,16.3820790,"FUZZY - area only: user's pin; the name and list position fit, no gazetteer has the entry",manual
 1,Dyakowcz (okolica Miletinca),45.933,16.733,"FUZZY - area only: listed among the Miletinec holdings in 1517 and 1520 (Popisi pp. 96, 129)",manual
 4,Vukšinec (kod Donje Stubice),45.995,15.975,FUZZY - area only: Engel 26ZB7 Vukšinec north of Donja Stubica; no mapped point,manual
+4,Vukšinec kraj Donje Stubice,45.992837671279965,15.968667868119383,Vukšinec north of Donja Stubica (Engel 26ZB7); spot set by hand,manual
+1,Swystowcz (okolica Klokočevca),45.925,16.778,"FUZZY - area only: Heller puts it, with a question mark, around Klokočevac, which also stands beside it in the 1495 list",manual
+2,Prigorje (okolica Đurmanca),46.1805003,15.7940169,FUZZY - area only: no gazetteer identifies the Paulines' Prigorje; placed by its list neighbours,manual
+1,Klenovec (okolica Orehovca),46.084003,16.446759,FUZZY - area only: no gazetteer identification; Pavleš places the estate near Orehovec,manual
