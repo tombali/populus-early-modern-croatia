@@ -25,6 +25,7 @@ day, and what is open next.
 - Checked the 18 other green pins from the old "Heller sweep" pass: 17 hold
   up; `Zwhodol` (3830) moved from Žunci (a misread line) to a yellow area by
   Gojlo.
+- Committed and pushed as 7aa296b.
 
 ### State at end of day
 - Map places 1,799: green 910 / yellow 855 / red 34. 1,773 of 1,812
