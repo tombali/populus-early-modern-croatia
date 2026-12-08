@@ -40,3 +40,16 @@ th:nth-child(11), td:nth-child(11),
 th:nth-child(14), td:nth-child(14){
   border-left:1px solid var(--border-line);
 }
+
+
+/* phones: one column of filters, a table of fixed share of the screen */
+@media (max-width:700px),(pointer:coarse) and (max-height:500px){
+  .filters{grid-template-columns:minmax(0,1fr)}
+  .fg-group{grid-column:auto}
+  .fg-row-3{grid-template-columns:minmax(0,1fr)}
+  .checks{max-height:none}
+  /* under 16px iOS zooms the page when a field is focused */
+  .fg input[type=text],.fg input[type=number],.fg select{font-size:16px}
+  .pager{flex-wrap:wrap}
+  .table-wrap{max-height:70vh;max-height:70dvh}
+}

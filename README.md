@@ -171,7 +171,7 @@ several fragments.
 
 **Solved** in `06_place_authority.py`, which builds a **place authority /
 crosswalk**: it keeps every raw spelling but assigns each to a canonical place.
-It collapses 3,866 raw places to ~1,808 canonical ones using, strongest first:
+It collapses 4,227 raw places to 1,812 canonical ones using, strongest first:
 manual override → identical orthographic *fold key* (a normalisation that
 folds `cz→c`, `w→v`, `y→i`, `th→t`, doubled letters, etc.) → shared modern-place
 name → fuzzy fold similarity (flagged for review). A guard **refuses to merge
@@ -345,7 +345,10 @@ views:
   Sava/Drava/Mura/Kupa rivers for context. Marker area = tax base; ring or fill
   colour = how confident the location is (green / yellow / red; the **Show
   certainty** checkbox turns this off and draws everything green).
-  Un-geocoded places are scattered around their county town. Clicking a place
+  Un-geocoded places are scattered around their county town. Located places
+  within 150 m of each other count as one spot, with one label naming them all:
+  those of the same certainty share a marker, the others are set slightly apart.
+  Clicking a place
   and opening **Why here** shows the reason for its pin, the literature behind
   it and its historical spellings, or says that no literature is recorded.
   - *Taxable selišta* - the taxable *selišta* of each place (the county tax

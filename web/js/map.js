@@ -126,7 +126,7 @@
     {passive:false});
   let drag=null;
   mapSvg.addEventListener("pointerdown",ev=>{
-    if(ev.button!==0)return;
+    if(ev.button!==0||ev.pointerType==="touch")return;   // touch: see below
     const t=ev.target;
     if(t!==mapSvg&&t.tagName!=="path"&&t.tagName!=="text")return;
     if(typeof closePopup==="function")closePopup();   // background click dismisses popup
@@ -144,6 +144,58 @@
     try{mapSvg.releasePointerCapture(ev.pointerId);}catch(_){}};
   mapSvg.addEventListener("pointerup",endDrag);
   mapSvg.addEventListener("pointercancel",endDrag);
+  // ---- touch: one finger pans (also from a marker), two pinch to zoom -----
+  // A finger that has not moved stays a tap, so markers still open their popup.
+  const SLOP=8, fingers=new Map();
+  let pan=null, pinch=null, moved=false, frame=0;
+  const twoFingers=()=>{const [a,b]=[...fingers.values()];
+    return {d:Math.hypot(a.x-b.x,a.y-b.y)||1,x:(a.x+b.x)/2,y:(a.y+b.y)/2};};
+  const grab=id=>{try{mapSvg.setPointerCapture(id);}catch(_){}};
+  mapSvg.addEventListener("pointerdown",ev=>{
+    if(ev.pointerType!=="touch")return;
+    if(ev.isPrimary){fingers.clear();moved=false;pinch=null;}
+    fingers.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+    if(fingers.size===1){
+      if(!ev.target.closest(".marker"))closePopup();
+      pan={x:ev.clientX,y:ev.clientY,vb:{...vb}};
+    }else if(fingers.size===2){
+      pan=null; moved=true; pinch={...twoFingers(),vb:{...vb}};
+      fingers.forEach((_,id)=>grab(id)); closePopup();
+    }});
+  mapSvg.addEventListener("pointermove",ev=>{
+    const f=fingers.get(ev.pointerId); if(!f)return;
+    f.x=ev.clientX; f.y=ev.clientY;
+    const r=mapSvg.getBoundingClientRect();
+    if(pinch){
+      // the map point first between the fingers stays between them
+      const n=twoFingers(), o=pinch.vb;
+      const w=Math.min(Math.max(o.w*pinch.d/n.d,vb0.w/MAX_Z),vb0.w/MIN_Z);
+      const h=w*vb0.h/vb0.w;
+      vb={x:o.x+(pinch.x-r.left)/r.width*o.w-(n.x-r.left)/r.width*w,
+          y:o.y+(pinch.y-r.top)/r.height*o.h-(n.y-r.top)/r.height*h,w,h};
+      applyVB();
+      if(!frame)frame=requestAnimationFrame(()=>{frame=0;drawMarkers();});
+    }else if(pan){
+      const dx=ev.clientX-pan.x, dy=ev.clientY-pan.y;
+      if(!moved){
+        if(Math.hypot(dx,dy)<SLOP)return;
+        moved=true; grab(ev.pointerId); closePopup();}
+      vb.x=pan.vb.x-dx/r.width*pan.vb.w;
+      vb.y=pan.vb.y-dy/r.height*pan.vb.h;
+      applyVB();}});
+  const lift=ev=>{
+    if(!fingers.delete(ev.pointerId))return;
+    pinch=null; pan=null;
+    if(fingers.size===1){const [f]=[...fingers.values()];   // pinch -> pan
+      pan={x:f.x,y:f.y,vb:{...vb}};}};
+  mapSvg.addEventListener("pointerup",lift);
+  mapSvg.addEventListener("pointercancel",lift);
+  // the tap that ends a pan or pinch must not open a popup
+  mapSvg.addEventListener("click",ev=>{
+    if(moved){moved=false;ev.stopPropagation();}},true);
+  if(matchMedia("(pointer:coarse)").matches){
+    const n=document.querySelector("#panel-map .note");
+    n.innerHTML=n.innerHTML.replace("Scroll to zoom","Pinch to zoom");}
   $("zoom-in").onclick=()=>zoomAt(1.4,.5,.5);
   $("zoom-out").onclick=()=>zoomAt(1/1.4,.5,.5);
   $("zoom-reset").onclick=resetView;
@@ -256,7 +308,9 @@
       put(cats[1],x+r*.72,y+r*.72,r*.28);}
     return g;
   }
-  function showTip(html,ev){tip.innerHTML=html;tip.style.opacity=1;
+  function showTip(html,ev){
+    if(ev.pointerType==="touch")return;   // a tap opens the popup instead
+    tip.innerHTML=html;tip.style.opacity=1;
     const x=ev.clientX,y=ev.clientY,w=tip.offsetWidth,h=tip.offsetHeight;
     tip.style.left=Math.min(x+14,innerWidth-w-8)+"px";
     tip.style.top=Math.max(y-h-12,8)+"px";}
@@ -931,7 +985,9 @@
     view=v;
     document.querySelectorAll(".tab").forEach(b=>
       b.setAttribute("aria-selected",b.dataset.view===v));
-    $("sub").innerHTML=V().sub;
+    // on phones the tab's options sit below the map (css/map.css)
+    $("sub").innerHTML=matchMedia("(max-width:700px),(pointer:coarse) and (max-height:500px)").matches
+      ?V().sub.replace("top right of the map","below the map"):V().sub;
     closePopup();
     setCtl();
     buildSlider(first?1507:curYear||1507);

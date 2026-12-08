@@ -75,6 +75,7 @@
       const lo=i?(xs[i-1]+xv)/2:xv-8,hi=i<xs.length-1?(xs[i+1]+xv)/2:xv+8;
       const r=el("rect",{class:"hit",x:fr.x(lo),y:PAD.t,width:Math.max(4,fr.x(hi)-fr.x(lo)),height:fr.ih});
       r.addEventListener("pointermove",ev=>showTip(html(xv,i),ev));
+      r.addEventListener("click",ev=>showTip(html(xv,i),ev));   // tap
       r.addEventListener("pointerleave",hideTip);
       fr.svg.appendChild(r);});}
   const xDomain=()=>[YEARS[0]-2,YEARS[YEARS.length-1]+2];
@@ -207,7 +208,9 @@
       YEARS.forEach((y,i)=>{const n=cnt[c][y]||0;
         const rc=el("rect",{x:PAD.l+i*cw+1,y:PAD.t+r*ch+1,width:cw-2,height:ch-2,rx:2,
           fill:n?ctyCol(c):cssv("--ring"),"fill-opacity":n?.25+.75*Math.sqrt(n/mxc):1});
-        rc.addEventListener("pointermove",ev=>showTip(`<b>${ctyName(c)} · ${y}</b><br>${n?fmt(n)+" places":"no list"}`,ev));
+        const say=ev=>showTip(`<b>${ctyName(c)} · ${y}</b><br>${n?fmt(n)+" places":"no list"}`,ev);
+        rc.addEventListener("pointermove",say);
+        rc.addEventListener("click",say);   // tap
         rc.addEventListener("pointerleave",hideTip);svg.appendChild(rc);});});
     YEARS.forEach((y,i)=>ax.appendChild(el("text",{x:PAD.l+i*cw+cw/2,y:hh-PAD.b+16,"text-anchor":"middle"},y)));
     f3.appendChild(svg);host.appendChild(f3);
@@ -217,6 +220,10 @@
   window.renderChart=function(id,host){
     host.textContent="";
     if(RENDER[id])RENDER[id](host);
+    // on phones each chart scrolls sideways inside this box (css/charts.css)
+    host.querySelectorAll(".fig>svg").forEach(s=>{
+      const d=document.createElement("div");d.className="fig-scroll";
+      s.replaceWith(d);d.appendChild(s);});
   };
 
   // ---- the page: one tab per chart group -------------------------------------
@@ -237,7 +244,14 @@
       window.renderChart(id,body);
       if(!first)history.replaceState(null,"",id===PAGES[0][0]?location.pathname:"#"+id);};
     tabsHost.querySelectorAll(".tab").forEach(b=>b.onclick=()=>show(b.dataset.view));
-    addEventListener("resize",()=>window.renderChart(cur,body));
+    // width only: a phone's address bar resizes the height while scrolling,
+    // and redrawing then would jump the charts back to their left edge
+    let lastW=innerWidth;
+    addEventListener("resize",()=>{
+      if(innerWidth!==lastW){lastW=innerWidth;window.renderChart(cur,body);}});
+    // a tapped tooltip goes away on scroll or a tap elsewhere
+    addEventListener("scroll",hideTip,{capture:true,passive:true});
+    addEventListener("pointerdown",ev=>{if(!ev.target.closest("svg"))hideTip();});
     matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>window.renderChart(cur,body));
     show(location.hash.slice(1)||PAGES[0][0],true);
   }

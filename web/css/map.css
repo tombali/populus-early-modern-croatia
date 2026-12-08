@@ -148,3 +148,26 @@ table.cov td.cur{outline:1.5px solid var(--ink);outline-offset:-1px}
 .legend .tier-key .item{gap:6px}
 .legend svg{width:14px;height:14px;flex:none;display:block}
 .tier-key.cov-wrap{flex-direction:column;align-items:flex-start;gap:3px}
+
+
+/* phones: controls sit below the map, not on top of it */
+@media (max-width:700px),(pointer:coarse) and (max-height:500px){
+  .mapbox{--map-h:max(65vh,300px);--map-h:max(65dvh,300px);display:flex;flex-wrap:wrap;
+    align-items:flex-start;gap:8px;height:auto;min-height:0;border:0;border-radius:0;
+    overflow:visible;background:none}
+  #map{height:var(--map-h);border:1px solid var(--ring);border-radius:12px;
+    background:var(--surface)}
+  .scale-ctl{bottom:auto;top:calc(var(--map-h) - 50px)}
+  .view-ctl,.layer-ctl,.msize-ctl{position:static;box-shadow:none}
+  .view-ctl{order:1;flex:0 0 100%;max-width:none;justify-content:flex-start}
+  .layer-ctl{order:2;flex:1}
+  .msize-ctl{order:3;flex:1;font-size:12.5px;gap:5px}
+  .msize-ctl input[type=range]{width:100%}
+  /* 23 year labels cannot fit side by side: show the selected one */
+  .slider-years{height:auto;min-height:24px}
+  .slider-years button{display:none;position:static;transform:none}
+  .slider-years button[aria-current="true"]{display:block;margin:4px auto 0;
+    padding:0;font-size:15px;line-height:20px}
+  .slider-years button::before{display:none}
+  .tier-key.cov-wrap{min-width:0;max-width:100%;overflow-x:auto}
+}

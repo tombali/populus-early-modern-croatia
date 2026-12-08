@@ -68,3 +68,12 @@ a{color:inherit}
   border-radius:8px;padding:8px 10px;
   font-size:12.5px;max-width:240px;box-shadow:0 4px 16px rgba(0,0,0,.18)}
 .tip b{font-weight:600} .tip .m{color:var(--ink2)}
+
+
+/* phones: the header stacks instead of squeezing the title */
+@media (max-width:700px),(pointer:coarse) and (max-height:500px){
+  .wrap{padding:12px 10px 20px}
+  .panel{padding:10px}
+  .head{flex-direction:column;align-items:stretch;gap:10px}
+  .head-ctl{flex-wrap:wrap}
+}

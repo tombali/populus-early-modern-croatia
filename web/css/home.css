@@ -73,3 +73,12 @@
     border-top:1px solid var(--border-line)}
   .tally .t:first-child{border-top:none}
 }
+
+
+/* phones: the text spans the whole map picture, so veil all of it */
+@media (max-width:700px),(pointer:coarse) and (max-height:500px){
+  .hero{padding:28px 18px 24px;--hero-veil:linear-gradient(
+    color-mix(in srgb,var(--plane) 62%,transparent),
+    color-mix(in srgb,var(--plane) 62%,transparent))}
+  .intro a{overflow-wrap:anywhere}
+}

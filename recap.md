@@ -7,6 +7,29 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), thirty-third session: phone layout
+
+### Done
+- The site now works on phones; desktop looks as before. Phone rules sit in a
+  media query (max-width 700px, or a touch screen under 500px high) at the end
+  of each file in `web/css/`.
+- Map: controls below the map, only the selected year under the slider, pinch
+  zoom, drag from a marker, tap for the popup (`js/map.js?v=83`).
+- Charts scroll sideways at a readable size and no longer block page scrolling
+  (`js/charts.js?v=10`). Browse filters stack; home header text is veiled.
+- Checked in Chrome phone emulation only, not on a real phone.
+- Committed together with the earlier `README.md` edit (place counts, 150 m
+  spots), and pushed.
+
+### State at end of day
+- Data and map pins unchanged: 1,799 places, green 910 / yellow 855 / red 34.
+
+### Open / next
+- Try it on a real phone.
+- Otherwise as in the thirty-first session below.
+
+---
+
 ## 2026-12-08 (thirty-second session: overlapping pins and labels)
 
 ### Done
