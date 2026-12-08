@@ -7,6 +7,40 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), twenty-ninth session: Pavleš pass
+
+### Done
+- 208 green pins rested on Heller alone; Pavleš's texts mention the name for
+  72 (44 Križevci, 28 Varaždin and Zagreb). Read the passages for all 72.
+- `Banowcz` (104-106) to a yellow area north-west of Koprivnica (Podravina
+  p. 108).
+- `Also Chezmycze` (22-26) split off Čazma town: yellow, around Veliko
+  Trojstvo (Pavleš; Heller says Botinac/Martinac with "?").
+- `Chasmafew` (495, 499) split off Čazma: yellow, west of Topolovica (Engel
+  4KÖ131, same holder).
+- `Mosynya, Meglecz` (2070) from Orovac to Šandrovac; `Palychna Zenthpeter,
+  Gradysthe` (2381) from Palešnik to Severin.
+- `Chebenowcz` (500) turned yellow (Pavleš: between Markovac and Čvrstec).
+- Varaždin and Zagreb: no changes (Pavleš's hits are homonyms).
+- Checked Ivić, *Prilozi* (Starine JAZU 35, 1916), from vojnakrajina.ffzg.unizg.hr:
+  OCR in `sources/corpus/ivic_prilozi_starine35.txt` (git-ignored, this laptop
+  only). 31 red/yellow names have a look-alike; those read are other places.
+  No pins changed.
+
+### State at end of day
+- Map places 1,809: green 925 / yellow 850 / red 34. 1,783 of 1,822 authorities
+  located; 4,227 raw places; validation passes, no place ID changed.
+
+### Open / next
+- `Babynschyna` (88-90) at Babinac Ivanski: Heller says so, but its list
+  neighbours are around Korenovo, about 12 km north. Not settled.
+- `Greda` (1056): Pavleš has more than one village of the name; left as is.
+- Names Pavleš mentions only in indexes or footnotes were not followed up, and
+  the other 136 Heller-only pins have no Pavleš mention by spelling.
+- Photos of Pavleš pp. 187 and 229; the user's Dijakovac pin.
+
+---
+
 ## 2026-12-08 (Tue), twenty-eighth session: popups shared between places
 
 ### Done

@@ -4,8 +4,6 @@ place_id,source_key,locator,attested_form,modern,level
 9,engel,Engel 1ZB30,Adamovec,Adamovec,supports
 7,heller_zagr,Popisi 17,Adamowch,Adamovec,confirms
 27,engel,Engel 1KÖ124,Alsógerzence,Donja Gračenica,confirms
-493,engel,Engel 1KÖ165,Csázma,Čazma,supports
-478,heller_cris,Popisi 24,Chasma,Čazma,confirms
 53,engel,Engel 2ZB77,Alsólomnica,Donja Lomnica,confirms
 54,engel,Engel 2ZB77,Alsólomnica,Donja Lomnica,confirms
 58,engel,Engel 1ZB7,Alsósztubica,Donja Stubica,supports
@@ -78,9 +76,10 @@ place_id,source_key,locator,attested_form,modern,level
 473,heller_cris,Popisi 25,Capella,Stara Kapela,confirms
 474,engel,Engel 7KÖ125,Kapela,Kapela Podravska,supports
 490,engel,Engel 3KÖ12,Csapolovc,Čepelovac,confirms
+493,engel,Engel 1KÖ165,Csázma,Čazma,supports
+478,heller_cris,Popisi 24,Chasma,Čazma,confirms
 487,engel,Engel 9KÖ130,Csanyó,Čanjevo,confirms
 488,engel,Engel 9KÖ130,Csanyó,Čanjevo,confirms
-500,heller_cris,Popisi 15,Chebenowcz,Cepidlak,confirms
 3955,engel,Engel 26KÖ43,Csemernica,Čemernica Lonjska,confirms
 532,engel,Engel 3ZB81,Csernkovc,Črnkovec,confirms
 521,heller_zagr,Popisi 376,Chernkoczy,Črnkovec,supports
