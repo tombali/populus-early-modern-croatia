@@ -17,6 +17,7 @@ day, and what is open next.
 - Read: book neighbours and holders, Heller's text entry, Engel, the corpus,
   one web search (nothing). Pavleš p. 199 puts a Babinščina in the Javorovec
   vesnikat of the Đurđevac estate; whether that is ours is open.
+- Committed and pushed as d045857.
 
 ### State at end of day
 - Map places 1,808: green 923 / yellow 851 / red 34. 1,782 of 1,821
