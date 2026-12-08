@@ -7,6 +7,69 @@ day, and what is open next.
 
 ---
 
+## 2026-12-08 (Tue), twenty-eighth session: popups shared between places
+
+### Done
+- Popup text comes from the coordinate cache (keyed by county + modern name),
+  so groups sharing a modern name showed each other's explanations. Read all
+  131 shared popups and checked the green groups whose names differ.
+- Moved, green: `Lepsincz` to Lepšić; `Cheresnyo` (518, 519, 4132) to
+  Črešnjevo; `Bwsowcz` 1507 to Bušetina; `Zlobochyna, Zwybowcz` and `Zwybowcz`
+  from Zetkan to Malo Korenovo; `Komor, Wladyzlowcz` to Komor.
+- Moved, yellow: `Garyghnycza` to Berek; `Thallocz` to Velika Peratovica;
+  `Jarna` to the upper Sirova Katalena and `Gregoryancz` to Miholjanec (both
+  Pavleš); `Bobowycza, Kapolna` to the Kapela-Dubovica area; `Drakcha` with
+  `Drascha`.
+- Turned yellow, not moved: `Gywrgekowcz`, `Lachalowcz`, `Drawamelleke`,
+  `Fabyanchewcz`, `Dobownyk`.
+- Popup text only: `Barowcz`, `Belwdowyna`, `Kalecz`, `Konzka`, `Zent Jacab`,
+  `Kopino, Sabnicha`. New bibliography key `dugacki_regan`.
+- On the user's yes: Kapela and Dubovica of 1573-1596 (782, 1416-1418, 272,
+  273) are one green pin by Veliki Bukovec (Pavleš, Podravina 21, 2012; new
+  key `pavles_bednja`).
+- Gotcha: geocode cache rows are per county; a Varaždin or Virovitica entry
+  needs its own row.
+- Not committed.
+
+### State at end of day
+- Map places 1,811: green 928 / yellow 849 / red 34. 4,227 raw places,
+  1,785 of 1,824 authorities located; validation passes, no place ID changed.
+
+### Open / next
+- The other shared popups were read and left as spelling variants; they were
+  not each checked against the sources. `Cheresnyo, Wydowcz` and
+  `Zenth Wyd, Chresnevo` stay at Vidovec (user's coordinates).
+- Pavleš pass over pins that rest on Heller alone.
+
+---
+
+## 2026-12-08 (Tue), twenty-seventh session: small fixes
+
+### Done
+- `Zakowcza` (3419, 1507) moved from Zvekovac to Čađavica (book index; same
+  slot and holder as `Zagyowcza` of 1513; Engel 1KÖ90).
+- `Zerkowcz` (3662, 1507) moved from Zvekovac to the `Zerchewcz` area by
+  Općevac (Heller p. 271, book index), yellow.
+- `Hrwssowcz, Bwsthyncz` (1208, 4004) moved from Ruševac to Buščinec by Bolč,
+  yellow: Pavleš (Cris 11, 2009) cites these 1517 and 1520 pages as Buščinec.
+- Turned yellow, position unchanged (both are user-provided coordinates):
+  Miletinec (2029, 2109, 2110, 2112, 4056) and `Lazthesyn` at Severin
+  (1731-1733, 1742).
+- Popups corrected: `Zekowcz` and `Zwynarcz` are exact identifications in
+  Heller and Engel. `Hromchowcz` got its own area name by Svinjarec.
+- Not committed.
+
+### State at end of day
+- Map places 1,821: green 945 / yellow 842 / red 34. 4,227 raw places,
+  1,795 of 1,834 authorities located; validation passes, no place ID changed.
+
+### Open / next
+- Pavleš pass over pins that rest on Heller alone.
+- Photos of Pavleš, *Podravina*, pp. 187 and 229 (`Buchyncz`, `Malikowcz`).
+- The user's Dijakovac pin.
+
+---
+
 ## 2026-12-08 (Tue), twenty-sixth session: the green "area" pins
 
 ### Done

@@ -1874,3 +1874,21 @@ county,query,lat,lon,display_name,source
 1,Kopozowcz (okolica Čazme),45.72,16.65,"FUZZY - area only: Heller gives, with a question mark, the area south-east of Čazma",manual
 1,Buščinec (kod Bolča),45.8824,16.6723,FUZZY - area only: Pavleš puts Buščinec on the Velika stream near Bolč,manual
 1,Bwchyncz (okolica Jakopovca),45.96,16.8,"FUZZY - area only: Heller gives, with a question mark, the area of Jakupovac Kapelski and Stare Plavnice",manual
+1,Zvekovac,45.8194598,16.5009602,Zvekovac,manual
+1,Svinjarec,45.802258,16.5670104,Svinjarec,manual
+1,Hromchowcz (okolica Svinjarca),45.802258,16.5670104,FUZZY - area only: Heller gives the area of Stare Plavnice and Svinjarec,manual
+1,Lepšić,45.7238,16.363,Lepšić,manual
+1,Črešnjevo,46.2542,16.2716,Črešnjevo,manual
+1,Garignica (okolica Bereka),45.7413,16.8302,FUZZY - area only: Engel puts Garignica around Berek,manual
+1,Talovac (okolica Velike Peratovice),45.757,17.26,FUZZY - area only: Engel and Dugački-Regan put Talovac by Velika Peratovica,manual
+1,Jarna (gornji tok Sirove Katalene),45.94,17.07,"FUZZY - area only: Pavleš puts Jarna near Ložanec, on the upper Sirova Katalena",manual
+1,Gregorjanec (okolica Miholjanca),46.0397,16.948,FUZZY - area only: Pavleš puts this Gregorjanec by Miholjanec,manual
+1,Gywrgekowcz (okolica Graberja Ivaničkog),45.71,16.471,FUZZY - area only: Heller mentions it with Graberje Ivaničko,manual
+1,Lachalowcz (okolica Jakopovca),46.0246,16.7886,FUZZY - area only: Heller gives the area of Jakupovac Kapelski and Pavlin Kloštar,manual
+1,Drawamelleke (okolica Kloštra Podravskog),45.974,17.166,FUZZY - area only: a district name for the land along the Drava,manual
+1,Fabyanchewcz (okolica Narte),45.833,16.788,"FUZZY - area only: Heller gives, with a question mark, the area of Narta and Rajčevac",manual
+1,Dobownyk (okolica Virovitice),45.833,17.385,FUZZY - area only: listed with the town of Virovitica,manual
+2,Črešnjevo,46.2542,16.2716,Črešnjevo,manual
+3,Dobownyk (okolica Virovitice),45.833,17.385,FUZZY - area only: listed with the town of Virovitica,manual
+3,Talovac (okolica Velike Peratovice),45.757,17.26,FUZZY - area only: Engel and Dugački-Regan put Talovac by Velika Peratovica,manual
+1,Kapela i Dubovica (kod Velikog Bukovca),46.2880157,16.6916075,"Dubovica, by Veliki Bukovec",manual

@@ -3,9 +3,9 @@
 Written by `tools/confirm_literature.py`; nothing here changes a pin or a colour.
 
 - Places searched: 349
-- With a confirming source: 336
+- With a confirming source: 335
 - With support only: 3
-- Nothing found: 10
+- Nothing found: 11
 
 ## Possible conflicts
 
@@ -13,6 +13,7 @@ Heller gives the same form, in a list year of ours, with another place. OCR of t
 
 | Place | Our pin | Heller's form | Heller's place | Ref |
 |---|---|---|---|---|
+| Bahonyn | Zvekovac | Bahonyn | Bojana / Fodrovec | Cris., Popisi 56 |
 
 ## Green places with nothing found (5)
 

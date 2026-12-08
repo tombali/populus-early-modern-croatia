@@ -125,7 +125,6 @@ place_id,source_key,locator,attested_form,modern,level
 773,heller_zagr,Popisi 238,Dremowa,Drenova,confirms
 775,engel,Engel 7ZB30,Drenova,Drenova,confirms
 774,heller_zagr,Popisi 48,Drenowa,Drenova,confirms
-782,engel,Engel 8KÖ125,Dubovica,Dubovica,confirms
 795,engel,Engel 4KÖ41,Dulepszka,Dulepska,confirms
 792,heller_cris,Popisi 14,Dwlebska,Dulepska,confirms
 797,engel,Engel 46KÖ166,Erdovc,Erdovec,confirms
@@ -186,7 +185,7 @@ place_id,source_key,locator,attested_form,modern,level
 1163,heller_cris,Popisi 27,Kapruncza,Koprivnica,confirms
 1189,engel,Engel 8ZB32,Hrebynczy,Hrebinec,supports
 1189,heller_zagr,Popisi 228,Hrebyncz,Hrebinec,confirms
-1208,engel,Engel 74KÖ166,Hrusovc,Ruševac,confirms
+4202,engel,Engel 74KÖ166,Hrusovc,Ruševac,confirms
 1197,heller_cris,Popisi 26,Hrusowcz,Ruševac,confirms
 1211,engel,Engel 5ZB69,Hudibitek,Hudi Bitek,confirms
 1853,engel,Engel 1ZB75,Lukavec,Lukavec,supports
