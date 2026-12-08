@@ -28,7 +28,7 @@ day, and what is open next.
 ### State at end of day
 - Map places 1,828: green 963 / yellow 831 / red 34. 4,227 raw places; 1,802 of
   1,841 authorities located. Validation passes; no place ID changed.
-  Not committed.
+  Committed and pushed as `3c4fb92`.
 
 ### Open / next
 - **Check `Malikowcz` later** (user): place IDs 1916 and 4055; start with
