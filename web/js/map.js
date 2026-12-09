@@ -855,11 +855,17 @@
           showPopup(r,tier,curYear,ev);});
         markersG.appendChild(c);
         const spot=tier===2?null:atSpot.get(coordKey(r.p));
-        if(showLabels&&(!spot||spot.first===r)){
+        // a marker fanned out of its spot far enough to read apart (zoomed
+        // in) gets its own label; the spot's shared label keeps the rest
+        let apart=false;
+        if(spot&&spot.first!==r){
+          const f=visPos(spot.first,layout);
+          apart=Math.hypot(v.x-f.x,v.y-f.y)/sc>16;}
+        if(showLabels&&(!spot||spot.first===r||apart)){
           const t=el("text",{x:v.x,y:v.y-rad(r)*sc-3*sc,
             class:"place-label","text-anchor":"middle",
             "font-size":(LABEL_SIZE*Math.sqrt(msizeMult)*sc).toFixed(2)});
-          t.textContent=titleOf(spot?{p:r.p,members:spot.members}:r);
+          t.textContent=titleOf(spot&&!apart?{p:r.p,members:spot.members}:r);
           markersG.appendChild(t);
         }});});
   }

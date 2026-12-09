@@ -7,6 +7,28 @@ day, and what is open next.
 
 ---
 
+## 2026-12-09 (Wed), thirty-fourth session: missing labels when zoomed in
+
+### Done
+- Bug: with "Place labels" on, some dots had no label (78 of 618 in 1507).
+  They were yellow pins within 150 m of a green pin; the spot has one shared
+  label on the green dot, and when zoomed in the yellow dot is fanned out far
+  from it.
+- `web/js/map.js` (`?v=84`, also in `map.html` and `template.html`): a marker
+  drawn more than 16 screen px from its spot's first marker gets its own
+  label. Zoomed out the shared label is unchanged. Checked in Chrome at 1507:
+  0 unlabeled when zoomed in.
+- Not committed yet.
+
+### State at end of day
+- Data and pins unchanged: 1,799 places, green 910 / yellow 855 / red 34.
+
+### Open / next
+- Commit the label fix when the user says so.
+- Otherwise as in the thirty-first session below.
+
+---
+
 ## 2026-12-08 (Tue), thirty-third session: phone layout
 
 ### Done
