@@ -85,6 +85,9 @@ day, and what is open next.
   top tenth of holders per county and Lorenz curves (1517/1553/1576/1596). Holders
   are matched by name, many by surname only, so concentration is overstated.
   Checked by screenshot in headless Chrome. Not committed.
+- Browse page: the example text in the Place, Person and Institution boxes is now
+  the most frequent real value in the data (`explorer.js`), not a made-up one.
+  Not committed.
 - Caveats: holders are matched by normalised name; family status is recorded
   in only some lists; dimnica counts hearths, not selišta.
 

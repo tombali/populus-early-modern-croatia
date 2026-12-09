@@ -21,6 +21,20 @@
 
   let filtered=[], page=0, sortCol=COL.year, sortDesc=false;
 
+  // the example in each search box is a value that really occurs in the data:
+  // the most frequent place, surname and institution word
+  (function placeholders(){
+    const top=(col,f)=>{const n=new Map();
+      DATA.rows.forEach(r=>{let v=r[COL[col]];if(v&&f)v=f(v);if(v)n.set(v,(n.get(v)||0)+1);});
+      let b=null,m=0;n.forEach((c,v)=>{if(c>m){m=c;b=v;}});return b;};
+    const set=(id,v)=>{const e=$(id);if(e&&v)e.placeholder="e.g. "+v;};
+    set("f-place",top("place_canonical"));
+    set("f-person",top("surname"));
+    // "Župnik (plebanus)" -> plebanus, a word the filter matches
+    set("f-institution",top("institution_canonical",v=>{
+      const m=/\(([^)]*)\)/.exec(v);return (m?m[1]:v.split(/[\s,-]/)[0]).trim();}));
+  })();
+
   const isDark=()=>document.documentElement.getAttribute("data-theme")==="dark"
       ||(!document.documentElement.getAttribute("data-theme")
         &&matchMedia("(prefers-color-scheme: dark)").matches);
