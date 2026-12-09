@@ -26,7 +26,8 @@ CHARTS_OUT = os.path.join(ROOT, "web", "charts.html")
 # the keys js/charts.js reads; the charts page leaves out the map geometry
 CHART_KEYS = ("counties", "places", "years", "burden", "trends", "status",
               "statusYears", "holderGroups", "holderTotals", "family",
-              "yearNotes")
+              "yearNotes", "turnStats", "hearths", "rates", "conc",
+              "lorenz")
 
 SKIP_YEARS = (1578, 1675)          # single-row transcription typos
 # Lists kept in the database but left off the map (markers, popups and
@@ -356,6 +357,145 @@ def build():
         elif fs:
             fam[4] += 1
 
+    # --- 1553: the dica list beside the dimnica list of the same places ------
+    hearths = {}      # authority -> [dica selišta, dimnica hearths]; None = not listed
+    for r in cur.execute("""
+        SELECT a.authority_id AS id, c.tax_type AS tt,
+               SUM(COALESCE(e.taxable_selista, 0)) AS t
+        FROM v_entries_authority a
+        JOIN tax_entries e ON e.entry_id = a.entry_id
+        JOIN census_campaigns c ON c.campaign_id = e.campaign_id
+        WHERE c.year = 1553 AND a.authority_id IS NOT NULL
+          AND c.tax_type IN ('dica', 'dimnica')
+        GROUP BY a.authority_id, c.tax_type"""):
+        h = hearths.setdefault(str(r["id"]), [None, None])
+        h[0 if r["tt"] == "dica" else 1] = round(r["t"], 1)
+
+    # --- widows, heirs, orphans, and who held a place in the previous list ----
+    # dep[year][id] = [selišta held by widows, heirs, orphans, entries of each]
+    # hk[(year, id)] = selišta by holder (person or institution)
+    dep, hk = {}, {}
+    for r in cur.execute("""SELECT a.year, a.authority_id AS id,
+               COALESCE(f.taxable_selista, 0) AS tax,
+               f.family_status_canonical AS fs, f.person_normalized AS pn,
+               f.institution_canonical AS inst """ + base_from
+               + " AND NOT COALESCE(" + EXCLUDED + ", 0)"):
+        y = str(r["year"])
+        if y not in ok_years:
+            continue
+        fs = (r["fs"] or "").lower()
+        k = 0 if fs.startswith("relict") else 1 if fs.startswith("heredes")             else 2 if fs.startswith("orphani") else None
+        if k is not None:
+            d = dep.setdefault(y, {}).setdefault(str(r["id"]), [0] * 6)
+            d[k] += r["tax"]
+            d[3 + k] += 1
+        who = r["pn"] or r["inst"]
+        if who and r["tax"]:
+            h = hk.setdefault((y, r["id"]), {})
+            h[who] = h.get(who, 0) + r["tax"]
+    dep = {y: {i: [round(v, 1) for v in d] for i, d in m.items()}
+           for y, m in dep.items()}
+    cty_of = {p[0]: p[3] for p in places}
+    cty_years = {}
+    for y, rows in burden.items():
+        for e in rows:
+            if e[0] in cty_of:
+                cty_years.setdefault(cty_of[e[0]], set()).add(int(y))
+    cty_years = {c: sorted(v) for c, v in cty_years.items()}
+    # turnover[year][id] = [previous list year of its county, selišta held by
+    # someone who also held in that list, selišta with a named holder]; the
+    # middle one is None when the place was not in the previous list
+    turnover = {}
+    for (y, i), h in hk.items():
+        ys = cty_years.get(cty_of.get(i), [])
+        prev = [v for v in ys if v < int(y)]
+        if not prev:
+            continue
+        py = prev[-1]
+        tot = sum(h.values())
+        before = hk.get((str(py), i))
+        cont = None if before is None else sum(v for w, v in h.items() if w in before)
+        turnover.setdefault(y, {})[str(i)] = [
+            py, None if cont is None else round(cont, 1), round(tot, 1)]
+
+    # per county and list: how it compares with the county's previous list
+    # [previous year, places now, places then, new places, places lost,
+    #  places with mostly the same / some changed / mostly new holders,
+    #  selišta held by someone who held there before, selišta compared]
+    ids_by = {}
+    for y, rows in burden.items():
+        for e in rows:
+            if e[0] in cty_of:
+                ids_by.setdefault((int(y), cty_of[e[0]]), set()).add(e[0])
+    turn_stats = {}
+    for (y, c), cur_ids in sorted(ids_by.items()):
+        prev = [v for v in cty_years.get(c, []) if v < y]
+        if not prev or (prev[-1], c) not in ids_by:
+            continue
+        py = prev[-1]
+        old = ids_by[(py, c)]
+        st = [0, 0, 0]
+        cont = tot = 0.0
+        for i in cur_ids & old:
+            t = turnover.get(str(y), {}).get(str(i))
+            if not t or t[1] is None or not t[2]:
+                continue
+            r = t[1] / t[2]
+            st[0 if r >= .67 else 1 if r >= .33 else 2] += 1
+            cont += t[1]
+            tot += t[2]
+        turn_stats.setdefault(str(y), {})[str(c)] = [
+            py, len(cur_ids), len(old), len(cur_ids - old), len(old - cur_ids),
+            *st, round(cont, 1), round(tot, 1)]
+
+    # --- tax rate (denars per selište; 1 forint = 100 denars) per list and county
+    rates, rate_n = {}, {}
+    for r in cur.execute("""
+        SELECT c.year AS year, e.county_id AS cty,
+               COALESCE(e.rate_forint, 0) * 100 + COALESCE(e.rate_denar, 0) AS d,
+               COUNT(*) AS n
+        FROM tax_entries e JOIN census_campaigns c ON c.campaign_id = e.campaign_id
+        WHERE (e.rate_forint IS NOT NULL OR e.rate_denar IS NOT NULL)
+          AND c.year IS NOT NULL AND e.county_id IS NOT NULL
+          AND NOT COALESCE(""" + EXCLUDED + """, 0)
+          AND c.tax_type = 'dica'
+        GROUP BY c.year, e.county_id, d"""):
+        k = (str(r["year"]), str(r["cty"]))
+        if r["n"] > rate_n.get(k, 0):
+            rate_n[k] = r["n"]
+            rates.setdefault(k[0], {})[k[1]] = r["d"]
+
+    # --- concentration: how the selišta are spread over holders -------------
+    cw = {}                     # (year, county or 0) -> {holder: selišta}
+    for r in cur.execute("""SELECT a.year, a.authority_id AS id,
+               COALESCE(f.taxable_selista, 0) AS tax,
+               f.person_normalized AS pn, f.institution_canonical AS inst """
+               + base_from + " AND NOT COALESCE(" + EXCLUDED + ", 0)"):
+        y = str(r["year"])
+        who = r["pn"] or r["inst"]
+        c = cty_of.get(r["id"])
+        if y not in ok_years or not who or not r["tax"] or c is None:
+            continue
+        for key in ((y, c), (y, 0)):
+            h = cw.setdefault(key, {})
+            h[who] = h.get(who, 0) + r["tax"]
+    conc, lorenz = {}, {}
+    for (y, c), h in sorted(cw.items()):
+        v = sorted(h.values())
+        n, tot = len(v), sum(v)
+        if n < 2 or not tot:
+            continue
+        top = sum(v[-max(1, math.ceil(n * .1)):]) / tot
+        cum, run = [], 0.0
+        for x in v:
+            run += x
+            cum.append(run / tot)
+        gini = (n + 1 - 2 * sum(cum)) / n
+        conc.setdefault(y, {})[str(c)] = [n, round(top, 4), round(gini, 4)]
+        if c == 0:
+            lorenz[y] = [0] + [round(cum[max(0, math.ceil(n * k / 20) - 1)], 4)
+                               for k in range(1, 21)]
+
     # --- county trends over time -----------------------------------------
     trends = {}
     for r in cur.execute("""
@@ -423,6 +563,14 @@ def build():
         "holderTotals": holder_totals,
         "settle": settle,
         "family": family,
+        "hearths": hearths,
+        "dep": dep,
+        "turnover": turnover,
+        "turnStats": turn_stats,
+        "rates": rates,
+        "conc": conc,
+        "lorenz": lorenz,
+        "countyYears": {str(c): v for c, v in cty_years.items()},
         "burden": burden,
         "trends": trends,
         "tierCounts": tier_counts,

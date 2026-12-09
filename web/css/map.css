@@ -59,14 +59,13 @@ svg{width:100%;height:auto;display:block;touch-action:none}
 .legend .item{display:flex;gap:6px;align-items:center}
 .marker{cursor:pointer}
 #map.dragging .marker{cursor:grabbing}
-.popup{position:fixed;z-index:10;background:var(--surface);color:var(--ink);
-  border:1px solid var(--axis);border-top:2px solid var(--accent);
-  border-radius:10px;padding:12px 14px;
-  font-size:13px;max-width:260px;box-shadow:0 6px 24px rgba(0,0,0,.22);
-  max-height:calc(100vh - 16px);overflow-y:auto;overscroll-behavior:contain;
-  box-sizing:border-box}
+.popup{position:absolute;z-index:10;background:var(--surface);color:var(--ink);
+  border-left:1px solid var(--axis);border-top:2px solid var(--accent);
+  top:0;right:0;bottom:0;width:min(400px,80%);padding:16px 18px 24px;
+  font-size:13.5px;box-shadow:-6px 0 24px rgba(0,0,0,.18);
+  overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box}
 .popup[hidden]{display:none}
-.popup .pt{font-weight:600;font-size:14px;padding-right:18px}
+.popup .pt{font-weight:600;font-size:17px;padding-right:28px}
 .popup .pm{color:var(--ink2);margin-top:1px}
 .popup .pr{margin-top:6px}
 .popup .pr b{font-weight:600}
@@ -84,7 +83,6 @@ svg{width:100%;height:auto;display:block;touch-action:none}
 .popup .ps-h2{display:block;color:var(--ink2);font-size:11.5px}
 .popup .pa{margin-top:6px}
 /* "Why here": reason and literature, closed until asked for */
-.popup:has(.pw[open]){width:min(340px,calc(100vw - 16px));max-width:none}
 .popup .pw{margin-top:8px;padding-top:6px;border-top:1px solid var(--border-line);
   font-size:12px;line-height:1.45}
 .popup .pw summary{cursor:pointer;font-weight:600}
@@ -96,7 +94,7 @@ svg{width:100%;height:auto;display:block;touch-action:none}
 .popup .pw li{margin-bottom:2px}
 .popup .pw a{color:inherit}
 .popup .pw .ps-h{margin:6px 0 2px}
-.popup-x{position:absolute;top:6px;right:6px;width:22px;height:22px;padding:0;
+.popup-x{position:absolute;top:8px;right:8px;width:28px;height:28px;padding:0;
   border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;
   cursor:pointer;border-radius:4px}
 .popup-x:hover{background:var(--panel-hover,rgba(127,127,127,.14));color:var(--ink)}
@@ -171,3 +169,16 @@ table.cov td.cur{outline:1.5px solid var(--ink);outline-offset:-1px}
   .slider-years button::before{display:none}
   .tier-key.cov-wrap{min-width:0;max-width:100%;overflow-x:auto}
 }
+
+/* phones: the drawer is a bottom sheet over the lower part of the page */
+@media (max-width:700px),(pointer:coarse) and (max-height:500px){
+  .popup{position:fixed;top:auto;left:0;right:0;width:auto;max-height:55vh;max-height:55dvh;
+    border-left:0;border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.22);
+    padding-bottom:max(24px,env(safe-area-inset-bottom))}
+}
+
+/* clickable legend: a hidden category is dimmed and struck through */
+.legend [data-k],.legend [data-t]{cursor:pointer;user-select:none;border-radius:6px}
+.legend [data-k]:hover,.legend [data-t]:hover{background:var(--panel-hover,rgba(127,127,127,.14))}
+.legend .off{opacity:.45;text-decoration:line-through}
+.legend-reset{font-size:12px;line-height:1.2;padding:2px 10px;border-radius:999px}

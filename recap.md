@@ -7,6 +7,96 @@ day, and what is open next.
 
 ---
 
+## 2026-12-09 (Wed), thirty-fifth session: bibliography gaps, source disagreements
+
+### Done
+- Rule from the user: every work named in a note must be in `bibliography.csv`.
+  Added 15 entries (Klaić x3, Krčelić, Istvánffy, Horvat x2, Varaždinski
+  zbornik, Statuta Capituli Zagrebiensis, Bösendorfer, Dobronić, Pajur,
+  Barčan thesis, Diplomatarium Crisiensium, Acta comitialia). Dobronić, Pajur
+  and Acta appear only in superseded cache rows, so no popup shows them yet.
+  Pajur's journal and Krčelić's edition are not recorded in the repo.
+- Disagreement screen, own data only: the book's modern name (`places.modern_place`)
+  against our pin. 190 pinned places differ; 49 non-area ones have a popup
+  that does not say so: `docs/book_vs_pin.md`.
+- The older Heller-OCR conflict screen over all places gave 168 hits, almost all
+  OCR entry-splitting noise; not used.
+- Not committed.
+
+### Done (later)
+- Popup now adds "The tax-list book reads this as X" where it differs from the
+  pin and the note does not already say so (`web/evidence.py`, 79 places).
+  Barčan = Sven Barčan (Pula 2025, in the corpus).
+
+### Done (later still)
+- Click popup is now a drawer: right-hand panel on desktop, bottom
+  sheet (55% height) on phones. Panning/zooming no longer closes it; x, Esc
+  or a year/view change does. The map pans so the clicked marker is not under
+  it. `web/js/map.js` (`?v=85`), `web/css/map.css` (`?v=41`), `template.html`,
+  `map.html` rebuilt. Desktop: the drawer sits inside the map box (same height as the map) with
+  "Why here" open by default; phones keep the closed bottom sheet. Not tested in a
+  browser yet (`?v=86`, css `?v=42`); not committed.
+
+### Done (four new map tabs)
+- `web/build_web.py` adds `hearths` (1553 dica vs dimnica per place: 240 places,
+  81 in both, 142 dica only, 17 dimnica only), `dep` (selišta held by
+  relicta/heredes/orphani per place-year), `turnover` (holders also present in
+  the county's previous list) and `countyYears` to the map data.
+- `web/js/map.js` (`?v=87`): tabs "1553 hearths", "Widows & orphans",
+  "Turnover" (new / same / mixed / new holders, dropped from next list).
+  The Recovery tab was built and then removed at the user's request.
+  Checked in headless Chrome (markers drawn, no script errors, 1553 hearths
+  screenshot); the other two only by marker counts. Not committed.
+- Layout: the ten map tabs share one row with the play/Home/Charts/Browse
+  buttons (`.navrow`, `map.css?v=45`); the tab strip scrolls sideways when
+  narrow, and phones stack tabs above the buttons. "Show certainty" off now
+  gives dot markers an edge in their own colour (`dot()`, `?v=89`).
+- Menus: tabs now look like the header buttons (`common.css?v=8`). Maps and Charts
+  share one layout (Browse has no tabs, so its links stay top right): title, then a `.navrow` (tabs left, page links
+  right), then the one-line description. Index page untouched.
+- Narrow widths (`common.css?v=10`): no scrolling tab strip. `.navrow` wraps, the
+  tabs wrap onto extra rows so every tab is visible, and the page links drop
+  below them. Checked at 500/800/1100/1400 px.
+- "Show certainty" is on by default only on the first map (Taxable selišta);
+  every other tab starts with it off (`setView`, `?v=91`).
+- Legends are clickable (`map.js?v=93`, `map.css?v=47`): click an entry to hide or
+  show those markers (change, abandoned causes, coverage, 1553 hearths, turnover),
+  and the location-tier entries on any map with certainty on; "Show all" resets.
+  Resets on tab change. Holders keeps its own checkboxes. Checked by scripted
+  clicks in headless Chrome (marker counts drop and return).
+- Charts page has a new "Turnover" tab (`charts.js?v=12`): holder continuity,
+  places new to a list, places missing from a list (per county), and a stacked
+  chart of how many places kept their holders (a continuity-by-gap chart was
+  built and removed at the user's request). Data:
+  `turnStats` (per list and county, in `build_web.py`, also in the charts page
+  data). Lists with under 20 places, or whose previous list has under 20, are
+  left out. Checked by screenshot in headless Chrome. Not committed.
+- Two more charts (`charts.js?v=15`; a place x list persistence heat map was
+  built and removed as too cluttered): a log-log scatter of taxable
+  against abandoned selišta (Abandonment causes tab; 464 place-lists that record
+  both), and a log-log scatter of 1553 dica against dimnica (new tab "1553 dica &
+  dimnica"; 81 places). `hearths` added to the charts page data. Checked by
+  screenshot in headless Chrome. Not committed.
+- Five more charts (`charts.js?v=16`; `build_web.py` adds `rates`, `conc`,
+  `lorenz` to the charts data): County trends tab gets median place size per
+  county, the spread of place size (quartile band, median, 90th percentile),
+  the tax rate per selište (forint x 100 + denar, only 13 of 23 lists state it;
+  1596 = 455 d) and rate x taxable selišta; Holders tab gets the share held by the
+  top tenth of holders per county and Lorenz curves (1517/1553/1576/1596). Holders
+  are matched by name, many by surname only, so concentration is overstated.
+  Checked by screenshot in headless Chrome. Not committed.
+- Caveats: holders are matched by normalised name; family status is recorded
+  in only some lists; dimnica counts hearths, not selišta.
+
+### Open / next
+- 627 `Iwanych-oppidum`: pin Lupoglav is a dependent village of the Ivanić
+  estate; the book and place 622 say Ivanić-Grad. Ask the user before moving.
+- The other six checked (150, 58, 1095, 951, 1390, 1474): pins stand; see
+  `docs/book_vs_pin.md`. Heller Varasdiensis/Veroecensis not read.
+- 29 `place_evidence.csv` rows are skipped because their pin's note changed.
+
+---
+
 ## 2026-12-09 (Wed), thirty-fourth session: missing labels when zoomed in
 
 ### Done

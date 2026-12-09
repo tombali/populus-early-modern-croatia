@@ -113,6 +113,8 @@
       "Abandoned ÷ (taxable + abandoned) <i>selišta</i>. Where lists record no abandoned count the share is zero.",
       r=>{const t=r.tax+r.ab;return t?r.ab/t:0;},pct,[0,Math.max(.05,...ctyIds.flatMap(c=>
         YEARS.filter(y=>tr[c][y]).map(y=>{const r=tr[c][y],t=r.tax+r.ab;return t?r.ab/t:0;})))*1.1]);
+    placeSize(host);
+    rates(host);
     host.appendChild(note("Orange dots under the axis mark years with a notice on the maps. Counties missing from a year have no list in the source, not zero selišta."));
   }
 
@@ -150,6 +152,7 @@
       ys,[{label:"Cause stated",col:cssv("--accent")},{label:"No cause given",col:"#898781"}],
       (sr,i)=>sr.label==="Cause stated"?stated[i]:none[i],fmt);
     host.appendChild(note("Only 17 of the 23 campaigns record why selišta were abandoned, so other years are not shown."));
+    abandonScatter(host);
   }
 
   // ---- 3. holders and widows ---------------------------------------------------
@@ -183,6 +186,7 @@
       `<br><span style="color:${s[2]}">●</span> ${s[0]}: ${fmt(DATA.family[y][s[1]])} (${pct(share(y,s[1]))})`).join(""));
     f.appendChild(fr.svg);f.appendChild(legend(S.map(s=>[s[0],s[2]])));
     host.appendChild(f);
+    concentration(host);
     host.appendChild(note("Holder shares compare years whose lists cover different counties, so changes partly reflect which counties were listed."));
   }
 
@@ -216,7 +220,212 @@
     f3.appendChild(svg);host.appendChild(f3);
   }
 
-  const RENDER={"c-trends":trends,"c-causes":causes,"c-holders":holders,"c-places":places};
+  // ---- 5. turnover: new places, lost places, who held on --------------------
+  // DATA.turnStats[year][county] = [previous list, places now, places then,
+  //   new, lost, mostly-same, some-changed, mostly-new holders,
+  //   selišta kept by a past holder, selišta compared]
+  function turnover(host){
+    const TS=DATA.turnStats||{};
+    const MIN=20;   // lists with fewer places than this give meaningless shares
+    const rec=(y,c)=>{const a=(TS[y]||{})[c];return a?{py:a[0],n:a[1],pn:a[2],nw:a[3],lost:a[4],
+      same:a[5],mix:a[6],chg:a[7],cont:a[8],tot:a[9]}:null;};
+    const ys=YEARS.filter(y=>ctyIds.some(c=>rec(y,c)));
+    function lines(title,cap,val,ok,tipTxt){
+      const f=figure(title,cap);
+      const fr=frame(280,xDomain(),[0,1],{yFmt:pct,label:title});
+      ctyIds.forEach(c=>{
+        const pts=ys.filter(y=>{const r=rec(y,c);return r&&ok(r);})
+          .map(y=>({x:y,y:val(rec(y,c)),i:YEARS.indexOf(y)}));
+        pts.forEach(p=>{p.next=true;});
+        if(!pts.length)return;
+        fr.svg.appendChild(el("path",{d:seriesPath(pts,fr.x,fr.y),fill:"none",stroke:ctyCol(c),
+          "stroke-width":2,"stroke-linejoin":"round"}));
+        pts.forEach(p=>fr.svg.appendChild(el("circle",{cx:fr.x(p.x),cy:fr.y(p.y),r:3,fill:ctyCol(c),
+          stroke:cssv("--surface"),"stroke-width":1})));});
+      noteMarks(fr);
+      bands(fr,ys,y=>`<b>${y}</b>`+ctyIds.map(c=>{const r=rec(y,c);
+        return r&&ok(r)?`<br><span style="color:${ctyCol(c)}">●</span> ${ctyName(c)}: ${pct(val(r))} <span class="m">${tipTxt(r)}</span>`
+          :`<br><span class="m">${ctyName(c)}: ${r?"too few places to compare":"no earlier list to compare"}</span>`;}).join(""));
+      f.appendChild(fr.svg);f.appendChild(legend(ctyIds.map(c=>[ctyName(c),ctyCol(c)])));
+      host.appendChild(f);}
+    // 1. who held on
+    lines("Did the same people hold on?",
+      "Share of the <i>selišta</i> in places listed in both a county's list and its previous one that were held by a person or institution that also held there in the previous list.",
+      r=>r.tot?r.cont/r.tot:0,r=>r.tot>0&&r.n>=MIN&&r.pn>=MIN,
+      r=>`since ${r.py} · ${fmt(r.cont)} of ${fmt(r.tot)} selišta`);
+    // 2. new and lost places
+    lines("Places new to a list",
+      "Share of a list's places that the county's previous list did not have.",
+      r=>r.nw/r.n,r=>r.n>=MIN&&r.pn>=MIN,
+      r=>`${r.nw} of ${r.n} places · previous list ${r.py}`);
+    lines("Places missing from a list",
+      "Share of the previous list's places that the county's next list no longer has. Lists differ in scope, so this is partly a matter of which places each one covers.",
+      r=>r.lost/r.pn,r=>r.n>=MIN&&r.pn>=MIN,
+      r=>`${r.lost} of ${r.pn} places from ${r.py}`);
+    // 3. all counties together: how many places kept most of their holders
+    const pool=ys.map(y=>{const o={same:0,mix:0,chg:0};ctyIds.forEach(c=>{const r=rec(y,c);
+      if(r&&r.n>=MIN&&r.pn>=MIN){o.same+=r.same;o.mix+=r.mix;o.chg+=r.chg;}});return o;});
+    const yy=ys.filter((y,i)=>pool[i].same+pool[i].mix+pool[i].chg>0);
+    const pp=pool.filter(o=>o.same+o.mix+o.chg>0);
+    stacked(host,"How many places kept their holders",
+      "Places listed in both a county's list and its previous one, by how much of their land was held by the same people (all four counties together).",
+      yy,[{k:"same",label:"Mostly the same holders",col:"#1baf7a"},{k:"mix",label:"Some holders changed",col:"#eda100"},
+        {k:"chg",label:"Mostly new holders",col:"#d95926"}],
+      (sr,i)=>{const o=pp[i],t=o.same+o.mix+o.chg;return t?o[sr.k]/t:0;},pct,
+      (v,i)=>{const o=pp[i];return pct(v)+" of "+fmt(o.same+o.mix+o.chg)+" places";},{yMax:1});
+    host.appendChild(note("Holders are matched by normalised name, so a spelling variant of one person can look like a change, and lists that name no holder are left out. Only lists with at least "+MIN+" places and a previous list with at least "+MIN+" are compared."));
+  }
+
+  // ---- scatter plots (log axes) ----------------------
+  const LOGT=[-.301,0,.477,1,1.477,2,2.477,3],LOGL=t=>{const v=Math.pow(10,t);return v<1?v.toFixed(1):fmt(v);};
+  function scatter(host,title,cap,pts,o){
+    const f=figure(title,cap);
+    const fr=frame(o.h||380,o.xDom,o.yDom,{xTicks:o.xTicks,xLabels:o.xFmt,yTicks:o.yTicks,yFmt:o.yFmt,label:title,
+      padR:20});
+    (o.refs||[]).forEach(r=>{
+      const x0=Math.max(o.xDom[0],o.yDom[0]-r.b),x1=Math.min(o.xDom[1],o.yDom[1]-r.b);
+      fr.svg.appendChild(el("line",{x1:fr.x(x0),y1:fr.y(x0+r.b),x2:fr.x(x1),y2:fr.y(x1+r.b),
+        stroke:cssv("--muted"),"stroke-dasharray":"4 3"}));
+      fr.svg.appendChild(el("text",{x:fr.x(x1)-4,y:fr.y(x1+r.b)-5,"text-anchor":"end",class:"lbl"},r.label));});
+    fr.svg.appendChild(el("text",{x:PAD.l+fr.iw/2,y:fr.h-2,"text-anchor":"middle",class:"lbl"},o.xLabel));
+    fr.svg.appendChild(el("text",{transform:`translate(11 ${PAD.t+fr.ih/2}) rotate(-90)`,"text-anchor":"middle",class:"lbl"},o.yLabel));
+    pts.forEach(p=>{
+      const c=el("circle",{cx:fr.x(p.x),cy:fr.y(p.y),r:o.r||3.5,fill:p.col,"fill-opacity":.6,
+        stroke:p.col,"stroke-width":.8});
+      c.addEventListener("pointermove",ev=>showTip(p.tip,ev));
+      c.addEventListener("click",ev=>showTip(p.tip,ev));
+      c.addEventListener("pointerleave",hideTip);
+      fr.svg.appendChild(c);});
+    f.appendChild(fr.svg);
+    f.appendChild(legend(ctyIds.map(c=>[ctyName(c),ctyCol(c)])));
+    host.appendChild(f);}
+  const maxLog=a=>Math.log10(Math.max(1,...a));
+
+  // taxable against abandoned selišta, one dot per place and list
+  function abandonScatter(host){
+    const pts=[];let mx=1,ma=1,total=0;
+    YEARS.forEach(y=>(DATA.burden[y]||[]).forEach(e=>{const p=byId[e[0]];if(!p)return;total++;
+      if(!(e[1]>0&&e[2]>0))return;mx=Math.max(mx,e[1]);ma=Math.max(ma,e[2]);
+      pts.push({x:Math.log10(e[1]),y:Math.log10(e[2]),col:ctyCol(p.cty),
+        tip:`<b>${esc(p.name)}</b> · ${y}<br>${ctyName(p.cty)}<br>taxable ${fmt(e[1])} · abandoned ${fmt(e[2])}`});}));
+    const lx=Math.min(0,...pts.map(p=>p.x))-.12,ly=Math.min(0,...pts.map(p=>p.y))-.12;
+    scatter(host,"Taxable and abandoned selišta, place by place",
+      `Each dot is one place in one list that records both taxable and abandoned <i>selišta</i> (${fmt(pts.length)} of ${fmt(total)} place-lists). Both axes are logarithmic.`,
+      pts,{xDom:[lx,Math.log10(mx)+.15],yDom:[ly,Math.log10(ma)+.15],
+        xTicks:LOGT.filter(t=>t>=lx&&t<=Math.log10(mx)+.1),
+        yTicks:LOGT.filter(t=>t>=ly&&t<=Math.log10(ma)+.1),xFmt:LOGL,yFmt:LOGL,
+        xLabel:"taxable selišta",yLabel:"abandoned selišta",
+        refs:[{b:0,label:"as many abandoned as taxable"},{b:-1,label:"abandoned = 10% of taxable"}]});
+    host.appendChild(note("Most place-lists record no abandoned selišta at all and are not shown, so this says nothing about places without a recorded abandonment."));}
+
+  // 1553: the dica beside the dimnica
+  function hearthsScatter(host){
+    const H=DATA.hearths||{},pts=[];let lo=0,hi=0;
+    Object.keys(H).forEach(id=>{const p=byId[id],h=H[id];if(!p||!(h[0]>0)||!(h[1]>0))return;
+      lo=Math.min(lo,Math.log10(h[0]),Math.log10(h[1]));hi=Math.max(hi,Math.log10(h[0]),Math.log10(h[1]));
+      pts.push({x:Math.log10(h[0]),y:Math.log10(h[1]),col:ctyCol(p.cty),
+        tip:`<b>${esc(p.name)}</b><br>dica ${fmt(h[0])} selišta · dimnica ${fmt(h[1])} hearths`});});
+    scatter(host,"1553: dica against dimnica",
+      `The same ${pts.length} places in the two 1553 lists: <i>selišta</i> in the dica (land tax) against hearths in the dimnica (hearth tax). Both axes are logarithmic.`,
+      pts,{xDom:[lo-.15,hi+.15],yDom:[lo-.15,hi+.15],xTicks:LOGT.filter(t=>t>=lo-.1&&t<=hi+.1),
+        yTicks:LOGT.filter(t=>t>=lo-.1&&t<=hi+.1),xFmt:LOGL,yFmt:LOGL,h:420,
+        xLabel:"dica: taxable selišta",yLabel:"dimnica: hearths",refs:[{b:0,label:"one hearth per selište"}]});
+    host.appendChild(note("The dimnica list covers Zagreb county only, and the two units differ, so the points are not expected to fall on the line."));}
+
+  // ---- place size, tax rate, concentration -----------------------------------
+  // one line per county; val(county, year) returns a number or null
+  function countyLines(host,title,cap,val,yFmt,o){
+    o=o||{};
+    const f=figure(title,cap);
+    const ys=YEARS.filter(y=>ctyIds.some(c=>val(c,y)!=null));
+    const mx=Math.max(...ctyIds.flatMap(c=>ys.map(y=>val(c,y)).filter(v=>v!=null)),1e-9);
+    const fr=frame(280,xDomain(),o.yDom||[0,mx*1.08],{yFmt,label:title});
+    ctyIds.forEach(c=>{
+      const pts=ys.filter(y=>val(c,y)!=null).map(y=>({x:y,y:val(c,y),i:YEARS.indexOf(y)}));
+      pts.forEach(p=>{p.next=true;});
+      if(!pts.length)return;
+      fr.svg.appendChild(el("path",{d:seriesPath(pts,fr.x,fr.y),fill:"none",stroke:ctyCol(c),
+        "stroke-width":2,"stroke-linejoin":"round","stroke-dasharray":o.step?"":""}));
+      pts.forEach(p=>fr.svg.appendChild(el("circle",{cx:fr.x(p.x),cy:fr.y(p.y),r:3,fill:ctyCol(c),
+        stroke:cssv("--surface"),"stroke-width":1})));});
+    noteMarks(fr);
+    bands(fr,ys,y=>`<b>${y}</b>`+ctyIds.map(c=>val(c,y)!=null
+      ?`<br><span style="color:${ctyCol(c)}">●</span> ${ctyName(c)}: ${yFmt(val(c,y))}${o.tipExtra?` <span class="m">${o.tipExtra(c,y)}</span>`:""}`
+      :`<br><span class="m">${ctyName(c)}: —</span>`).join(""));
+    f.appendChild(fr.svg);f.appendChild(legend(ctyIds.map(c=>[ctyName(c),ctyCol(c)])));
+    host.appendChild(f);}
+  const quant=(a,q)=>{const i=(a.length-1)*q,l=Math.floor(i),h=Math.ceil(i);return a[l]+(a[h]-a[l])*(i-l);};
+  // taxable selišta of every place in each list, by county
+  const sizes={};
+  YEARS.forEach(y=>(DATA.burden[y]||[]).forEach(e=>{const p=byId[e[0]];if(!p||!(e[1]>0))return;
+    ((sizes[y]=sizes[y]||{})[p.cty]=sizes[y][p.cty]||[]).push(e[1]);
+    (sizes[y][0]=sizes[y][0]||[]).push(e[1]);}));
+  Object.values(sizes).forEach(o=>Object.values(o).forEach(a=>a.sort((x,y)=>x-y)));
+  function placeSize(host){
+    const MINP=15;
+    countyLines(host,"How big is a typical place?",
+      "Median taxable <i>selišta</i> of a place in each county's list (places with no taxable selišta left out). Lists with fewer than "+MINP+" places in a county are left out.",
+      (c,y)=>{const a=(sizes[y]||{})[c];return a&&a.length>=MINP?quant(a,.5):null;},
+      v=>(+v.toFixed(1)).toString(),{tipExtra:(c,y)=>"of "+sizes[y][c].length+" places"});
+    // all counties together: the spread
+    const ys=YEARS.filter(y=>(sizes[y]||{})[0]&&sizes[y][0].length>=MINP);
+    const f=figure("How the size of places is spread",
+      "All four counties together: the middle half of places lies in the shaded band, the median is the solid line, and the dashed line is the size that 9 in 10 places stay below.");
+    const mx=Math.max(...ys.map(y=>quant(sizes[y][0],.9)),1)*1.08;
+    const fr=frame(280,xDomain(),[0,mx],{yFmt:v=>(+v.toFixed(1)).toString(),label:"Place size"});
+    const q=(y,k)=>quant(sizes[y][0],k);
+    const top=ys.map(y=>fr.x(y).toFixed(1)+","+fr.y(q(y,.75)).toFixed(1));
+    const bot=ys.slice().reverse().map(y=>fr.x(y).toFixed(1)+","+fr.y(q(y,.25)).toFixed(1));
+    fr.svg.appendChild(el("polygon",{points:top.concat(bot).join(" "),fill:cssv("--accent"),"fill-opacity":.18}));
+    [[.9,"4 3"],[.5,""]].forEach(([k,dash])=>{
+      const pts=ys.map(y=>({x:y,y:q(y,k),i:YEARS.indexOf(y)}));pts.forEach(p=>{p.next=true;});
+      const path=el("path",{d:seriesPath(pts,fr.x,fr.y),fill:"none",stroke:cssv("--accent"),"stroke-width":2});
+      if(dash)path.setAttribute("stroke-dasharray",dash);fr.svg.appendChild(path);});
+    noteMarks(fr);
+    bands(fr,ys,y=>`<b>${y}</b> · ${fmt(sizes[y][0].length)} places<br>median ${(+q(y,.5).toFixed(1))}`
+      +`<br>middle half ${(+q(y,.25).toFixed(1))}–${(+q(y,.75).toFixed(1))}<br>90th percentile ${(+q(y,.9).toFixed(1))}`);
+    f.appendChild(fr.svg);host.appendChild(f);
+    host.appendChild(note("Lists cover different counties, so changes between years partly reflect which counties were listed."));}
+
+  // the rate per selište (1 forint = 100 denars) and what it adds up to
+  function rates(host){
+    const R=DATA.rates||{},tr={};
+    ctyIds.forEach(c=>{tr[c]={};(DATA.trends[c]||[]).forEach(r=>tr[c][r[0]]=r[1]);});
+    const rate=(c,y)=>(R[y]||{})[c]!=null?R[y][c]:null;
+    countyLines(host,"Tax rate per selište",
+      "Rate in denars per <i>selište</i> (1 forint = 100 denars), where the list states it. The dica only; the 1553 dimnica is not included. Only "+Object.keys(R).length+" of the 23 lists state a rate.",
+      rate,v=>fmt(v)+" d");
+    countyLines(host,"What the rate adds up to",
+      "Taxable <i>selišta</i> × rate, in forints. A rough measure of the levy as listed, for the lists that state a rate.",
+      (c,y)=>rate(c,y)!=null&&tr[c][y]!=null?tr[c][y]*rate(c,y)/100:null,v=>fmt(v)+" fl",
+      {tipExtra:(c,y)=>fmt(tr[c][y])+" selišta × "+fmt(rate(c,y))+" d"});
+    host.appendChild(note("The rate is read from the rate columns as forints × 100 + denars. The sum is not a record of what was collected."));}
+
+  // how the selišta are spread over holders
+  function concentration(host){
+    const C=DATA.conc||{},MINH=30;
+    countyLines(host,"Do a few holders hold most of the land?",
+      "Share of a county's taxable <i>selišta</i> held by the largest tenth of its holders (people and institutions named in the list). Lists with fewer than "+MINH+" named holders in a county are left out.",
+      (c,y)=>{const a=(C[y]||{})[c];return a&&a[0]>=MINH?a[1]:null;},pct,{yDom:[0,1],
+        tipExtra:(c,y)=>C[y][c][0]+" holders"});
+    // Lorenz curves, all counties together
+    const L=DATA.lorenz||{},pick=[1517,1553,1576,1596].filter(y=>L[y]);
+    const cols=["#2a78d6","#1baf7a","#eda100","#d95926"];
+    const f=figure("How land was shared out among holders",
+      "Each curve ranks a list's holders from smallest to largest (across) and shows the share of the <i>selišta</i> the smaller ones held together (up). The further a curve bows below the dashed diagonal, the more the land sat with a few holders.");
+    const fr=frame(360,[0,1],[0,1],{xTicks:[0,.2,.4,.6,.8,1],xLabels:pct,yFmt:pct,yTicks:[0,.2,.4,.6,.8,1],label:"Lorenz curves"});
+    fr.svg.appendChild(el("line",{x1:fr.x(0),y1:fr.y(0),x2:fr.x(1),y2:fr.y(1),stroke:cssv("--muted"),"stroke-dasharray":"4 3"}));
+    pick.forEach((y,k)=>{
+      const pts=L[y].map((v,i)=>fr.x(i/20).toFixed(1)+" "+fr.y(v).toFixed(1));
+      const path=el("path",{d:"M"+pts.join(" L"),fill:"none",stroke:cols[k],"stroke-width":2});
+      path.addEventListener("pointermove",ev=>showTip(`<b>${y}</b><br>the smaller half of holders held ${pct(L[y][10])}`,ev));
+      path.addEventListener("pointerleave",hideTip);fr.svg.appendChild(path);});
+    fr.svg.appendChild(el("text",{x:PAD.l+fr.iw/2,y:fr.h-2,"text-anchor":"middle",class:"lbl"},"holders, smallest to largest"));
+    f.appendChild(fr.svg);f.appendChild(legend(pick.map((y,k)=>[String(y),cols[k]])));
+    host.appendChild(f);
+    host.appendChild(note("Holders are matched by name, and many are listed by surname only, so two people of one name count as one holder. That overstates concentration. Institutions count as single holders."));}
+
+  const RENDER={"c-trends":trends,"c-causes":causes,"c-holders":holders,"c-places":places,"c-turnover":turnover,"c-hearths":hearthsScatter};
   window.renderChart=function(id,host){
     host.textContent="";
     if(RENDER[id])RENDER[id](host);
@@ -231,6 +440,8 @@
     ["c-trends","County trends","Taxable and abandoned selišta in each county, list by list"],
     ["c-causes","Abandonment causes","Why selišta were abandoned, year by year"],
     ["c-holders","Holders & widows","Who held the land, and widows, heirs and orphans among the taxpayers"],
+    ["c-turnover","Turnover","Do the same places and the same people appear from one list to the next?"],
+    ["c-hearths","1553 dica & dimnica","The two 1553 lists for the same places: selišta in the dica against hearths in the dimnica"],
     ["c-places","Data quality","How well the places of each list are located, and which counties have lists"]];
   const tabsHost=document.getElementById("tabs-charts"),body=document.getElementById("chart-body");
   if(tabsHost&&body){

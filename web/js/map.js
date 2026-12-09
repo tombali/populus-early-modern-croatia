@@ -112,10 +112,8 @@
     const nw=Math.min(Math.max(vb.w/factor,vb0.w/MAX_Z),vb0.w/MIN_Z);
     const nh=nw*vb0.h/vb0.w;
     vb.x=nx-cx*nw; vb.y=ny-cy*nh; vb.w=nw; vb.h=nh; applyVB();
-    if(typeof closePopup==="function")closePopup();
     if(typeof drawMarkers==="function")drawMarkers();}   // keep marker size constant
   function resetView(){vb={...vb0};applyVB();
-    if(typeof closePopup==="function")closePopup();
     if(typeof drawMarkers==="function")drawMarkers();}
   applyVB();
   mapSvg.addEventListener("wheel",ev=>{
@@ -129,7 +127,6 @@
     if(ev.button!==0||ev.pointerType==="touch")return;   // touch: see below
     const t=ev.target;
     if(t!==mapSvg&&t.tagName!=="path"&&t.tagName!=="text")return;
-    if(typeof closePopup==="function")closePopup();   // background click dismisses popup
     drag={x:ev.clientX,y:ev.clientY,vb:{...vb}}; mapSvg.classList.add("dragging");
     mapSvg.setPointerCapture(ev.pointerId);});
   mapSvg.addEventListener("pointermove",ev=>{
@@ -156,11 +153,10 @@
     if(ev.isPrimary){fingers.clear();moved=false;pinch=null;}
     fingers.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
     if(fingers.size===1){
-      if(!ev.target.closest(".marker"))closePopup();
       pan={x:ev.clientX,y:ev.clientY,vb:{...vb}};
     }else if(fingers.size===2){
       pan=null; moved=true; pinch={...twoFingers(),vb:{...vb}};
-      fingers.forEach((_,id)=>grab(id)); closePopup();
+      fingers.forEach((_,id)=>grab(id));
     }});
   mapSvg.addEventListener("pointermove",ev=>{
     const f=fingers.get(ev.pointerId); if(!f)return;
@@ -179,7 +175,7 @@
       const dx=ev.clientX-pan.x, dy=ev.clientY-pan.y;
       if(!moved){
         if(Math.hypot(dx,dy)<SLOP)return;
-        moved=true; grab(ev.pointerId); closePopup();}
+        moved=true; grab(ev.pointerId);}
       vb.x=pan.vb.x-dx/r.width*pan.vb.w;
       vb.y=pan.vb.y-dy/r.height*pan.vb.h;
       applyVB();}});
@@ -284,8 +280,9 @@
   // value-coloured marker for the data views: fill = the value, ring = the
   // location-confidence tier (green / yellow / red), as on the status view
   function dot(x,y,r,fill,tierCol,op){
+    // with "Show certainty" off the edge takes the marker's own colour
     return el("circle",{class:"marker",cx:x,cy:y,r,fill,"fill-opacity":op,
-      stroke:tierCol,"stroke-width":1.1,"vector-effect":"non-scaling-stroke"});
+      stroke:showCert?tierCol:fill,"stroke-width":1.1,"vector-effect":"non-scaling-stroke"});
   }
   function dashRing(x,y,r,col){
     return el("circle",{cx:x,cy:y,r,fill:"none",stroke:col,"stroke-width":1.4,
@@ -320,7 +317,7 @@
   // ---- click popup (persistent location details) -----------------------
   const pop=document.createElement("div");
   pop.className="popup"; pop.setAttribute("role","dialog"); pop.hidden=true;
-  document.body.appendChild(pop);
+  document.querySelector(".mapbox").appendChild(pop);
   function closePopup(){pop.hidden=true;}
   const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   // A marker may stand for several places pinned at exactly the same
@@ -364,6 +361,7 @@
       +(maybe?`<div class="ps-h">Similar form, same place</div><ul>${maybe}</ul>`:"")
       +(e.v?`<div class="ps-h2">Spellings: ${e.v.map(esc).join(", ")}</div>`:"");
   }
+  const PHONE=matchMedia("(max-width:700px),(pointer:coarse) and (max-height:500px)");
   function popupHtml(r,tier,year){
     const p=r.p, notes=(DATA.notes||{})[year]||{};
     const det=(DATA.detail||{})[year]||{};
@@ -394,26 +392,29 @@
       +`<div class="pt">${esc(titleOf(r))}</div>`
       +(mods?`<div class="pm">= ${mods}</div>`:"")
       +`<div class="pr">${DATA.counties[p.cty].name} county · ${year}</div>`
-      +`<div class="pr">Taxable <b>${fmt(r.tax)}</b> selišta`
-        +(r.ab>0?` · abandoned <b>${fmt(r.ab)}</b>`:"")+`</div>`
+      +(V().noTax?"":`<div class="pr">Taxable <b>${fmt(r.tax)}</b> selišta`
+        +(r.ab>0?` · abandoned <b>${fmt(r.ab)}</b>`:"")+`</div>`)
       +cz+extra+list+stHtml+loc
       +`<div class="pc"><span class="dot" style="background:var(--${TIER[tier].k})">`
       +`</span>${TIER[tier].label}</div>`
       +noteHtml
-      +`<details class="pw"><summary>Why here</summary><div class="pw-body">`
+      +`<details class="pw"${PHONE.matches?"":" open"}><summary>Why here</summary><div class="pw-body">`
       +mem.map(m=>whyOne(m,multi(r))).join("")+`</div></details>`;
   }
+  // The details open in a drawer: a right-hand panel, a bottom sheet on
+  // phones. The map stays usable behind it; it closes with x, Esc or a
+  // year/view change, not by panning or zooming.
   function showPopup(r,tier,year,ev){
     pop.innerHTML=popupHtml(r,tier,year);
     pop.hidden=false; hideTip();
-    const place=()=>{
-      const w=pop.offsetWidth,h=pop.offsetHeight;
-      const x=Math.min(Math.max(ev.clientX+14,8),innerWidth-w-8);
-      const y=Math.max(Math.min(ev.clientY-h/2,innerHeight-h-8),8);
-      pop.style.left=x+"px"; pop.style.top=y+"px";};
-    pop.scrollTop=0; place();
+    pop.scrollTop=0;
     pop.querySelector(".popup-x").onclick=closePopup;
-    pop.querySelector(".pw").ontoggle=place;   // it grows: keep it on screen
+    // keep the chosen marker out from under the drawer
+    const r0=mapSvg.getBoundingClientRect();
+    if(!PHONE.matches){const lim=r0.right-pop.offsetWidth-30;
+      if(ev.clientX>lim){vb.x+=(ev.clientX-lim)/r0.width*vb.w;applyVB();drawMarkers();}}
+    else{const lim=innerHeight-pop.offsetHeight-30;
+      if(ev.clientY>lim&&lim>r0.top+40){vb.y+=(ev.clientY-lim)/r0.height*vb.h;applyVB();drawMarkers();}}
   }
   addEventListener("keydown",e=>{if(e.key==="Escape")closePopup();});
 
@@ -464,8 +465,8 @@
     const mods=sharedModern(r);
     return `<b>${esc(titleOf(r))}</b>`+(mods?` <span class="m">= ${mods}</span>`:"")
       +`<br>${DATA.counties[r.p.cty].name} county · ${year}`
-      +`<br>taxable <b>${fmt(r.tax)}</b> selišta`
-      +(r.ab>0?` · abandoned ${fmt(r.ab)}`:"")
+      +(V().noTax?"":`<br>taxable <b>${fmt(r.tax)}</b> selišta`
+      +(r.ab>0?` · abandoned ${fmt(r.ab)}`:""))
       +(r.cats?`<br>`+r.cats.map(c=>CAT_LABEL[c]).join(", "):"")
       +(V().tipExtra?V().tipExtra(r):"")
       +`<br><span class="m">${TIER[tier].label}</span>`;
@@ -482,11 +483,21 @@
   const SEQ=[[253,232,150],[237,161,0],[168,60,20]];   // pale → amber → brown
   const TEAL=[[200,230,232],[64,160,160],[14,66,88]];  // pale → teal → deep
   // the location-confidence key sits on its own row under the rest of a legend
+  // Legend entries that carry data-k (a category of the current map) or data-t
+  // (a location tier) switch those markers off and on when clicked.
+  const hiddenKeys=new Set(), hiddenTiers=new Set();
+  const keyAttr=k=>k==null?"":` data-k="${k}" role="button" tabindex="0" title="Click to hide or show"`;
+  const rowHidden=r=>{const VW=V();
+    if(showCert&&r.p&&hiddenTiers.has(r.p.tier))return true;
+    if(!hiddenKeys.size||!VW.key)return false;
+    const k=VW.key(r),ks=Array.isArray(k)?k:[k];
+    return ks.length>0&&ks.every(x=>hiddenKeys.has(String(x)));};
   const tierRow=inner=>showCert?`<div class="tier-key">${inner}</div>`:"";
   const tierKey=()=>tierRow(`<span class="item"><span class="m">Ring colour = location:</span></span>`
-    +TIER.map(t=>`<span class="item"><span class="dot" style="background:var(--${t.k})"></span>`
+    +TIER.map((t,i)=>`<span class="item" data-t="${i}" role="button" tabindex="0" title="Click to hide or show">`
+    +`<span class="dot" style="background:var(--${t.k})"></span>`
     +`<span class="m">${t.label}</span></span>`).join(""));
-  const item=(col,label,n)=>`<span class="item"><span class="dot" style="background:${col}"></span>`
+  const item=(col,label,n,key)=>`<span class="item"${keyAttr(key)}><span class="dot" style="background:${col}"></span>`
     +`${label}${n==null?"":` <span class="m">(${n})</span>`}</span>`;
   const countiesIn=rows=>new Set(rows.map(r=>r.p&&r.p.cty));
   const ctyName=c=>DATA.counties[c].name;
@@ -506,7 +517,10 @@
     change:`How the taxable <i>selišta</i> of each place changed between two lists. Choose the year to compare with (top right of the map) and the year on the slider.`,
     holders:`Who held the <i>selišta</i>: church, crown, officials, towns and lords`,
     density:`Where the taxable <i>selišta</i> were densest, smoothed over the land`,
-    coverage:`Which places each list covers, and where the sources have gaps`
+    coverage:`Which places each list covers, and where the sources have gaps`,
+    hearths:`1553: the <i>dica</i> (land tax, counted in <i>selišta</i>) beside the <i>dimnica</i> (hearth tax, counted in hearths); the dimnica list covers Zagreb county only`,
+    widows:`Holdings listed under widows (<i>relicta</i>), heirs (<i>heredes</i>) and orphans (<i>orphani</i>)`,
+    turnover:`Did the same people hold a place from one list to the next, and is a place new or dropped?`
   };
   const VIEWS={};
 
@@ -527,7 +541,7 @@
         +`<span class="item"><span class="dot" style="width:8px;height:8px"></span>`
         +`<span class="dot" style="width:18px;height:18px"></span>`
         +`<span class="m">smaller → larger tax base</span></span>`
-        +tierRow(TIER.map((t,i)=>item(`var(--${t.k})`,t.label,tc[i])).join(""));}};
+        +tierRow(TIER.map((t,i)=>`<span class="item" data-t="${i}" role="button" tabindex="0" title="Click to hide or show"><span class="dot" style="background:var(--${t.k})"></span>${t.label} <span class="m">(${tc[i]})</span></span>`).join(""));}};
 
   // 2. Abandoned selišta (a glyph per cause)
   VIEWS.status={group:"map",sub:SUBS.status,
@@ -535,11 +549,12 @@
     rows:year=>{const tax={};(DATA.burden[year]||[]).forEach(e=>tax[e[0]]=e[1]);
       return (DATA.status[year]||[]).map(e=>({p:byId[e[0]],tax:tax[e[0]]||0,
         ab:e[1]||0,cats:e[2]}));},
+    key:r=>r.cats||[],
     rad:r=>5+1.5*Math.sqrt(Math.min(r.ab,80)),
     mk:(r,x,y,rr,tcol,tier)=>glyphMarker(r.cats,x,y,rr,tcol,tier===2?.6:1),
     legend:rows=>{
       const sc={};CATS.forEach(c=>sc[c]=rows.filter(r=>r.cats&&r.cats.includes(c)).length);
-      return CATS.map(c=>`<span class="item glyph-key">${glyphSvg(c)}${CAT_LABEL[c]} `
+      return CATS.map(c=>`<span class="item glyph-key"${keyAttr(c)}>${glyphSvg(c)}${CAT_LABEL[c]} `
         +`<span class="m">(${sc[c]})</span></span>`).join("")
         +tierKey()+`<span class="item"><span class="m">size = abandoned selišta</span></span>`;},
     merge:g=>{g.cats=[];g.members.forEach(m=>m.cats.forEach(c=>{
@@ -567,6 +582,7 @@
         chgMax=Math.max(chgMax,Math.abs(t1-t0));
         rows.push({p,tax:t1,ab:b?b[2]:0,base:t0,delta:t1-t0,state:!a?"new":!b?"gone":"both"});});
       return rows;},
+    key:r=>r.delta<0?"loss":r.delta>0?"gain":"same",
     rad:r=>rBase(Math.abs(r.delta)),
     mk:(r,x,y,rr,tcol,tier,sc)=>{
       const col=r.delta<0?LOSS:r.delta>0?GAIN:cssv("--muted");
@@ -586,9 +602,9 @@
         +` Places listed in only one of the two years count as new (more) or gone (fewer).`;},
     legend:rows=>{
       const n=f=>rows.filter(f).length, d=sumBy(rows,r=>r.delta);
-      return item(LOSS,"fewer selišta",n(r=>r.delta<0))
-        +item(GAIN,"more selišta",n(r=>r.delta>0))
-        +item(cssv("--muted"),"unchanged",n(r=>r.delta===0))
+      return item(LOSS,"fewer selišta",n(r=>r.delta<0),"loss")
+        +item(GAIN,"more selišta",n(r=>r.delta>0),"gain")
+        +item(cssv("--muted"),"unchanged",n(r=>r.delta===0),"same")
         +`<span class="item"><span class="m">of which listed in only one year: new ${n(r=>r.state==="new")} · gone ${n(r=>r.state==="gone")}</span></span>`
         +`<span class="item"><span class="m">net change in these places: ${d>0?"+":""}${fmt(d)}</span></span>`
         +tierKey();}};
@@ -754,6 +770,7 @@
         const p=byId[e[0]],ys=placeYears[e[0]];if(!p||!ys)return;
         out.push({p,tax:e[1],ab:e[2],n:ys.length,elig:countyYears[p.cty].size});});
       return out;},
+    key:r=>COVB.findIndex(b=>r.n>=b[0]&&r.n<=b[1]),
     rad:r=>4.2,
     mk:(r,x,y,rr,tcol,tier)=>dot(x,y,rr,covCol(r.n),tcol,.92),
     merge:g=>{g.n=Math.max(...g.members.map(q=>q.n));g.elig=g.members[0].elig;},
@@ -763,12 +780,103 @@
       +`Most places appear in only a few lists, so a place missing from a list is normal and not by itself a gap in the source.`,
     legend:rows=>{
       const cnt=COVB.map(b=>rows.filter(r=>r.n>=b[0]&&r.n<=b[1]).length);
-      return COVB.map((b,k)=>item(rgb(ramp(TEAL,k/(COVB.length-1))),`appears in ${b[2]}`,cnt[k])).join("")
+      return COVB.map((b,k)=>item(rgb(ramp(TEAL,k/(COVB.length-1))),`appears in ${b[2]}`,cnt[k],k)).join("")
         +tierKey();}};
+
+
+  // 7. 1553: dica beside dimnica
+  const HC_LESS="#d95926", HC_MORE="#2a78d6", HC_EQ="#1baf7a", HC_DICA="#8a8a85", HC_DIM="#9c6ade";
+  const hcKind=r=>r.dica==null?"dim":r.dim==null?"dica":"both";
+  const hcRatio=r=>r.dim/Math.max(r.dica,.5);
+  const hcCol=r=>{const k=hcKind(r);
+    if(k==="dim")return HC_DIM; if(k==="dica")return HC_DICA;
+    const q=hcRatio(r); return q<.75?HC_LESS:q>1.33?HC_MORE:HC_EQ;};
+  VIEWS.hearths={group:"map",sub:SUBS.hearths,noTax:true,
+    years:()=>[1553],
+    rows:()=>Object.keys(DATA.hearths||{}).map(id=>{const p=byId[id];if(!p)return null;
+      const h=DATA.hearths[id];return {p,tax:h[0]||0,ab:0,dica:h[0],dim:h[1]};}).filter(Boolean),
+    key:r=>{const k=hcKind(r);if(k!=="both")return k;const q=hcRatio(r);return q<.75?"less":q>1.33?"more":"eq";},
+    rad:r=>rBase(Math.max(r.dica||0,r.dim||0)),
+    mk:(r,x,y,rr,tcol)=>dot(x,y,rr,hcCol(r),tcol,hcKind(r)==="both"?.9:.55),
+    merge:g=>{const d=g.members.filter(m=>m.dica!=null),h=g.members.filter(m=>m.dim!=null);
+      g.dica=d.length?sumBy(d,m=>m.dica):null;g.dim=h.length?sumBy(h,m=>m.dim):null;g.tax=g.dica||0;},
+    tipExtra:r=>`<br>dica ${r.dica==null?"not listed":fmt(r.dica)+" selišta"} · dimnica ${r.dim==null?"not listed":fmt(r.dim)+" hearths"}`,
+    popupExtra:r=>`<div class="pr">Dica: <b>${r.dica==null?"not listed":fmt(r.dica)+"</b> selišta"}`
+      +`<br>Dimnica: <b>${r.dim==null?"not listed":fmt(r.dim)+"</b> hearths"}`
+      +(hcKind(r)==="both"?`<br>${(hcRatio(r)).toFixed(2)} hearths per selište`:"")+`</div>`,
+    notice:()=>`1553 has two lists for the same places: the dica, a tax on <i>selišta</i>, and the dimnica, a tax on hearths. `
+      +`Colour compares the two numbers place by place; size follows the larger. The two units differ, so equal numbers are not expected.`,
+    legend:rows=>{const n=k=>rows.filter(r=>hcKind(r)===k).length,
+        b=f=>rows.filter(r=>hcKind(r)==="both"&&f(hcRatio(r))).length;
+      return item(HC_LESS,"in both: fewer hearths than selišta",b(q=>q<.75),"less")
+        +item(HC_EQ,"in both: about equal",b(q=>q>=.75&&q<=1.33),"eq")
+        +item(HC_MORE,"in both: more hearths than selišta",b(q=>q>1.33),"more")
+        +item(HC_DICA,"dica only",n("dica"),"dica")+item(HC_DIM,"dimnica only",n("dim"),"dim")+tierKey();}};
+
+  // 8. Widows, heirs, orphans
+  let widKind="all";
+  const WK={all:[0,1,2],w:[0],h:[1],o:[2]}, WN=["widows (relicta)","heirs (heredes)","orphans (orphani)"];
+  const widVal=(d,ks)=>sumBy(ks,k=>d[k]);
+  VIEWS.widows={group:"map",sub:SUBS.widows,
+    years:()=>DATA.years.filter(y=>DATA.dep&&DATA.dep[y]),
+    ctl:()=>`<label>Show <select id="wid-kind" aria-label="Kind of holder">`
+      +`<option value="all"${widKind==="all"?" selected":""}>widows, heirs and orphans</option>`
+      +`<option value="w"${widKind==="w"?" selected":""}>widows</option>`
+      +`<option value="h"${widKind==="h"?" selected":""}>heirs</option>`
+      +`<option value="o"${widKind==="o"?" selected":""}>orphans</option></select></label>`,
+    bind:()=>{$("wid-kind").onchange=e=>{widKind=e.target.value;sync();};},
+    rows:year=>{const D=(DATA.dep||{})[year]||{},out=[];
+      (DATA.burden[year]||[]).forEach(e=>{const d=D[e[0]],p=byId[e[0]];if(!d||!p)return;
+        const v=widVal(d,WK[widKind]);if(!v&&!sumBy(WK[widKind],k=>d[3+k]))return;
+        out.push({p,tax:e[1],ab:e[2],dep:d,val:v});});
+      return out;},
+    rad:r=>rBase(Math.max(r.val,1)),
+    mk:(r,x,y,rr,tcol)=>dot(x,y,rr,rgb(ramp(SEQ,r.tax?r.val/r.tax:1)),tcol,.9),
+    merge:g=>{g.dep=[0,0,0,0,0,0].map((_,i)=>sumBy(g.members,m=>m.dep[i]));g.val=widVal(g.dep,WK[widKind]);},
+    tipExtra:r=>`<br>held by ${WN.map((n,k)=>r.dep[3+k]?`${r.dep[3+k]} ${n.split(" ")[0]} (${fmt(r.dep[k])} s.)`:"").filter(Boolean).join(", ")}`,
+    popupExtra:r=>`<div class="pr">Held by `+WN.map((n,k)=>r.dep[3+k]?`<b>${r.dep[3+k]}</b> ${n}: ${fmt(r.dep[k])} selišta`:"").filter(Boolean).join("; ")
+      +` — ${r.tax?Math.round(100*r.val/r.tax):0}% of the place's ${fmt(r.tax)} taxable selišta (selection).</div>`,
+    notice:()=>`Places with entries held by widows (<i>relicta</i>), heirs (<i>heredes</i>) or orphans (<i>orphani</i>). `
+      +`Size = selišta held that way; colour = their share of the place's selišta (paler to darker). Other kinship words (<i>filius</i>, <i>puella</i>, <i>uxor</i>) are not counted. `
+      +`Only some lists record family status, so an empty year is not evidence of none.`,
+    legend:rows=>`<span class="item"><span class="m">share of the place's selišta:</span> <span class="m">0%</span>`
+      +[0,.25,.5,.75,1].map(t=>`<span class="dot" style="background:${rgb(ramp(SEQ,t))};width:16px;height:10px;border-radius:2px"></span>`).join("")
+      +`<span class="m">100%</span></span><span class="item"><span class="m">${rows.length} places · ${fmt(sumBy(rows,r=>r.val))} selišta</span></span>`+tierKey()};
+
+  // 9. Persistence and turnover
+  const TC={same:"#1baf7a",mix:"#eda100",chg:"#d95926",new:"#2a78d6",unk:"#8a8a85"};
+  const TL={same:"mostly the same holders",mix:"some holders changed",chg:"mostly new holders",
+    new:"new in this list",unk:"no named holder to compare"};
+  const nextYear=r=>{const ys=(DATA.countyYears||{})[r.p.cty]||[];return ys.find(v=>v>r.year);};
+  VIEWS.turnover={group:"map",sub:SUBS.turnover,
+    years:()=>DATA.years.filter(y=>DATA.turnover&&DATA.turnover[y]),
+    rows:year=>{const T=DATA.turnover[year]||{},out=[];
+      (DATA.burden[year]||[]).forEach(e=>{const p=byId[e[0]],t=T[e[0]];if(!p||!t)return;
+        const [py,cont,tot]=t;
+        const st=cont==null?"new":!tot?"unk":cont/tot>=.67?"same":cont/tot>=.33?"mix":"chg";
+        const ys=placeYears[e[0]]||[],ny=((DATA.countyYears||{})[p.cty]||[]).find(v=>v>+year);
+        out.push({p,tax:e[1],ab:e[2],py,share:tot?cont/tot:null,st,year:+year,
+          dropped:ny!=null&&!ys.includes(ny),ny});});
+      return out;},
+    key:r=>r.st,
+    rad:r=>rBase(r.tax),
+    mk:(r,x,y,rr,tcol)=>dot(x,y,rr,TC[r.st],tcol,.85),
+    merge:g=>{const o=["chg","mix","same","new","unk"];g.st=o.find(k=>g.members.some(m=>m.st===k));
+      g.dropped=g.members.every(m=>m.dropped);},
+    tipExtra:r=>`<br>${TL[r.st]}`+(r.dropped?" · not in the next list":""),
+    popupExtra:r=>`<div class="pr">Compared with the county's previous list (${r.py}): <b>${TL[r.st]}</b>`
+      +(r.share!=null?` — ${Math.round(100*r.share)}% of the selišta held by someone who held here then`:"")
+      +(r.st==="new"?` — the place was not listed in ${r.py}`:"")
+      +(r.dropped?`<br>Not listed again in the next list (${r.ny}).`:"")+`</div>`,
+    notice:()=>`Each place is compared with its county's previous list: new (not listed then), or by the share of its selišta held by a person or institution that held here then. `
+      +`Holders are matched by normalised name, so spelling variants of one person can look like a change. A place not listed is not necessarily gone.`,
+    legend:rows=>Object.keys(TC).map(k=>item(TC[k],TL[k],rows.filter(r=>r.st===k).length,k)).join("")
+      +`<span class="item"><span class="m">${rows.filter(r=>r.dropped).length} not in the next list</span></span>`+tierKey()};
 
   const MAP_TABS=[["selista","Taxable selišta"],["status","Abandoned selišta"],["change","Change"],
     ["holders","Holders"],
-    ["density","Density"],["coverage","Coverage"]];
+    ["density","Density"],["coverage","Coverage"],
+    ["hearths","1553 hearths"],["widows","Widows & orphans"],["turnover","Turnover"]];
 
   // ---- MAP -------------------------------------------------------------
   const ringPath=r=>r.map((q,i)=>(i?"L":"M")+px(q[0]).toFixed(1)+" "
@@ -825,7 +933,7 @@
     const VW=V();
     // fallback (red) cloud behind, then yellow, then confident green on top;
     // within a tier largest first so small ones stay clickable.
-    const raw=rowsOf(curYear).filter(r=>r.p&&!hiddenCounties.has(r.p.cty));
+    const raw=rowsOf(curYear).filter(r=>r.p&&!hiddenCounties.has(r.p.cty)&&!rowHidden(r));
     // merge places of one tier pinned at the same spot
     const groups=new Map(), all=[];
     raw.forEach(r=>{
@@ -874,6 +982,22 @@
     const rows=curYear==null?[]:rowsOf(curYear).filter(r=>r.p);
     $("map-legend").innerHTML=V().legend(rows,curYear);
     if(V().legendBind)V().legendBind();
+    const lg=$("map-legend");
+    lg.querySelectorAll("[data-k],[data-t]").forEach(el=>{
+      const set=el.dataset.k!=null?hiddenKeys:hiddenTiers, id=el.dataset.k!=null?el.dataset.k:+el.dataset.t;
+      if(set.has(id))el.classList.add("off");
+      const flip=()=>{set.has(id)?set.delete(id):set.add(id);drawMarkers();mapLegend();};
+      el.onclick=flip;
+      el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flip();}};});
+    // always present, so the legend row keeps its height; only invisible
+    // until something is hidden
+    const b=document.createElement("button");b.type="button";b.className="legend-reset";
+    b.textContent="Show all";
+    const any=hiddenKeys.size||hiddenGroups.size||(showCert&&hiddenTiers.size);
+    b.style.visibility=any?"visible":"hidden"; b.tabIndex=any?0:-1;
+    b.onclick=()=>{hiddenKeys.clear();hiddenTiers.clear();hiddenGroups.clear();sync();};
+    const tk=lg.querySelector(".tier-key");   // inline with the entries, above the location key
+    if(tk)lg.insertBefore(b,tk);else lg.appendChild(b);
   }
 
   // ---- controls --------------------------------------------------------
@@ -995,6 +1119,10 @@
     $("sub").innerHTML=matchMedia("(max-width:700px),(pointer:coarse) and (max-height:500px)").matches
       ?V().sub.replace("top right of the map","below the map"):V().sub;
     closePopup();
+    // "Show certainty" starts on for the first map only; the user can still
+    // switch it on elsewhere, and a view change resets it to that view's default
+    showCert=v==="selista"; if(certToggle)certToggle.checked=showCert;
+    hiddenKeys.clear(); hiddenTiers.clear(); hiddenGroups.clear();
     setCtl();
     buildSlider(first?1507:curYear||1507);
     sync(); markYear();
