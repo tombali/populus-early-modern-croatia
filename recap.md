@@ -18,13 +18,17 @@ day, and what is open next.
   drawn more than 16 screen px from its spot's first marker gets its own
   label. Zoomed out the shared label is unchanged. Checked in Chrome at 1507:
   0 unlabeled when zoomed in.
-- Not committed yet.
+- Committed and pushed as 26b2116.
+- "Why here" citations shortened: book entries in `data/manual/bibliography.csv`
+  lose series, place and year (Heller x4, Engel, Pálosfalvi, Salopek, Adamček
+  1980, Jaklinović, Pavleš Podravina, Begović Bego). Journal articles keep
+  volume and pages. `build_web` and `build_explorer` rerun. Not committed.
 
 ### State at end of day
 - Data and pins unchanged: 1,799 places, green 910 / yellow 855 / red 34.
 
 ### Open / next
-- Commit the label fix when the user says so.
+- Commit the shorter citations when the user says so.
 - Otherwise as in the thirty-first session below.
 
 ---
