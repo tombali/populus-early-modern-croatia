@@ -21,7 +21,7 @@ day, and what is open next.
   that does not say so: `docs/book_vs_pin.md`.
 - The older Heller-OCR conflict screen over all places gave 168 hits, almost all
   OCR entry-splitting noise; not used.
-- Not committed.
+- Committed and pushed as 24b9617 (with the web work below: c3faa41).
 
 ### Done (later)
 - Popup now adds "The tax-list book reads this as X" where it differs from the
