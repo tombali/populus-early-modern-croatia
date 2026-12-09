@@ -149,6 +149,67 @@ def references(text, county, bib):
     return keys
 
 
+# ---- the tax-list book's own modern name --------------------------------
+_ADJ = {"donji", "donja", "donje", "gornji", "gornja", "gornje", "veliki",
+        "velika", "velike", "mali", "mala", "male", "stari", "stara", "novi",
+        "nova", "d", "g", "v", "m", "sv", "sveti", "sveta"}
+
+
+def _plain(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", (s or "").lower().replace("đ", "dj"))
+    return "".join(c for c in s if not unicodedata.combining(c))
+
+
+def _keys(name):
+    out = set()
+    for part in re.split(r"[,;/]", re.sub(r"\([^)]*\)", " ", name or "")):
+        words = re.findall(r"[a-z]+", _plain(part))
+        core = [w for w in words if w not in _ADJ] or words
+        if core:
+            out.add(" ".join(core))
+            out.update(w for w in core if len(w) > 4)
+    return {k for k in out if len(k) > 2}
+
+
+def _level(k):
+    """Hungarian/Latin spellings levelled: Adamowcz = Adamovec."""
+    k = k.replace("w", "v").replace("y", "i").replace("cz", "c")
+    return re.sub(r"(?<=\w)e(?=c)", "", k)
+
+
+def _book_differs(book, modern):
+    """The book's reading, if it matches nothing in our modern place."""
+    from difflib import SequenceMatcher
+    ours = _keys(modern)
+    kb = _keys(book)
+    if not kb or kb & ours:
+        return False
+    return not any(SequenceMatcher(None, _level(a), _level(b)).ratio() >= 0.8
+                   for a in kb for b in ours)
+
+
+def _book_sentence(readings, reason):
+    """'The tax-list book reads this as X.' when it differs and is not
+    already in the text; names are printed in capitals in the book."""
+    if re.search(r"tax-list book|Popisi", reason):
+        return ""                      # the note already speaks of the book
+    names = []
+    for r in readings:
+        r = r.strip(" ,")
+        if not r:
+            continue
+        nice = r.title().replace(" U ", " u ").replace(" Kod ", " kod ")
+        if nice.lower().split("(")[0].strip()[:6] in reason.lower():
+            continue
+        if nice not in names:
+            names.append(nice)
+    if not names:
+        return ""
+    return ("The tax-list book reads this as "
+            + " or ".join(names[:3]) + ".")
+
+
 def build_evidence(con):
     """(evidence by authority id, bibliography used) for the map payload."""
     bib = _rows("bibliography.csv")
@@ -163,6 +224,14 @@ def build_evidence(con):
             spell[aid].append(name)
         if modern:
             given.setdefault(aid, set()).add(modern.casefold().strip(" ?,"))
+    book_read = {}
+    for aid, bm in cur.execute("""
+        SELECT x.authority_id, p.modern_place FROM place_crosswalk x
+        JOIN places p ON p.place_id = x.place_id
+        WHERE p.modern_place IS NOT NULL AND TRIM(p.modern_place) <> ''"""):
+        book_read.setdefault(aid, [])
+        if bm not in book_read[aid]:
+            book_read[aid].append(bm)
     curated = {}
     for r in _rows("place_evidence.csv"):
         if r["place_id"] not in auth_of:
@@ -227,6 +296,15 @@ def build_evidence(con):
             basis = "area"
         if "this is doubtful" in reason:
             basis = "doubt"
+        if lat is not None and modern:
+            diff = [b for b in book_read.get(aid, [])
+                    if _book_differs(b, modern)]
+            if diff and len(diff) == len(book_read.get(aid, [])):
+                sent = _book_sentence(diff, reason)
+                if sent:
+                    if reason and reason.rstrip()[-1] not in ".!?":
+                        reason = reason.rstrip() + "."
+                    reason = (reason.rstrip() + " " if reason else "") + sent
         e = {"b": basis}
         if reason:
             e["r"] = reason
