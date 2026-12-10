@@ -7,6 +7,23 @@ day, and what is open next.
 
 ---
 
+## 2026-12-10 (Thu), thirty-sixth session: glyph clicks
+
+### Done
+- Bug: clicking the flame (or any cause/holder glyph) on a marker did not open
+  the drawer, but the circle behind it did. Glyphs are `<path>`s, and the map's
+  mouse handler treated any path as background and started a drag, so the click
+  went to the map. `web/js/map.js` (`?v=97`) now ignores presses inside a
+  `.marker`. Touch was not affected. Not confirmed with a real mouse click.
+
+### State at end of day
+- Data and pins unchanged.
+
+### Open / next
+- Check the flame click in a browser.
+
+---
+
 ## 2026-12-09 (Wed), thirty-fifth session: bibliography gaps, source disagreements
 
 ### Done

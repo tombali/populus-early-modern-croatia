@@ -126,6 +126,7 @@
   mapSvg.addEventListener("pointerdown",ev=>{
     if(ev.button!==0||ev.pointerType==="touch")return;   // touch: see below
     const t=ev.target;
+    if(t.closest&&t.closest(".marker"))return;   // a marker glyph is a <path> too: let it take the click
     if(t!==mapSvg&&t.tagName!=="path"&&t.tagName!=="text")return;
     drag={x:ev.clientX,y:ev.clientY,vb:{...vb}}; mapSvg.classList.add("dragging");
     mapSvg.setPointerCapture(ev.pointerId);});
