@@ -4,6 +4,8 @@ Interactive views of the tax-list data:
 
 - **Home** (`index.html`) — static landing page: what the project is, links to
   the three views below (Maps, Charts, Browse). Hand-maintained, no build step.
+- **How to** (`howto.html`) — hand-edited guide to the three views with worked
+  examples (counts quoted there were checked against Browse; recheck after a data change).
 - **Maps** (`map.html`) — year-by-year maps with six tabs: taxable selišta,
   abandoned selišta (a glyph per cause), change between two lists, holders (an
   icon per holder group), density and coverage.
@@ -20,6 +22,7 @@ time; no external tiles, fonts or network calls.
 |------|------|
 | `index.html` | Home page — hand-edited directly, not generated |
 | `css/home.css` | Home page styles |
+| `howto.html` / `css/howto.css` | How-to page — hand-edited directly, not generated |
 | `template.html` | Map shell → `build_web.py` → `map.html` |
 | `js/map.js` / `css/map.css` | Map UI logic (a registry of views) / page styles |
 | `charts_template.html` | Charts shell → `build_web.py` → `charts.html` (no map geometry inlined) |

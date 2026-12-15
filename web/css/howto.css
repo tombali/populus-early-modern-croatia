@@ -1,0 +1,44 @@
+/* How-to page only. Shares the theme variables from common.css. */
+
+.howto{max-width:800px;margin:0 auto;padding:8px 0 40px}
+.howto h1{margin:6px 0 10px;font-family:var(--font-display);font-weight:600;
+  font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;color:var(--ink2)}
+.howto .lede{margin:0 0 22px;font-size:16px;line-height:1.65;color:var(--ink2)}
+.howto h2{margin:36px 0 10px;padding-top:14px;border-top:2px solid var(--accent);
+  font-family:var(--font-display);font-weight:600;font-size:1.4rem;color:var(--ink)}
+.howto h3{margin:20px 0 6px;font-size:13px;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--muted)}
+.howto p,.howto li{font-size:15px;line-height:1.7}
+.howto p{margin:0 0 12px}
+.howto ul,.howto ol{margin:0 0 12px;padding-left:22px}
+.howto li{margin-bottom:4px}
+.howto a{color:var(--accent)}
+.howto kbd,.howto code{font-family:inherit;font-size:.92em;padding:1px 6px;
+  border:1px solid var(--border-line);border-radius:3px;background:var(--surface)}
+
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.toc a{padding:5px 12px;border:1px solid var(--border-line);border-radius:3px;
+  background:var(--surface);color:var(--ink);text-decoration:none;font-size:13px}
+.toc a:hover{border-color:var(--accent)}
+
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;
+  margin:0 4px -1px 0;border:1px solid rgb(0 0 0/.25)}
+.dot.g{background:#3a9a5b}.dot.y{background:#e0b300}.dot.r{background:#d1453b}
+
+dl.tabs-list{margin:0 0 12px;display:grid;grid-template-columns:max-content 1fr;
+  gap:6px 16px}
+dl.tabs-list dt{font-weight:600;font-size:14.5px}
+dl.tabs-list dd{margin:0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
+
+.example{margin:14px 0 18px;padding:12px 16px 6px;background:var(--surface);
+  border:1px solid var(--border-line);border-left:3px solid var(--accent);
+  border-radius:2px}
+.example .ex-title{margin:0 0 6px;font-size:12px;font-weight:600;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.example ol{margin-bottom:8px}
+.example .try{display:inline-block;margin:0 0 10px;font-size:13px;font-weight:600}
+
+@media (max-width:560px){
+  dl.tabs-list{grid-template-columns:1fr;gap:0}
+  dl.tabs-list dd{margin-bottom:8px}
+}

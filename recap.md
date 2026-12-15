@@ -7,6 +7,27 @@ day, and what is open next.
 
 ---
 
+## 2026-12-15 (Tue), thirty-seventh session: how-to page
+
+### Done
+- New `web/howto.html` + `web/css/howto.css` (hand-edited): the data in brief,
+  Maps (tabs, colours, drawer, legends, deep links `map.html#tab`), Charts,
+  Browse, and ten worked examples. Counts checked in Browse in headless Chrome:
+  Zabok 117, Kaptol 1553 = 13, Varaždin 1517 with 5+ selišta = 115, Bradach 129.
+- "How to" button added to the headers of `template.html`, `charts_template.html`,
+  `explorer_template.html` (map/charts/explorer rebuilt) and a card on `index.html`.
+- `web/README.md` updated.
+- Home page footer: support line with a link to ister.substack.com.
+
+### State at end of day
+- Data and pins unchanged.
+
+### Open / next
+- Examples 1-2 and 4 (map tabs) are written from the code, not clicked through.
+- Re-check the quoted counts after any data change.
+
+---
+
 ## 2026-12-10 (Thu), thirty-sixth session: glyph clicks
 
 ### Done

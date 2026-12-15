@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Croatian tax lists 1495–1596 — how to use this site</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=1">
+<link rel="stylesheet" href="css/common.css?v=12">
+<link rel="stylesheet" href="css/howto.css?v=1">
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div class="head-titles">
+      <h1 class="site-title">Croatian tax lists 1495–1596</h1>
+    </div>
+    <div class="head-ctl">
+      <a class="btn" href="index.html">Home</a>
+      <a class="btn" href="map.html">Maps</a>
+      <a class="btn" href="charts.html">Charts</a>
+      <a class="btn" href="explorer.html">Browse</a>
+    </div>
+  </header>
+
+  <main class="howto">
+    <h1>How to use this site</h1>
+    <p class="lede">The site has three views of the same data: <b>Maps</b> show where,
+      <b>Charts</b> show how much and how it changed, and <b>Browse</b> lists every
+      single entry. Each section below explains one view and ends with worked examples
+      you can follow, with links that open the right place.</p>
+    <nav class="toc" aria-label="Sections">
+      <a href="#basics">The data in brief</a>
+      <a href="#maps">Maps</a>
+      <a href="#charts">Charts</a>
+      <a href="#browse">Browse</a>
+      <a href="#data">Using the data</a>
+    </nav>
+
+    <h2 id="basics">The data in brief</h2>
+    <p>The source is Ivan Kampuš and Josip Adamček's <i>Popisi i obračuni poreza u
+      Hrvatskoj u XV. i XVI. stoljeću</i>: the tax lists (<i>popisi</i>) from 1495 to
+      1596 for the counties of Zagreb, Križevci, Varaždin and Virovitica, 12,799 entries
+      in all. Three words come up everywhere:</p>
+    <ul>
+      <li><b><i>Selište</i></b> (plural <i>selišta</i>): the unit of land the tax was
+        counted in. An entry gives the number of <i>taxable</i> selišta and, in some lists,
+        the number <i>abandoned</i> (burned, deserted, holder dead, and so on).</li>
+      <li><b><i>Dica</i></b> and <b><i>dimnica</i></b>: the land tax (counted in selišta)
+        and the hearth tax (counted in hearths). Only 1553 has both.</li>
+      <li><b>Holder</b>: the person or institution (bishop, chapter, parish priest,
+        a noble judge and so on) named against the entry. Widows (<i>relicta</i>),
+        heirs (<i>heredes</i>) and orphans (<i>orphani</i>) are recorded too.</li>
+    </ul>
+    <p>Place names are spelled in the sixteenth-century Latin and Hungarian-Croatian
+      forms. The site gives each one a <em>modern</em> name and a map position, and says
+      how sure that position is (see “The three colours” below).</p>
+
+    <h2 id="maps">Maps</h2>
+    <p>Open <a href="map.html">Maps</a>. Pick a <b>tab</b> across the top, then a <b>year</b>
+      with the slider under it (or the ▶ button, where shown, to step through the lists).</p>
+
+    <h3>The tabs</h3>
+    <dl class="tabs-list">
+      <dt><a href="map.html#selista">Taxable selišta</a></dt>
+      <dd>One circle per place; the area is the number of taxable selišta.</dd>
+      <dt><a href="map.html#status">Abandoned selišta</a></dt>
+      <dd>A glyph per cause: burned, deserted, dead holder, Turks.</dd>
+      <dt><a href="map.html#change">Change</a></dt>
+      <dd>How each place differs between two lists. Choose the second year top right.</dd>
+      <dt><a href="map.html#holders">Holders</a></dt>
+      <dd>An icon per kind of holder: church, crown, officials, towns, lords.</dd>
+      <dt><a href="map.html#density">Density</a></dt>
+      <dd>A smoothed surface showing where the taxable land was thickest.</dd>
+      <dt><a href="map.html#coverage">Coverage</a></dt>
+      <dd>Which places a list covers, and where the sources have gaps.</dd>
+      <dt><a href="map.html#hearths">1553 hearths</a></dt>
+      <dd>The 1553 <i>dica</i> beside the <i>dimnica</i> (Zagreb county only).</dd>
+      <dt><a href="map.html#widows">Widows &amp; orphans</a></dt>
+      <dd>Holdings listed under widows, heirs and orphans.</dd>
+      <dt><a href="map.html#turnover">Turnover</a></dt>
+      <dd>Did the same people hold a place from one list to the next?</dd>
+    </dl>
+
+    <h3>Moving around</h3>
+    <ul>
+      <li><b>Zoom</b> with the scroll wheel, a pinch, or the <kbd>+</kbd> / <kbd>−</kbd>
+        buttons; <b>pan</b> by dragging; <kbd>⌂</kbd> resets the view.</li>
+      <li>The panel on the left switches each <b>county</b> on or off. The panel at the
+        bottom left turns on <b>place labels</b>, <b>terrain</b> and <b>modern borders</b>,
+        and has a <b>marker size</b> slider for crowded areas.</li>
+      <li>Hover a marker for a short tooltip; <b>click</b> it to open the drawer
+        (see below).</li>
+    </ul>
+
+    <h3>The three colours</h3>
+    <p>Many 16th-century villages no longer exist or changed name, so not every dot is
+      equally certain. With “Show certainty” on, the colour of each marker says how
+      well the place is identified:</p>
+    <ul>
+      <li><span class="dot g"></span><b>Green</b>: identified as that exact place, backed
+        by neighbouring entries or the estate it belonged to, or by a document that uses
+        the same historical form of the name.</li>
+      <li><span class="dot y"></span><b>Yellow</b>: only the area is known. The pin is
+        approximate and may sit some kilometres from the real site.</li>
+      <li><span class="dot r"></span><b>Red</b>: not located. These are scattered around
+        their county town so that they stay visible.</li>
+    </ul>
+
+    <h3>The drawer and “Why here”</h3>
+    <p>Clicking a marker opens a panel (on a phone, a sheet at the bottom) with the place’s
+      historical and modern name, what the list says for the chosen year, and a
+      <b>Why here</b> section: the evidence for the pin and the books and documents it
+      rests on. You can keep panning and zooming while it is open; close it with
+      <kbd>×</kbd> or <kbd>Esc</kbd>.</p>
+
+    <h3>Clickable legends</h3>
+    <p>The legend under each map is also a filter. Click an entry to hide those markers,
+      click it again to bring them back, and use <b>Show all</b> to reset.</p>
+
+    <div class="example">
+      <p class="ex-title">Example 1: the worst year for abandonment</p>
+      <ol>
+        <li>Open <a href="map.html#status">Abandoned selišta</a> and drag the slider to
+          <b>1573</b>.</li>
+        <li>The list records about 1,262 abandoned selišta against about 2,875 taxable, far
+          more than in any other year. The glyphs show the causes.</li>
+        <li>Click an entry in the legend, for example the cause that dominates, to hide it
+          and see where the other causes cluster. Click <b>Show all</b> to reset.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <p class="ex-title">Example 2: how did a place change between 1517 and 1553?</p>
+      <ol>
+        <li>Open <a href="map.html#change">Change</a> and set the slider to <b>1553</b>.</li>
+        <li>At the top right of the map, choose <b>1517</b> as the year to compare with.</li>
+        <li>Each marker now shows the difference for that place; click one to read the two
+          numbers in the drawer.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <p class="ex-title">Example 3: why is this dot yellow?</p>
+      <ol>
+        <li>Open <a href="map.html#selista">Taxable selišta</a>, leave “Show certainty”
+          on, and click any yellow dot.</li>
+        <li>In the drawer, open <b>Why here</b>. It says what the identification rests
+          on and why it stops at the area.</li>
+        <li>To see only these, click the green and red entries in the legend to hide them.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <p class="ex-title">Example 4: the share of widows and orphans</p>
+      <ol>
+        <li>Open <a href="map.html#widows">Widows &amp; orphans</a> and step through the
+          years with the slider.</li>
+        <li>Use the <b>Show</b> menu above the map to look at widows, heirs or orphans
+          alone, or all three together.</li>
+        <li>The legend counts the holdings for the year.</li>
+      </ol>
+    </div>
+
+    <h2 id="charts">Charts</h2>
+    <p>Open <a href="charts.html">Charts</a>. Each tab answers one question across all
+      lists. Hover a point, bar or line for the exact figure.</p>
+    <dl class="tabs-list">
+      <dt><a href="charts.html#c-trends">County trends</a></dt>
+      <dd>Taxable and abandoned selišta per county, list by list; also place size and the
+        tax rate per selište.</dd>
+      <dt><a href="charts.html#c-causes">Abandonment causes</a></dt>
+      <dd>Why selišta were abandoned, year by year.</dd>
+      <dt><a href="charts.html#c-holders">Holders &amp; widows</a></dt>
+      <dd>Who held the land, how concentrated holding was, and the widows, heirs and
+        orphans among the taxpayers.</dd>
+      <dt><a href="charts.html#c-turnover">Turnover</a></dt>
+      <dd>Do the same places and the same people appear from one list to the next?</dd>
+      <dt><a href="charts.html#c-hearths">1553 dica &amp; dimnica</a></dt>
+      <dd>The two 1553 lists for the same places, side by side.</dd>
+      <dt><a href="charts.html#c-places">Data quality</a></dt>
+      <dd>How well the places of each list are located, and which counties have lists.</dd>
+    </dl>
+
+    <div class="example">
+      <p class="ex-title">Example 5: the 1517 peak and the fall after it</p>
+      <ol>
+        <li>Open <a href="charts.html#c-trends">County trends</a>.</li>
+        <li>Find the 1517 list: about 28,300 taxable selišta across the four counties, the
+          highest total of any list. By 1553 the total has fallen to about 7,000.</li>
+        <li>Compare with <a href="charts.html#c-causes">Abandonment causes</a> to see how
+          much of the fall the lists themselves attribute to burning, desertion and death.</li>
+      </ol>
+      <p><b>Caveat.</b> The lists differ in scope. A fall can mean fewer places were
+        covered, not fewer people; check <a href="charts.html#c-places">Data quality</a>
+        before reading a trend as a real change.</p>
+    </div>
+
+    <div class="example">
+      <p class="ex-title">Example 6: how concentrated was holding?</p>
+      <ol>
+        <li>Open <a href="charts.html#c-holders">Holders &amp; widows</a>.</li>
+        <li>The Lorenz curves compare 1517, 1553, 1576 and 1596: the further a curve bows
+          from the diagonal, the more of the land was in few hands.</li>
+      </ol>
+      <p><b>Caveat.</b> Holders are matched by name, many by surname only, so
+        concentration is somewhat overstated.</p>
+    </div>
+
+    <h2 id="browse">Browse</h2>
+    <p>Open <a href="explorer.html">Browse</a> to work with the entries themselves. The
+      filters narrow the table; the line above it says how many entries match.</p>
+    <ul>
+      <li><b>Year</b>: select one or several (hold <kbd>Ctrl</kbd> or <kbd>Shift</kbd>).</li>
+      <li><b>County</b> and <b>Tax type</b>: tick the ones you want.</li>
+      <li><b>Place</b>: matches the historical spelling <em>and</em> the modern name, in
+        any case, ignoring accents, so you can type either.</li>
+      <li><b>Person</b>: part of a first name or surname.</li>
+      <li><b>Institution</b>: part of the institution or office, such as “kaptol”,
+        “biskup” or “župnik”.</li>
+      <li><b>Taxable selišta (min / max)</b>: a number range.</li>
+      <li>Click a column heading to <b>sort</b>; use the arrows to <b>page</b>;
+        <b>Reset filters</b> clears everything.</li>
+      <li><b>Export CSV</b> downloads exactly the rows that match your filters.</li>
+    </ul>
+    <p>The grey “e.g.” text in the Place, Person and Institution boxes is a real value
+      from the data, so it is always a good first thing to try.</p>
+
+    <div class="example">
+      <p class="ex-title">Example 7: everything about one place</p>
+      <ol>
+        <li>In <b>Place</b> type <code>Zabok</code>. About 117 entries match, across the
+          lists up to 1596, under spellings such as <i>Zabok, Gwbassewo</i>, <i>Zabok, Komor</i> and
+          <i>Zabok, Krysancz</i>: the village and its hamlets.</li>
+        <li>Sort by <b>Year</b> to follow the place through the lists.</li>
+        <li>Click <b>Export CSV</b> to keep the result.</li>
+      </ol>
+      <a class="try" href="explorer.html">Open Browse →</a>
+    </div>
+
+    <div class="example">
+      <p class="ex-title">Example 8: what the Zagreb chapter held in 1553</p>
+      <ol>
+        <li>In <b>Year</b> select <b>1553</b>.</li>
+        <li>In <b>Institution</b> type <code>kaptol</code>. About 13 entries remain.</li>
+        <li>Tick only <b>dica</b> under Tax type to leave out the dimnica rows.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <p class="ex-title">Example 9: the big holdings of Varaždin county in 1517</p>
+      <ol>
+        <li>Year <b>1517</b>; County: tick only <b>Varaždinska županija</b>.</li>
+        <li>Set <b>Taxable selišta (min)</b> to <code>5</code>. About 115 entries remain.</li>
+        <li>Sort by <b>Taxable selišta</b>, largest first, to see the biggest holdings.</li>
+      </ol>
+    </div>
+
+    <div class="example">
+      <p class="ex-title">Example 10: follow a family name</p>
+      <ol>
+        <li>In <b>Person</b> type a surname such as <code>Bradach</code>, the most frequent
+          in the data (about 129 entries).</li>
+        <li>Sort by <b>Year</b>, then compare the places and the number of selišta.</li>
+      </ol>
+      <p><b>Caveat.</b> Spelling varied from list to list, and names are not yet linked
+        into persons, so try variants of the spelling as well.</p>
+    </div>
+
+    <h2 id="data">Using the data</h2>
+    <p>Everything on the site is built from open files: a SQLite database and plain CSV
+      tables, with the methodology and a data dictionary, at
+      <a href="https://github.com/tombali/populus-early-modern-croatia">github.com/tombali/populus-early-modern-croatia</a>.
+      Two things to keep in mind when you use them:</p>
+    <ul>
+      <li>Values marked as inferred (<code>*</code> in the compilers’ tables) were
+        reconstructed by the compilers, not read directly from a list.</li>
+      <li>The transcribed tables are the book’s <em>summary</em> tables. The detailed name-by-name
+        lists in the book itself have not all been transcribed.</li>
+    </ul>
+  </main>
+</div>
+</body>
+</html>
